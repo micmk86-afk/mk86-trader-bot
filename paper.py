@@ -57,12 +57,15 @@ def save_ledger(led):
 
 
 FAILED = []  # messages that no channel delivered
+SENT = []    # channels that delivered
 
 
 def say(text):
     text = "📄 PAPIER (bez prawdziwych pieniędzy)\n" + text
     try:
-        print("[%s]\n%s\n" % (notify.send(text), text))
+        ch = notify.send(text)
+        SENT.append(ch)
+        print("[%s]\n%s\n" % (ch, text))
     except RuntimeError as e:
         FAILED.append(str(e))
         print("[nie wysłano]\n%s\n%s\n" % (e, text))
@@ -229,6 +232,13 @@ if __name__ == "__main__":
     else:
         print(__doc__)
         sys.exit(2)
+    if os.environ.get("GITHUB_ACTIONS"):  # a status file the next commit carries back, no secrets in it
+        os.makedirs(os.path.join(HERE, "status"), exist_ok=True)
+        with open(os.path.join(HERE, "status", "last-run.txt"), "w") as f:
+            f.write("%s UTC  job=%s\n" % (dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), cmd))
+            f.write("wyslane: %s\n" % (", ".join(SENT) or "nic"))
+            for e in FAILED:
+                f.write("blad: %s\n" % e)
     if FAILED and os.environ.get("GITHUB_ACTIONS"):
         print("BŁĄD: %d wiadomości nie dotarło, sprawdź sekrety Telegrama" % len(FAILED), file=sys.stderr)
         sys.exit(1)
