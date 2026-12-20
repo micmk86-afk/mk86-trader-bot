@@ -1,1 +1,34 @@
 # mk86-trader-bot
+
+Bot wysyła **papierowe** sygnały kupna i sprzedaży na Telegram (@mk86_trader_bot), a gdy Telegram nie działa, na WhatsApp. Nie składa żadnych zleceń i nie używa prawdziwych pieniędzy.
+
+## Co robi
+| Kiedy | Co |
+|---|---|
+| dni robocze, sesja USA (ok. 15:45–21:30 czasu PL), co 10 min | **ORB**: wybicie zakresu otwarcia na 20 spółkach. KUPNO z ceną, stop-lossem, celem i liczbą akcji przy ryzyku 50 USD, potem SPRZEDAŻ z wynikiem |
+| po zamknięciu, raz w miesiącu | **rotacja ETF**: 3 ETF-y z najlepszym 12-miesięcznym momentum |
+| piątek wieczorem | **podsumowanie** dziennika `paper/ledger.json` |
+
+## Uruchomienie
+1. Settings → Secrets and variables → Actions → New repository secret:
+   - `TELEGRAM_BOT_TOKEN`: token od @BotFather
+   - `TELEGRAM_CHAT_ID`: `8394902540`
+   - opcjonalnie WhatsApp: `WHATSAPP_PHONE` + `CALLMEBOT_APIKEY`
+2. Actions → **paper-signals** → Run workflow → `summary`: na Telegram powinno przyjść podsumowanie.
+3. Dalej harmonogram działa sam. Wyłączenie: Actions → paper-signals → Disable workflow.
+
+## Wyniki testów
+Szczegóły w [WYNIKI.md](WYNIKI.md).
+
+**Żadna strategia nie pokonała w powtarzalny sposób zwykłego trzymania ETF-u na S&P 500.** Dotyczy to ok. 7 400 transakcji ORB (średnio −0,06R, a z kosztami XTB w PLN −0,70R) oraz ok. 45 000 transakcji RSI(2) i kupowania spadków. Rotacja ETF wyprzedziła SPY tylko od 2022 roku.
+
+Dlatego sygnały są papierowe: żeby sprawdzić je na żywo, zanim ktokolwiek zaryzykuje pieniądze. Wiedza o platformach i brokerach jest w [WIEDZA.md](WIEDZA.md).
+
+## Pliki
+- `backtest.py`: test ORB na świecach 5-minutowych (`python3 fetch.py`, potem `python3 backtest.py`)
+- `strategies.py`: strategie dzienne (`python3 fetch.py --range 10y --interval 1d --list daily.txt --out data-daily`)
+- `paper.py`: sygnały papierowe (`orb`, `rotation`, `summary`)
+- `notify.py`: Telegram, a jako zapas WhatsApp (CallMeBot lub Cloud API)
+- `.github/workflows/paper-signals.yml`: harmonogram
+
+Nie jest to porada inwestycyjna.
