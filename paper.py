@@ -21,6 +21,7 @@ import sys
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import harmonogram_czas
 import notify
 import sentiment
 
@@ -87,9 +88,21 @@ def today_bars(sym, now):
     return bars
 
 
+def _minus(t, minutes):
+    return (dt.datetime.combine(dt.date.today(), t) - dt.timedelta(minutes=minutes)).time()
+
+
 def orb(now=None):
     now = now or dt.datetime.now(NY)
-    if now.weekday() >= 5 or not dt.time(9, 45) <= now.time() <= dt.time(16, 10):
+    sess = harmonogram_czas.granice_sesji(now.date())
+    if sess is None:
+        print("giełda w USA zamknięta (%s)" % now.strftime("%a %Y-%m-%d"))
+        return
+    close = sess[1]                      # 16:00, or 13:00 on a half day
+    last_entry = _minus(close, 30)       # 15:30 (12:30 on a half day)
+    flat_by = _minus(close, 5)           # 15:55 (12:55 on a half day)
+    # runs until 10 minutes after the close so a position still open gets closed
+    if not dt.time(9, 45) <= now.time() <= (dt.datetime.combine(now.date(), close) + dt.timedelta(minutes=10)).time():
         print("poza sesją USA (%s czasu NY)" % now.strftime("%a %H:%M"))
         return
     led = load_ledger()
@@ -110,7 +123,7 @@ def orb(now=None):
             lo = min(b[3] for b in bars[:n_or])
             for i in range(n_or, len(bars)):
                 end = (bars[i][0] + dt.timedelta(minutes=5)).time()
-                if end > dt.time(15, 30):
+                if end > last_entry:
                     break
                 if bars[i][4] > hi:
                     entry = bars[i][4]
@@ -125,6 +138,8 @@ def orb(now=None):
                     try:  # mood at the moment of entry, recorded so the verdict can test it later
                         snap = sentiment.snapshot(sym)
                         pos["mood"] = snap["mood"]
+                        pos["st_bull"], pos["st_bear"] = snap.get("st_bull"), snap.get("st_bear")
+                        pos["news_score"] = snap.get("news_score")
                         mood_line = "\n" + sentiment.line(snap)
                     except Exception:
                         pos["mood"], mood_line = "brak danych", ""
@@ -139,7 +154,7 @@ def orb(now=None):
             continue
         exit_px = why = None
         for t, o, h, l, c in bars[pos["bar"] + 1:]:
-            if t.time() >= dt.time(15, 55):
+            if t.time() >= flat_by:
                 exit_px, why = o, "zamknięcie przed końcem sesji"
             elif o <= pos["stop"] or l <= pos["stop"]:
                 exit_px, why = min(o, pos["stop"]), "stop-loss"
@@ -147,7 +162,7 @@ def orb(now=None):
                 exit_px, why = max(o, pos["target"]), "cel osiągnięty"
             if exit_px is not None:
                 break
-        if exit_px is None and now.time() >= dt.time(16, 0) and bars:
+        if exit_px is None and now.time() >= close and bars:
             exit_px, why = bars[-1][4], "koniec sesji"
         if exit_px is not None:
             r_mult = (exit_px - pos["entry"]) / (pos["entry"] - pos["stop"])

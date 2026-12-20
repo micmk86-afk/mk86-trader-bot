@@ -5,12 +5,27 @@ Dane: 233 duże spółki z USA, świece 5-minutowe, 25.09–18.12.2026, 13 489 s
 
 | Wariant | Transakcji | Trafione | Średnio | Wniosek |
 |---|---|---|---|---|
-| domyślny (zakres 15 min, stop w środku zakresu, cel 2R), koszt 0,02% | 7 436 | 40,7% | −0,059R | strata pewna statystycznie |
+| domyślny (zakres 15 min, stop w środku zakresu, cel 2R), koszt 0,02% | 7 436 | 40,7% | −0,060R | na minusie, ale po zgrupowaniu dniami nie pewnie (95% przedział [−0,16; +0,04]) |
 | to samo bez kosztów | 7 436 | 41,6% | −0,013R | brak przewagi |
-| koszty XTB z konta w PLN (0,5% w każdą stronę) | 7 437 | 18,1% | −0,70R | szybka utrata kapitału |
+| koszty XTB z konta w PLN (0,5% w każdą stronę) | 7 436 | – | −1,17R | szybka utrata kapitału |
 | najlepszy z 24 wariantów | 6 319 | 47,5% | −0,010R | nadal na minusie |
 
 Wariant najlepszy na pierwszej połowie danych tracił na drugiej (−0,12R).
+
+Poprawka z 20.12.2026: wcześniejsza wersja `backtest.py` zaniżała koszty (−0,70R dla XTB). Po poprawce koszt liczony jest od faktycznej ceny wejścia i wyjścia: XTB −1,17R.
+
+Transakcje z tego samego dnia są ze sobą powiązane (cały rynek idzie w jedną stronę). Przedział ufności liczony przez losowanie całych dni jest ok. 3,7 raza szerszy niż przy losowaniu pojedynczych transakcji. Strata −0,06R jest więc prawdopodobna, ale nie pewna statystycznie.
+
+### Wariant z `orb_silnik.py` (wejście zleceniem stop na górnej granicy zakresu)
+Te same dane, 8 684 transakcji, 59 dni. Wejście następuje, gdy cena dotknie górnej granicy zakresu (albo po otwarciu świecy, jeśli była luka), a nie na zamknięciu świecy.
+
+| Koszt | Średnio | 95% przedział (losowanie dni) |
+|---|---|---|
+| 0 | −0,097R | [−0,19; −0,005] |
+| 0,02% (USD, IBKR) | −0,155R | [−0,25; −0,06] |
+| 0,5% (XTB, PLN) | −1,56R | [−1,68; −1,44] |
+
+Ten wariant jest wyraźnie gorszy od reguły z pakietu, i to statystycznie pewnie, nawet po zgrupowaniu dniami. Papierowy bot zostaje przy regule z zamknięciem świecy.
 
 ## 2. Strategie na dłuższy horyzont
 Dane: 10 lat świec dziennych, 28 ETF-ów i 233 spółki. Koszt 0,1% za stronę. Okres testowy do końca 2021, sprawdzian od 2022. Skrypt: `strategies.py`.

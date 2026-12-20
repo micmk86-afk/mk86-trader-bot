@@ -35,10 +35,21 @@ def net_r(t, bps):
     return (t["exit"] * (1 - c) - t["entry"] * (1 + c)) / risk
 
 
-def ci95(xs, seed=19, boots=5000):
+def ci95(xs, groups=None, seed=19, boots=5000):
+    """95% bootstrap interval of the mean. With groups (the session date) whole days are resampled:
+    trades from one day move together with the market, so they are not independent, and treating them
+    as independent makes the interval far too narrow (idea from the user's prawdopodobienstwo.py)."""
+    clusters = {}
+    for i, g in enumerate(groups if groups is not None else range(len(xs))):
+        clusters.setdefault(g, []).append(xs[i])
+    cl = list(clusters.values())
     rnd = random.Random(seed)
-    m = sorted(statistics.fmean(rnd.choices(xs, k=len(xs))) for _ in range(boots))
-    return m[int(0.025 * boots)], m[int(0.975 * boots)]
+    means = []
+    for _ in range(boots):
+        pick = [x for c in rnd.choices(cl, k=len(cl)) for x in c]
+        means.append(statistics.fmean(pick))
+    means.sort()
+    return means[int(0.025 * boots)], means[int(0.975 * boots)]
 
 
 def spy_return(since):
@@ -54,7 +65,7 @@ def spy_return(since):
 
 
 def decide(n, lo, hi, avg, beat_spy):
-    if n >= 10 and hi < 0:
+    if n >= 10 and hi < 0:  # NIE needs no minimum: rule of 20.12.2026 (prawdopodobienstwo.py checks the minimum first)
         return "NIE", "wynik po kosztach jest wyraźnie ujemny (cały przedział ufności poniżej zera)"
     if n >= MIN_TRADES and lo > 0 and beat_spy:
         return "TAK (mała kwota)", "dodatni wynik po kosztach, pewny statystycznie i lepszy od trzymania SPY"
@@ -74,7 +85,7 @@ def build(led, spy=None):
     r2 = [net_r(t, 2) for t in cl]
     r50 = [net_r(t, 50) for t in cl]
     avg2, avg50 = statistics.fmean(r2), statistics.fmean(r50)
-    lo2, hi2 = ci95(r2) if len(r2) > 1 else (avg2, avg2)
+    lo2, hi2 = ci95(r2, [t["date"] for t in cl]) if days > 1 else (float("-inf"), float("inf"))
     usd2 = sum(r * 50.0 for r in r2)
     acct_pct = usd2 / ACCOUNT_USD
     if spy is None:
@@ -89,7 +100,7 @@ def build(led, spy=None):
         "Okres: od %s, %d sesji, %d transakcji ORB" % (start, days, len(cl)),
         "Trafione: %d (%.0f%%)" % (wins, 100 * wins / len(cl)),
         "Średnio na transakcję po kosztach:",
-        "  konto w USD (0,02%%): %+.3fR, 95%% przedział [%+.3f, %+.3f]" % (avg2, lo2, hi2),
+        "  konto w USD (0,02%%): %+.3fR, 95%% przedział (losowanie całych dni) [%+.3f, %+.3f]" % (avg2, lo2, hi2),
         "  XTB z PLN (0,5%%): %+.3fR" % avg50,
         "  backtest się spodziewał: %+.3fR" % BACKTEST_AVG_R,
         "Konto papierowe %.0f USD (ryzyko 50 USD na transakcję): %+.0f USD = %+.1f%%" % (ACCOUNT_USD, usd2, 100 * acct_pct),

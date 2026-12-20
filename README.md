@@ -17,12 +17,12 @@ Bot wysyła **papierowe** sygnały kupna i sprzedaży na Telegram (@mk86_trader_
    - `TELEGRAM_CHAT_ID`: `8394902540`
    - opcjonalnie WhatsApp: `WHATSAPP_PHONE` + `CALLMEBOT_APIKEY`
 2. Actions → **paper-signals** → Run workflow → `summary`: na Telegram powinno przyjść podsumowanie.
-3. Dalej harmonogram działa sam. Wyłączenie: Actions → paper-signals → Disable workflow.
+3. Dalej harmonogram działa sam. Bot zna święta i krótsze sesje giełdy w USA (`harmonogram_czas.py`, lata 2026–2027). Sygnały zaczynają się zwykle o 15:45 czasu polskiego, a w tygodniach, gdy USA i Europa zmieniają czas w różne dni (marzec, koniec października), o 14:45. Wyłączenie: Actions → paper-signals → Disable workflow.
 
 ## Wyniki testów
 Szczegóły w [WYNIKI.md](WYNIKI.md).
 
-**Żadna strategia nie pokonała w powtarzalny sposób zwykłego trzymania ETF-u na S&P 500.** Dotyczy to ok. 7 400 transakcji ORB (średnio −0,06R, a z kosztami XTB w PLN −0,70R) oraz ok. 45 000 transakcji RSI(2) i kupowania spadków. Rotacja ETF wyprzedziła SPY tylko od 2022 roku.
+**Żadna strategia nie pokonała w powtarzalny sposób zwykłego trzymania ETF-u na S&P 500.** Dotyczy to ok. 7 400 transakcji ORB (średnio −0,06R, a z kosztami XTB w PLN −1,17R) oraz ok. 45 000 transakcji RSI(2) i kupowania spadków. Rotacja ETF wyprzedziła SPY tylko od 2022 roku.
 
 Dlatego sygnały są papierowe: żeby sprawdzić je na żywo, zanim ktokolwiek zaryzykuje pieniądze. Wiedza o platformach i brokerach jest w [WIEDZA.md](WIEDZA.md).
 

@@ -17,8 +17,8 @@ Nawet przy „TAK”: tylko kwota, której stratę zniesiesz, tylko konto w USD 
 
 ## Ile to potrwa
 Na 20 spółkach wypada ok. 10 sygnałów ORB na sesję, czyli ok. 200 transakcji miesięcznie.
-- **Koniec stycznia 2027:** ok. 250–290 transakcji. To wystarczy, żeby wykryć wyraźną przewagę (średnio co najmniej +0,13R) albo wyraźną stratę.
-- **Przewaga rzędu +0,05R** potrzebuje ok. 2 000 transakcji, czyli około 10 miesięcy.
+- **Koniec stycznia 2027:** ok. 250–290 transakcji. To za mało, żeby pewnie wykryć przewagę +0,13R (szansa ok. 60%). Wykryje tylko bardzo dużą przewagę albo wyraźną stratę.
+- Transakcje z jednego dnia są powiązane, co mniej więcej podwaja potrzebną liczbę. **Przewaga +0,2R:** ok. 2 miesiące. **+0,13R:** ok. 900 transakcji, czyli 4–5 miesięcy. **+0,05R:** ponad rok.
 - **Rotacja ETF** zmienia się raz w miesiącu. Uczciwa ocena wymaga lat, nie miesięcy.
 
 Backtest (7 436 transakcji) dał −0,06R. Najbardziej prawdopodobny styczniowy werdykt to więc „CZEKAJ” albo „NIE”.
@@ -29,3 +29,6 @@ Backtest (7 436 transakcji) dał −0,06R. Najbardziej prawdopodobny styczniowy 
 **Nastroje nie zmieniają reguły powyżej.** Z darmowych źródeł nie ma historii, więc nie dało się ich przetestować wstecz. Werdykt pokazuje tylko średni wynik transakcji z nastrojem pozytywnym, neutralnym i negatywnym.
 
 Pytanie dodatkowe, ustalone z góry: czy transakcje z nastrojem pozytywnym wypadają lepiej niż z negatywnym? Odpowiedź uznamy dopiero przy co najmniej 100 transakcjach w każdej grupie. Dopiero wtedy warto rozważyć filtr nastrojów, i to jako nową regułę testowaną od zera.
+
+## Zmiana zapisana 20.12.2026, przed pierwszymi danymi na żywo
+Przedział ufności w `verdict.py` losuje całe dni, a nie pojedyncze transakcje, bo transakcje z jednego dnia są powiązane. Pomysł pochodzi z pliku `prawdopodobienstwo.py` użytkownika. Progi werdyktu (NIE / CZEKAJ / TAK) się nie zmieniają. Zmiana jest zapisana, zanim powstała pierwsza transakcja, więc nie jest dopasowaniem do wyników.

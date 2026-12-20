@@ -85,8 +85,12 @@ def walk(bs, start, entry, stop, target, cost):
 
 
 def trade(bs, i, or_high, or_low, cfg, risk_size=None):
-    """Enter at the close of bar i. risk_size: a fixed stop distance (baseline) instead of the range."""
-    entry = bs[i][4] * (1 + cfg["cost"])
+    """Enter at the close of bar i. risk_size: a fixed stop distance (baseline) instead of the range.
+
+    R is measured on the price distance to the stop (the way positions are sized: shares = risk / distance),
+    and the costs of both sides are charged on the notional, so a tight stop pays more R in costs.
+    """
+    entry = bs[i][4]
     if risk_size is not None:
         raw_stop = entry - risk_size
     else:
@@ -97,10 +101,10 @@ def trade(bs, i, or_high, or_low, cfg, risk_size=None):
         return None
     target = entry + cfg["r"] * risk
     px, why = walk(bs, i + 1, entry, stop, target, cfg["cost"])
-    px = px * (1 - cfg["cost"])
+    c = cfg["cost"]
     return {"date": bs[i][0].date().isoformat(), "time": bs[i][0].strftime("%H:%M"),
             "entry": round(entry, 4), "stop": stop, "target": round(target, 4),
-            "exit": round(px, 4), "why": why, "R": (px - entry) / risk}
+            "exit": round(px, 4), "why": why, "R": (px * (1 - c) - entry * (1 + c)) / risk}
 
 
 def orb_day(bs, cfg, baseline=False):
