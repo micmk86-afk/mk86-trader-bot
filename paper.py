@@ -56,12 +56,16 @@ def save_ledger(led):
         json.dump(led, f, indent=1)
 
 
+FAILED = []  # messages that no channel delivered
+
+
 def say(text):
     text = "📄 PAPIER (bez prawdziwych pieniędzy)\n" + text
     try:
         print("[%s]\n%s\n" % (notify.send(text), text))
     except RuntimeError as e:
-        print("[nie wysłano: %s]\n%s\n" % (str(e).splitlines()[0], text))
+        FAILED.append(str(e))
+        print("[nie wysłano]\n%s\n%s\n" % (e, text))
 
 
 # ------------------------------------------------------------------------------ ORB
@@ -225,3 +229,6 @@ if __name__ == "__main__":
     else:
         print(__doc__)
         sys.exit(2)
+    if FAILED and os.environ.get("GITHUB_ACTIONS"):
+        print("BŁĄD: %d wiadomości nie dotarło, sprawdź sekrety Telegrama" % len(FAILED), file=sys.stderr)
+        sys.exit(1)
