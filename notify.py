@@ -21,7 +21,9 @@ Exit 0 when one channel delivered the message.
 """
 import json
 import os
+import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -33,11 +35,24 @@ def _post(url, data, headers=None):
 
 
 def telegram(text):
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     if not (token and chat):
         raise RuntimeError("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set")
+    # never put the token itself in an error message
+    if not re.fullmatch(r"\d{5,}:[A-Za-z0-9_-]{30,}", token):
+        raise RuntimeError("TELEGRAM_BOT_TOKEN has the wrong shape: expected digits, a colon, then ~35 "
+                           "letters/digits (it holds %d characters%s)" % (len(token), ", with spaces" if " " in token else ""))
+    if not re.fullmatch(r"-?\d+", chat):
+        raise RuntimeError("TELEGRAM_CHAT_ID must be only digits (it holds %d characters)" % len(chat))
     body = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
-    status, resp = _post("https://api.telegram.org/bot%s/sendMessage" % token, body)
+    try:
+        status, resp = _post("https://api.telegram.org/bot%s/sendMessage" % token, body)
+    except urllib.error.HTTPError as e:
+        hint = {401: "wrong token", 400: "wrong chat id, or /start not sent to the bot", 403: "the bot is blocked"}
+        raise RuntimeError("Telegram answered %s (%s)" % (e.code, hint.get(e.code, "error"))) from None
+    except Exception as e:
+        raise RuntimeError("Telegram unreachable: %s" % type(e).__name__) from None
     if status != 200 or not json.loads(resp).get("ok"):
         raise RuntimeError("Telegram answered %s" % status)
 
