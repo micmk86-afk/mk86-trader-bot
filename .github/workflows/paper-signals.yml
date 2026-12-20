@@ -10,13 +10,14 @@ on:
     - cron: "*/10 13-21 * * 1-5"   # ORB, every 10 min (private repo: fits the 2,000 free minutes); the script itself checks New York market hours
     - cron: "37 21 * * 1-5"       # ETF rotation after the close (acts once a month)
     - cron: "52 21 * * 5"         # weekly summary on Friday
+    - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
   push:                           # a change to the code runs a test summary by itself
     branches: [main]
     paths-ignore: ["paper/**", "status/**"]
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation or summary"
+        description: "orb, rotation, summary or verdict"
         default: summary
 
 permissions:
@@ -42,6 +43,7 @@ jobs:
           elif [ "${{ github.event_name }}" = "push" ]; then job=summary
           elif [ "${{ github.event.schedule }}" = "37 21 * * 1-5" ]; then job=rotation
           elif [ "${{ github.event.schedule }}" = "52 21 * * 5" ]; then job=summary
+          elif [ "${{ github.event.schedule }}" = "47 21 28 * *" ]; then job=verdict
           else job=orb; fi
           echo "job=$job" >> "$GITHUB_OUTPUT"
       - name: Run
@@ -53,7 +55,9 @@ jobs:
           WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
           WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
-        run: python3 paper.py ${{ steps.pick.outputs.job }}
+        run: |
+          if [ "${{ steps.pick.outputs.job }}" = verdict ]; then python3 verdict.py
+          else python3 paper.py ${{ steps.pick.outputs.job }}; fi
       - name: Save the paper ledger and the run status
         if: always()
         run: |

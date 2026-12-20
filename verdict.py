@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""Monthly verdict: is the paper record good enough to risk real savings? Sends it to Telegram.
+
+The decision rule is fixed in advance (DECYZJA.md, 2026-12-20) and is not tuned to the results:
+
+  TAK (mała kwota)  at least 250 closed ORB trades AND the average result after realistic costs is
+                    above zero with the 95% confidence interval above zero AND the paper account beat
+                    simply holding SPY over the same days
+  NIE               the 95% interval of the average result after costs lies entirely below zero
+  CZEKAJ            anything else (too few trades, or the result is indistinguishable from zero)
+
+Costs: 2 bps a side (a USD account at a cheap broker) and 50 bps a side (XTB with PLN conversion).
+"""
+import datetime as dt
+import json
+import math
+import os
+import random
+import statistics
+import sys
+import urllib.request
+
+import notify
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LEDGER = os.path.join(HERE, "paper", "ledger.json")
+MIN_TRADES = 250
+ACCOUNT_USD = 5000.0   # paper account the $50-risk trades are measured against
+BACKTEST_AVG_R = -0.059
+
+
+def net_r(t, bps):
+    c = bps / 10000
+    risk = t["entry"] - t["stop"]
+    return (t["exit"] * (1 - c) - t["entry"] * (1 + c)) / risk
+
+
+def ci95(xs, seed=19, boots=5000):
+    rnd = random.Random(seed)
+    m = sorted(statistics.fmean(rnd.choices(xs, k=len(xs))) for _ in range(boots))
+    return m[int(0.025 * boots)], m[int(0.975 * boots)]
+
+
+def spy_return(since):
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1y&interval=1d"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        res = json.loads(r.read())["chart"]["result"][0]
+    pts = [(dt.datetime.utcfromtimestamp(ts).date(), c)
+           for ts, c in zip(res["timestamp"], res["indicators"]["adjclose"][0]["adjclose"]) if c]
+    # close of the trading day before the first paper trade, to the latest close
+    before = [c for d, c in pts if d < since] or [pts[0][1]]
+    return pts[-1][1] / before[-1] - 1
+
+
+def decide(n, lo, hi, avg, beat_spy):
+    if n >= 10 and hi < 0:
+        return "NIE", "wynik po kosztach jest wyraźnie ujemny (cały przedział ufności poniżej zera)"
+    if n >= MIN_TRADES and lo > 0 and beat_spy:
+        return "TAK (mała kwota)", "dodatni wynik po kosztach, pewny statystycznie i lepszy od trzymania SPY"
+    if n < MIN_TRADES:
+        return "CZEKAJ", "za mało transakcji (%d z wymaganych %d)" % (n, MIN_TRADES)
+    return "CZEKAJ", "wyniku nie da się odróżnić od zera albo nie pobił SPY"
+
+
+def build(led, spy=None):
+    cl = [t for t in led["orb"]["closed"] if t.get("exit") is not None]
+    lines = ["WERDYKT MIESIĘCZNY, %s" % dt.date.today().isoformat()]
+    if not cl:
+        lines.append("Brak zamkniętych transakcji papierowych: nie ma jeszcze czego oceniać. CZEKAJ.")
+        return "\n".join(lines), "CZEKAJ"
+    start = min(dt.date.fromisoformat(t["date"]) for t in cl)
+    days = len({t["date"] for t in cl})
+    r2 = [net_r(t, 2) for t in cl]
+    r50 = [net_r(t, 50) for t in cl]
+    avg2, avg50 = statistics.fmean(r2), statistics.fmean(r50)
+    lo2, hi2 = ci95(r2) if len(r2) > 1 else (avg2, avg2)
+    usd2 = sum(r * 50.0 for r in r2)
+    acct_pct = usd2 / ACCOUNT_USD
+    if spy is None:
+        try:
+            spy = spy_return(start)
+        except Exception:
+            spy = None
+    beat = spy is not None and acct_pct > spy
+    verdict, why = decide(len(cl), lo2, hi2, avg2, beat)
+    wins = sum(r > 0 for r in r2)
+    lines += [
+        "Okres: od %s, %d sesji, %d transakcji ORB" % (start, days, len(cl)),
+        "Trafione: %d (%.0f%%)" % (wins, 100 * wins / len(cl)),
+        "Średnio na transakcję po kosztach:",
+        "  konto w USD (0,02%%): %+.3fR, 95%% przedział [%+.3f, %+.3f]" % (avg2, lo2, hi2),
+        "  XTB z PLN (0,5%%): %+.3fR" % avg50,
+        "  backtest się spodziewał: %+.3fR" % BACKTEST_AVG_R,
+        "Konto papierowe %.0f USD (ryzyko 50 USD na transakcję): %+.0f USD = %+.1f%%" % (ACCOUNT_USD, usd2, 100 * acct_pct),
+        "SPY w tym samym czasie: %s" % ("%+.1f%%" % (100 * spy) if spy is not None else "brak danych"),
+    ]
+    hist = [h for h in led["rotation"]["history"] if "return" in h]
+    if hist:
+        eq = 1.0
+        for h in hist:
+            eq *= 1 + h["return"]
+        lines.append("Rotacja ETF: %d mies., %+.1f%%" % (len(hist), 100 * (eq - 1)))
+    lines += ["", "WERDYKT: %s" % verdict, "Dlaczego: %s" % why]
+    if verdict.startswith("TAK"):
+        lines.append("Jeśli już, to tylko kwota, której stratę zniesiesz, na koncie w USD, i dalej z limitem straty dziennej.")
+    else:
+        lines.append("Oszczędności: zamiast tego rozważ regularne kupowanie szerokiego ETF-u (np. na S&P 500 albo MSCI World), najlepiej w IKE/IKZE.")
+    lines.append("Reguła ustalona z góry 20.12.2026 (DECYZJA.md). To nie jest porada inwestycyjna.")
+    return "\n".join(lines), verdict
+
+
+def main():
+    if not os.path.exists(LEDGER):
+        led = {"orb": {"closed": []}, "rotation": {"history": []}}
+    else:
+        with open(LEDGER) as f:
+            led = json.load(f)
+    text, verdict = build(led)
+    text = "📊 " + text
+    try:
+        print("[%s]\n%s" % (notify.send(text), text))
+    except RuntimeError as e:
+        print("[nie wysłano]\n%s\n%s" % (e, text))
+        if os.environ.get("GITHUB_ACTIONS"):
+            sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
