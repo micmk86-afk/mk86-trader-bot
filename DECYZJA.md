@@ -22,3 +22,10 @@ Na 20 spółkach wypada ok. 10 sygnałów ORB na sesję, czyli ok. 200 transakcj
 - **Rotacja ETF** zmienia się raz w miesiącu. Uczciwa ocena wymaga lat, nie miesięcy.
 
 Backtest (7 436 transakcji) dał −0,06R. Najbardziej prawdopodobny styczniowy werdykt to więc „CZEKAJ” albo „NIE”.
+
+## Dodane 20.12.2026: nastroje z wiadomości i mediów społecznościowych
+`sentiment.py` zapisuje przy każdym sygnale KUPNO nastrój: nagłówki Yahoo Finance oraz odsetek byków i niedźwiedzi na StockTwits. Codziennie przed otwarciem zbiera też nastroje dla wszystkich 20 spółek.
+
+**Nastroje nie zmieniają reguły powyżej.** Z darmowych źródeł nie ma historii, więc nie dało się ich przetestować wstecz. Werdykt pokazuje tylko średni wynik transakcji z nastrojem pozytywnym, neutralnym i negatywnym.
+
+Pytanie dodatkowe, ustalone z góry: czy transakcje z nastrojem pozytywnym wypadają lepiej niż z negatywnym? Odpowiedź uznamy dopiero przy co najmniej 100 transakcjach w każdej grupie. Dopiero wtedy warto rozważyć filtr nastrojów, i to jako nową regułę testowaną od zera.

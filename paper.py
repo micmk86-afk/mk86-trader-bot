@@ -22,6 +22,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 import notify
+import sentiment
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "paper", "ledger.json")
@@ -121,11 +122,17 @@ def orb(now=None):
                     pos = {"symbol": sym, "date": today, "time": end.strftime("%H:%M"), "entry": entry,
                            "stop": stop, "target": round(entry + TARGET_R * risk, 2), "shares": shares,
                            "bar": i}
+                    try:  # mood at the moment of entry, recorded so the verdict can test it later
+                        snap = sentiment.snapshot(sym)
+                        pos["mood"] = snap["mood"]
+                        mood_line = "\n" + sentiment.line(snap)
+                    except Exception:
+                        pos["mood"], mood_line = "brak danych", ""
                     book["open"][sym] = pos
                     book["done"][sym] = today
                     say(notify.signal_text("KUPNO", sym, entry, stop, pos["target"],
-                                           "%d akcji, ryzyko ok. %.0f USD. Wybicie zakresu otwarcia o %s NY." % (
-                                               shares, shares * risk, pos["time"])))
+                                           "%d akcji, ryzyko ok. %.0f USD. Wybicie zakresu otwarcia o %s NY.%s" % (
+                                               shares, shares * risk, pos["time"], mood_line)))
                     break
         pos = book["open"].get(sym)
         if pos is None or pos["date"] != today:
@@ -223,7 +230,10 @@ def summary():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    if cmd == "orb":
+    if cmd == "collect":
+        sentiment.collect(WATCHLIST)
+        print("nastroje zapisane dla %d spółek" % len(WATCHLIST))
+    elif cmd == "orb":
         orb()
     elif cmd == "rotation":
         rotation(force="--force" in sys.argv)

@@ -95,6 +95,15 @@ def build(led, spy=None):
         "Konto papierowe %.0f USD (ryzyko 50 USD na transakcję): %+.0f USD = %+.1f%%" % (ACCOUNT_USD, usd2, 100 * acct_pct),
         "SPY w tym samym czasie: %s" % ("%+.1f%%" % (100 * spy) if spy is not None else "brak danych"),
     ]
+    by_mood = {}
+    for t, r in zip(cl, r2):
+        by_mood.setdefault(t.get("mood", "brak danych"), []).append(r)
+    if any(k in by_mood for k in ("pozytywny", "negatywny")):
+        lines.append("Wg nastrojów w chwili wejścia (tylko obserwacja, nie wpływa na werdykt):")
+        for k in ("pozytywny", "neutralny", "negatywny", "brak danych"):
+            if k in by_mood:
+                xs = by_mood[k]
+                lines.append("  %s: %d transakcji, średnio %+.3fR" % (k, len(xs), statistics.fmean(xs)))
     hist = [h for h in led["rotation"]["history"] if "return" in h]
     if hist:
         eq = 1.0

@@ -10,6 +10,7 @@ on:
     - cron: "*/10 13-21 * * 1-5"   # ORB, every 10 min (private repo: fits the 2,000 free minutes); the script itself checks New York market hours
     - cron: "37 21 * * 1-5"       # ETF rotation after the close (acts once a month)
     - cron: "52 21 * * 5"         # weekly summary on Friday
+    - cron: "7 14 * * 1-5"        # news and social mood for the watchlist before the open
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
   push:                           # a change to the code runs a test summary by itself
     branches: [main]
@@ -17,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary or verdict"
+        description: "orb, rotation, summary, verdict or collect"
         default: summary
 
 permissions:
@@ -44,6 +45,7 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "37 21 * * 1-5" ]; then job=rotation
           elif [ "${{ github.event.schedule }}" = "52 21 * * 5" ]; then job=summary
           elif [ "${{ github.event.schedule }}" = "47 21 28 * *" ]; then job=verdict
+          elif [ "${{ github.event.schedule }}" = "7 14 * * 1-5" ]; then job=collect
           else job=orb; fi
           echo "job=$job" >> "$GITHUB_OUTPUT"
       - name: Run
@@ -63,7 +65,7 @@ jobs:
         run: |
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
-          for f in paper/ledger.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in paper/ledger.json paper/sentiment.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "paper ledger update"
           git push

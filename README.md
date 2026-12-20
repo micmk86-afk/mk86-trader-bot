@@ -7,6 +7,7 @@ Bot wysyła **papierowe** sygnały kupna i sprzedaży na Telegram (@mk86_trader_
 |---|---|
 | dni robocze, sesja USA (ok. 15:45–21:30 czasu PL), co 10 min | **ORB**: wybicie zakresu otwarcia na 20 spółkach. KUPNO z ceną, stop-lossem, celem i liczbą akcji przy ryzyku 50 USD, potem SPRZEDAŻ z wynikiem |
 | po zamknięciu, raz w miesiącu | **rotacja ETF**: 3 ETF-y z najlepszym 12-miesięcznym momentum |
+| dni robocze, przed otwarciem (ok. 15:07 czasu PL) | **nastroje**: nagłówki Yahoo Finance i StockTwits dla 20 spółek, zapis w `paper/sentiment.json`. Każdy sygnał KUPNO też podaje nastrój |
 | piątek wieczorem | **podsumowanie** dziennika `paper/ledger.json` |
 | 28. dzień miesiąca (pierwszy 28.01.2027) | **werdykt**: TAK / CZEKAJ / NIE według reguły z [DECYZJA.md](DECYZJA.md) |
 
@@ -29,6 +30,7 @@ Dlatego sygnały są papierowe: żeby sprawdzić je na żywo, zanim ktokolwiek z
 - `backtest.py`: test ORB na świecach 5-minutowych (`python3 fetch.py`, potem `python3 backtest.py`)
 - `strategies.py`: strategie dzienne (`python3 fetch.py --range 10y --interval 1d --list daily.txt --out data-daily`)
 - `paper.py`: sygnały papierowe (`orb`, `rotation`, `summary`)
+- `sentiment.py`: nastroje z wiadomości i mediów społecznościowych (tylko obserwacja, patrz DECYZJA.md)
 - `verdict.py`: miesięczny werdykt, czy warto wpłacić prawdziwe pieniądze
 - `notify.py`: Telegram, a jako zapas WhatsApp (CallMeBot lub Cloud API)
 - `.github/workflows/paper-signals.yml`: harmonogram
