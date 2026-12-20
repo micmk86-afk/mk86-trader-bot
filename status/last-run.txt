@@ -1,0 +1,6 @@
+2026-12-20 10:39 UTC  job=summary
+wyslane: nic
+blad: no channel delivered the message:
+  Telegram: URL can't contain control characters. '/bottoken od @BotFather 8394902540/sendMessage' (found at least ' ')
+  WhatsApp (CallMeBot): WHATSAPP_PHONE / CALLMEBOT_APIKEY not set
+  WhatsApp (Cloud API): WHATSAPP_TOKEN / WHATSAPP_PHONE_NUMBER_ID / WHATSAPP_TO not set
