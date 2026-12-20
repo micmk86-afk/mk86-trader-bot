@@ -32,3 +32,5 @@ Dlatego sygnały są papierowe: żeby sprawdzić je na żywo, zanim ktokolwiek z
 - `.github/workflows/paper-signals.yml`: harmonogram
 
 Nie jest to porada inwestycyjna.
+
+Ostatni test automatyczny: zobacz `status/last-run.txt`.
