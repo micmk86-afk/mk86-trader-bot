@@ -19,6 +19,7 @@ Settings come from environment variables, never from the code or the chat:
 Usage:  python3 notify.py "text"      (or import send() from another script)
 Exit 0 when one channel delivered the message.
 """
+import html as _html
 import json
 import os
 import re
@@ -34,7 +35,7 @@ def _post(url, data, headers=None):
         return r.status, r.read().decode("utf-8", "replace")
 
 
-def telegram(text):
+def telegram(text, html=False):
     token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     if not (token and chat):
@@ -45,7 +46,10 @@ def telegram(text):
                            "letters/digits (it holds %d characters%s)" % (len(token), ", with spaces" if " " in token else ""))
     if not re.fullmatch(r"-?\d+", chat):
         raise RuntimeError("TELEGRAM_CHAT_ID must be only digits (it holds %d characters)" % len(chat))
-    body = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
+    fields = {"chat_id": chat, "text": text}
+    if html:
+        fields["parse_mode"] = "HTML"
+    body = urllib.parse.urlencode(fields).encode()
     try:
         status, resp = _post("https://api.telegram.org/bot%s/sendMessage" % token, body)
     except urllib.error.HTTPError as e:
@@ -85,29 +89,57 @@ CHANNELS = (("Telegram", telegram), ("WhatsApp (CallMeBot)", whatsapp_callmebot)
             ("WhatsApp (Cloud API)", whatsapp_cloud))
 
 
-def send(text):
-    """Try each channel in order; return the name of the one that worked, or raise."""
+def plain(text):
+    """Telegram HTML to plain text, for the WhatsApp fallbacks."""
+    return _html.unescape(re.sub(r"</?[a-z]+>", "", text))
+
+
+def send(text, html=False):
+    """Try each channel in order; return the name of the one that worked, or raise.
+    html=True: text uses Telegram's HTML tags (<b>, <i>); other channels get it without them."""
     errors = []
     for name, fn in CHANNELS:
         try:
-            fn(text)
+            if fn is telegram:
+                fn(text, html=html)
+            else:
+                fn(plain(text) if html else text)
             return name
         except Exception as e:  # missing settings or a refused request: try the next channel
             errors.append("%s: %s" % (name, e))
     raise RuntimeError("no channel delivered the message:\n  " + "\n  ".join(errors))
 
 
-def signal_text(kind, symbol, price, stop=None, target=None, note=""):
-    """kind: KUPNO or SPRZEDAŻ."""
-    lines = ["%s %s @ %.2f USD" % (kind, symbol, price)]
+def _n(x):
+    """Polish number format: 155,35"""
+    return ("%.2f" % x).replace(".", ",")
+
+
+def esc(x):
+    return _html.escape(str(x), quote=False)
+
+
+def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), odds=None, extra=()):
+    """A KUP / SPRZEDAJ message in Telegram HTML. Telegram has no text colours, so coloured
+    emoji stand in for them: 🟢 KUP, 🔴 SPRZEDAJ, 🔵 price, 🛑 stop-loss, 🎯 target,
+    🟩 / 🟧 the historical share of winning / losing trades."""
+    head = "🟢 <b>KUP</b>" if kind == "KUP" else "🔴 <b>SPRZEDAJ</b>"
+    parts = [head + "\n<b>%s</b> (%s)\n🔵 Cena: %s USD" % (esc(name or symbol), esc(symbol), _n(price))]
+    levels = []
     if stop is not None:
-        lines.append("stop-loss: %.2f" % stop)
+        levels.append("🛑 Stop-loss: %s" % _n(stop))
     if target is not None:
-        lines.append("cel: %.2f" % target)
-    if note:
-        lines.append(note)
-    lines.append("To sygnał z reguły ORB, nie porada inwestycyjna. Decyzja należy do Ciebie.")
-    return "\n".join(lines)
+        levels.append("🎯 Cel: %s" % _n(target))
+    if levels or details:
+        parts.append("\n".join(levels + [esc(d) for d in details]))
+    if odds:
+        win, n = odds
+        parts.append("🟩 Zysk w historii: %d%% podobnych transakcji\n🟧 Strata w historii: %d%% podobnych transakcji\n"
+                     "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (round(100 * win), 100 - round(100 * win), "{:,}".format(n).replace(",", " ")))
+    if extra:
+        parts.append("\n".join(esc(e) for e in extra))
+    parts.append("<i>To sygnał z reguły ORB, nie porada inwestycyjna. Decyzja należy do Ciebie.</i>")
+    return "\n\n".join(parts)
 
 
 if __name__ == "__main__":

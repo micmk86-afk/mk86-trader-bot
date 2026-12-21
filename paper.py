@@ -5,6 +5,7 @@
                               during the US session. Opens a paper position on a trigger (KUPNO) and
                               closes it on the stop, the target or at 15:55 New York time (SPRZEDAŻ)
   python3 paper.py rotation   after the close: monthly top-3 ETF momentum; says what to hold when it changes
+  python3 paper.py demo       one example KUP and SPRZEDAJ message, to check the format
   python3 paper.py summary    the paper ledger so far: trades, win rate, result in R and in dollars
 
 Every message is marked PAPIER. The ledger lives in paper/ledger.json, so the results can be checked
@@ -35,6 +36,20 @@ RISK_ETFS = ["SPY", "QQQ", "IWM", "DIA", "MDY", "EFA", "EEM", "VGK", "EWJ", "HYG
              "DBC", "USO", "VNQ", "XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB"]
 RISK_USD = 50.0        # paper risk per ORB trade
 OR_MIN, TARGET_R = 15, 2.0
+BACKTEST_WIN, BACKTEST_N = 0.407, 7436   # WYNIKI.md: share of winning ORB trades in the backtest
+WARSAW_TZ = ZoneInfo("Europe/Warsaw")
+_NAMES = {}
+
+
+def full_name(sym):
+    """Company name from Yahoo (e.g. Exxon Mobil Corporation); the ticker if it cannot be read."""
+    if sym not in _NAMES:
+        try:
+            m = chart(sym, "1d", "1d").get("meta", {})
+            _NAMES[sym] = m.get("longName") or m.get("shortName") or sym
+        except Exception:
+            _NAMES[sym] = sym
+    return _NAMES[sym]
 ROTATION_USD = 10000.0  # paper money in the rotation
 
 
@@ -63,10 +78,10 @@ FAILED = []  # messages that no channel delivered
 SENT = []    # channels that delivered
 
 
-def say(text):
-    text = "📄 PAPIER (bez prawdziwych pieniędzy)\n" + text
+def say(text, html=False):
+    text = "📄 PAPIER (bez prawdziwych pieniędzy)\n" + ("\n" if html else "") + text
     try:
-        ch = notify.send(text)
+        ch = notify.send(text, html=html)
         SENT.append(ch)
         print("[%s]\n%s\n" % (ch, text))
     except RuntimeError as e:
@@ -144,8 +159,10 @@ def _close(book, led, sym, pos, exit_px, why, late=False):
     book["closed"].append(pos)
     del book["open"][sym]
     save_ledger(led)
-    say(notify.signal_text("SPRZEDAŻ", sym, exit_px, note="%s%s: %+.2fR, %+.2f USD na %d akcjach." % (
-        "(z opóźnieniem, sesja %s) " % pos["date"] if late else "", why, r_mult, usd, pos["shares"])))
+    why_txt = ("Sesja %s, zamknięta z opóźnieniem: " % pos["date"] if late else "") + why
+    say(notify.signal_html("SPRZEDAJ", sym, pos.get("name") or full_name(sym), exit_px, details=[
+        "Powód: %s" % why_txt,
+        ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ",")]), html=True)
 
 
 def close_stale(book, today, led):
@@ -206,19 +223,23 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                     pos["mood"] = snap["mood"]
                     pos["st_bull"], pos["st_bear"] = snap.get("st_bull"), snap.get("st_bear")
                     pos["news_score"] = snap.get("news_score")
-                    mood_line = "\n" + sentiment.line(snap)
+                    mood_text = sentiment.line(snap)
                 except Exception:
-                    pos["mood"], mood_line = "brak danych", ""
+                    pos["mood"], mood_text = "brak danych", ""
                 macro = makro.events(today)
                 pos["macro"] = macro
                 if macro:
-                    mood_line += "\n⚠️ dziś: " + ", ".join(macro)
+                    mood_text += "\n⚠️ Dziś: " + ", ".join(macro)
                 book["open"][sym] = pos
                 book["done"][sym] = today
+                pos["name"] = full_name(sym)
                 save_ledger(led)  # before the message, so a crash cannot make the next run send it again
-                say(notify.signal_text("KUPNO", sym, entry, stop, pos["target"],
-                                       "%d akcji, ryzyko ok. %.0f USD. Wybicie zakresu otwarcia o %s NY.%s" % (
-                                           shares, shares * risk, pos["time"], mood_line)))
+                t_pl = dt.datetime.combine(dt.date.fromisoformat(today), end, NY).astimezone(WARSAW_TZ).strftime("%H:%M")
+                extra = [ln for ln in mood_text.split("\n") if ln]
+                say(notify.signal_html("KUP", sym, pos["name"], entry, stop, pos["target"], details=[
+                    "%d akcji, ryzyko ok. %.0f USD" % (shares, shares * risk),
+                    "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)],
+                    odds=(BACKTEST_WIN, BACKTEST_N), extra=extra), html=True)
                 break
     pos = book["open"].get(sym)
     if pos is None or pos["date"] != today:
@@ -303,6 +324,14 @@ if __name__ == "__main__":
         rotation(force="--force" in sys.argv)
     elif cmd == "summary":
         summary()
+    elif cmd == "demo":  # one example of each message, to see the format
+        say(notify.signal_html("KUP", "XOM", full_name("XOM"), 155.35, 154.50, 157.05, details=[
+            "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "58 akcji, ryzyko ok. 49 USD",
+            "Wybicie o 10:05 w Nowym Jorku (16:05 w Polsce)"], odds=(BACKTEST_WIN, BACKTEST_N),
+            extra=["nastroje: pozytywny; StockTwits 71% byków (5/7)"]), html=True)
+        say(notify.signal_html("SPRZEDAJ", "XOM", full_name("XOM"), 157.05, details=[
+            "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "Powód: cel osiągnięty",
+            "Wynik: +2,00R, +98,60 USD na 58 akcjach"]), html=True)
     else:
         print(__doc__)
         sys.exit(2)

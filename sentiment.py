@@ -116,7 +116,7 @@ def mood(s):
 
 def line(s):
     """One line for a Telegram message."""
-    parts = ["nastroje: %s" % s["mood"]]
+    parts = ["Nastroje: %s" % s["mood"]]
     if s.get("st_bull_pct") is not None:
         parts.append("StockTwits %d%% byków (%d/%d)" % (s["st_bull_pct"], s["st_bull"], s["st_bull"] + s["st_bear"]))
     if s.get("news_count"):
