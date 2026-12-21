@@ -14,7 +14,7 @@ Bot wysyła **papierowe** sygnały kupna i sprzedaży na Telegram (@mk86_trader_
 ## Uruchomienie
 1. Settings → Secrets and variables → Actions → New repository secret:
    - `TELEGRAM_BOT_TOKEN`: token od @BotFather
-   - `TELEGRAM_CHAT_ID`: `8394902540`
+   - `TELEGRAM_CHAT_ID`: numer Twojego czatu (od @userinfobot)
    - opcjonalnie WhatsApp: `WHATSAPP_PHONE` + `CALLMEBOT_APIKEY`
 2. Actions → **paper-signals** → Run workflow → `summary`: na Telegram powinno przyjść podsumowanie.
 3. Dalej harmonogram działa sam. Bot zna święta i krótsze sesje giełdy w USA (`harmonogram_czas.py`, lata 2026–2027). Sygnały zaczynają się zwykle o 15:45 czasu polskiego, a w tygodniach, gdy USA i Europa zmieniają czas w różne dni (marzec, koniec października), o 14:45. Wyłączenie: Actions → paper-signals → Disable workflow.
