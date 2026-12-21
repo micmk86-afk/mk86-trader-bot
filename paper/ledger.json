@@ -98,6 +98,20 @@
     "st_bull": 7,
     "st_bear": 5,
     "news_score": -8
+   },
+   "INTC": {
+    "symbol": "INTC",
+    "date": "2026-12-21",
+    "time": "13:45",
+    "entry": 58.400001525878906,
+    "stop": 57.55,
+    "target": 60.1,
+    "shares": 58,
+    "bar": 50,
+    "mood": "pozytywny",
+    "st_bull": 3,
+    "st_bear": 0,
+    "news_score": 6
    }
   },
   "closed": [
@@ -166,7 +180,8 @@
    "JPM": "2026-12-21",
    "BA": "2026-12-21",
    "DIS": "2026-12-21",
-   "UNH": "2026-12-21"
+   "UNH": "2026-12-21",
+   "INTC": "2026-12-21"
   }
  },
  "rotation": {
