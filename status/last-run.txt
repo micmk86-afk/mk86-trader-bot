@@ -1,2 +1,2 @@
-2026-12-21 22:16 UTC  job=rotation
-wyslane: Telegram
+2026-12-21 22:38 UTC  job=demo
+wyslane: Telegram, Telegram
