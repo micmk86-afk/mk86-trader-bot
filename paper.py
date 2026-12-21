@@ -109,81 +109,125 @@ def orb(now=None):
     led = load_ledger()
     book = led["orb"]
     today = now.date().isoformat()
+    close_stale(book, today, led)
     for sym in WATCHLIST:
         try:
             bars = today_bars(sym, now)
         except Exception as e:
             print("skip", sym, e)
             continue
-        n_or = OR_MIN // 5
-        if len(bars) <= n_or:
-            continue
-        pos = book["open"].get(sym)
-        if pos is None and book["done"].get(sym) != today:
-            hi = max(b[2] for b in bars[:n_or])
-            lo = min(b[3] for b in bars[:n_or])
-            for i in range(n_or, len(bars)):
-                end = (bars[i][0] + dt.timedelta(minutes=5)).time()
-                if end > last_entry:
-                    break
-                if bars[i][4] > hi:
-                    entry = bars[i][4]
-                    stop = math.floor((hi + lo) / 2 * 100) / 100
-                    risk = entry - stop
-                    if risk <= 0.01:
-                        break
-                    shares = int(RISK_USD // risk)
-                    pos = {"symbol": sym, "date": today, "time": end.strftime("%H:%M"), "entry": entry,
-                           "stop": stop, "target": round(entry + TARGET_R * risk, 2), "shares": shares,
-                           "bar": i}
-                    try:  # mood at the moment of entry, recorded so the verdict can test it later
-                        snap = sentiment.snapshot(sym)
-                        pos["mood"] = snap["mood"]
-                        pos["st_bull"], pos["st_bear"] = snap.get("st_bull"), snap.get("st_bear")
-                        pos["news_score"] = snap.get("news_score")
-                        mood_line = "\n" + sentiment.line(snap)
-                    except Exception:
-                        pos["mood"], mood_line = "brak danych", ""
-                    macro = makro.events(today)
-                    pos["macro"] = macro
-                    if macro:
-                        mood_line += "\n⚠️ dziś: " + ", ".join(macro)
-                    book["open"][sym] = pos
-                    book["done"][sym] = today
-                    say(notify.signal_text("KUPNO", sym, entry, stop, pos["target"],
-                                           "%d akcji, ryzyko ok. %.0f USD. Wybicie zakresu otwarcia o %s NY.%s" % (
-                                               shares, shares * risk, pos["time"], mood_line)))
-                    break
-        pos = book["open"].get(sym)
-        if pos is None or pos["date"] != today:
-            continue
-        exit_px = why = None
-        for t, o, h, l, c in bars[pos["bar"] + 1:]:
-            if t.time() >= flat_by:
-                exit_px, why = o, "zamknięcie przed końcem sesji"
-            elif o <= pos["stop"] or l <= pos["stop"]:
-                exit_px, why = min(o, pos["stop"]), "stop-loss"
-            elif o >= pos["target"] or h >= pos["target"]:
-                exit_px, why = max(o, pos["target"]), "cel osiągnięty"
-            if exit_px is not None:
-                break
-        if exit_px is None and now.time() >= close and bars:
-            exit_px, why = bars[-1][4], "koniec sesji"
-        if exit_px is not None:
-            r_mult = (exit_px - pos["entry"]) / (pos["entry"] - pos["stop"])
-            usd = (exit_px - pos["entry"]) * pos["shares"]
-            pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd})
-            book["closed"].append(pos)
-            del book["open"][sym]
-            say(notify.signal_text("SPRZEDAŻ", sym, exit_px, note="%s: %+.2fR, %+.2f USD na %d akcjach." % (
-                why, r_mult, usd, pos["shares"])))
-    # positions left from an earlier day (missed runs): close them at their last known state
+        try:
+            _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by)
+        except Exception as e:  # one odd symbol must not lose what this run already sent
+            print("błąd przy", sym, type(e).__name__, e)
+    save_ledger(led)
+
+
+def _exit_scan(bars, pos, flat_by):
+    """First exit after the entry bar: by bar time, not list position (Yahoo can fill in gaps later)."""
+    t_in = dt.datetime.fromisoformat(pos["bar_ts"]) if pos.get("bar_ts") else None
+    later = [b for b in bars if b[0] > t_in] if t_in else bars[pos["bar"] + 1:]
+    for t, o, h, l, c in later:
+        if t.time() >= flat_by:
+            return o, "zamknięcie przed końcem sesji"
+        if o <= pos["stop"] or l <= pos["stop"]:
+            return min(o, pos["stop"]), "stop-loss"
+        if o >= pos["target"] or h >= pos["target"]:
+            return max(o, pos["target"]), "cel osiągnięty"
+    return None, None
+
+
+def _close(book, led, sym, pos, exit_px, why, late=False):
+    r_mult = (exit_px - pos["entry"]) / (pos["entry"] - pos["stop"])
+    usd = (exit_px - pos["entry"]) * pos["shares"]
+    pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd})
+    book["closed"].append(pos)
+    del book["open"][sym]
+    save_ledger(led)
+    say(notify.signal_text("SPRZEDAŻ", sym, exit_px, note="%s%s: %+.2fR, %+.2f USD na %d akcjach." % (
+        "(z opóźnieniem, sesja %s) " % pos["date"] if late else "", why, r_mult, usd, pos["shares"])))
+
+
+def close_stale(book, today, led):
+    """A position left open by a missed run is closed from that day's own bars, so it still counts."""
     for sym, pos in list(book["open"].items()):
-        if pos["date"] != today:
+        if pos["date"] == today:
+            continue
+        day = dt.date.fromisoformat(pos["date"])
+        sess = harmonogram_czas.granice_sesji(day)
+        try:
+            r = chart(sym, "1mo", "5m")
+            q = r["indicators"]["quote"][0]
+            bars = []
+            for i, ts in enumerate(r.get("timestamp") or []):
+                o, h, l, c = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
+                t = dt.datetime.fromtimestamp(ts, NY)
+                if None not in (o, h, l, c) and t.date() == day and t.time() >= dt.time(9, 30):
+                    bars.append((t, o, h, l, c))
+        except Exception as e:
+            print("nie udało się zamknąć starej pozycji", sym, e)
+            continue
+        if not bars or sess is None:
             pos.update({"exit": None, "why": "brak danych z końca sesji", "R": 0.0, "usd": 0.0})
             book["closed"].append(pos)
             del book["open"][sym]
-    save_ledger(led)
+            save_ledger(led)
+            continue
+        exit_px, why = _exit_scan(bars, pos, _minus(sess[1], 5))
+        if exit_px is None:
+            exit_px, why = bars[-1][4], "koniec sesji"
+        _close(book, led, sym, pos, exit_px, why, late=True)
+
+
+def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
+    n_or = OR_MIN // 5
+    if len(bars) <= n_or:
+        return
+    pos = book["open"].get(sym)
+    if pos is None and book["done"].get(sym) != today:
+        hi = max(b[2] for b in bars[:n_or])
+        lo = min(b[3] for b in bars[:n_or])
+        for i in range(n_or, len(bars)):
+            end = (bars[i][0] + dt.timedelta(minutes=5)).time()
+            if end > last_entry:
+                break
+            if bars[i][4] > hi:
+                entry = bars[i][4]
+                stop = math.floor((hi + lo) / 2 * 100) / 100
+                risk = entry - stop
+                if risk <= 0.01:
+                    break
+                shares = int(RISK_USD // risk)
+                pos = {"symbol": sym, "date": today, "time": end.strftime("%H:%M"), "entry": entry,
+                       "stop": stop, "target": round(entry + TARGET_R * risk, 2), "shares": shares,
+                       "bar": i, "bar_ts": bars[i][0].isoformat()}
+                try:  # mood at the moment of entry, recorded so the verdict can test it later
+                    snap = sentiment.snapshot(sym)
+                    pos["mood"] = snap["mood"]
+                    pos["st_bull"], pos["st_bear"] = snap.get("st_bull"), snap.get("st_bear")
+                    pos["news_score"] = snap.get("news_score")
+                    mood_line = "\n" + sentiment.line(snap)
+                except Exception:
+                    pos["mood"], mood_line = "brak danych", ""
+                macro = makro.events(today)
+                pos["macro"] = macro
+                if macro:
+                    mood_line += "\n⚠️ dziś: " + ", ".join(macro)
+                book["open"][sym] = pos
+                book["done"][sym] = today
+                save_ledger(led)  # before the message, so a crash cannot make the next run send it again
+                say(notify.signal_text("KUPNO", sym, entry, stop, pos["target"],
+                                       "%d akcji, ryzyko ok. %.0f USD. Wybicie zakresu otwarcia o %s NY.%s" % (
+                                           shares, shares * risk, pos["time"], mood_line)))
+                break
+    pos = book["open"].get(sym)
+    if pos is None or pos["date"] != today:
+        return
+    exit_px, why = _exit_scan(bars, pos, flat_by)
+    if exit_px is None and now.time() >= close and bars:
+        exit_px, why = bars[-1][4], "koniec sesji"
+    if exit_px is not None:
+        _close(book, led, sym, pos, exit_px, why)
 
 
 # ------------------------------------------------------------------------------ rotation
@@ -263,8 +307,9 @@ if __name__ == "__main__":
         print(__doc__)
         sys.exit(2)
     if os.environ.get("GITHUB_ACTIONS"):  # a status file the next commit carries back, no secrets in it
-        os.makedirs(os.path.join(HERE, "status"), exist_ok=True)
-        with open(os.path.join(HERE, "status", "last-run.txt"), "w") as f:
+        status = os.path.join(HERE, os.environ.get("STATUS_FILE", "status/last-run.txt"))
+        os.makedirs(os.path.dirname(status), exist_ok=True)
+        with open(status, "w") as f:
             f.write("%s UTC  job=%s\n" % (dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), cmd))
             f.write("wyslane: %s\n" % (", ".join(SENT) or "nic"))
             for e in FAILED:

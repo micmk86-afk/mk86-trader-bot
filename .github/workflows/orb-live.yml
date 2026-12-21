@@ -38,14 +38,18 @@ jobs:
           WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
           PRIVATE_REPO: ${{ github.event.repository.private }}
+          STATUS_FILE: status/orb-live.txt   # its own file: paper-signals writes status/last-run.txt, a shared file made rebases conflict
         run: |
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
           save() {
-            for f in paper/ledger.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
+            for f in paper/ledger.json status/orb-live.txt; do [ -f "$f" ] && git add "$f"; done
             git diff --cached --quiet && return 0
             git commit -qm "paper ledger update"
-            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep 5; done
+            for i in 1 2 3; do
+              if git pull -q --rebase origin main; then git push -q origin HEAD:main && return 0; else git rebase --abort 2>/dev/null || true; fi
+              sleep 5
+            done
             echo "push failed" >&2
           }
           if [ "$(date -u +%H)" -lt 17 ]; then end="17:30"; else end="21:20"; fi
@@ -53,10 +57,10 @@ jobs:
           n=0
           while :; do
             before=$(git hash-object paper/ledger.json 2>/dev/null || echo none)
-            python3 paper.py orb || echo "a message failed, see status/last-run.txt"
+            python3 paper.py orb || echo "a message failed, see status/orb-live.txt"
             after=$(git hash-object paper/ledger.json 2>/dev/null || echo none)
             # commit when the ledger changed, a send failed, or every 30 minutes as a heartbeat
-            if [ "$before" != "$after" ] || grep -q '^blad' status/last-run.txt 2>/dev/null || [ $((n % 15)) -eq 0 ]; then save; else git checkout -q -- status/last-run.txt 2>/dev/null || true; fi
+            if [ "$before" != "$after" ] || grep -q '^blad' status/orb-live.txt 2>/dev/null || [ $((n % 15)) -eq 0 ]; then save; else git checkout -q -- status/orb-live.txt 2>/dev/null || true; fi
             n=$((n + 1))
             [ "$PRIVATE_REPO" = "true" ] && break
             [ "$(date -u +%s)" -ge "$endts" ] && break
