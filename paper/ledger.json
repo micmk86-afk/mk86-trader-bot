@@ -98,6 +98,20 @@
     "st_bull": 1,
     "st_bear": 4,
     "news_score": 6
+   },
+   "UNH": {
+    "symbol": "UNH",
+    "date": "2026-12-21",
+    "time": "12:45",
+    "entry": 347.5299987792969,
+    "stop": 344.25,
+    "target": 354.09,
+    "shares": 15,
+    "bar": 38,
+    "mood": "negatywny",
+    "st_bull": 7,
+    "st_bear": 5,
+    "news_score": -8
    }
   },
   "closed": [
@@ -147,7 +161,8 @@
    "META": "2026-12-21",
    "JPM": "2026-12-21",
    "BA": "2026-12-21",
-   "DIS": "2026-12-21"
+   "DIS": "2026-12-21",
+   "UNH": "2026-12-21"
   }
  },
  "rotation": {
