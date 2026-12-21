@@ -216,8 +216,26 @@
   }
  },
  "rotation": {
-  "holdings": [],
-  "month": null,
-  "history": []
+  "holdings": [
+   "USO",
+   "XLE",
+   "DBC"
+  ],
+  "month": "2026-12",
+  "history": [
+   {
+    "month": "2026-12",
+    "holdings": [
+     "USO",
+     "XLE",
+     "DBC"
+    ],
+    "prices": {
+     "USO": 137.94000244140625,
+     "XLE": 60.54999923706055,
+     "DBC": 28.459999084472656
+    }
+   }
+  ]
  }
 }
