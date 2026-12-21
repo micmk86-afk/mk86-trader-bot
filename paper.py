@@ -22,6 +22,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 import harmonogram_czas
+import makro
 import notify
 import sentiment
 
@@ -143,6 +144,10 @@ def orb(now=None):
                         mood_line = "\n" + sentiment.line(snap)
                     except Exception:
                         pos["mood"], mood_line = "brak danych", ""
+                    macro = makro.events(today)
+                    pos["macro"] = macro
+                    if macro:
+                        mood_line += "\n⚠️ dziś: " + ", ".join(macro)
                     book["open"][sym] = pos
                     book["done"][sym] = today
                     say(notify.signal_text("KUPNO", sym, entry, stop, pos["target"],
