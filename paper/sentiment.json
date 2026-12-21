@@ -1,0 +1,321 @@
+{
+ "2026-12-21": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 19,
+   "news_score": 8,
+   "top_news": [
+    "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
+    "Micron Made More Than Apple and Google Last Quarter, and It Wasn\u2019t Even Close",
+    "AI Solution for Blind People, Hiding in Plain Sight"
+   ],
+   "st_bull": 2,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 19,
+   "news_score": 12,
+   "top_news": [
+    "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+    "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
+    "Artificial Intelligence, Digital and Advanced Computing Market Forecast to Grow from $214.99 Billion (2026) to $553.43 Billion by 2030, Profiling AWS, Microsoft, NVIDIA & 17 Other Key Players"
+   ],
+   "st_bull": 5,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 50,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 20,
+   "news_score": 17,
+   "top_news": [
+    "Six catalysts contributing to Nvidia's latest stock rally",
+    "Senate passes bill tightening chip export controls: What to know",
+    "Futures rise as Nvidia and Alphabet fuel Tech rally"
+   ],
+   "st_bull": 9,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 60,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 19,
+   "news_score": 13,
+   "top_news": [
+    "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+    "Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study",
+    "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN"
+   ],
+   "st_bull": 11,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 18,
+   "news_score": 0,
+   "top_news": [
+    "Stop buying crap: Stacy London's new rules of smart shopping",
+    "Miami Agency Raging Agency Helps Red Light Bed Maker Trifecta Light Close Its First High-Ticket Bed Sale from Meta Ads in Two and a Half Weeks",
+    "Only These 3 Magnificent 7 Stocks Are Up in 2026"
+   ],
+   "st_bull": 12,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 19,
+   "news_score": 27,
+   "top_news": [
+    "Six catalysts contributing to Nvidia's latest stock rally",
+    "Futures up as Nvidia and Alphabet fuel rally, OpenAI stops training of experimental model",
+    "Oracle stock rises on AI trade optimism, US government data initiative"
+   ],
+   "st_bull": 7,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 19,
+   "news_score": 16,
+   "top_news": [
+    "Automotive 48V Low-Voltage Power Distribution Network Report 2026: Large-Scale Adoption Expected to Reach Inflection Point Between 2028 and 2030, Profiling Bosch, NXP, Infineon & 44 Other Key Players",
+    "Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players",
+    "Humanoid Robot Market Forecast to Grow from $890 Million (2025) to $554 Billion by 2040, Profiling Figure AI, Tesla, Boston Dynamics & 27 Other Key Players"
+   ],
+   "st_bull": 8,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 11,
+   "news_score": 7,
+   "top_news": [
+    "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
+    "Cantor Fitzgerald\u2019s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I\u2019d Dump",
+    "Worrying News For Nvidia Stock Investors"
+   ],
+   "st_bull": 3,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 43,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 5,
+   "news_score": 1,
+   "top_news": [
+    "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.",
+    "Netflix Shares Edge Higher as Barron\u2019s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement",
+    "Netflix is a better home for the World Cup than Fox"
+   ],
+   "st_bull": 17,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 16,
+   "news_score": 7,
+   "top_news": [
+    "Oracle stock rises on AI trade optimism, US government data initiative",
+    "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+    "Broadcom Is Reportedly Co-Signing OpenAI\u2019s Chip Bill"
+   ],
+   "st_bull": 13,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 87,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 15,
+   "news_score": 10,
+   "top_news": [
+    "What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean?",
+    "Ingersoll Rand to Present at the J.P. Morgan 2027 Healthcare Conference",
+    "Danaher to Present at J.P. Morgan Healthcare Conference"
+   ],
+   "st_bull": 9,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 82,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 3,
+   "news_score": 4,
+   "top_news": [
+    "The Part-Time Job Was Supposed to Last Until 70. Once It Ends, Dividends Have to Replace the $1,500 a Month It Paid",
+    "How Can BP's Upstream Operations Drive Stronger Cash Flow Into 2030?",
+    "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices"
+   ],
+   "st_bull": 5,
+   "st_bear": 2,
+   "st_posts": 29,
+   "st_bull_pct": 71,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 15,
+   "news_score": 18,
+   "top_news": [
+    "Should Costco Stock Investors Worry About Its Most Important Item?",
+    "Costco takes big step to help members make better shopping decisions",
+    "COST Sees Higher Capital Spending as Warehouse Expansion Ramps Up"
+   ],
+   "st_bull": 10,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 91,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 5,
+   "news_score": 1,
+   "top_news": [
+    "Eli Lilly Likely to Move Patients to Newer Therapies Ahead of Tirzepatide Patent Expiry, Truist Says",
+    "3 Obesity Drug Stocks for 2027 as Oral Treatments Reshape the Market",
+    "Eli Lilly\u2019s CEO, David Ricks, Just Announced Great News for Investors"
+   ],
+   "st_bull": 9,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 75,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 1,
+   "news_score": -2,
+   "top_news": [
+    "5 Stocks Jim Cramer Changed His Mind About in 2026"
+   ],
+   "st_bull": 5,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 45,
+   "mood": "negatywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 2,
+   "news_score": -3,
+   "top_news": [
+    "Dear Boeing Stock Fans, Mark Your Calendars for January 19",
+    "2 Signals That Will Determine Whether PFF\u2019s Income Holds Up in 2027"
+   ],
+   "st_bull": 4,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "negatywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 5,
+   "news_score": 6,
+   "top_news": [
+    "AMC Stock Scores Big as Hollywood Breaks Box-Office Record",
+    "InterDigital awarded another injunction by Brazilian court",
+    "Avengers: Doomsday Got Marvel\u2019s Worst Reviews and Hollywood\u2019s Biggest Opening Weekend Ever. Time to Buy Disney?"
+   ],
+   "st_bull": 1,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 20,
+   "mood": "neutralny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 5,
+   "news_score": 0,
+   "top_news": [
+    "Intel\u2019s Volatility Tests Retirees Who Bought It for the Dividends",
+    "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors",
+    "Own An S&P 500 Fund? You Own Nvidia's Fall"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 10,
+   "news_score": 2,
+   "top_news": [
+    "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
+    "Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?",
+    "Yorkville Ives picks five tech stocks for 2027"
+   ],
+   "st_bull": 11,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-21 14:54 UTC",
+   "news_count": 10,
+   "news_score": -5,
+   "top_news": [
+    "Kakao Pay and Coinbase to explore won-backed stablecoin",
+    "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+    "Coinbase drops identity vendor AU10TIX after breach exposes some customer data"
+   ],
+   "st_bull": 4,
+   "st_bear": 10,
+   "st_posts": 30,
+   "st_bull_pct": 29,
+   "mood": "negatywny"
+  }
+ }
+}
