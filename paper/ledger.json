@@ -57,20 +57,6 @@
     "st_bear": 2,
     "news_score": 5
    },
-   "MSFT": {
-    "symbol": "MSFT",
-    "date": "2026-12-21",
-    "time": "10:20",
-    "entry": 465.1499938964844,
-    "stop": 462.33,
-    "target": 470.79,
-    "shares": 17,
-    "bar": 9,
-    "mood": "neutralny",
-    "st_bull": 5,
-    "st_bear": 8,
-    "news_score": 10
-   },
    "JPM": {
     "symbol": "JPM",
     "date": "2026-12-21",
@@ -132,6 +118,24 @@
     "why": "stop-loss",
     "R": -1.0,
     "usd": -49.23024169921871
+   },
+   {
+    "symbol": "MSFT",
+    "date": "2026-12-21",
+    "time": "10:20",
+    "entry": 465.1499938964844,
+    "stop": 462.33,
+    "target": 470.79,
+    "shares": 17,
+    "bar": 9,
+    "mood": "neutralny",
+    "st_bull": 5,
+    "st_bear": 8,
+    "news_score": 10,
+    "exit": 462.33,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -47.939896240234646
    }
   ],
   "done": {
