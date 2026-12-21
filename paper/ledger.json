@@ -42,13 +42,108 @@
     "st_bull": 5,
     "st_bear": 10,
     "news_score": -5
+   },
+   "AAPL": {
+    "symbol": "AAPL",
+    "date": "2026-12-21",
+    "time": "11:00",
+    "entry": 341.4898986816406,
+    "stop": 338.77,
+    "target": 346.93,
+    "shares": 18,
+    "bar": 17,
+    "mood": "pozytywny",
+    "st_bull": 8,
+    "st_bear": 2,
+    "news_score": 5
+   },
+   "MSFT": {
+    "symbol": "MSFT",
+    "date": "2026-12-21",
+    "time": "10:20",
+    "entry": 465.1499938964844,
+    "stop": 462.33,
+    "target": 470.79,
+    "shares": 17,
+    "bar": 9,
+    "mood": "neutralny",
+    "st_bull": 5,
+    "st_bear": 8,
+    "news_score": 10
+   },
+   "JPM": {
+    "symbol": "JPM",
+    "date": "2026-12-21",
+    "time": "10:45",
+    "entry": 305.70001220703125,
+    "stop": 304.53,
+    "target": 308.04,
+    "shares": 42,
+    "bar": 14,
+    "mood": "pozytywny",
+    "st_bull": 9,
+    "st_bear": 2,
+    "news_score": 3
+   },
+   "BA": {
+    "symbol": "BA",
+    "date": "2026-12-21",
+    "time": "10:35",
+    "entry": 158.78500366210938,
+    "stop": 157.81,
+    "target": 160.74,
+    "shares": 51,
+    "bar": 12,
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 1,
+    "news_score": 1
+   },
+   "DIS": {
+    "symbol": "DIS",
+    "date": "2026-12-21",
+    "time": "10:50",
+    "entry": 130.07000732421875,
+    "stop": 129.37,
+    "target": 131.47,
+    "shares": 71,
+    "bar": 15,
+    "mood": "neutralny",
+    "st_bull": 1,
+    "st_bear": 4,
+    "news_score": 6
    }
   },
-  "closed": [],
+  "closed": [
+   {
+    "symbol": "META",
+    "date": "2026-12-21",
+    "time": "10:20",
+    "entry": 733.5900268554688,
+    "stop": 728.12,
+    "target": 744.53,
+    "shares": 9,
+    "bar": 9,
+    "mood": "pozytywny",
+    "st_bull": 13,
+    "st_bear": 3,
+    "news_score": 8,
+    "exit": 728.12,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -49.23024169921871
+   }
+  ],
   "done": {
    "NFLX": "2026-12-21",
    "XOM": "2026-12-21",
-   "COIN": "2026-12-21"
+   "COIN": "2026-12-21",
+   "AAPL": "2026-12-21",
+   "MSFT": "2026-12-21",
+   "META": "2026-12-21",
+   "JPM": "2026-12-21",
+   "BA": "2026-12-21",
+   "DIS": "2026-12-21"
   }
  },
  "rotation": {
