@@ -11,7 +11,7 @@ on:
     - cron: "52 21 * * 5"         # weekly summary on Friday
     - cron: "7 14 * * 1-5"        # news and social mood for the watchlist before the open
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
-  push:                           # a change to the code runs a test summary by itself
+  push:                           # a code change runs a test summary only when its message holds [test]
     branches: [main]
     paths-ignore: ["paper/**", "status/**"]
   workflow_dispatch:
@@ -29,6 +29,7 @@ concurrency:
 
 jobs:
   run:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[test]')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
