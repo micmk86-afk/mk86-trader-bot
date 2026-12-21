@@ -1,0 +1,59 @@
+{
+ "orb": {
+  "open": {
+   "NFLX": {
+    "symbol": "NFLX",
+    "date": "2026-12-21",
+    "time": "10:00",
+    "entry": 62.845001220703125,
+    "stop": 61.95,
+    "target": 64.64,
+    "shares": 55,
+    "bar": 5,
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 0,
+    "news_score": 4
+   },
+   "XOM": {
+    "symbol": "XOM",
+    "date": "2026-12-21",
+    "time": "10:05",
+    "entry": 155.35000610351562,
+    "stop": 154.5,
+    "target": 157.05,
+    "shares": 58,
+    "bar": 6,
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 2,
+    "news_score": 7
+   },
+   "COIN": {
+    "symbol": "COIN",
+    "date": "2026-12-21",
+    "time": "10:10",
+    "entry": 95.91000366210938,
+    "stop": 94.52,
+    "target": 98.69,
+    "shares": 35,
+    "bar": 7,
+    "mood": "negatywny",
+    "st_bull": 5,
+    "st_bear": 10,
+    "news_score": -5
+   }
+  },
+  "closed": [],
+  "done": {
+   "NFLX": "2026-12-21",
+   "XOM": "2026-12-21",
+   "COIN": "2026-12-21"
+  }
+ },
+ "rotation": {
+  "holdings": [],
+  "month": null,
+  "history": []
+ }
+}
