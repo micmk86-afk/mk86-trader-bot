@@ -52,23 +52,6 @@
     "macro": [],
     "name": "Tesla, Inc."
    },
-   "BA": {
-    "symbol": "BA",
-    "date": "2026-12-22",
-    "time": "13:40",
-    "entry": 161.4499969482422,
-    "stop": 160.68,
-    "target": 162.99,
-    "shares": 64,
-    "bar": 49,
-    "bar_ts": "2026-12-22T13:35:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 9,
-    "st_bear": 1,
-    "news_score": 13,
-    "macro": [],
-    "name": "The Boeing Company"
-   },
    "AVGO": {
     "symbol": "AVGO",
     "date": "2026-12-22",
@@ -390,6 +373,27 @@
     "why": "stop-loss",
     "R": -1.0,
     "usd": -49.289848632813346
+   },
+   {
+    "symbol": "BA",
+    "date": "2026-12-22",
+    "time": "13:40",
+    "entry": 161.4499969482422,
+    "stop": 160.68,
+    "target": 162.99,
+    "shares": 64,
+    "bar": 49,
+    "bar_ts": "2026-12-22T13:35:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 9,
+    "st_bear": 1,
+    "news_score": 13,
+    "macro": [],
+    "name": "The Boeing Company",
+    "exit": 160.68,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -49.27980468749956
    }
   ],
   "done": {
