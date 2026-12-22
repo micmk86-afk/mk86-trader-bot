@@ -1,2 +1,2 @@
-2026-12-22 15:06 UTC  job=grupa
-wyslane: nic
+2026-12-22 15:13 UTC  job=demo
+wyslane: Telegram, Telegram
