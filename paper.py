@@ -324,6 +324,8 @@ if __name__ == "__main__":
         rotation(force="--force" in sys.argv)
     elif cmd == "summary":
         summary()
+    elif cmd == "grupa":  # find the Telegram group the bot was added to and send its number privately
+        notify.report_groups()
     elif cmd == "demo":  # one example of each message, to see the format
         say(notify.signal_html("KUP", "XOM", full_name("XOM"), 155.35, 154.50, 157.05, details=[
             "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "58 akcji, ryzyko ok. 49 USD",

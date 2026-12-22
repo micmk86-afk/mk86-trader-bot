@@ -61,6 +61,49 @@ def telegram(text, html=False):
         raise RuntimeError("Telegram answered %s" % status)
 
 
+def find_groups():
+    """Groups and channels the bot was added to, from Telegram's recent updates (last 24 h): {chat_id: title}."""
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    try:
+        with urllib.request.urlopen("https://api.telegram.org/bot%s/getUpdates" % token, timeout=20) as r:
+            updates = json.loads(r.read()).get("result", [])
+    except Exception as e:
+        raise RuntimeError("Telegram unreachable: %s" % type(e).__name__) from None
+    found = {}
+    for u in updates:
+        for key in ("message", "my_chat_member", "channel_post", "chat_member"):
+            chat = (u.get(key) or {}).get("chat") or {}
+            if chat.get("type") in ("group", "supergroup", "channel"):
+                found[str(chat["id"])] = chat.get("title") or "bez nazwy"
+    return found
+
+
+def report_groups():
+    """Send the found group numbers to the owner's private chat and a hello to each group.
+    Nothing identifying is printed, because the Actions log of a public repository is public."""
+    groups = find_groups()
+    if not groups:
+        telegram("Nie znalazłem żadnej grupy. Dodaj bota do grupy (albo napisz w niej cokolwiek) i uruchom to jeszcze raz w ciągu 24 godzin.")
+        print("grup: 0")
+        return
+    lines = ["Znalazłem grupy z Twoim botem:"]
+    for gid, title in groups.items():
+        lines.append("„%s”: %s" % (title, gid))
+    lines.append("\nSkopiuj numer (razem z minusem) i wpisz go w GitHubie: Settings → Secrets and variables → Actions → "
+                 "TELEGRAM_CHAT_ID → Update. Od tej chwili sygnały pójdą do grupy.")
+    telegram("\n".join(lines))
+    old = os.environ.get("TELEGRAM_CHAT_ID")
+    for gid in groups:
+        os.environ["TELEGRAM_CHAT_ID"] = gid
+        try:
+            telegram("👋 Bot sygnałów podłączony do tej grupy. Wiadomości są papierowe (bez prawdziwych pieniędzy) "
+                     "i nie są poradą inwestycyjną.")
+        except RuntimeError:
+            pass
+    os.environ["TELEGRAM_CHAT_ID"] = old or ""
+    print("grup:", len(groups))
+
+
 def whatsapp_callmebot(text):
     phone, key = os.environ.get("WHATSAPP_PHONE"), os.environ.get("CALLMEBOT_APIKEY")
     if not (phone and key):
