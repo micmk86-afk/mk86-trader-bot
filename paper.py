@@ -324,6 +324,10 @@ if __name__ == "__main__":
         rotation(force="--force" in sys.argv)
     elif cmd == "summary":
         summary()
+    elif cmd == "cel":  # where messages go now; the log says only group or private chat, never the number
+        chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+        print("grupa:", "tak" if chat.startswith("-") else "nie (prywatny czat)")
+        notify.telegram("✅ Test: wiadomości bota trafiają tutaj.")
     elif cmd == "grupa":  # find the Telegram group the bot was added to and send its number privately
         notify.report_groups()
     elif cmd == "demo":  # one example of each message, to see the format
