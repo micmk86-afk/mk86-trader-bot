@@ -317,5 +317,327 @@
    "st_bull_pct": 29,
    "mood": "negatywny"
   }
+ },
+ "2026-12-22": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 18,
+   "news_score": 16,
+   "top_news": [
+    "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+    "FP Markets extends trading hours on 10 leading US Share CFDs",
+    "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know"
+   ],
+   "st_bull": 7,
+   "st_bear": 9,
+   "st_posts": 30,
+   "st_bull_pct": 44,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 18,
+   "news_score": 17,
+   "top_news": [
+    "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5.",
+    "Brokers Suggest Investing in Microsoft (MSFT): Read This Before Placing a Bet",
+    "Nadella Warns AI Cyberattacks Could Be a \u201cPermanent Tax on the World.\u201d Palo Alto Is First in Line to Collect"
+   ],
+   "st_bull": 5,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 71,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 19,
+   "news_score": 3,
+   "top_news": [
+    "Could 2026 be the year for a Santa Claus Rally?",
+    "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+    "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?"
+   ],
+   "st_bull": 16,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 17,
+   "news_score": 12,
+   "top_news": [
+    "Major US grid provider warns of power outages to come: What to know",
+    "What Moved X-Energy Stock Higher?",
+    "Walmart makes big change to take business from Amazon"
+   ],
+   "st_bull": 4,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 44,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 18,
+   "news_score": 13,
+   "top_news": [
+    "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4.",
+    "These were South Florida\u2019s top residential sales of 2026",
+    "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+   ],
+   "st_bull": 6,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 18,
+   "news_score": 10,
+   "top_news": [
+    "Could 2026 be the year for a Santa Claus Rally?",
+    "Is Alphabet Stock Priced Right Versus Big Tech Peers?",
+    "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium"
+   ],
+   "st_bull": 6,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 60,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 18,
+   "news_score": 17,
+   "top_news": [
+    "The 3 events that shaped Tesla in 2026",
+    "Tesla: 3 wild events that defined an eventful 2026",
+    "Rivian\u2019s $2,500 self-driving offer puts Elon Musk on notice"
+   ],
+   "st_bull": 1,
+   "st_bear": 9,
+   "st_posts": 30,
+   "st_bull_pct": 10,
+   "mood": "neutralny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 17,
+   "news_score": 0,
+   "top_news": [
+    "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+    "\u2018I Think AMD Does Fine and MU Does, Too,\u2019 Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
+    "AMD Has \u201cthe Best Shot\u201d at Getting Back to Its High, per Josh Brown. Anthropic\u2019s Compute Is the Reason"
+   ],
+   "st_bull": 11,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 79,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 12,
+   "news_score": 14,
+   "top_news": [
+    "Netflix (NFLX) Recently Broke Out Above the 50-Day Moving Average",
+    "Here's How Much a $1000 Investment in Netflix Made 10 Years Ago Would Be Worth Today",
+    "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy."
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 16,
+   "news_score": 3,
+   "top_news": [
+    "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+    "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other",
+    "Chip stocks tumble as Washington moves to tighten AI export controls"
+   ],
+   "st_bull": 6,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 60,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 13,
+   "news_score": 3,
+   "top_news": [
+    "JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run",
+    "BillionToOne to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+    "Everest Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference"
+   ],
+   "st_bull": 10,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 6,
+   "news_score": 4,
+   "top_news": [
+    "Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027?",
+    "Barron\u2019s Jack Hough: Dividends Gave Rise to the Stock Market. Here\u2019s Why Retirees Should Care in a Downturn",
+    "The 1099 for the $400,000 of Exxon Stock Your Father Left You May Show No Cost Basis at All. Here\u2019s How Heirs Prove the Step-Up Before the IRS Taxes Every Dollar"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 29,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 11,
+   "news_score": 15,
+   "top_news": [
+    "Only Shopping for Two? Here\u2019s How to Make a $65 Costco Membership Worth Getting",
+    "Better Buy for 2027: Amazon vs Costco",
+    "Costco gets $489M in tariff refunds. Here's what's cheaper"
+   ],
+   "st_bull": 9,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 90,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 17,
+   "news_score": 17,
+   "top_news": [
+    "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
+    "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+    "Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose?"
+   ],
+   "st_bull": 11,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 13,
+   "news_score": -4,
+   "top_news": [
+    "UnitedHealth Group (UNH) Intentionally Prunes Membership to Restore Profitability",
+    "Why Is Everyone Ignoring UnitedHealth Stock's High Cash Yield?",
+    "Social Security Cuts Could Lift UnitedHealth Stock And Other Senior Care Plays"
+   ],
+   "st_bull": 7,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 70,
+   "mood": "neutralny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 5,
+   "news_score": 4,
+   "top_news": [
+    "A $18.6 Million Reason Why Boeing Stock In Focus Today",
+    "Boeing says GE engine fix is critical for 777X approval as testing hits 75%",
+    "AI-Powered Autonomous Defense System Market Forecast to Grow from $16.48 Billion (2026) to $34.02 Billion by 2030, Profiling Boeing, Northrop Grumman, Palantir & 22 Other Key Players"
+   ],
+   "st_bull": 9,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 8,
+   "news_score": 11,
+   "top_news": [
+    "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors",
+    "DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus \u2014 Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027",
+    "Walt Disney (DIS) Uses UK Loophole To Keep Avengers Budget Private After 15 Years"
+   ],
+   "st_bull": 1,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 25,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 16,
+   "news_score": -3,
+   "top_news": [
+    "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.",
+    "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
+    "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "neutralny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 19,
+   "news_score": 16,
+   "top_news": [
+    "Palantir Is Playing a Bigger Game as Wall Street Watches Closely",
+    "Here's the One Thing Stopping Me From Investing in Palantir for 2027",
+    "Michael Burry Dumped His Nvidia Calls in Under a Week and Is Shorting Palantir Again"
+   ],
+   "st_bull": 11,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 79,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-22 14:52 UTC",
+   "news_count": 20,
+   "news_score": -2,
+   "top_news": [
+    "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls",
+    "Coinbase Global (COIN) Climbed, But What Is Drawing Fresh Attention?",
+    "\u201cMost Crypto Tokens Were Noise and Speculation,\u201d Admits Coinbase\u2019s CEO. Now Coinbase Has to Prove What Replaces Them"
+   ],
+   "st_bull": 9,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 60,
+   "mood": "negatywny"
+  }
  }
 }
