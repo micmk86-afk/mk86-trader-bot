@@ -1,6 +1,24 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "XOM": {
+    "symbol": "XOM",
+    "date": "2026-12-22",
+    "time": "09:50",
+    "entry": 158.94000244140625,
+    "stop": 158.31,
+    "target": 160.2,
+    "shares": 79,
+    "bar": 3,
+    "bar_ts": "2026-12-22T09:45:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 1,
+    "news_score": 4,
+    "macro": [],
+    "name": "ExxonMobil Holdings Corporation"
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -203,7 +221,7 @@
   ],
   "done": {
    "NFLX": "2026-12-21",
-   "XOM": "2026-12-21",
+   "XOM": "2026-12-22",
    "COIN": "2026-12-21",
    "AAPL": "2026-12-21",
    "MSFT": "2026-12-21",
