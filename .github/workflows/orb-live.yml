@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 290
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a run that waited in the queue must start from today's ledger, not from the commit it was queued at
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
