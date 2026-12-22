@@ -68,6 +68,23 @@
     "news_score": 13,
     "macro": [],
     "name": "The Boeing Company"
+   },
+   "AVGO": {
+    "symbol": "AVGO",
+    "date": "2026-12-22",
+    "time": "14:35",
+    "entry": 388.0950012207031,
+    "stop": 384.69,
+    "target": 394.91,
+    "shares": 14,
+    "bar": 60,
+    "bar_ts": "2026-12-22T14:30:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 11,
+    "st_bear": 2,
+    "news_score": 6,
+    "macro": [],
+    "name": "Broadcom Inc."
    }
   },
   "closed": [
@@ -390,7 +407,8 @@
    "NVDA": "2026-12-22",
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
-   "TSLA": "2026-12-22"
+   "TSLA": "2026-12-22",
+   "AVGO": "2026-12-22"
   }
  },
  "rotation": {
