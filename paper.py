@@ -334,7 +334,7 @@ if __name__ == "__main__":
         say(notify.signal_html("KUP", "XOM", full_name("XOM"), 155.35, 154.50, 157.05, details=[
             "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "58 akcji, ryzyko ok. 49 USD",
             "Wybicie o 10:05 w Nowym Jorku (16:05 w Polsce)"], odds=(BACKTEST_WIN, BACKTEST_N),
-            extra=["nastroje: pozytywny; StockTwits 71% byków (5/7)"]), html=True)
+            extra=["Nastroje: pozytywny; StockTwits 71% byków (5/7)"]), html=True)
         say(notify.signal_html("SPRZEDAJ", "XOM", full_name("XOM"), 157.05, details=[
             "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "Powód: cel osiągnięty",
             "Wynik: +2,00R, +98,60 USD na 58 akcjach"]), html=True)

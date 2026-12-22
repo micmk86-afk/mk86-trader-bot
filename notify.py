@@ -180,7 +180,8 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
         parts.append("🟩 Zysk w historii: %d%% podobnych transakcji\n🟧 Strata w historii: %d%% podobnych transakcji\n"
                      "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (round(100 * win), 100 - round(100 * win), "{:,}".format(n).replace(",", " ")))
     if extra:
-        parts.append("\n".join(esc(e) for e in extra))
+        bold = lambda e: "<b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
+        parts.append("\n".join(bold(e) for e in extra))
     parts.append("<i>To sygnał z reguły ORB, nie porada inwestycyjna. Decyzja należy do Ciebie.</i>")
     return "\n\n".join(parts)
 
