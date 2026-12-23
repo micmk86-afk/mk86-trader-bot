@@ -1,2 +1,2 @@
-2026-12-23 17:48 UTC  job=statystyki
-wyslane: Telegram
+2026-12-23 21:24 UTC  job=demo
+wyslane: Telegram, Telegram
