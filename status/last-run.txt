@@ -1,2 +1,2 @@
-2026-12-23 14:54 UTC  job=collect
-wyslane: nic
+2026-12-23 17:48 UTC  job=statystyki
+wyslane: Telegram
