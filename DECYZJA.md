@@ -56,3 +56,9 @@ Pomysł z ochron „StoplossGuard” i „MaxDrawdown” we Freqtrade: gdy strat
 −3R, wiadomość KUP mówi, że na prawdziwym koncie trzeba skończyć na ten dzień. Papier dalej zapisuje transakcje
 (oznaczone „po_limicie”), żeby statystyka była pełna, a werdykt pokazuje, jak wypadły transakcje po limicie.
 Progi werdyktu się nie zmieniają. Limit −3R ustalony z góry, bez dopasowywania do danych.
+
+## 23.12.2026: plan IKE/IKZE zostaje 25/35/40 w XTB (decyzja właściciela)
+Po testach A1–A4 (ike_historia/WYNIKI.md) wybrana opcja 1: podział bez zmian. Świadomie przyjęte ryzyko: w złym
+roku spadek może przekroczyć 10% (w testach do −13,1%). Ochrona: ostrzeżenia asystenta przy −5% i −10%.
+Alternatywa na później: 20% akcji w XTB + 80% obligacji EDO (IKE-Obligacje lub IKZE-Obligacje), jedyny podział
+w limicie 10% we wszystkich scenariuszach.
