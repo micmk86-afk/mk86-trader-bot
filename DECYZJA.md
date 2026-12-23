@@ -62,3 +62,10 @@ Po testach A1–A4 (ike_historia/WYNIKI.md) wybrana opcja 1: podział bez zmian.
 roku spadek może przekroczyć 10% (w testach do −13,1%). Ochrona: ostrzeżenia asystenta przy −5% i −10%.
 Alternatywa na później: 20% akcji w XTB + 80% obligacji EDO (IKE-Obligacje lub IKZE-Obligacje), jedyny podział
 w limicie 10% we wszystkich scenariuszach.
+
+## 24.12.2026: poprawka liczb, na których oparto decyzję z 23.12 (podział bez zmian, decyzja należy do właściciela)
+Test A1/A3 liczył na cenach miesięcznych zamiast dziennych (Yahoo przy „całej historii” podaje miesiące). Na cenach
+dziennych spadki są większe: 25/35/40 od −10,0% do −16,9% (wcześniej −7,6% do −13,1%), 20 akcji / 80 EDO −6,3% w zł
+i −11,4% bez pomocy złotego (wcześniej −4,1% i −8,8%). Wniosek: przy 25% akcji i obligacjach o zmiennej cenie limit
+10% nie jest osiągalny; 20/80 z EDO nadal ma najmniejsze spadki. Podział zostaje 25/35/40, dopóki właściciel nie
+zdecyduje inaczej.

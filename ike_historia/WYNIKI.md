@@ -1,23 +1,22 @@
-# A1 + A2: podział IKE na historii od 2008 (policzone 23.12.2026)
+# A1 + A2: podział IKE na historii od 2008 (poprawione 24.12.2026)
+
+> **Poprawka 24.12.2026:** pierwsza wersja (23.12) liczyła na cenach miesięcznych, choć reguła mówiła o dziennych:
+> Yahoo przy zapytaniu „cała historia” po cichu podaje miesiące. Spadki w środku miesiąca były niewidoczne, więc
+> wyszły za małe (np. −7,6% zamiast −10,0%). Poniżej liczby na prawdziwych cenach dziennych (`wynik.txt`).
 
 Dane dzienne z Yahoo, z dywidendami, portfel jak fundusz, przywracanie podziału co miesiąc (jak wpłaty).
 Polskich obligacji (ETFBTBSP) nie ma w Yahoo przed 2022, więc wynik zależy od zastępstwa — to największa niepewność.
 
-| Zastępstwo obligacji przed 2022 | Okres | 25/35/40: rocznie | najgorszy spadek |
-|---|---|---|---|
-| a) obligacje euro (EUNH) w zł | 2009–2026 | +4,6% | −8,2% (2022) |
-| b) obligacje euro bez waluty | 2009–2026 | +4,6% | −7,6% (2022) |
-| c) obligacje USA (IEF) w zł, potem prawdziwy TBSP | 2008–2026 | +6,5% | −9,5% (2011) |
-| d) obligacje USA w zł przez cały okres | 2008–2026 | +6,1% | −13,1% |
-| e) bez pomocy złotego (wszystko w walutach) | 2008–2026 | +3,4% | −12,4% (2022) |
+| Zastępstwo obligacji przed 2022 | Okres | 25/35/40: rocznie | najgorszy spadek | (przed poprawką) |
+|---|---|---|---|---|
+| a) obligacje euro (EUNH) w zł | 2009–2026 | +4,8% | −11,1% (06.2022) | −8,2% |
+| b) obligacje euro bez waluty | 2009–2026 | +4,7% | −10,0% (06.2022) | −7,6% |
+| c) obligacje USA (IEF) w zł, potem prawdziwy TBSP | 2008–2026 | +6,5% | −16,9% (08.2009) | −9,5% |
+| d) obligacje USA w zł przez cały okres | 2008–2026 | +6,1% | −16,9% (08.2009) | −13,1% |
+| e) bez pomocy złotego (wszystko w walutach) | 2008–2026 | +3,5% | −13,6% (03.2009) | −12,4% |
 
-Dla porównania: same akcje świata w zł spadły o −19,6% (2008/09). W dolarach spadły o −47%: w kryzysie 2008
-złoty mocno osłabł i to zamortyzowało stratę polskiego inwestora. Nie ma gwarancji, że następnym razem będzie tak samo.
-
-**A1 (czy spadek < 10% zawsze):** NIE w każdym scenariuszu. W trzech z pięciu spadek mieścił się w 10% (−7,6% do −9,5%),
-w dwóch ostrzejszych wyniósł −12,4% i −13,1%. Żaden sprawdzony podział z 20–30% akcji nie trzymał się poniżej 10%
-we wszystkich scenariuszach (najlepszy 20/30/50: −10,4% do −12,3%). Sam limit 10% przy obligacjach o zmiennej
-cenie nie jest gwarantowany. Rozwiązanie sprawdza A3 (obligacje detaliczne, których cena nie spada).
+**A1 (czy spadek < 10% zawsze):** NIE. Na cenach dziennych podział 25/35/40 przekroczył 10% we wszystkich pięciu
+scenariuszach (od −10,0% do −16,9%). Limit 10% przy obligacjach o zmiennej cenie nie jest osiągalny z 25% akcji.
 
 **A2 (przywracanie podziału co miesiąc czy raz w roku):** różnica minimalna (±0,2 pkt rocznie, spadek ±0,2 pkt).
 Wniosek: wystarczy kierować wpłaty tam, gdzie brakuje, jak robi asystent. Osobne roczne przestawianie niepotrzebne.
@@ -29,13 +28,15 @@ W symulacji EDO rośnie równo o 5% rocznie (założenie: inflacja ok. 3% + mar�
 
 | Podział | w zł: najgorszy spadek | bez pomocy złotego | rocznie (przy założeniu EDO 5%) |
 |---|---|---|---|
-| 25 VWCE / 75 EDO | −5,1% | −11,6% | +5,9% do +6,8% |
-| **20 VWCE / 80 EDO** | **−4,1%** | **−8,8%** | +5,8% do +6,4% |
-| 30 VWCE / 70 EDO | −6,1% | −14,4% | +6,1% do +7,1% |
-| 25/35/40 (obecny, z ETF-ami) | −7,6% do −13,1% | −12,4% | +3,4% do +6,5% |
+| **20 VWCE / 80 EDO** | **−6,3%** | **−11,4%** | +5,9% do +6,5% |
+| 25 VWCE / 75 EDO | −8,0% | −15,0% | +6,1% do +6,8% |
+| 30 VWCE / 70 EDO | −9,6% | −18,4% | +6,3% do +7,2% |
+| 25/35/40 (obecny, z ETF-ami) | −10,0% do −16,9% | −13,6% | +3,5% do +6,5% |
 
-**Wniosek:** EDO usuwa ryzyko spadku ceny obligacji (to ono dało −12,8% w 2022). Podział 20/80 z EDO jako jedyny
-zmieścił się w limicie 10% we wszystkich scenariuszach. Ograniczenia: EDO nie kupisz w XTB — tylko na IKE-Obligacje
+(Liczby na cenach dziennych, poprawione 24.12.2026; wcześniej 20/80: −4,1% i −8,8%.)
+
+**Wniosek:** EDO usuwa ryzyko spadku ceny obligacji (to ono dało −12,8% w 2022). Podział 20/80 z EDO ma najmniejsze spadki, ale po
+poprawce w scenariuszu bez pomocy złotego też przekracza 10% (−11,4%). Ograniczenia: EDO nie kupisz w XTB — tylko na IKE-Obligacje
 lub IKZE-Obligacje (PKO BP, Pekao) albo na zwykłym koncie obligacji; jedna osoba może mieć jedno IKE i jedno IKZE.
 Wynik roczny EDO zależy od przyszłej inflacji, 5% to założenie.
 

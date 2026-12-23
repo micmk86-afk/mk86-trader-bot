@@ -1,13 +1,33 @@
-Okres: 2008-04-01 – 2026-12-23 (warianty a i b od 2009-04-30)
-a: obligacje euro w zł         25/35/40    co miesiąc  rocznie  +4.6%  najgorszy spadek   -8.2% (2022-06-01)  najgorszy rok 2022 -2.8%
-a: obligacje euro w zł         25/75 TBSP  co miesiąc  rocznie  +5.8%  najgorszy spadek  -14.2% (2022-10-31)  najgorszy rok 2022 -5.8%
-a: obligacje euro w zł         25/75 XEON  co miesiąc  rocznie  +3.8%  najgorszy spadek   -8.4% (2009-06-30)  najgorszy rok 2023 -2.8%
-a: obligacje euro w zł         100 VWCE    co miesiąc  rocznie +13.1%  najgorszy spadek  -19.5% (2010-08-31)  najgorszy rok 2022 -8.9%
-b: obligacje euro bez waluty   25/35/40    co miesiąc  rocznie  +4.6%  najgorszy spadek   -7.6% (2022-06-01)  najgorszy rok 2022 -2.8%
-b: obligacje euro bez waluty   25/75 TBSP  co miesiąc  rocznie  +5.7%  najgorszy spadek  -12.8% (2022-10-31)  najgorszy rok 2022 -5.8%
-b: obligacje euro bez waluty   25/75 XEON  co miesiąc  rocznie  +3.8%  najgorszy spadek   -8.4% (2009-06-30)  najgorszy rok 2023 -2.8%
-b: obligacje euro bez waluty   100 VWCE    co miesiąc  rocznie +13.1%  najgorszy spadek  -19.5% (2010-08-31)  najgorszy rok 2022 -8.9%
-c: obligacje USA w zł, od 2008 25/35/40    co miesiąc  rocznie  +6.5%  najgorszy spadek   -9.5% (2011-03-31)  najgorszy rok 2017 -5.0%
-c: obligacje USA w zł, od 2008 25/75 TBSP  co miesiąc  rocznie  +8.9%  najgorszy spadek  -16.5% (2011-03-31)  najgorszy rok 2009 -10.1%
-c: obligacje USA w zł, od 2008 25/75 XEON  co miesiąc  rocznie  +4.6%  najgorszy spadek   -8.4% (2009-06-30)  najgorszy rok 2023 -2.8%
-c: obligacje USA w zł, od 2008 100 VWCE    co miesiąc  rocznie +11.4%  najgorszy spadek  -19.6% (2009-03-31)  najgorszy rok 2008 -18.3%
+Okres: 2008-03-28 – 2026-12-23 (warianty a i b od 2009-04-30)
+a: obligacje euro w zł         25/35/40    co miesiąc  rocznie  +4.8%  najgorszy spadek  -11.1% (2022-06-20)  najgorszy rok 2022 -4.5%
+a: obligacje euro w zł         25/35/40    raz w roku  rocznie  +4.8%  najgorszy spadek  -10.9% (2022-06-20)  najgorszy rok 2022 -4.7%
+a: obligacje euro w zł         25/75 TBSP  co miesiąc  rocznie  +6.0%  najgorszy spadek  -17.1% (2022-06-20)  najgorszy rok 2022 -7.9%
+a: obligacje euro w zł         25/75 TBSP  raz w roku  rocznie  +5.9%  najgorszy spadek  -17.3% (2022-06-20)  najgorszy rok 2022 -8.2%
+a: obligacje euro w zł         25/75 XEON  co miesiąc  rocznie  +3.9%  najgorszy spadek   -9.9% (2010-03-08)  najgorszy rok 2012 -5.2%
+a: obligacje euro w zł         25/75 XEON  raz w roku  rocznie  +3.9%  najgorszy spadek   -9.6% (2010-03-08)  najgorszy rok 2012 -5.3%
+a: obligacje euro w zł         100 VWCE    co miesiąc  rocznie +13.0%  najgorszy spadek  -30.8% (2020-03-16)  najgorszy rok 2022 -11.8%
+a: obligacje euro w zł         100 VWCE    raz w roku  rocznie +13.0%  najgorszy spadek  -30.8% (2020-03-16)  najgorszy rok 2022 -11.8%
+b: obligacje euro bez waluty   25/35/40    co miesiąc  rocznie  +4.7%  najgorszy spadek  -10.0% (2022-06-20)  najgorszy rok 2022 -4.1%
+b: obligacje euro bez waluty   25/35/40    raz w roku  rocznie  +4.7%  najgorszy spadek   -9.9% (2022-06-20)  najgorszy rok 2022 -4.3%
+b: obligacje euro bez waluty   25/75 TBSP  co miesiąc  rocznie  +5.7%  najgorszy spadek  -15.2% (2022-06-20)  najgorszy rok 2022 -7.1%
+b: obligacje euro bez waluty   25/75 TBSP  raz w roku  rocznie  +5.6%  najgorszy spadek  -15.4% (2022-06-20)  najgorszy rok 2022 -7.4%
+b: obligacje euro bez waluty   25/75 XEON  co miesiąc  rocznie  +3.9%  najgorszy spadek   -9.9% (2010-03-08)  najgorszy rok 2012 -5.2%
+b: obligacje euro bez waluty   25/75 XEON  raz w roku  rocznie  +3.9%  najgorszy spadek   -9.6% (2010-03-08)  najgorszy rok 2012 -5.3%
+b: obligacje euro bez waluty   100 VWCE    co miesiąc  rocznie +13.0%  najgorszy spadek  -30.8% (2020-03-16)  najgorszy rok 2022 -11.8%
+b: obligacje euro bez waluty   100 VWCE    raz w roku  rocznie +13.0%  najgorszy spadek  -30.8% (2020-03-16)  najgorszy rok 2022 -11.8%
+c: obligacje USA w zł, od 2008 25/35/40    co miesiąc  rocznie  +6.5%  najgorszy spadek  -16.9% (2009-08-03)  najgorszy rok 2017 -6.3%
+c: obligacje USA w zł, od 2008 25/35/40    raz w roku  rocznie  +6.5%  najgorszy spadek  -17.2% (2009-08-03)  najgorszy rok 2017 -6.1%
+c: obligacje USA w zł, od 2008 25/75 TBSP  co miesiąc  rocznie  +8.7%  najgorszy spadek  -22.8% (2009-08-03)  najgorszy rok 2017 -9.8%
+c: obligacje USA w zł, od 2008 25/75 TBSP  raz w roku  rocznie  +8.6%  najgorszy spadek  -23.2% (2009-08-03)  najgorszy rok 2017 -9.6%
+c: obligacje USA w zł, od 2008 25/75 XEON  co miesiąc  rocznie  +4.6%  najgorszy spadek  -12.7% (2010-03-08)  najgorszy rok 2012 -5.2%
+c: obligacje USA w zł, od 2008 25/75 XEON  raz w roku  rocznie  +4.6%  najgorszy spadek  -12.7% (2010-03-08)  najgorszy rok 2012 -5.3%
+c: obligacje USA w zł, od 2008 100 VWCE    co miesiąc  rocznie +11.7%  najgorszy spadek  -32.4% (2008-11-20)  najgorszy rok 2008 -14.0%
+c: obligacje USA w zł, od 2008 100 VWCE    raz w roku  rocznie +11.7%  najgorszy spadek  -32.4% (2008-11-20)  najgorszy rok 2008 -14.0%
+d: obligacje USA w zł cały okres 25/35/40    co miesiąc  rocznie  +6.1%  najgorszy spadek  -16.9% (2009-08-03)
+e: bez pomocy złotego (waluty) 25/35/40    co miesiąc  rocznie  +3.5%  najgorszy spadek  -13.6% (2009-03-09)
+A3 20 VWCE / 80 EDO  w zł                 rocznie  +6.5%  najgorszy spadek   -6.3% (2020-03-16)
+A3 25 VWCE / 75 EDO  w zł                 rocznie  +6.8%  najgorszy spadek   -8.0% (2020-03-16)
+A3 30 VWCE / 70 EDO  w zł                 rocznie  +7.2%  najgorszy spadek   -9.6% (2020-03-16)
+A3 20 VWCE / 80 EDO  bez pomocy złotego   rocznie  +5.9%  najgorszy spadek  -11.4% (2009-03-09)
+A3 25 VWCE / 75 EDO  bez pomocy złotego   rocznie  +6.1%  najgorszy spadek  -15.0% (2009-03-09)
+A3 30 VWCE / 70 EDO  bez pomocy złotego   rocznie  +6.3%  najgorszy spadek  -18.4% (2009-03-09)

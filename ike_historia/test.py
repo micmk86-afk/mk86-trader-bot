@@ -14,7 +14,9 @@ REGUŁA (zapisana przed liczeniem, 23.12.2026):
 import datetime as dt, json, os, sys, urllib.request
 
 def hist(sym):
-    r = urllib.request.Request("https://query1.finance.yahoo.com/v8/finance/chart/%s?range=max&interval=1d" % sym,
+    # range=max silently returns monthly bars; an explicit period gives real daily prices
+    r = urllib.request.Request("https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=946684800&period2=%d&interval=1d"
+                               % (sym, __import__("time").time() + 86400),
                                headers={"User-Agent": "Mozilla/5.0"})
     d = json.loads(urllib.request.urlopen(r, timeout=30).read())["chart"]["result"][0]
     adj = d["indicators"].get("adjclose", [{}])[0].get("adjclose") or d["indicators"]["quote"][0]["close"]
@@ -104,3 +106,18 @@ if __name__ == "__main__":
     for (label, name, reb), (cagr, mdd, when, worst) in res.items():
         print("%-30s %-11s %s  rocznie %+5.1f%%  najgorszy spadek %6.1f%% (%s)  najgorszy rok %d %+.1f%%" % (
             label, name, "co miesiąc" if reb == "m" else "raz w roku", 100 * cagr, 100 * mdd, when, worst[0], 100 * worst[1]))
+    # d) USA bonds in złoty for the whole period; e) nothing converted to złoty (no help from a weak złoty)
+    ief_pln = {d: I[d] * U[d] for d in days}
+    for label, legs in (("d: obligacje USA w zł cały okres", {"VWCE": eq, "TBSP": ief_pln, "XEON": cash}),
+                        ("e: bez pomocy złotego (waluty)", {"VWCE": A, "TBSP": I, "XEON": X})):
+        nav = run({"VWCE": .25, "TBSP": .35, "XEON": .40}, legs, days, "m")
+        cagr, mdd, when = stats(nav)
+        print("%-30s 25/35/40    co miesiąc  rocznie %+5.1f%%  najgorszy spadek %6.1f%% (%s)" % (label, 100 * cagr, 100 * mdd, when))
+    # A3: retail bonds EDO instead of bond ETFs; EDO assumed to grow 5% a year and never fall below the deposit
+    edo = {d: 1.05 ** ((d - days[0]).days / 365.25) for d in days}
+    for akcje, nazwa in ((eq, "w zł"), (A, "bez pomocy złotego")):
+        for w in (.20, .25, .30):
+            nav = run({"VWCE": w, "EDO": 1 - w}, {"VWCE": akcje, "EDO": edo}, days, "m")
+            cagr, mdd, when = stats(nav)
+            print("A3 %2d VWCE / %2d EDO  %-20s rocznie %+5.1f%%  najgorszy spadek %6.1f%% (%s)" % (
+                100 * w, 100 - 100 * w, nazwa, 100 * cagr, 100 * mdd, when))
