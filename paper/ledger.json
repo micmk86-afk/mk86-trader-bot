@@ -34,6 +34,57 @@
     "news_score": 1,
     "macro": [],
     "name": "UnitedHealth Group Incorporated"
+   },
+   "NFLX": {
+    "symbol": "NFLX",
+    "date": "2026-12-23",
+    "time": "10:00",
+    "entry": 64.06999969482422,
+    "stop": 63.72,
+    "target": 64.77,
+    "shares": 142,
+    "bar": 5,
+    "bar_ts": "2026-12-23T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 10,
+    "st_bear": 1,
+    "news_score": 4,
+    "macro": [],
+    "name": "Netflix, Inc."
+   },
+   "AVGO": {
+    "symbol": "AVGO",
+    "date": "2026-12-23",
+    "time": "10:00",
+    "entry": 396.6199951171875,
+    "stop": 389.99,
+    "target": 409.88,
+    "shares": 7,
+    "bar": 5,
+    "bar_ts": "2026-12-23T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 18,
+    "st_bear": 2,
+    "news_score": 8,
+    "macro": [],
+    "name": "Broadcom Inc."
+   },
+   "PLTR": {
+    "symbol": "PLTR",
+    "date": "2026-12-23",
+    "time": "10:00",
+    "entry": 207.5449981689453,
+    "stop": 205.28,
+    "target": 212.07,
+    "shares": 22,
+    "bar": 5,
+    "bar_ts": "2026-12-23T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 3,
+    "news_score": 11,
+    "macro": [],
+    "name": "Palantir Technologies Inc."
    }
   },
   "closed": [
@@ -447,7 +498,7 @@
    }
   ],
   "done": {
-   "NFLX": "2026-12-21",
+   "NFLX": "2026-12-23",
    "XOM": "2026-12-22",
    "COIN": "2026-12-21",
    "AAPL": "2026-12-21",
@@ -462,7 +513,8 @@
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
    "TSLA": "2026-12-22",
-   "AVGO": "2026-12-22"
+   "AVGO": "2026-12-23",
+   "PLTR": "2026-12-23"
   }
  },
  "rotation": {
