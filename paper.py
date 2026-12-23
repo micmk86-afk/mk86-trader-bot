@@ -452,6 +452,9 @@ def summary():
         lines.append("Rotacja: %d miesięcy, wynik %+.1f%%" % (len(hist), 100 * (eq - 1)))
     lines.append("Otwarte ORB: " + (", ".join(led["orb"]["open"]) or "brak"))
     say("\n".join(lines))
+    if dt.date.today().weekday() == 4:  # E1: Friday's summary brings the week's lesson
+        import lekcje
+        say(lekcje.lekcja(), html=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,32 @@
+"""Komendy Telegram i alarm: tylko własny czat, jedna odpowiedź na komendę, offset, stare wiadomości pomijane."""
+import datetime as dt, json, os, sys, tempfile, time
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+os.environ["TELEGRAM_CHAT_ID"] = "-100123"; os.environ["TELEGRAM_BOT_TOKEN"] = "1:x"
+import komendy
+
+done = []
+komendy.odpowiedz = lambda c: done.append(c) or c in ("stan", "ike", "pomoc")
+komendy.OFFSET = os.path.join(tempfile.mkdtemp(), "off.txt")
+now = int(time.time())
+msg = lambda uid, chat, text, age=0: {"update_id": uid, "message": {"chat": {"id": chat}, "text": text, "date": now - age}}
+komendy.updates = lambda off: [msg(5, -100123, "/stan@MojBot"), msg(6, 999, "/ike"), msg(7, -100123, "/stan"),
+                               msg(8, -100123, "/ike", age=8 * 3600), msg(9, -100123, "zwykła wiadomość"),
+                               msg(10, -100123, "/pomoc")]
+komendy.obsluz()
+assert done == ["stan", "pomoc"], done                 # other chat ignored, duplicate once, stale skipped
+assert open(komendy.OFFSET).read() == "11"
+assert komendy.komenda("/Wynik@bot x") == "wynik" and komendy.komenda("tekst") is None
+
+sent = []
+komendy.notify.send = lambda t, html=False: sent.append(t)
+d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, "data-5m")); os.makedirs(os.path.join(d, "paper"))
+komendy.HERE = d
+day = dt.date(2027, 1, 5)
+assert komendy.alarm(day) is False                     # no session file: no alarm
+open(os.path.join(d, "data-5m", "2027-01-05.csv.gz"), "w").close()
+json.dump({"orb": {"done": {"AAPL": "2027-01-04"}}}, open(os.path.join(d, "paper", "ledger.json"), "w"))
+assert komendy.alarm(day) is True and "nie działał" in sent[-1]
+json.dump({"orb": {"done": {"AAPL": "2027-01-05"}}}, open(os.path.join(d, "paper", "ledger.json"), "w"))
+assert komendy.alarm(day) is False
+print("test_komendy: OK")

@@ -6,6 +6,8 @@ on:
   push:
     branches: [main]
     paths: ["**.py", ".github/workflows/**"]
+  schedule:
+    - cron: "33 9 * * 6"   # co sobotę: także porównanie prawdziwych transakcji papierowych z backtestem
   workflow_dispatch:
 
 jobs:
@@ -24,4 +26,6 @@ jobs:
           python3 tests/test_paper.py
           python3 tests/test_ike.py
           python3 tests/test_top_picks.py
+          python3 tests/test_komendy.py
           python3 tests/test_bez_przyszlosci.py
+          python3 tests/porownaj_papier.py

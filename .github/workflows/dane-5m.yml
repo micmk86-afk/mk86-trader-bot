@@ -30,6 +30,11 @@ jobs:
           python3 zbieraj_5m.py 5d
           python3 statystyki_spolek.py
           python3 top_picks/sledz.py --wig || echo "WIG nie zapisany" >&2   # Yahoo has no WIG history: keep our own
+      - name: Alarm, gdy bot ORB dziś nie działał
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 komendy.py --alarm || true
       - name: Zapisz
         run: |
           git config user.name "dane-5m"

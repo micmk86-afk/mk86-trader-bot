@@ -1,0 +1,89 @@
+"""Komendy na Telegramie (D1) i alarm o przestoju bota (D2).
+
+python3 komendy.py           odczytuje nowe wiadomości do bota i odpowiada na komendy z WŁASNEJ grupy:
+                             /stan (papier ORB), /wynik (statystyki), /ike (portfel IKE/IKZE), /toppicks, /pomoc
+python3 komendy.py --alarm   po sesji: ostrzega na grupie, gdy w dzień sesji bot ORB nic nie sprawdził
+
+Wiadomości z innych czatów są pomijane (bot odpowiada tylko na czat z TELEGRAM_CHAT_ID). Numer czatu ani token
+nigdy nie trafiają do logów.
+"""
+import datetime as dt, json, os, sys, urllib.request
+
+import notify
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
+POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/pomoc – ta lista")
+
+
+def updates(offset):
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    url = "https://api.telegram.org/bot%s/getUpdates?timeout=0&offset=%d&allowed_updates=%%5B%%22message%%22%%5D" % (token, offset)
+    with urllib.request.urlopen(url, timeout=30) as r:
+        return json.loads(r.read()).get("result", [])
+
+
+def komenda(text):
+    """'/stan@NazwaBota argumenty' -> 'stan'."""
+    if not text or not text.startswith("/"):
+        return None
+    return text.split()[0][1:].split("@")[0].lower()
+
+
+def odpowiedz(cmd):
+    if cmd in ("pomoc", "start", "help"):
+        notify.send(POMOC, html=True)
+    elif cmd == "stan":
+        import paper; paper.summary()
+    elif cmd == "wynik":
+        import paper; paper.statystyki()
+    elif cmd == "ike":
+        import ike; ike.stan()
+    elif cmd == "toppicks":
+        sys.path.insert(0, os.path.join(HERE, "top_picks"))
+        import sledz
+        t = sledz.tekst(sledz.wyniki())
+        notify.send(t or "„Top Picks 2027”: wynik będzie po pierwszej sesji 2027 roku.", html=bool(t))
+    else:
+        return False
+    return True
+
+
+def obsluz():
+    chat = os.environ["TELEGRAM_CHAT_ID"].strip()
+    off = int(open(OFFSET).read().strip() or 0) if os.path.exists(OFFSET) else 0
+    n = 0
+    seen = set()
+    for u in updates(off):
+        off = max(off, u["update_id"] + 1)
+        m = u.get("message") or {}
+        if str(m.get("chat", {}).get("id")) != chat:   # someone else's chat: ignore silently
+            continue
+        if (dt.datetime.now().timestamp() - m.get("date", 0)) > 6 * 3600:   # stale (bot was off): skip
+            continue
+        cmd = komenda(m.get("text"))
+        if cmd and cmd not in seen and odpowiedz(cmd):   # the same command twice in one batch answers once
+            seen.add(cmd); n += 1
+    os.makedirs(os.path.dirname(OFFSET), exist_ok=True)
+    open(OFFSET, "w").write(str(off))
+    print("komendy: odpowiedzi %d" % n)
+
+
+def alarm(today=None):
+    """D2: a session day (data-5m holds today's file) on which the ORB bot checked nothing."""
+    today = today or dt.date.today()
+    if not os.path.exists(os.path.join(HERE, "data-5m", "%s.csv.gz" % today)):
+        print("alarm: dziś nie było sesji (brak pliku data-5m)"); return False
+    led = json.load(open(os.path.join(HERE, "paper", "ledger.json")))
+    done = led["orb"]["done"]
+    dates = set(done.values()) if isinstance(done, dict) else set()
+    if str(today) in dates:
+        print("alarm: bot działał"); return False
+    notify.send("⚠️ <b>Bot ORB dziś nie działał</b> (%s): sesja w USA była, a bot nie sprawdził żadnej spółki. "
+                "Sprawdzę przyczynę; zapytaj mnie w czacie." % today.strftime("%d.%m.%Y"), html=True)
+    return True
+
+
+if __name__ == "__main__":
+    alarm() if "--alarm" in sys.argv else obsluz()

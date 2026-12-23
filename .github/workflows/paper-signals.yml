@@ -15,7 +15,7 @@ on:
     - cron: "23 17 1 * *"         # brokers' Top Picks 2027 vs WIG, monthly (top_picks/REGULA.md); verdict 1 Jan 2028
   push:                           # a code change runs a test summary only when its message holds [test]
     branches: [main]
-    paths-ignore: ["paper/**", "status/**", "data-5m/**"]
+    paths-ignore: ["paper/**", "status/**", "data-5m/**", "top_picks/wig.json"]
   workflow_dispatch:
     inputs:
       job:

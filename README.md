@@ -57,3 +57,8 @@ Ostatni test automatyczny: zobacz `status/last-run.txt`.
   równe kwoty, z dywidendami, po kosztach, kontra WIG. Reguły zapisane z góry: `top_picks/REGULA.md`.
 - Raport na Telegramie 1. dnia każdego miesiąca (zadanie `toppicks`), werdykt 1.01.2028. Zamknięcie WIG zapisuje
   codziennie workflow `dane-5m` (`top_picks/wig.json`), bo Yahoo nie podaje historii indeksu.
+
+## Komendy na Telegramie (`komendy.py`, workflow `komendy`)
+/stan, /wynik, /ike, /toppicks, /pomoc — bot odpowiada tylko w swojej grupie, z opóźnieniem do ok. 10 minut.
+Po każdej sesji alarm, gdy bot ORB nic nie sprawdził. W soboty porównanie transakcji papierowych z backtestem.
+Wyniki pomysłów z listy: `POMYSLY.md`, `ike_historia/`, `ulepszenie_orb/WYNIKI.md`, `strategie_c/`.
