@@ -63,6 +63,7 @@ def wyniki(today=None):
     end = min(today, dt.date.fromisoformat(CFG["koniec"]))
     cost = CFG["koszt_strona"]
     syms = sorted({s for l in CFG["listy"].values() for s in l["spolki"]})
+    picks = sorted({s for l in CFG["listy"].values() if l.get("biuro", True) for s in l["spolki"]})
     r = {s: ret(history(s + ".WA"), start, end) for s in syms}
     wig = ret(wig_history(), start, end)
     etf_hist = history(ETF)
@@ -72,7 +73,7 @@ def wyniki(today=None):
     out = {"od": str(start), "do": str(end), "wig": wig, "etf": etf, "bench": bench, "bench_name": bench_name, "listy": {},
            "sesje_po_starcie": sum(start < d <= end for d, _ in etf_hist)}
     lists = dict(CFG["listy"])
-    lists["wszystkie razem"] = {"spolki": syms, "pelna": False}
+    lists["biura razem"] = {"spolki": picks, "pelna": False}
     for name, l in lists.items():
         got = [(s, r[s]) for s in l["spolki"] if r.get(s) is not None]
         if not got:

@@ -9,7 +9,10 @@ Reguły ustalone dziś, zanim znamy jakikolwiek wynik z 2027 roku. Później ich
 - **BM mBanku** (20.12.2026): 20 spółek; w darmowej części artykułu oznaczonych jest 18, więc lista jest niepełna.
 - Pełne listy są płatne (BR Premium), dlatego bierzemy spółki oznaczone tagami pod artykułem. To przybliżenie:
   tag może oznaczać spółkę tylko wspomnianą w tekście. Zaznaczamy to przy wyniku.
-- Dodatkowo: **wszystkie razem**, każda spółka raz (spółka z kilku list liczy się jeden raz).
+- Dodatkowo: **biura razem**, każda spółka raz (spółka z kilku list liczy się jeden raz).
+- **Dywidendowe (pomysł C3, dopisane 23.12.2026 przed startem):** 10 spółek o najwyższej stopie dywidendy z ostatnich
+  12 miesięcy (Yahoo) wśród 65 dużych spółek GPW (spółki z list biur + duże spółki z WIG20). Uwaga: ten zbiór 65 spółek
+  nie jest pełnym indeksem. Liczone tak samo jak listy biur.
 
 ## Jak liczymy
 - Każda lista to portfel z równymi kwotami w każdej spółce, kupiony po cenie zamknięcia ostatniej sesji 2026 roku
