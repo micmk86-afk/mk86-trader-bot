@@ -165,7 +165,7 @@ def esc(x):
 def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), odds=None, extra=()):
     """A KUP / SPRZEDAJ message in Telegram HTML. Telegram has no text colours, so coloured
     emoji stand in for them: 🟢 KUP, 🔴 SPRZEDAJ, 🔵 price, 🛑 stop-loss, 🎯 target,
-    🟩 / 🟧 the historical share of winning / losing trades."""
+    🟩 / 🟧 the historical share of winning / losing trades, 🩷 the reason to sell, 🟣 the mood."""
     head = "🟢 <b>KUP</b>" if kind == "KUP" else "🔴 <b>SPRZEDAJ</b>"
     parts = [head + "\n<b>%s</b> (%s)\n🔵 Cena: %s USD" % (esc(name or symbol), esc(symbol), _n(price))]
     levels = []
@@ -173,8 +173,12 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
         levels.append("🛑 Stop-loss: %s" % _n(stop))
     if target is not None:
         levels.append("🎯 Cel: %s" % _n(target))
+    def line(d):  # "Powód:" stands out: Telegram has no font sizes, so bold capitals and a pink marker
+        if d.startswith("Powód:"):
+            return "🩷 <b>POWÓD:</b> <b>%s</b>" % esc(d[len("Powód:"):].strip())
+        return esc(d)
     if levels or details:
-        parts.append("\n".join(levels + [esc(d) for d in details]))
+        parts.append("\n".join(levels + [line(d) for d in details]))
     if odds:
         win, n = odds[0], odds[1]
         src = odds[2] if len(odds) > 2 else "podobnych"
@@ -182,7 +186,7 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
                      "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (
                          round(100 * win), esc(src), 100 - round(100 * win), esc(src), "{:,}".format(n).replace(",", " ")))
     if extra:
-        bold = lambda e: "<b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
+        bold = lambda e: "🟣 <b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
         parts.append("\n".join(bold(e) for e in extra))
     parts.append("<i>To sygnał z reguły ORB, nie porada inwestycyjna. Decyzja należy do Ciebie.</i>")
     return "\n\n".join(parts)
