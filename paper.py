@@ -39,7 +39,24 @@ RISK_ETFS = ["SPY", "QQQ", "IWM", "DIA", "MDY", "EFA", "EEM", "VGK", "EWJ", "HYG
 RISK_USD = 50.0        # paper risk per ORB trade
 OR_MIN, TARGET_R = 15, 2.0
 BACKTEST_WIN, BACKTEST_N = 0.407, 7436   # WYNIKI.md: share of winning ORB trades in the backtest
-COST_SIDE, XTB_PLN_SIDE = 0.0002, 0.005   # costs per side: backtest assumption, XTB account in PLN (FX conversion)
+COST_SIDE = 0.0002   # cost per side on a USD account (spread); PLN conversion happens only on deposits/withdrawals
+_PLN = []
+
+
+def usdpln():
+    """Current USD/PLN rate from Yahoo (only to show amounts in złoty as extra information); None if unavailable."""
+    if not _PLN:
+        try:
+            _PLN.append(chart("PLN=X", "1d", "1d")["meta"]["regularMarketPrice"])
+        except Exception:
+            _PLN.append(None)
+    return _PLN[0]
+
+
+def zl(usd):
+    """' (ok. 123 zł)' or '' when the rate is unavailable."""
+    r = usdpln()
+    return (" (ok. {:+,.0f} zł)".format(usd * r)).replace(",", " ").replace("-", "−") if r else ""
 
 
 def odds(sym):
@@ -174,9 +191,8 @@ def _close(book, led, sym, pos, exit_px, why, late=False):
     say(notify.signal_html("SPRZEDAJ", sym, pos.get("name") or full_name(sym), exit_px, details=[
         "Powód: %s" % why_txt,
         ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ","),
-        ("Po kosztach: %+.2f USD (konto XTB w PLN: ok. %+.0f USD)" % (
-            usd - 2 * COST_SIDE * pos["entry"] * pos["shares"],
-            usd - 2 * XTB_PLN_SIDE * pos["entry"] * pos["shares"])).replace(".", ",")]), html=True)
+        ("Po kosztach: %+.2f USD" % (usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"])).replace(".", ",")
+        + zl(usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"])]), html=True)
 
 
 def close_stale(book, today, led):
@@ -341,12 +357,15 @@ def statystyki():
     if cl:
         wins = sum(t["usd"] > 0 for t in cl)
         gross = sum(t["usd"] for t in cl)
-        cost = sum(2 * COST_SIDE * t["entry"] * t["shares"] for t in cl)
-        xtb = sum(2 * XTB_PLN_SIDE * t["entry"] * t["shares"] for t in cl)
+        cost = sum((t["entry"] + t["exit"]) * COST_SIDE * t["shares"] for t in cl)
+        by_day = {}
+        for t in cl:
+            by_day[t["date"]] = by_day.get(t["date"], 0) + t["entry"] * t["shares"]
         L += ["", "<b>Papier na żywo</b> %s–%s: %d transakcji, zyskowne %d (%d%%)" % (
                   cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
                   len(cl), wins, round(100 * wins / len(cl))),
-              "wynik %s, po kosztach %s, na koncie XTB w PLN ok. %s" % (_usd(gross), _usd(gross - cost), _usd(gross - xtb)),
+              "wynik %s, po kosztach %s%s" % (_usd(gross), _usd(gross - cost), zl(gross - cost)),
+              "kupione akcje za średnio %s dziennie (konto papierowe 5 000 USD)" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
               "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
     L += ["", "<b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
           "backtest: obecny %s, 10%% %s, 15%% %s" % (_usd(a["usd"]["teraz"]), _usd(a["usd"]["s10"]), _usd(a["usd"]["s15"])),
@@ -372,8 +391,9 @@ def summary():
     lines = ["PODSUMOWANIE"]
     if cl:
         wins = sum(t["R"] > 0 for t in cl)
-        lines.append("ORB: %d transakcji, trafione %d (%.0f%%), razem %+.1fR, %+.0f USD" % (
-            len(cl), wins, 100 * wins / len(cl), sum(t["R"] for t in cl), sum(t["usd"] for t in cl)))
+        net = sum(t["usd"] - (t["entry"] + t["exit"]) * COST_SIDE * t["shares"] for t in cl)
+        lines.append("ORB: %d transakcji, trafione %d (%.0f%%), razem %+.1fR, %+.0f USD, po kosztach %+.0f USD%s" % (
+            len(cl), wins, 100 * wins / len(cl), sum(t["R"] for t in cl), sum(t["usd"] for t in cl), net, zl(net)))
         lines.append("(backtest: średnio -0,06R na transakcję)")
     else:
         lines.append("ORB: brak zamkniętych transakcji")
