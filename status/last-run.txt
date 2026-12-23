@@ -1,2 +1,2 @@
-2026-12-23 22:15 UTC  job=rotation
-wyslane: nic
+2026-12-23 22:38 UTC  job=szanse
+wyslane: Telegram
