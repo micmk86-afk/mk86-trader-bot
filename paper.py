@@ -37,6 +37,7 @@ WATCHLIST = ["AAPL", "MSFT", "NVDA", "AMZN", "META", "GOOGL", "TSLA", "AMD", "NF
 RISK_ETFS = ["SPY", "QQQ", "IWM", "DIA", "MDY", "EFA", "EEM", "VGK", "EWJ", "HYG", "GLD", "SLV",
              "DBC", "USO", "VNQ", "XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB"]
 RISK_USD = 50.0        # paper risk per ORB trade
+ACCOUNT_USD = 5000.0   # paper account: shares are bought only with the cash not already in open positions
 OR_MIN, TARGET_R = 15, 2.0
 BACKTEST_WIN, BACKTEST_N = 0.407, 7436   # WYNIKI.md: share of winning ORB trades in the backtest
 COST_SIDE = 0.0002   # cost per side on a USD account (spread); PLN conversion happens only on deposits/withdrawals
@@ -244,7 +245,8 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 risk = entry - stop
                 if risk <= 0.01:
                     break
-                shares = int(RISK_USD // risk)
+                free = ACCOUNT_USD - sum(p["entry"] * p["shares"] for p in book["open"].values())
+                shares = max(0, min(int(RISK_USD // risk), int(free // entry)))  # no leverage: real shares at XTB
                 pos = {"symbol": sym, "date": today, "time": end.strftime("%H:%M"), "entry": entry,
                        "stop": stop, "target": round(entry + TARGET_R * risk, 2), "shares": shares,
                        "bar": i, "bar_ts": bars[i][0].isoformat()}
@@ -266,7 +268,9 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 save_ledger(led)  # before the message, so a crash cannot make the next run send it again
                 t_pl = dt.datetime.combine(dt.date.fromisoformat(today), end, NY).astimezone(WARSAW_TZ).strftime("%H:%M")
                 extra = [ln for ln in mood_text.split("\n") if ln]
-                details = ["%d akcji, ryzyko ok. %.0f USD" % (shares, shares * risk),
+                size = ("%d akcji za %.0f USD, ryzyko ok. %.0f USD" % (shares, shares * entry, shares * risk) if shares
+                        else "Brak wolnej gotówki na koncie %.0f USD: transakcja liczona tylko do statystyki (w R)" % ACCOUNT_USD)
+                details = [size,
                            "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)]
                 late = (now - dt.datetime.combine(now.date(), end, NY)).total_seconds() / 60
                 if late > 10:  # a missed run caught up: the price in the message is from the breakout
@@ -365,7 +369,7 @@ def statystyki():
                   cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
                   len(cl), wins, round(100 * wins / len(cl))),
               "wynik %s, po kosztach %s%s" % (_usd(gross), _usd(gross - cost), zl(gross - cost)),
-              "kupione akcje za średnio %s dziennie (konto papierowe 5 000 USD)" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
+              "kupione akcje za średnio %s dziennie; od 24.12 tylko za wolną gotówkę z konta 5 000 USD" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
               "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
     L += ["", "<b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
           "backtest: obecny %s, 10%% %s, 15%% %s" % (_usd(a["usd"]["teraz"]), _usd(a["usd"]["s10"]), _usd(a["usd"]["s15"])),

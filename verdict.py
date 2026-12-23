@@ -116,6 +116,9 @@ def build(led, spy=None):
         "  backtest się spodziewał: %+.3fR" % BACKTEST_AVG_R,
         "Konto papierowe %.0f USD (ryzyko 50 USD na transakcję): %+.0f USD = %+.1f%%%s" % (
             ACCOUNT_USD, usd2, 100 * acct_pct, pln_note(usd2)),
+        "Konto realnie (zakupy tylko za wolną gotówkę od 24.12.2026, po kosztach): %+.0f USD%s" % (
+            sum(t["usd"] - (t["entry"] + t["exit"]) * 0.0002 * t["shares"] for t in cl),
+            pln_note(sum(t["usd"] - (t["entry"] + t["exit"]) * 0.0002 * t["shares"] for t in cl))),
         "SPY w tym samym czasie: %s" % ("%+.1f%%" % (100 * spy) if spy is not None else "brak danych"),
     ]
     by_mood = {}

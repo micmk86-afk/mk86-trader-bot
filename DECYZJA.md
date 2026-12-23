@@ -32,3 +32,12 @@ Pytanie dodatkowe, ustalone z góry: czy transakcje z nastrojem pozytywnym wypad
 
 ## Zmiana zapisana 20.12.2026, przed pierwszymi danymi na żywo
 Przedział ufności w `verdict.py` losuje całe dni, a nie pojedyncze transakcje, bo transakcje z jednego dnia są powiązane. Pomysł pochodzi z pliku `prawdopodobienstwo.py` użytkownika. Progi werdyktu (NIE / CZEKAJ / TAK) się nie zmieniają. Zmiana jest zapisana, zanim powstała pierwsza transakcja, więc nie jest dopasowaniem do wyników.
+
+## Zmiana zapisana 23.12.2026: wielkość pozycji ograniczona gotówką (wybór użytkownika, wariant A)
+Przy ryzyku 50 USD i ciasnym stopie bot kupował akcje średnio za ok. 73 000 USD dziennie na koncie 5 000 USD,
+co bez dźwigni (prawdziwe akcje w XTB, bez CFD) jest niewykonalne. Od 24.12.2026 bot kupuje najwyżej tyle akcji,
+na ile starcza wolnej gotówki z konta 5 000 USD (gotówka minus otwarte pozycje). Gdy gotówki brak, transakcja
+jest zapisywana z 0 akcji i liczy się tylko do statystyki w R.
+**Progi werdyktu się nie zmieniają:** średni wynik w R i porównanie z SPY liczone są dalej jak zapisano wyżej
+(ryzyko 50 USD na transakcję). Werdykt pokazuje dodatkowo realny wynik konta w USD.
+Transakcje są w USD; przewalutowanie z PLN dotyczy tylko wpłat i wypłat, więc kwoty w zł są wyłącznie informacją.
