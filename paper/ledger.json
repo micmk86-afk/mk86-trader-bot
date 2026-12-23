@@ -17,6 +17,23 @@
     "news_score": 19,
     "macro": [],
     "name": "Intel Corporation"
+   },
+   "UNH": {
+    "symbol": "UNH",
+    "date": "2026-12-23",
+    "time": "09:55",
+    "entry": 349.114990234375,
+    "stop": 345.77,
+    "target": 355.8,
+    "shares": 14,
+    "bar": 4,
+    "bar_ts": "2026-12-23T09:50:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 4,
+    "st_bear": 0,
+    "news_score": 1,
+    "macro": [],
+    "name": "UnitedHealth Group Incorporated"
    }
   },
   "closed": [
@@ -439,7 +456,7 @@
    "JPM": "2026-12-22",
    "BA": "2026-12-22",
    "DIS": "2026-12-21",
-   "UNH": "2026-12-21",
+   "UNH": "2026-12-23",
    "INTC": "2026-12-23",
    "NVDA": "2026-12-22",
    "AMZN": "2026-12-22",
