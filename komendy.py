@@ -3,6 +3,8 @@
 python3 komendy.py           odczytuje nowe wiadomości do bota i odpowiada na komendy z WŁASNEJ grupy:
                              /stan (papier ORB), /wynik (statystyki), /ike (portfel IKE/IKZE), /toppicks, /pomoc
 python3 komendy.py --alarm   po sesji: ostrzega na grupie, gdy w dzień sesji bot ORB nic nie sprawdził
+                             oraz gdy w zapisanej sesji brakuje świec (kontrola jakości danych)
+python3 komendy.py --zapas   raz w miesiącu: test zapasowego kanału WhatsApp, wynik na Telegramie
 
 Wiadomości z innych czatów są pomijane (bot odpowiada tylko na czat z TELEGRAM_CHAT_ID). Numer czatu ani token
 nigdy nie trafiają do logów.
@@ -88,5 +90,46 @@ def alarm(today=None):
     return True
 
 
+def jakosc(today=None):
+    """Data quality: a saved session where many stocks miss candles (78 on a normal day, 42 on a half day)."""
+    import csv, gzip, collections
+    sys.path.insert(0, HERE)
+    import harmonogram_czas
+    today = today or dt.date.today()
+    f = os.path.join(HERE, "data-5m", "%s.csv.gz" % today)
+    if not os.path.exists(f):
+        return None
+    n = collections.Counter(r["symbol"] for r in csv.DictReader(gzip.open(f, "rt")))
+    full = 42 if today in harmonogram_czas.WCZESNIEJSZE_ZAMKNIECIE else 78
+    tickers = [l.strip() for l in open(os.path.join(HERE, "tickers.txt")) if l.strip() and not l.startswith("#")]
+    short = [s for s, k in n.items() if k < 0.9 * full]
+    missing = len(tickers) - len(set(tickers) & set(n))
+    bad = len(short) > 0.1 * max(1, len(n)) or missing > 0.1 * max(1, len(tickers))
+    print("jakość danych %s: spółek %d, z brakami świec %d, brak spółek %d" % (today, len(n), len(short), missing))
+    if bad:
+        notify.send("⚠️ <b>Dane z sesji %s są niepełne</b>: %d spółek z brakami świec, %d spółek bez danych. "
+                    "Statystyki z tego dnia mogą być mniej dokładne." % (today.strftime("%d.%m.%Y"), len(short), missing),
+                    html=True)
+    return bad
+
+
+def zapas():
+    """Monthly check of the WhatsApp fallback; the result goes to Telegram."""
+    text = "Test kanału zapasowego bota (raz w miesiącu). Jeśli to widzisz na WhatsAppie, wszystko działa."
+    ok = []
+    for name, fn in (("CallMeBot", notify.whatsapp_callmebot), ("WhatsApp Cloud", notify.whatsapp_cloud)):
+        try:
+            fn(text); ok.append("✅ %s działa" % name)
+        except RuntimeError as e:
+            ok.append(("⚪ %s nie jest ustawiony" if "not set" in str(e) else "❌ %s: błąd") % name)
+    notify.send("🔧 <b>Test kanału zapasowego (WhatsApp)</b>\n" + "\n".join(ok) +
+                "\n<i>Gdy Telegram nie działa, bot wysyła wiadomości tym kanałem.</i>", html=True)
+
+
 if __name__ == "__main__":
-    alarm() if "--alarm" in sys.argv else obsluz()
+    if "--alarm" in sys.argv:
+        alarm(); jakosc()
+    elif "--zapas" in sys.argv:
+        zapas()
+    else:
+        obsluz()

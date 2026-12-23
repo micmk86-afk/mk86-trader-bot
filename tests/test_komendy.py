@@ -30,3 +30,16 @@ assert komendy.alarm(day) is True and "nie działał" in sent[-1]
 json.dump({"orb": {"done": {"AAPL": "2027-01-05"}}}, open(os.path.join(d, "paper", "ledger.json"), "w"))
 assert komendy.alarm(day) is False
 print("test_komendy: OK")
+
+# data quality: a file where most stocks miss candles raises the alarm
+import gzip
+os.makedirs(os.path.join(d, "x"), exist_ok=True)
+open(os.path.join(d, "tickers.txt"), "w").write("AAA\nBBB\n")
+with gzip.open(os.path.join(d, "data-5m", "2027-01-06.csv.gz"), "wt") as f:
+    f.write("symbol,czas_unix,open,high,low,close,volume\n")
+    for i in range(78): f.write("AAA,%d,1,1,1,1,1\n" % i)
+    for i in range(30): f.write("BBB,%d,1,1,1,1,1\n" % i)
+assert komendy.jakosc(dt.date(2027, 1, 6)) is True and "niepełne" in sent[-1]
+assert komendy.jakosc(dt.date(2027, 1, 7)) is None
+komendy.zapas(); assert "kanału zapasowego" in sent[-1]
+print("test_komendy (jakość, zapas): OK")

@@ -1,6 +1,7 @@
 """Test papierowego ORB na sztucznych świecach: wejście, cel, zaległe zamknięcie, brak podwójnego KUP."""
 import sys, os, json, tempfile, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import paper
+paper.live_price = lambda sym: None   # no network in tests
 NY = paper.NY; tmp = tempfile.mkdtemp(); paper.LEDGER = os.path.join(tmp, "l.json")
 sent = []; paper.notify.send = lambda t, html=False: sent.append(t) or "test"
 paper.sentiment.snapshot = lambda s: {"mood": "pozytywny"}; paper.sentiment.line = lambda s: "nastroje: pozytywny; StockTwits 71% byków (5/7)\n📰 AT&T <deal> headline"; paper.full_name = lambda s: "Exxon Mobil Corporation"; paper.makro.events = lambda d: ["decyzja Fed o stopach (20:00 czasu PL)"]

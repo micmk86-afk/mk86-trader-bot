@@ -203,6 +203,21 @@ def say(text, html=False):
 
 
 # ------------------------------------------------------------------------------ ORB
+def live_price(sym):
+    """Last traded price (Yahoo, up to ~1 minute old) or None."""
+    try:
+        return chart(sym, "1d", "1m")["meta"]["regularMarketPrice"]
+    except Exception:
+        return None
+
+
+def poslizg(closed):
+    """Average move from the breakout bar's close (the price in the statistics) to the price when the signal was
+    sent, in %. Positive = buying later costs more. Returns (mean %, n)."""
+    xs = [(t["cena_sygnal"] / t["entry"] - 1) * 100 for t in closed if t.get("cena_sygnal") and t.get("entry")]
+    return (sum(xs) / len(xs), len(xs)) if xs else (None, 0)
+
+
 def today_bars(sym, now):
     r = chart(sym, "1d", "5m")
     q = r["indicators"]["quote"][0]
@@ -347,6 +362,9 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 pos["macro"] = macro
                 if macro:
                     mood_text += "\n⚠️ Dziś: " + ", ".join(macro)
+                live = live_price(sym)   # the price when the signal goes out: measures the real slippage
+                if live:
+                    pos["cena_sygnal"] = live
                 book["open"][sym] = pos
                 book["done"][sym] = today
                 pos["name"] = full_name(sym)
@@ -508,6 +526,12 @@ def podsumowanie_dnia(day=None):
     L.append("Miesiąc: %s%s" % (_usd(m_net), zl(m_net)))
     turn = cum.get(str(day)[:7], 0)
     L.append("Obrót w miesiącu: %s tys. EUR (bez prowizji XTB do 100 tys.)" % format(round(turn / 1000), ",").replace(",", " "))
+    if 0.8 * XTB_LIMIT_EUR <= turn < XTB_LIMIT_EUR:
+        L.append("🟡 Obrót blisko limitu XTB: dalsze transakcje w tym miesiącu zapłacą 0,2% prowizji")
+    sl, sn = poslizg(cl)
+    if sn:
+        L.append("Poślizg sygnału: średnio %s ceny (%d sygnałów; koszt w statystykach 0,02%%)" % (
+            ("%+.2f%%" % sl).replace(".", ","), sn))
     if m_fee:
         L.append("⚠️ Z prowizją XTB ponad limit: <b>%s</b>%s w tym miesiącu" % (_usd(m_net - m_fee), zl(m_net - m_fee)))
     if led["orb"]["open"]:

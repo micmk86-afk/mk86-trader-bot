@@ -33,7 +33,7 @@ def cagr(eq, months):
 def c2(etfs):
     px = {s: monthly(s) for s in etfs + ["IEF", "SPY"]}
     months = sorted(set.intersection(*[set(px[s]) for s in ["SPY", "IEF"]]))
-    eq, eq_spy, eq_6040, hold, rows = [1.0], [1.0], [1.0], [], 0
+    eq, eq_spy, eq_6040, hold, rows, start = [1.0], [1.0], [1.0], [], 0, None
     for i in range(13, len(months) - 1):
         m, nxt = months[i], months[i + 1]
         mom = {}
@@ -52,13 +52,13 @@ def c2(etfs):
         eq_spy.append(eq_spy[-1] * px["SPY"][nxt] / px["SPY"][m])
         eq_6040.append(eq_6040[-1] * (1 + 0.6 * (px["SPY"][nxt] / px["SPY"][m] - 1) + 0.4 * (px["IEF"][nxt] / px["IEF"][m] - 1)))
         rows += 1
-        start = start if rows > 1 else m
+        start = start or m
     return rows, start, months[-1], [(n, cagr(e, rows), dd(e)) for n, e in (("rotacja", eq), ("SPY", eq_spy), ("60/40", eq_6040))]
 
 def c5():
     spy, irx = monthly("SPY"), monthly("^IRX")
     months = sorted(spy)
-    inv_a = units_a = 0.0
+    units_a = 0.0
     units_b = cash = 0.0
     high = []
     buys = 0
