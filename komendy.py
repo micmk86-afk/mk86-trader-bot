@@ -122,6 +122,9 @@ def zapas():
             fn(text); ok.append("✅ %s działa" % name)
         except RuntimeError as e:
             ok.append(("⚪ %s nie jest ustawiony" if "not set" in str(e) else "❌ %s: błąd") % name)
+    if all(x.startswith("⚪") for x in ok):   # nothing set up yet (planned for January): stay quiet
+        print("kanał zapasowy: jeszcze nieustawiony, bez wiadomości")
+        return
     notify.send("🔧 <b>Test kanału zapasowego (WhatsApp)</b>\n" + "\n".join(ok) +
                 "\n<i>Gdy Telegram nie działa, bot wysyła wiadomości tym kanałem.</i>", html=True)
 

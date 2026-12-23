@@ -41,5 +41,5 @@ with gzip.open(os.path.join(d, "data-5m", "2027-01-06.csv.gz"), "wt") as f:
     for i in range(30): f.write("BBB,%d,1,1,1,1,1\n" % i)
 assert komendy.jakosc(dt.date(2027, 1, 6)) is True and "niepełne" in sent[-1]
 assert komendy.jakosc(dt.date(2027, 1, 7)) is None
-komendy.zapas(); assert "kanału zapasowego" in sent[-1]
+n = len(sent); komendy.zapas(); assert len(sent) == n          # not set up: no message
 print("test_komendy (jakość, zapas): OK")
