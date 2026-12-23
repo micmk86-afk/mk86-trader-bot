@@ -102,6 +102,23 @@
     "news_score": 5,
     "macro": [],
     "name": "Coinbase Global, Inc."
+   },
+   "NVDA": {
+    "symbol": "NVDA",
+    "date": "2026-12-23",
+    "time": "12:30",
+    "entry": 136.58999633789062,
+    "stop": 135.09,
+    "target": 139.59,
+    "shares": 33,
+    "bar": 35,
+    "bar_ts": "2026-12-23T12:25:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 18,
+    "st_bear": 1,
+    "news_score": 14,
+    "macro": [],
+    "name": "NVIDIA Corporation"
    }
   },
   "closed": [
@@ -631,7 +648,7 @@
    "DIS": "2026-12-23",
    "UNH": "2026-12-23",
    "INTC": "2026-12-23",
-   "NVDA": "2026-12-22",
+   "NVDA": "2026-12-23",
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
    "TSLA": "2026-12-23",
