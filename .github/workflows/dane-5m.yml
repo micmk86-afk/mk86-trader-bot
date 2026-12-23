@@ -30,6 +30,8 @@ jobs:
           python3 zbieraj_5m.py 5d
           python3 statystyki_spolek.py
           python3 top_picks/sledz.py --wig || echo "WIG nie zapisany" >&2   # Yahoo has no WIG history: keep our own
+          python3 nastroje/zbieraj.py || echo "nastroje nie zapisane" >&2   # StockTwits mood after each session
+          python3 katalizatory/katalizatory.py --reakcje || echo "reakcje nie zapisane" >&2   # market reaction to central banks
       - name: Alarm, gdy bot ORB dziś nie działał
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -46,7 +48,7 @@ jobs:
         run: |
           git config user.name "dane-5m"
           git config user.email "dane-5m@users.noreply.github.com"
-          git add data-5m paper/odds.json top_picks/wig.json
+          git add data-5m paper/odds.json top_picks/wig.json nastroje/dane katalizatory/reakcje.json
           git diff --cached --quiet && exit 0
           git commit -qm "dane 5m: nowa sesja, statystyki spółek"
           for i in 1 2 3; do

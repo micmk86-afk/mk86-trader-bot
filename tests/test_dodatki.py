@@ -97,3 +97,28 @@ assert abs(o["stopa"] - 0.06) < 1e-12 and o["miesiac"] == 6 and o["ostatnia"] ==
 txt = dywidendy.tabela({"PZU": o}, dzis=dz)
 assert "🟢 PZU: <b>6,0%</b>" in txt and "w tym lub następnym miesiącu: PZU" in txt, txt
 print("test_dodatki (dywidendy): OK")
+
+# StockTwits mood: echo table and the 60-session gate
+sys.path.insert(0, os.path.join(ROOT, "nastroje"))
+import analiza_nastrojow as na
+dane = {"2027-01-04": {"AAA": {"wzrost": 9, "spadek": 1, "wpisy": 20, "pelne": True},
+                       "BBB": {"wzrost": 2, "spadek": 8, "wpisy": 15, "pelne": True}}}
+nad = {"AAA": {"2027-01-04": 0.02, "2027-01-05": 0.01}, "BBB": {"2027-01-04": -0.03, "2027-01-05": 0.0}}
+txt = na.raport(dane, nad)
+assert "<b>90%</b> oznaczonych wpisów na wzrost" in txt and "<b>20%</b> na wzrost" in txt and "1/60" in txt, txt
+print("test_dodatki (nastroje): OK")
+
+# catalysts: the week ahead, Fed hour across daylight saving, the reaction measure; the environment light
+sys.path.insert(0, os.path.join(ROOT, "katalizatory"))
+import katalizatory as kt
+kt.PLIK = os.path.join(tmp, "reakcje.json")
+w = "\n".join(kt.tydzien(dt.date(2027, 3, 15)))
+assert "Fed: decyzja o stopach w USA (19:00 w Polsce)" in w and "EBC" in w, w
+assert "(20:00 w Polsce)" in "\n".join(kt.tydzien(dt.date(2027, 1, 25)))
+c = {dt.date(2027, 1, 1) + dt.timedelta(days=i): 100.0 + (i % 2) for i in range(25)}
+c[dt.date(2027, 1, 26)] = c[dt.date(2027, 1, 25)] * 1.05
+r = kt.reakcja(c, dt.date(2027, 1, 26))
+assert r["zmiana"] == 0.05 and r["razy"] > 4, r
+assert "🟢 sprzyjające" in rynki.srodowisko({"spx_nad_50": True, "spx_nad_200": True, "szerokosc_20": .7, "vix": 14})
+assert "🔴 trudne" in rynki.srodowisko({"spx_nad_50": False, "spx_nad_200": False, "szerokosc_20": .3, "vix": 31})
+print("test_dodatki (katalizatory, środowisko): OK")

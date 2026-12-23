@@ -20,3 +20,8 @@ w tym samym czasie, minus 0,1% kosztów.
 średni wynik po kosztach jest dodatni, a 95% przedział z losowania całych miesięcy nie obejmuje zera. Pięć reguł to
 pięć prób: przy samym przypadku jedna może wyjść „zaliczona”, więc zaliczenie to tylko kandydat do obserwacji.
 Wynik nie zmienia bota ORB.
+
+## Sprawdzenie S3 (dopisane 24.12.2026 po pierwszym wyniku, przed liczeniem sprawdzenia)
+S3 jako jedyna zaliczyła. Zanim uznamy ją za kandydata: (1) przedział 99% (poprawka na 5 prób) od 2021 r. musi
+być powyżej zera; (2) ta sama reguła na 31 spółkach z GPW (lista z raporty/test.py), wynik ponad średnią tych spółek,
+koszt 0,4%, lata od 2016: średni wynik 20 sesji po kosztach dodatni i przedział 95% powyżej zera.

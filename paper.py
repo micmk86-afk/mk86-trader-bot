@@ -644,6 +644,12 @@ def summary():
             notify.telegram_file(p, cap)
         except Exception as e:
             print("wykres:", e)
+        try:   # weekly: does the StockTwits mood echo or lead the price?
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "nastroje"))
+            import analiza_nastrojow
+            say(analiza_nastrojow.raport(), html=True)
+        except Exception as e:
+            print("nastroje:", e)
 
 
 if __name__ == "__main__":

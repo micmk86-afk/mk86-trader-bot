@@ -102,8 +102,37 @@ def polska(sprzedaz=None, inflacja=None):
     return out
 
 
+def srodowisko(k):
+    """Traffic light for the market environment from the S&P 500 trend, sector breadth and VIX (description only:
+    the bot's rules do not depend on it; R4 logs it with every trade to test it later)."""
+    n20, n50, n200, sz, vix = (k.get(x) for x in ("spx_nad_20", "spx_nad_50", "spx_nad_200", "szerokosc_20", "vix"))
+    plus = minus = 0; powody = []
+    if n50 and n200:
+        plus += 1; powody.append("trend wzrostowy")
+    elif n50 is False and n200 is False:
+        minus += 1; powody.append("trend spadkowy")
+    if sz is not None:
+        if sz >= 0.6:
+            plus += 1; powody.append("większość sektorów rośnie")
+        elif sz < 0.4:
+            minus += 1; powody.append("większość sektorów słabnie")
+    if vix:
+        if vix < 20:
+            plus += 1; powody.append("spokojny VIX")
+        elif vix >= 30:
+            minus += 2; powody.append("VIX bardzo wysoki")
+        elif vix >= 25:
+            minus += 1; powody.append("nerwowy VIX")
+    swiatlo = "🟢 sprzyjające" if plus >= 2 and minus == 0 else "🔴 trudne" if minus >= 2 else "🟡 mieszane"
+    return "🚦 <b>Środowisko rynku: %s</b>%s" % (swiatlo, (" (" + ", ".join(powody) + ")") if powody else "")
+
+
 def panel():
     L = ["🌍 <b>Rynki świata</b> (%s, ostatnie zamknięcie; dzień / miesiąc)" % dt.date.today().strftime("%d.%m.%Y"), ""]
+    try:
+        L += [srodowisko(kontekst()), ""]
+    except Exception:
+        pass
     up = 0
     for sym, name in INDEKSY:
         c = closes(sym)
@@ -145,6 +174,12 @@ def panel():
     if vix and vix >= 25:   # a nervous market: bigger daily swings (VIX measures expected volatility)
         L.append("⚠️ <b>VIX %s – rynek nerwowy.</b> Ruchy są większe niż zwykle; sygnały bota traktuj ostrożniej." %
                  ("%.1f" % vix).replace(".", ","))
+    try:
+        sys.path.insert(0, os.path.join(HERE, "katalizatory"))
+        import katalizatory
+        L += [""] + katalizatory.tydzien()
+    except Exception as e:
+        print("katalizatory:", e)
     L += ["<i>Tło rynku jest zapisywane przy każdej transakcji bota; po zebraniu danych sprawdzimy, czy coś z tego "
           "naprawdę pomaga. Wykresy same nie przewidują cen.</i>"]
     return "\n".join(L)
