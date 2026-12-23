@@ -43,3 +43,7 @@ assert komendy.jakosc(dt.date(2027, 1, 6)) is True and "niepełne" in sent[-1]
 assert komendy.jakosc(dt.date(2027, 1, 7)) is None
 n = len(sent); komendy.zapas(); assert len(sent) == n          # not set up: no message
 print("test_komendy (jakość, zapas): OK")
+
+assert komendy.przypomnienie(dt.date(2027, 1, 30)) is False
+assert komendy.przypomnienie(dt.date(2027, 1, 31)) is True and "koniec stycznia" in sent[-1]
+print("test_komendy (przypomnienie): OK")

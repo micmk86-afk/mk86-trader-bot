@@ -129,9 +129,23 @@ def zapas():
                 "\n<i>Gdy Telegram nie działa, bot wysyła wiadomości tym kanałem.</i>", html=True)
 
 
+def przypomnienie(today=None):
+    """One-off reminder on 31 Jan 2027: the main test of the project and the WhatsApp fallback."""
+    today = today or dt.date.today()
+    if today != dt.date(2027, 1, 31):
+        print("przypomnienie: nie dziś"); return False
+    notify.send("⏰ <b>Przypomnienie: koniec stycznia</b>\n"
+                "• Główny test projektu: werdykt bota ORB był 28.01 – sprawdźmy go razem\n"
+                "• Ustawienie zapasowego kanału WhatsApp\n"
+                "Napisz do mnie w czacie, a zaczniemy.", html=True)
+    return True
+
+
 if __name__ == "__main__":
     if "--alarm" in sys.argv:
         alarm(); jakosc()
+    elif "--przypomnienie" in sys.argv:
+        przypomnienie()
     elif "--zapas" in sys.argv:
         zapas()
     else:
