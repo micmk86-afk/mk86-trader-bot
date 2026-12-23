@@ -178,7 +178,6 @@ def pct(x, d=1):
 def main():
     syms = {s for b in BRANZE.values() for g in ("pl", "swiat") for s in b.get(g, {})}
     ret = {s: miesieczne(s) for s in sorted(syms | {"EWP", "PLN=X", "^STOXX50E"})}
-    usdpln = {}
     pln = miesieczne("PLN=X")
     ewp_pln = {ym: (1 + r) * (1 + pln[ym]) - 1 for ym, r in ret["EWP"].items() if ym in pln}
     stoxx = ret["^STOXX50E"]
