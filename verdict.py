@@ -136,6 +136,11 @@ def build(led, spy=None):
         for h in hist:
             eq *= 1 + h["return"]
         lines.append("Rotacja ETF: %d mies., %+.1f%%" % (len(hist), 100 * (eq - 1)))
+    try:  # yearly Belka estimate on the real (cash-limited) result, information only
+        import paper
+        lines.append(paper.belka_line(cl, dt.date.today().year))
+    except Exception:
+        pass
     after = [r for t, r in zip(cl, r2) if t.get("po_limicie")]
     if after:  # observation only: trades the daily loss limit would have skipped (DECYZJA.md 23.12.2026)
         before = [r for t, r in zip(cl, r2) if not t.get("po_limicie")]

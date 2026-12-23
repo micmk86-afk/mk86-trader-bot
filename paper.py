@@ -55,6 +55,39 @@ def usdpln():
     return _PLN[0]
 
 
+BELKA = 0.19  # Polish capital-gains tax on the year's net result (PIT-38); losses offset gains of the same year
+
+
+def _zl_txt(x):
+    return "{:,.0f} zł".format(x).replace(",", " ").replace("-", "−")
+
+
+def belka(closed, year):
+    """Year-to-date result of closed trades in złoty after costs, the estimated tax and what is left.
+    Each trade uses the USD/PLN rate stored when it closed (officially: NBP rate of the day before)."""
+    rate_now = usdpln() or 0
+    net = 0.0
+    for t in closed:
+        if t.get("exit") is None or not str(t.get("date", "")).startswith(str(year)):
+            continue
+        usd = t["usd"] - (t["entry"] + t["exit"]) * COST_SIDE * t["shares"]
+        net += usd * (t.get("usdpln") or rate_now)
+    tax = max(0.0, net) * BELKA
+    return net, tax, net - tax
+
+
+def belka_line(closed, year):
+    """One line for messages, e.g. 'Rok 2026: wynik +1 200 zł, podatek Belki ok. 228 zł, zostaje 972 zł'."""
+    net, tax, left = belka(closed, year)
+    if not any(str(t.get("date", "")).startswith(str(year)) and t.get("exit") is not None for t in closed):
+        return "🧾 Rok %s: brak zamkniętych transakcji, podatek Belki 0 zł" % year
+    if net >= 0:
+        return "🧾 Rok %s: wynik %s, podatek Belki ok. %s, zostaje %s" % (
+            year, "+" + _zl_txt(net), _zl_txt(tax), _zl_txt(left))
+    return "🧾 Rok %s: wynik %s, podatek Belki 0 zł (strata zmniejszy podatek od zysków w tym roku lub kolejnych 5 latach)" % (
+        year, _zl_txt(net))
+
+
 def zl(usd):
     """' (ok. 123 zł)' or '' when the rate is unavailable."""
     r = usdpln()
@@ -185,7 +218,7 @@ def _exit_scan(bars, pos, flat_by):
 def _close(book, led, sym, pos, exit_px, why, late=False):
     r_mult = (exit_px - pos["entry"]) / (pos["entry"] - pos["stop"])
     usd = (exit_px - pos["entry"]) * pos["shares"]
-    pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd})
+    pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd, "usdpln": usdpln()})
     book["closed"].append(pos)
     del book["open"][sym]
     save_ledger(led)
@@ -194,7 +227,8 @@ def _close(book, led, sym, pos, exit_px, why, late=False):
         "Powód: %s" % why_txt,
         ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ","),
         ("Po kosztach: %+.2f USD" % (usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"])).replace(".", ",")
-        + zl(usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"])]), html=True)
+        + zl(usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"]),
+        belka_line(book["closed"], pos["date"][:4])]), html=True)
 
 
 def close_stale(book, today, led):
@@ -376,6 +410,7 @@ def statystyki():
                   cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
                   len(cl), wins, round(100 * wins / len(cl))),
               "wynik %s, po kosztach %s%s" % (_usd(gross), _usd(gross - cost), zl(gross - cost)),
+              belka_line(cl, cl[-1]["date"][:4]),
               "kupione akcje za średnio %s dziennie; od 24.12 tylko za wolną gotówkę z konta 5 000 USD" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
               "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
     L += ["", "<b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
@@ -406,6 +441,7 @@ def summary():
         lines.append("ORB: %d transakcji, trafione %d (%.0f%%), razem %+.1fR, %+.0f USD, po kosztach %+.0f USD%s" % (
             len(cl), wins, 100 * wins / len(cl), sum(t["R"] for t in cl), sum(t["usd"] for t in cl), net, zl(net)))
         lines.append("(backtest: średnio -0,06R na transakcję)")
+        lines.append(belka_line(cl, dt.date.today().year))
     else:
         lines.append("ORB: brak zamkniętych transakcji")
     hist = [h for h in led["rotation"]["history"] if "return" in h]

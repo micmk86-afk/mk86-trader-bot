@@ -168,13 +168,23 @@ def stan():
         L += ["Wartość: %s, wpłacone: %s, wynik: %s (%s)" % (
                   zl(wart), zl(st["wplaty_zl"]), zl(wart - st["wplaty_zl"]),
                   ("%+.1f%%" % (100 * (wart / st["wplaty_zl"] - 1))).replace(".", ",")),
-              "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","), ""]
+              "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","),
+              podatek_ike(wart, st["wplaty_zl"]), ""]
         for s, w in c["podzial"].items():
             v = st["jednostki"].get(s, 0) * ceny[s]
             L.append("%s: %s (%.0f%%, cel %.0f%%)" % (s.split(".")[0], zl(v), 100 * v / wart if wart else 0, 100 * w))
     L.append("<i>Model portfela: zakłada zakupy z przypomnień. To informacja, nie porada inwestycyjna.</i>")
     zapisz(c)
     wyslij("\n".join(L))
+
+
+def podatek_ike(wart, wplaty):
+    """IKE: no tax inside the account; withdrawing before 60 (55 with pension rights) pays 19% on the gain."""
+    zysk = wart - wplaty
+    if zysk <= 0:
+        return "🧾 Podatek Belki: 0 zł (brak zysku). W IKE sprzedaż i przestawianie ETF-ów są bez podatku."
+    return ("🧾 W IKE przy wypłacie po 60. roku życia: 0 zł podatku. Przy wcześniejszej wypłacie: 19%% od zysku, ok. %s, zostaje %s" % (
+        zl(0.19 * zysk), zl(wart - 0.19 * zysk)))
 
 
 def kupione(sym, jednostki):
