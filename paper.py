@@ -657,6 +657,13 @@ def summary():
                 say(cien.raport(json.load(open(cien.PLIK))), html=True)
         except Exception as e:
             print("cien:", e)
+        try:   # weekly: is the assumed 0.02% a side close to the real spread?
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "spread"))
+            import spread
+            if os.path.exists(spread.PLIK):
+                say(spread.raport(json.load(open(spread.PLIK))), html=True)
+        except Exception as e:
+            print("spread:", e)
 
 
 if __name__ == "__main__":

@@ -145,3 +145,11 @@ n = {v: x["n"] for v, x in w["warianty"].items()}
 assert n["V0"] == 2 and n["V2"] == 1 and n["V3"] == 1 and n["V1"] == 1 and n["V6"] == 1, n
 assert w["warianty"]["V0"]["sredni_R"] > 0 and "Za wcześnie" in cien.raport(w)
 print("test_dodatki (warianty w cieniu): OK")
+
+# spread estimator: prices bouncing between bid 99.95 and ask 100.05 give about 0.1%; a flat line gives 0
+sys.path.insert(0, os.path.join(ROOT, "spread"))
+import spread as sp
+odb = [(None, 100, 100.05, 99.95, 100.05 if i % 2 else 99.95, 1) for i in range(40)]
+assert 0.0007 < sp.dzienny(odb) < 0.0013, sp.dzienny(odb)
+assert sp.dzienny([(None, 100, 100, 100, 100, 1)] * 40) == 0.0
+print("test_dodatki (spread): OK")
