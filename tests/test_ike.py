@@ -33,6 +33,7 @@ def main():
     for k in px: px[k] *= 1.25                        # recovery to a new peak resets the alerts
     ike.dzien(dt.date(2027, 2, 18)); assert ike.wczytaj()["stan"]["alerty"] == []
     ike.stan(); assert "stan portfela" in sent[-1] and "🎯 Cel 30 000 zł: ▓░" in sent[-1]
+    assert "Przewalutowanie w XTB (0,5% na ETF-ach w euro): ok. 1,62 zł" in sent[0], sent[0]
     assert any("Seria: 2 miesiące" in t for t in sent) and any("Kamień milowy: 1 000 zł" in t for t in sent), sent
     assert "Wpłacone w 2027: 1 000,00 zł" in sent[2] or any("Wpłacone w 2027: 1 000,00 zł" in t for t in sent), sent
     n = len(sent); ike.dzien(dt.date(2027, 3, 1)); assert len(sent) == n + 1 and "raport miesięczny" in sent[-1]

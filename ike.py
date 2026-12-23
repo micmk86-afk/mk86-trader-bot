@@ -188,6 +188,9 @@ def dzien(dzis=None):
             if dzis.month == 12:
                 L.append("To ostatnia wpłata liczona do limitu %s. Wpłata na IKZE do 31.12 obniża podatek za ten rok "
                          "(odliczenie w PIT)." % rok)
+        fx = sum(kw for sym, kw in plan.items() if not sym.endswith(".WA")) * 0.005
+        if fx >= 0.01:   # XTB converts PLN to EUR for ETFs quoted in euro, at 0.5%
+            L.append("💱 Przewalutowanie w XTB (0,5%% na ETF-ach w euro): ok. %s" % zl(fx))
         L += ["", postep(c)]
         if st["seria"] >= 2:
             n = st["seria"]

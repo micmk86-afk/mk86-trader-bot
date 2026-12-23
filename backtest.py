@@ -20,6 +20,7 @@ Standard-library Python only.
 """
 import argparse
 import datetime as dt
+import harmonogram_czas
 import gzip
 import json
 import math
@@ -69,9 +70,10 @@ def minutes(t):
 
 def walk(bs, start, entry, stop, target, cost):
     """Walk bars from index start; return (exit_price, reason)."""
+    flat = dt.time(12, 55) if bs and bs[0][0].date() in harmonogram_czas.WCZESNIEJSZE_ZAMKNIECIE else dt.time(15, 55)  # half days close at 13:00
     for b in bs[start:]:
         t, o, h, l, c, _ = b
-        if t.time() >= dt.time(15, 55):
+        if t.time() >= flat:
             return o, "flat"
         if o <= stop:
             return o, "stop"
@@ -112,8 +114,9 @@ def orb_day(bs, cfg, baseline=False):
     rng = bs[:n_or]
     or_high = max(b[2] for b in rng)
     or_low = min(b[3] for b in rng)
+    last = dt.time(12, 30) if bs[0][0].date() in harmonogram_czas.WCZESNIEJSZE_ZAMKNIECIE else dt.time(15, 30)
     eligible = [i for i in range(n_or, len(bs))
-                if dt.time(9, 45) <= (bs[i][0] + dt.timedelta(minutes=5)).time() <= dt.time(15, 30)]
+                if dt.time(9, 45) <= (bs[i][0] + dt.timedelta(minutes=5)).time() <= last]
     if baseline:
         # random entry time, no breakout condition, stop as far away as an ORB stop would be
         i = random.Random("%s%s" % (bs[0][0].date(), bs[0][1])).choice(eligible)
