@@ -6,7 +6,8 @@
 Reguła jak w bocie: zakres 15 min, stop w środku zakresu, cel 2R, zamknięcie 15:55, koszt 0,02% na stronę.
 Wariant „stop 10%” i „stop 15%”: ta sama transakcja i ta sama liczba akcji (ryzyko 50 USD do stopu w środku
 zakresu) i ten sam cel, ale stop-loss 10% albo 15% poniżej ceny wejścia.
-Yahoo daje dane 5-minutowe tylko z ostatnich 60 dni, więc to kilka miesięcy, a nie lata.
+Yahoo daje dane 5-minutowe tylko z ostatnich 60 dni; zbieraj_5m.py dopisuje każdą sesję do data-5m/,
+więc historia rośnie z każdym dniem.
 """
 import json, math, os, urllib.request, concurrent.futures as cf
 import backtest as bt
@@ -39,14 +40,42 @@ def variants(bs, t):
     return out
 
 
+def daily_bars():
+    """Świece z data-5m/ (zbieraj_5m.py), po symbolach, w formacie backtest.load_bars."""
+    import csv, gzip, datetime as dt
+    d5 = os.path.join(HERE, "data-5m")
+    out = {}
+    for f in sorted(os.listdir(d5)) if os.path.isdir(d5) else []:
+        if not f.endswith(".csv.gz"):
+            continue
+        with gzip.open(os.path.join(d5, f), "rt") as fh:
+            for r in csv.DictReader(fh):
+                out.setdefault(r["symbol"], []).append((dt.datetime.fromtimestamp(int(r["czas_unix"]), bt.NY),
+                    float(r["open"]), float(r["high"]), float(r["low"]), float(r["close"]), int(r["volume"])))
+    return out
+
+
+def all_sessions():
+    """Sesje każdej spółki: stare pliki data/ (60 dni do 18.12.2026) i codzienne data-5m/; data-5m wygrywa."""
+    files = {f[:-8]: f for f in os.listdir(os.path.join(HERE, "data")) if f.endswith(".json.gz")}
+    daily = daily_bars()
+    out = {}
+    for sym in sorted(set(files) | set(daily)):
+        ss = bt.sessions(bt.load_bars(os.path.join(HERE, "data", files[sym]))) if sym in files else {}
+        ss.update(bt.sessions(daily.get(sym, [])))
+        if ss:
+            out[sym] = ss
+    return out
+
+
 def main():
-    files = sorted(f for f in os.listdir(os.path.join(HERE, "data")) if f.endswith(".json.gz"))
-    syms = [f[:-8] for f in files]
+    sess = all_sessions()
+    syms = sorted(sess)
     with cf.ThreadPoolExecutor(8) as ex:
         sect = dict(zip(syms, ex.map(sector, syms)))
     per, days = {}, None
-    for f, sym in zip(files, syms):
-        ss = bt.sessions(bt.load_bars(os.path.join(HERE, "data", f)))
+    for sym in syms:
+        ss = sess[sym]
         trades = []
         for d in sorted(ss):
             t = bt.orb_day(ss[d], CFG)

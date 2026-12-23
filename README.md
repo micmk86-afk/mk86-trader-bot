@@ -38,3 +38,9 @@ Dlatego sygnały są papierowe: żeby sprawdzić je na żywo, zanim ktokolwiek z
 Nie jest to porada inwestycyjna.
 
 Ostatni test automatyczny: zobacz `status/last-run.txt`.
+
+## Dane 5-minutowe i statystyki spółek
+- `zbieraj_5m.py` (workflow `dane-5m`, po każdej sesji) dopisuje sesję do `data-5m/RRRR-MM-DD.csv.gz`, bo Yahoo trzyma tylko ~60 dni.
+- `statystyki_spolek.py` przelicza z tego `paper/odds.json`: odsetek zyskownych transakcji ORB osobno dla każdej spółki
+  (od 30 transakcji), inaczej dla jej branży. Z tego bierze wiadomość KUP.
+- `python3 paper.py statystyki` wysyła zestawienie spółek, wynik papieru i warianty stopu 10% / 15%.

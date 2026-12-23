@@ -13,7 +13,7 @@ on:
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
   push:                           # a code change runs a test summary only when its message holds [test]
     branches: [main]
-    paths-ignore: ["paper/**", "status/**"]
+    paths-ignore: ["paper/**", "status/**", "data-5m/**"]
   workflow_dispatch:
     inputs:
       job:

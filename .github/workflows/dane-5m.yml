@@ -1,0 +1,43 @@
+name: dane-5m
+
+# Po każdej sesji: dopisuje świece 5-minutowe do data-5m/ (Yahoo trzyma tylko ~60 dni, więc bez tego
+# historia by znikała) i przelicza paper/odds.json, z którego bot bierze statystyki każdej spółki.
+on:
+  schedule:
+    - cron: "13 22 * * 1-5"       # 17:13 w Nowym Jorku zimą, po zamknięciu sesji
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dane-5m
+  cancel-in-progress: false
+
+jobs:
+  zbierz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pobierz sesje i przelicz statystyki
+        run: |
+          python3 zbieraj_5m.py 5d
+          python3 statystyki_spolek.py
+      - name: Zapisz
+        run: |
+          git config user.name "dane-5m"
+          git config user.email "dane-5m@users.noreply.github.com"
+          git add data-5m paper/odds.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "dane 5m: nowa sesja, statystyki spółek"
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1
