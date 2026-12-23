@@ -203,6 +203,22 @@ def say(text, html=False):
 
 
 # ------------------------------------------------------------------------------ ORB
+def kontekst_rynku():
+    """Market background for the trade log (rynki.kontekst, cached for the day); {} when unavailable."""
+    try:
+        import rynki
+        return {k: v for k, v in rynki.kontekst().items() if k != "dzien"}
+    except Exception:
+        return {}
+
+
+def branza(sym):
+    try:
+        return (statystyki_spolek.load_odds() or {}).get("spolki", {}).get(sym, {}).get("branza")
+    except Exception:
+        return None
+
+
 def live_price(sym):
     """Last traded price (Yahoo, up to ~1 minute old) or None."""
     try:
@@ -365,6 +381,9 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 live = live_price(sym)   # the price when the signal goes out: measures the real slippage
                 if live:
                     pos["cena_sygnal"] = live
+                pos["kontekst"] = kontekst_rynku()   # R4: VIX, S&P 500 trend, sector breadth at the entry
+                pos["branza"] = branza(sym)
+                same = [s2 for s2, p2 in book["open"].items() if pos["branza"] and p2.get("branza") == pos["branza"]]
                 book["open"][sym] = pos
                 book["done"][sym] = today
                 pos["name"] = full_name(sym)
@@ -375,6 +394,9 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                         else "Brak wolnej gotówki na koncie %.0f USD: transakcja liczona tylko do statystyki (w R)" % ACCOUNT_USD)
                 details = [size,
                            "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)]
+                if len(same) >= 2:   # R7: several open positions in one sector move together
+                    details.append("⚠️ Już %d otwarte pozycje w tej branży (%s): ryzyko się sumuje" % (
+                        len(same), ", ".join(same)))
                 day_r = sum(t["R"] for t in book["closed"] if t["date"] == today and t.get("R") is not None)
                 if day_r <= DAY_LOSS_LIMIT_R:  # paper keeps trading for the statistics, the message says stop
                     pos["po_limicie"] = True
@@ -497,6 +519,45 @@ def statystyki():
           "bo słabe pozycje trzymamy do końca dnia.</i>", "",
           "<i>Dane 5-minutowe są dostępne tylko z ostatnich miesięcy, nie z lat. Nie porada inwestycyjna.</i>"]
     say("\n".join(L), html=True)
+    szanse(o)
+
+
+def _r(x, d=2):
+    return ("%+.*fR" % (d, x)).replace(".", ",").replace("-", "−")
+
+
+def szanse(o=None):
+    """The bot's probability account in one message (ideas 4, R2, R5, R6): expected value, where results come from
+    (breakout hour, weekday), what trading days look like, a simulated month and the Kelly fraction."""
+    o = o or statystyki_spolek.load_odds()
+    if not o or "monte_carlo" not in o:
+        print("brak rozkładów w paper/odds.json"); return
+    a, d, mc = o["wszystko"], o["dni"], o["monte_carlo"]
+    pct = lambda x: ("%d%%" % round(100 * x))
+    L = ["📐 <b>RACHUNEK PRAWDOPODOBIEŃSTWA BOTA ORB</b> (backtest, %s transakcji)" % "{:,}".format(a["n"]).replace(",", " "), "",
+         "<b>Wartość oczekiwana</b> = trafienia × średni zysk − pudła × średnia strata",
+         "= %s × %s − %s × %s = <b>%s</b> na transakcję" % (pct(a["win"]), _r(a["avg_win_R"]), pct(1 - a["win"]),
+                                                            _r(-a["avg_loss_R"]).replace("+", ""), _r(a["avg_R"], 3)), ""]
+    g = o["godziny"]
+    L.append("<b>Godzina wybicia</b> (Nowy Jork): " + ", ".join(
+        "%s %s" % (h[:2], _r(v["avg_R"])) for h, v in g.items() if v["n"] >= 100))
+    t = o["dni_tygodnia"]
+    L.append("<b>Dzień tygodnia</b>: " + ", ".join("%s %s" % (k, _r(t[k]["avg_R"])) for k in ("pon", "wt", "śr", "czw", "pt") if k in t))
+    L.append("<i>Różnice między godzinami i dniami to w dużej części przypadek: przy wielu porównaniach któreś zawsze "
+             "wypadnie dobrze. Sprawdzamy je tylko na nowych sesjach.</i>")
+    L += ["", "<b>Dni handlu</b>: %d z %d na plusie (%s), średnio %s na transakcję w dniu" % (
+              d["na_plusie"], d["n"], pct(d["na_plusie"] / d["n"]), _r(d["sredni_R"])),
+          "najlepszy dzień %s, najgorszy %s, najdłuższa seria dni na minusie: %d" % (
+              _r(d["najlepszy_R"]), _r(d["najgorszy_R"]), d["seria_strat"]), "",
+          "<b>Symulacja miesiąca</b> (%d losowych dni z historii × %d transakcje, ryzyko %d USD, 4 000 prób):" % (
+              mc["dni"], mc["transakcji_dziennie"], mc["ryzyko_usd"]),
+          "szansa miesiąca na minusie: <b>%s</b>; typowo %s, zły miesiąc (5%%) %s, dobry (95%%) %s" % (
+              pct(mc["szansa_straty"]), _usd(mc["mediana_usd"]), _usd(mc["zly_5proc_usd"]), _usd(mc["dobry_95proc_usd"])),
+          "typowe obsunięcie w ciągu miesiąca: %s" % _usd(mc["typowe_obsuniecie_usd"]), "",
+          "<b>Kryterium Kelly'ego</b> (jaką część konta ryzykować): %s" % (
+              "%.1f%%" % (100 * o["kelly"]) if o["kelly"] > 0 else "0% – przy ujemnej wartości oczekiwanej nie ryzykować nic"),
+          "<i>To statystyka z przeszłości, nie prognoza. Nie porada inwestycyjna.</i>"]
+    say("\n".join(L), html=True)
 
 
 # ------------------------------------------------------------------------------ daily summary
@@ -568,9 +629,17 @@ def summary():
         lines.append("Rotacja: %d miesięcy, wynik %+.1f%%" % (len(hist), 100 * (eq - 1)))
     lines.append("Otwarte ORB: " + (", ".join(led["orb"]["open"]) or "brak"))
     say("\n".join(lines))
-    if dt.date.today().weekday() == 4:  # E1: Friday's summary brings the week's lesson
+    if dt.date.today().weekday() == 4:  # E1: Friday's summary brings the week's lesson and the weekly chart
         import lekcje
         say(lekcje.lekcja(), html=True)
+        try:
+            import wykresy
+            p, a, b = wykresy.rysuj()
+            cap = "📈 <b>Wykres tygodnia</b>" + ("\nBot ORB (papier): %+.0f USD po kosztach, %+.0f USD z prowizją XTB" % (
+                a[-1][1], b[-1][1]) if a else "")
+            notify.telegram_file(p, cap)
+        except Exception as e:
+            print("wykres:", e)
 
 
 if __name__ == "__main__":
@@ -588,6 +657,8 @@ if __name__ == "__main__":
         statystyki()
     elif cmd == "dzien":
         podsumowanie_dnia()
+    elif cmd == "szanse":
+        szanse()
     elif cmd in ("ike", "ike-stan"):  # the IKE/IKZE plan assistant (ike.py) shares this workflow and its secrets
         import ike
         ike.dzien() if cmd == "ike" else ike.stan()

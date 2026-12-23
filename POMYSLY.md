@@ -49,3 +49,22 @@ na dziś, nie wynik. Status: „do testu”, „w teście”, „przeszedł”, 
 |---|---|---|---|
 | E1 | Lekcja tygodnia | nauka | **zrobione** (w piątkowym podsumowaniu) |
 | E2 | Sprawdzanie nowych filmów i „strategii z internetu” zawsze tą samą metodą (reguła z góry, test, werdykt) | ochrona przed obietnicami | stała zasada |
+
+## Dodane 24.12.2026: 5 udoskonaleń i 10 ulepszeń bota
+| # | Co | Gdzie | Status |
+|---|---|---|---|
+| 1 | Wykres tygodnia (krzywa wyniku bota z prowizją XTB, portfel IKE) | wykresy.py, piątek | zrobione |
+| 2 | Prognoza IKE na koniec planu z widełkami (+3,4% / +5% / +6,5% rocznie) | ike.py, raport miesięczny | zrobione |
+| 3 | Wynik IKE po inflacji (Eurostat HICP Polska) | ike.py | zrobione |
+| 4 | Skąd wyniki: godzina wybicia, dzień tygodnia | statystyki_spolek.py, /szanse | zrobione |
+| 5 | Kopia zapasowa co tydzień (artefakt GitHub, 90 dni) i kontrola spójności stanu | kopia.py, kopia.yml | zrobione |
+| R1 | Wartość oczekiwana w każdej wiadomości KUP | notify.py | zrobione |
+| R2 | Rozkład dni handlu (dni na plusie, najlepszy/najgorszy, seria strat) | /szanse | zrobione |
+| R3 | Panel rynków świata (indeksy, VIX, obligacje, dolar, złoto, ropa, bitcoin, sektory) | rynki.py, rano i /rynki | zrobione |
+| R4 | Tło rynku zapisywane przy każdej transakcji | paper.py, pole „kontekst” | zrobione |
+| R5 | Symulacja miesiąca (losowanie całych dni): szansa straty, zły i dobry miesiąc | /szanse | zrobione |
+| R6 | Kryterium Kelly'ego (ile ryzykować; przy ujemnej wartości: nic) | /szanse | zrobione |
+| R7 | Ostrzeżenie o kilku pozycjach w jednej branży | wiadomość KUP | zrobione |
+| R8 | Dziennik transakcji CSV do Excela | kopia.py, /dziennik | zrobione |
+| R9 | Krzywa kapitału i obsunięcie konta papierowego | wykres tygodnia | zrobione |
+| R10 | Test cech (luka otwarcia, RVOL, szerokość zakresu, VIX) z poprawką na wiele porównań | ulepszenie_orb/cechy.py | zrobione: żadna cecha bez pewnego wniosku; ponownie na nowych sesjach |

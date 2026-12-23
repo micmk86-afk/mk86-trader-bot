@@ -16,6 +16,7 @@ import notify
 HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
+         "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
          "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
@@ -43,6 +44,12 @@ def odpowiedz(cmd):
         import paper; paper.summary()
     elif cmd == "wynik":
         import paper; paper.statystyki()
+    elif cmd == "szanse":
+        import paper; paper.szanse()
+    elif cmd == "rynki":
+        import rynki; notify.send(rynki.panel(), html=True)
+    elif cmd == "dziennik":
+        import subprocess; subprocess.run([sys.executable, os.path.join(HERE, "kopia.py"), "--wyslij"], check=False)
     elif cmd == "ike":
         import ike; ike.stan()
     elif cmd == "toppicks":

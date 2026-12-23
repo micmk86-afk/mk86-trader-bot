@@ -61,6 +61,34 @@ def telegram(text, html=False):
         raise RuntimeError("Telegram answered %s" % status)
 
 
+def telegram_file(path, caption="", kind="photo"):
+    """Send a picture (kind='photo') or a file (kind='document') with an HTML caption to the Telegram chat."""
+    import uuid
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    if not (token and chat):
+        raise RuntimeError("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set")
+    b = uuid.uuid4().hex
+    parts = []
+    for k, v in (("chat_id", chat), ("caption", caption[:1024]), ("parse_mode", "HTML")):
+        parts.append(('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n%s\r\n' % (b, k, v)).encode())
+    name = os.path.basename(path)
+    ctype = "image/png" if name.endswith(".png") else "text/csv" if name.endswith(".csv") else "application/octet-stream"
+    parts.append(('--%s\r\nContent-Disposition: form-data; name="%s"; filename="%s"\r\nContent-Type: %s\r\n\r\n'
+                  % (b, kind, name, ctype)).encode() + open(path, "rb").read() + b"\r\n")
+    parts.append(("--%s--\r\n" % b).encode())
+    method = "sendPhoto" if kind == "photo" else "sendDocument"
+    try:
+        status, resp = _post("https://api.telegram.org/bot%s/%s" % (token, method), b"".join(parts),
+                             {"Content-Type": "multipart/form-data; boundary=%s" % b})
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("Telegram answered %s" % e.code) from None
+    except Exception as e:
+        raise RuntimeError("Telegram unreachable: %s" % type(e).__name__) from None
+    if status != 200 or not json.loads(resp).get("ok"):
+        raise RuntimeError("Telegram answered %s" % status)
+
+
 def find_groups():
     """Groups and channels the bot was added to, from Telegram's recent updates (last 24 h): {chat_id: title}."""
     token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
@@ -185,6 +213,14 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
         parts.append("🟩 Zysk w historii: %d%% transakcji %s\n🟧 Strata w historii: %d%% transakcji %s\n"
                      "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (
                          round(100 * win), esc(src), 100 - round(100 * win), esc(src), "{:,}".format(n).replace(",", " ")))
+        ev = odds[3] if len(odds) > 3 else None
+        if ev and "avg_win_R" in ev:   # expected value: win share × average win − loss share × average loss
+            e = ev["avg_R"]
+            f = lambda x, d=2: ("%+.*f" % (d, x)).replace(".", ",").replace("-", "−")
+            parts[-1] += ("\n📐 Wartość oczekiwana: <b>%sR</b> na transakcję (ok. %s USD przy ryzyku 50 USD)\n"
+                          "   zysk średnio %sR, strata średnio %sR" % (f(e), f(50 * e, 0), f(ev["avg_win_R"]), f(ev["avg_loss_R"])))
+            if e < 0:
+                parts[-1] += "\n   <i>wartość ujemna: w historii ta grupa spółek traciła</i>"
     if extra:
         bold = lambda e: "🟣 <b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
         parts.append("\n".join(bold(e) for e in extra))

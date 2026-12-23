@@ -1,0 +1,13 @@
+transakcji: 7080, średnio -0.041R; przedziały 99.6% (poprawka na 12 porównań), losowanie całych dni
+luka otwarcia %        niska    -22.86–-0.52   n= 2360  -0.084R  [-0.313; +0.141]  bez wniosku
+luka otwarcia %        średnia  -0.52–0.55     n= 2360  -0.061R  [-0.264; +0.133]  bez wniosku
+luka otwarcia %        wysoka   0.55–32.79     n= 2360  +0.022R  [-0.195; +0.232]  bez wniosku
+RVOL 15 min            niska    0.14–0.80      n= 2360  -0.100R  [-0.272; +0.082]  bez wniosku
+RVOL 15 min            średnia  0.80–1.27      n= 2360  +0.002R  [-0.192; +0.183]  bez wniosku
+RVOL 15 min            wysoka   1.27–28.94     n= 2360  -0.024R  [-0.244; +0.175]  bez wniosku
+szerokość zakresu %    niska    0.13–1.15      n= 2360  -0.015R  [-0.254; +0.214]  bez wniosku
+szerokość zakresu %    średnia  1.15–2.00      n= 2360  -0.048R  [-0.210; +0.103]  bez wniosku
+szerokość zakresu %    wysoka   2.00–18.26     n= 2360  -0.060R  [-0.263; +0.128]  bez wniosku
+VIX                    niska    14.84–18.46    n= 2349  +0.069R  [-0.196; +0.289]  bez wniosku
+VIX                    średnia  18.46–21.96    n= 2206  -0.156R  [-0.454; +0.158]  bez wniosku
+VIX                    wysoka   21.96–35.89    n= 2525  -0.042R  [-0.374; +0.231]  bez wniosku

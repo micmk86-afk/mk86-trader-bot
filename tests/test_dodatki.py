@@ -1,0 +1,61 @@
+"""Wykres tygodnia, dziennik CSV, kopia, rynki świata, prognoza i inflacja IKE, rachunek prawdopodobieństwa."""
+import datetime as dt, json, os, sys, tempfile
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import paper, ike, wykresy, kopia, rynki, notify, statystyki_spolek as ss
+
+tmp = tempfile.mkdtemp()
+paper.LEDGER = os.path.join(tmp, "l.json")
+trades = [{"symbol": "AAA", "date": "2027-01-04", "time": "10:00", "entry": 100.0, "stop": 99.0, "target": 102.0,
+           "exit": 102.0, "shares": 50, "R": 2.0, "usd": 100.0, "why": "cel"},
+          {"symbol": "BBB", "date": "2027-01-05", "time": "10:00", "entry": 50.0, "stop": 49.0, "target": 52.0,
+           "exit": 49.0, "shares": 50, "R": -1.0, "usd": -50.0, "why": "stop", "kontekst": {"vix": 15}}]
+json.dump({"orb": {"open": {}, "closed": trades, "done": {}}, "rotation": {"holdings": [], "month": None, "history": []}},
+          open(paper.LEDGER, "w"))
+paper._EUR[:] = [1.0]
+
+# the cumulative curve after costs and the drawdown
+c = wykresy.krzywa(trades)
+assert [d.isoformat() for d, _ in c] == ["2027-01-04", "2027-01-05"]
+assert abs(c[0][1] - (100 - (100 + 102) * paper.COST_SIDE * 50)) < 1e-9
+assert wykresy.obsuniecie([(0, 10), (1, -5), (2, 3)]) == -15
+ike.PLIK = os.path.join(tmp, "ike.json")
+p, a, b = wykresy.rysuj(os.path.join(tmp, "w.png"))
+assert os.path.getsize(p) > 5000
+
+# CSV journal with Polish decimal commas, one row per trade
+kopia.HERE = tmp
+os.makedirs(os.path.join(tmp, "paper")); json.dump(json.load(open(paper.LEDGER)), open(os.path.join(tmp, "paper", "ledger.json"), "w"))
+rows = open(kopia.dziennik(os.path.join(tmp, "d.csv"))).read().splitlines()
+assert len(rows) == 3 and "100,0000" in rows[1] and 'vix' in rows[2], rows
+assert kopia.sprawdz() == []
+
+# world markets: the background from (mocked) prices
+rynki.CACHE = os.path.join(tmp, "k2.json")
+rynki.closes = lambda s, rng="1y": [100.0] * 199 + [110.0] if s != "^VIX" else [20.0, 18.0]
+k = rynki.kontekst(dzis="2027-01-04", cache=os.path.join(tmp, "k.json"))
+assert k["vix"] == 18.0 and k["spx_nad_200"] is True and k["szerokosc_20"] == 1.0, k
+assert "wzrostowy" in rynki.panel()
+
+# IKE forecast and the result after inflation
+v, left = ike.prognoza(0, 0, 500)
+assert left == 60 and abs(v[1] - 34000) < 600 and v[0] < v[1] < v[2]
+h = ike.parse_hicp({"value": {"0": 100.0, "1": 102.0}, "dimension": {"time": {"category": {"index": {"2027M01": 0, "2027M02": 1}}}}})
+assert abs(ike.realnie(1010, [["2027-01", 1000]], h)[0] - (1010 - 1020)) < 1e-9
+
+# the probability message and the expected value in a buy signal
+sent = []
+paper.notify.send = lambda t, html=False: sent.append(t) or "test"
+o = ss.load_odds()
+if o and "monte_carlo" in o:
+    paper.szanse(o); assert "Wartość oczekiwana" in sent[-1] and "Kelly" in sent[-1]
+m = notify.signal_html("KUP", "AAA", "A", 10, 9, 12, odds=(0.4, 100, "test", {"avg_R": -0.05, "avg_win_R": 1.2, "avg_loss_R": -0.9}))
+assert "Wartość oczekiwana: <b>−0,05R</b>" in m and "(ok. −2 USD" in m, m
+
+# a picture goes out as multipart with the chat id and the file
+os.environ.update(TELEGRAM_BOT_TOKEN="1:x", TELEGRAM_CHAT_ID="-1")
+got = {}
+notify._post = lambda url, data, headers=None: got.update(url=url, data=data, h=headers) or (200, '{"ok": true}')
+notify.telegram_file(p, "podpis")
+assert got["url"].endswith("/sendPhoto") and b'name="photo"; filename="w.png"' in got["data"] and b"podpis" in got["data"]
+print("test_dodatki: OK")

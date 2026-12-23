@@ -62,3 +62,8 @@ Ostatni test automatyczny: zobacz `status/last-run.txt`.
 /stan, /wynik, /ike, /toppicks, /pomoc — bot odpowiada tylko w swojej grupie, z opóźnieniem do ok. 10 minut.
 Po każdej sesji alarm, gdy bot ORB nic nie sprawdził. W soboty porównanie transakcji papierowych z backtestem.
 Wyniki pomysłów z listy: `POMYSLY.md`, `ike_historia/`, `ulepszenie_orb/WYNIKI.md`, `strategie_c/`.
+
+## Rachunek prawdopodobieństwa, rynki świata, wykresy (24.12.2026)
+/szanse – wartość oczekiwana, godziny i dni tygodnia, rozkład dni, symulacja miesiąca, kryterium Kelly'ego.
+/rynki – panel rynków świata (też codziennie przed otwarciem w USA). /dziennik – CSV z transakcjami.
+Piątek: wykres tygodnia. Co tydzień kopia stanu (Actions > kopia > Artifacts). Test cech: `ulepszenie_orb/cechy.py`.

@@ -1,3 +1,7 @@
 data/
 __pycache__/
 data-daily/
+kopia/
+status/kontekst.json
+status/wykres.png
+status/dziennik.csv

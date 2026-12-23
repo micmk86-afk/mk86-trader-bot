@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install -q matplotlib
       - name: Testy
         env:
           N_SESJI: "300"
@@ -29,5 +30,9 @@ jobs:
           python3 tests/test_komendy.py
           python3 tests/test_bez_przyszlosci.py
           python3 tests/porownaj_papier.py
+          python3 tests/test_dodatki.py
+          python3 kopia.py --sprawdz
       - name: Kurs NBP (sprawdzenie połączenia, bez wpływu na wynik testów)
         run: python3 -c "import paper; print('NBP USD przed 23.12.2026:', paper.nbp_usd('2026-12-23'))" || true
+      - name: Eurostat (inflacja do raportu IKE, sprawdzenie połączenia)
+        run: python3 -c "import ike; h = ike.hicp_pl(); print('HICP PL miesięcy:', len(h), 'ostatni:', max(h) if h else None)" || true

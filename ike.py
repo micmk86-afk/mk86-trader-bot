@@ -178,6 +178,7 @@ def dzien(dzis=None):
         prev_m = (dzis.replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
         st["seria"] = st.get("seria", 0) + 1 if st["ostatnia_wplata"] == prev_m else 1
         st["wplaty_zl"] += c["kwota_zl"]
+        st.setdefault("wplaty_lista", []).append([dzis.strftime("%Y-%m"), c["kwota_zl"]])
         st["ostatnia_wplata"] = dzis.strftime("%Y-%m")
         rok = str(dzis.year)
         st["wplaty_rok"][rok] = st["wplaty_rok"].get(rok, 0) + c["kwota_zl"]
@@ -222,6 +223,9 @@ def dzien(dzis=None):
                      "Jeśli taki spadek jest dla Ciebie za duży, zmniejszmy udział akcji (dziś 25%)."
                      if ost else "To jeszcze nie limit (10%). Kolejne wpłaty idą według planu."),
                     "<i>To informacja, nie porada inwestycyjna.</i>"]))
+    if st["wplaty_zl"]:   # daily value history for the weekly chart (one point per day, last 3 years)
+        h = [x for x in st.get("historia", []) if x[0] != str(dzis)]
+        st["historia"] = (h + [[str(dzis), round(wart, 2), st["wplaty_zl"]]])[-800:]
     zapisz(c)
     for m in msgs:
         wyslij(m)
@@ -253,7 +257,15 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
                   zl(wart), zl(st["wplaty_zl"]), zl(wart - st["wplaty_zl"]),
                   ("%+.1f%%" % (100 * (wart / st["wplaty_zl"] - 1))).replace(".", ",")),
               "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","),
-              podatek_ike(wart, st["wplaty_zl"]), postep(c), ""]
+              podatek_ike(wart, st["wplaty_zl"]), postep(c)]
+        r = realnie(wart, st.get("wplaty_lista", []), hicp_pl())
+        if r:
+            L.append("🧺 Po inflacji (ceny do %s): %s" % (r[1], ("+" if r[0] >= 0 else "") + zl(r[0])))
+        (lo, mid, hi), zostalo = prognoza(wart, st["wplaty_zl"], c["kwota_zl"])
+        if zostalo:
+            L.append("🔭 Prognoza na koniec planu (za %d mies.): ok. %s (słabo %s, dobrze %s)" % (
+                zostalo, zl(mid).replace(",00", ""), zl(lo).split(",")[0] + " zł", zl(hi).split(",")[0] + " zł"))
+        L.append("")
         for s, w in c["podzial"].items():
             v = st["jednostki"].get(s, 0) * ceny[s]
             L.append("%s: %s (%.0f%%, cel %.0f%%)" % (s.split(".")[0], zl(v), 100 * v / wart if wart else 0, 100 * w))
@@ -269,6 +281,58 @@ def podatek_ike(wart, wplaty):
         return "🧾 Podatek Belki: 0 zł (brak zysku). W IKE sprzedaż i przestawianie ETF-ów są bez podatku."
     return ("🧾 W IKE przy wypłacie po 60. roku życia: 0 zł podatku. Przy wcześniejszej wypłacie: 19%% od zysku, ok. %s, zostaje %s" % (
         zl(0.19 * zysk), zl(wart - 0.19 * zysk)))
+
+
+def prognoza(wart, wplaty, kwota, miesiecy_razem=60):
+    """Value at the end of the 5-year plan at +3.4%, +5.0% and +6.5% a year (the range from ike_historia/WYNIKI.md),
+    with the remaining monthly deposits."""
+    zostalo = max(0, miesiecy_razem - int(round(wplaty / kwota)))
+    out = []
+    for r in (0.034, 0.05, 0.065):
+        m = (1 + r) ** (1 / 12) - 1
+        v = wart
+        for _ in range(zostalo):
+            v = v * (1 + m) + kwota
+        out.append(v)
+    return out, zostalo
+
+
+_HICP = {}
+
+
+def hicp_pl():
+    """Polish consumer price index by month from Eurostat (HICP, 2015=100): {'2026-10': 135.2, ...}; {} if unreachable."""
+    if not _HICP:
+        url = ("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
+               "?geo=PL&coicop=CP00&unit=I15&sinceTimePeriod=2026-01")
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mk86-bot"}), timeout=20) as r:
+                _HICP.update(parse_hicp(json.loads(r.read())))
+        except Exception:
+            pass
+    return _HICP
+
+
+def parse_hicp(js):
+    idx = js["dimension"]["time"]["category"]["index"]
+    out = {}
+    for per, pos in idx.items():
+        v = js["value"].get(str(pos))
+        if v is not None:
+            out[per.replace("M", "-")] = float(v)
+    return out
+
+
+def realnie(wart, wplaty_lista, h):
+    """Gain after inflation: value minus each deposit grown with prices since its month. None without data."""
+    if not h or not wplaty_lista:
+        return None
+    last = h[max(h)]
+    base = 0.0
+    for miesiac, kw in wplaty_lista:
+        ref = h.get(miesiac) or h[min(h, key=lambda k: abs(int(k[:4]) * 12 + int(k[5:]) - int(miesiac[:4]) * 12 - int(miesiac[5:])))]
+        base += kw * last / ref
+    return wart - base, max(h)
 
 
 def kupione(sym, jednostki):

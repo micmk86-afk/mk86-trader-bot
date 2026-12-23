@@ -2,6 +2,8 @@
 import sys, os, json, tempfile, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import paper
 paper.live_price = lambda sym: None   # no network in tests
+paper.kontekst_rynku = lambda: {}
+paper.nbp_usd = lambda d: None
 NY = paper.NY; tmp = tempfile.mkdtemp(); paper.LEDGER = os.path.join(tmp, "l.json")
 sent = []; paper.notify.send = lambda t, html=False: sent.append(t) or "test"
 paper.sentiment.snapshot = lambda s: {"mood": "pozytywny"}; paper.sentiment.line = lambda s: "nastroje: pozytywny; StockTwits 71% byków (5/7)\n📰 AT&T <deal> headline"; paper.full_name = lambda s: "Exxon Mobil Corporation"; paper.makro.events = lambda d: ["decyzja Fed o stopach (20:00 czasu PL)"]
@@ -53,3 +55,14 @@ n0 = len(sent)
 paper.podsumowanie_dnia(dt.date(2026, 12, 18))
 assert len(sent) > n0 and "Podsumowanie dnia 18.12.2026" in sent[-1] and sent[-1].count("🟢") + sent[-1].count("🔴") + sent[-1].count("🟡") >= 1, sent[-1]
 print("test_paper (podsumowanie dnia): OK")
+# 8) R7: a third open position in one sector carries a warning
+led = {"orb": {"open": {"X1": {"date": "2026-12-18", "entry": 10, "shares": 1, "branza": "Tech"},
+                        "X2": {"date": "2026-12-18", "entry": 10, "shares": 1, "branza": "Tech"}}, "closed": [], "done": {}},
+       "rotation": {"holdings": [], "month": None, "history": []}}
+json.dump(led, open(paper.LEDGER, "w")); n0 = len(sent)
+paper.branza = lambda s: "Tech"
+paper.today_bars = lambda s, now: R + [entry_bar]
+paper.orb(dt.datetime(2026, 12, 18, 9, 56, tzinfo=NY))
+assert any("otwarte pozycje w tej branży" in t for t in sent[n0:]), sent[n0:]
+assert json.load(open(paper.LEDGER))["orb"]["open"]["AAA"]["kontekst"] == {}
+print("test_paper (branża, kontekst): OK")

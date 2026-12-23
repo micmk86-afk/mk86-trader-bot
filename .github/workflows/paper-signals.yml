@@ -21,7 +21,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, dzien, ike, ike-stan, toppicks or zapas (ORB runs on its own in orb-live.yml)"
+        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, dzien, ike, ike-stan, toppicks, zapas, rynki, wykres or szanse (ORB runs on its own in orb-live.yml)"
         default: summary
 
 permissions:
@@ -58,6 +58,9 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "3 19 31 1 *" ]; then job=przypomnienie
           else job=summary; fi
           echo "job=$job" >> "$GITHUB_OUTPUT"
+      - name: Wykresy (matplotlib)
+        if: steps.pick.outputs.job == 'summary'
+        run: pip install -q matplotlib
       - name: Run
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -72,6 +75,9 @@ jobs:
           elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py
           elif [ "${{ steps.pick.outputs.job }}" = zapas ]; then python3 komendy.py --zapas
           elif [ "${{ steps.pick.outputs.job }}" = przypomnienie ]; then python3 komendy.py --przypomnienie
+          elif [ "${{ steps.pick.outputs.job }}" = collect ]; then python3 paper.py collect; python3 rynki.py || true
+          elif [ "${{ steps.pick.outputs.job }}" = rynki ]; then python3 rynki.py
+          elif [ "${{ steps.pick.outputs.job }}" = wykres ]; then pip install -q matplotlib && python3 wykresy.py
           else python3 paper.py ${{ steps.pick.outputs.job }}; fi
       - name: Save the paper ledger and the run status
         if: always()

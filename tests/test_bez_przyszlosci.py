@@ -21,6 +21,8 @@ def main():
     paper.makro.events = lambda d: []
     paper.full_name = lambda s: s
     paper.live_price = lambda s: None
+    paper.kontekst_rynku = lambda: {}
+    paper.nbp_usd = lambda d: None
     bad, checked, trades = [], 0, 0
     for sym, d, bs in pairs[:N]:
         paper.LEDGER = os.path.join(tempfile.mkdtemp(), "l.json")
