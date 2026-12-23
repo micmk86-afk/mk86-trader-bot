@@ -25,6 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PLIK = os.path.join(HERE, "paper", "ike.json")
 DOMYSLNE = {
     "dzien_wplaty": 10,
+    "start": "2027-01-01",   # pierwsza wpłata w styczniu 2027 (wcześniej żadnych przypomnień)
     "kwota_zl": 500,
     # 25% akcje świata, 75% bezpieczna część rozłożona na polskie obligacje skarbowe i euro-gotówkę:
     # sam ETFBTBSP spadł w 2022 o 14,5%, a w mieszance 25/75 dałby −12,8%, czyli ponad limit 10%.
@@ -36,7 +37,10 @@ DOMYSLNE = {
     # roczne limity wpłat (obwieszczenia MRPiPS): IKE, IKZE dla osób bez działalności
     "limity": {"2026": {"IKE": 28260, "IKZE": 11304}, "2027": {"IKE": 30099, "IKZE": 12039.60}},
     "stan": {"jednostki": {}, "wplaty_zl": 0.0, "jednostki_portfela": 0.0, "szczyt_ceny": 0.0,
-             "ostatnia_wplata": None, "alerty": [], "wplaty_rok": {}, "raport_miesiac": None},
+             "ostatnia_wplata": None, "alerty": [], "wplaty_rok": {}, "raport_miesiac": None,
+             "seria": 0, "kamienie": []},
+    "cel_zl": 30000,   # 500 zł × 12 miesięcy × 5 lat
+    "kamienie_zl": [1000, 5000, 10000, 20000, 30000],
 }
 
 
@@ -91,6 +95,41 @@ def wartosc(c, ceny):
     return sum(j * ceny[s] for s, j in c["stan"]["jednostki"].items())
 
 
+def pasek(x, cel, n=10):
+    """▓▓▓░░░░░░░ 30% — progress toward the goal."""
+    f = max(0.0, min(1.0, x / cel)) if cel else 0
+    k = max(1, int(round(f * n))) if f > 0 else 0
+    return "▓" * k + "░" * (n - k) + " %d%%" % round(100 * f)
+
+
+def postep(c):
+    st = c["stan"]
+    return "🎯 Cel %s: %s wpłacone %s" % (zl(c["cel_zl"]).replace(",00", ""), pasek(st["wplaty_zl"], c["cel_zl"]),
+                                       zl(st["wplaty_zl"]).replace(",00", ""))
+
+
+def nastepna_wplata(c, dzis):
+    """The next deposit reminder date (the deposit day, moved to Monday at a weekend)."""
+    dzis = max(dzis, dt.date.fromisoformat(c.get("start", "2000-01-01")))
+    y, m = dzis.year, dzis.month
+    if c["stan"]["ostatnia_wplata"] == dzis.strftime("%Y-%m") or dzis.day > c["dzien_wplaty"]:
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    d = dt.date(y, m, c["dzien_wplaty"])
+    while d.weekday() >= 5:
+        d += dt.timedelta(days=1)
+    return d
+
+
+def krotko(dzis=None):
+    """One line for the daily summary: 'nothing to do today' with progress, or 'today is the deposit day'."""
+    dzis = dzis or dt.date.today()
+    c = wczytaj()
+    if czy_dzien_wplaty(c, dzis):
+        return "💰 <b>IKE/IKZE: dziś dzień wpłaty</b> – szczegóły w osobnej wiadomości"
+    return "✅ IKE/IKZE: dziś nic nie musisz robić. Następna wpłata %s\n%s" % (
+        nastepna_wplata(c, dzis).strftime("%d.%m.%Y"), postep(c))
+
+
 def plan_zakupu(c, ceny):
     """Kwoty w zł na każdy ETF: najpierw uzupełnij to, czego brakuje do docelowego podziału."""
     kwota, w = c["kwota_zl"], c["podzial"]
@@ -103,7 +142,7 @@ def plan_zakupu(c, ceny):
 
 def czy_dzien_wplaty(c, dzis):
     """Dzień wpłaty albo pierwszy dzień roboczy po nim, raz w miesiącu."""
-    return (dzis.weekday() < 5 and dzis.day >= c["dzien_wplaty"]
+    return (dzis >= dt.date.fromisoformat(c.get("start", "2000-01-01")) and dzis.weekday() < 5 and dzis.day >= c["dzien_wplaty"]
             and c["stan"]["ostatnia_wplata"] != dzis.strftime("%Y-%m"))
 
 
@@ -136,6 +175,8 @@ def dzien(dzis=None):
                 notify.esc(c["nazwy"].get(s, s)), notify.esc(s.split(".")[0]), zl(kw),
                 ("%.4f" % j).replace(".", ","), zl(ceny[s])))
         st["jednostki_portfela"] += c["kwota_zl"] / cena_j
+        prev_m = (dzis.replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
+        st["seria"] = st.get("seria", 0) + 1 if st["ostatnia_wplata"] == prev_m else 1
         st["wplaty_zl"] += c["kwota_zl"]
         st["ostatnia_wplata"] = dzis.strftime("%Y-%m")
         rok = str(dzis.year)
@@ -147,6 +188,15 @@ def dzien(dzis=None):
             if dzis.month == 12:
                 L.append("To ostatnia wpłata liczona do limitu %s. Wpłata na IKZE do 31.12 obniża podatek za ten rok "
                          "(odliczenie w PIT)." % rok)
+        L += ["", postep(c)]
+        if st["seria"] >= 2:
+            n = st["seria"]
+            word = "miesiące" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "miesięcy"
+            L.append("💪 Seria: %d %s wpłat z rzędu" % (n, word))
+        for k in c["kamienie_zl"]:
+            if st["wplaty_zl"] >= k and k not in st["kamienie"]:
+                st["kamienie"].append(k)
+                L.append("🎉 <b>Kamień milowy: %s wpłacone!</b> Regularność to Twoja najmocniejsza strona." % zl(k).replace(",00", ""))
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
               "Jeśli kupisz inaczej, napisz mi, a poprawię stan.</i>"]
@@ -189,6 +239,9 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
     ceny = ceny_pln(c["podzial"])
     wart = wartosc(c, ceny)
     L = [tytul, ""]
+    if st["wplaty_zl"] and st["jednostki_portfela"]:
+        spad = 1 - (wart / st["jednostki_portfela"]) / st["szczyt_ceny"] if st["szczyt_ceny"] else 0
+        L = [("🟢" if spad < 0.05 else "🟡" if spad < 0.10 else "🔴") + " " + tytul, ""]
     if not st["wplaty_zl"]:
         L.append("Jeszcze bez wpłat. Pierwsze przypomnienie przyjdzie %d. dnia miesiąca." % c["dzien_wplaty"])
     else:
@@ -197,7 +250,7 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
                   zl(wart), zl(st["wplaty_zl"]), zl(wart - st["wplaty_zl"]),
                   ("%+.1f%%" % (100 * (wart / st["wplaty_zl"] - 1))).replace(".", ",")),
               "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","),
-              podatek_ike(wart, st["wplaty_zl"]), ""]
+              podatek_ike(wart, st["wplaty_zl"]), postep(c), ""]
         for s, w in c["podzial"].items():
             v = st["jednostki"].get(s, 0) * ceny[s]
             L.append("%s: %s (%.0f%%, cel %.0f%%)" % (s.split(".")[0], zl(v), 100 * v / wart if wart else 0, 100 * w))

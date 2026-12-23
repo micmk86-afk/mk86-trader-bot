@@ -9,6 +9,8 @@ def main():
     ike.notify.send = lambda t, html=False: sent.append(t) or "test"
     px = {"VWCE.DE": 600.0, "ETFBTBSP.WA": 230.0, "XEON.DE": 600.0}
     ike.ceny_pln = lambda syms: dict(px)
+    ike.dzien(dt.date(2026, 12, 24)); assert not sent, sent   # before the plan starts: nothing
+    assert "Następna wpłata 11.01.2027" in ike.krotko(dt.date(2026, 12, 24))
     ike.dzien(dt.date(2027, 1, 9))                    # before the deposit day: nothing
     assert not sent, sent
     ike.dzien(dt.date(2027, 1, 11))                   # 10th was a Sunday-like miss: first working day after
@@ -30,7 +32,8 @@ def main():
     ike.dzien(dt.date(2027, 2, 17)); assert "⛔" in sent[-1], sent[-1]
     for k in px: px[k] *= 1.25                        # recovery to a new peak resets the alerts
     ike.dzien(dt.date(2027, 2, 18)); assert ike.wczytaj()["stan"]["alerty"] == []
-    ike.stan(); assert "stan portfela" in sent[-1]
+    ike.stan(); assert "stan portfela" in sent[-1] and "🎯 Cel 30 000 zł: ▓░" in sent[-1]
+    assert any("Seria: 2 miesiące" in t for t in sent) and any("Kamień milowy: 1 000 zł" in t for t in sent), sent
     assert "Wpłacone w 2027: 1 000,00 zł" in sent[2] or any("Wpłacone w 2027: 1 000,00 zł" in t for t in sent), sent
     n = len(sent); ike.dzien(dt.date(2027, 3, 1)); assert len(sent) == n + 1 and "raport miesięczny" in sent[-1]
     ike.dzien(dt.date(2027, 3, 2)); assert len(sent) == n + 1               # one report a month

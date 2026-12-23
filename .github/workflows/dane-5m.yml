@@ -35,6 +35,13 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 komendy.py --alarm || true
+      - name: Podsumowanie dnia (tylko w dzień sesji)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          d=$(TZ=America/New_York date +%F)
+          if [ -f "data-5m/$d.csv.gz" ]; then python3 paper.py dzien || true; else echo "dziś bez sesji"; fi
       - name: Zapisz
         run: |
           git config user.name "dane-5m"

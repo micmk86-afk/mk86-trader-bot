@@ -47,3 +47,8 @@ paper.orb(dt.datetime(2026, 12, 18, 9, 56, tzinfo=NY))
 assert any("Dzienny limit straty" in t for t in sent[n0:]), sent[n0:]
 assert json.load(open(paper.LEDGER))["orb"]["open"]["AAA"].get("po_limicie") is True
 print("test_paper (limit dzienny): OK")
+# 7) end-of-day summary: traffic light and the IKE line
+n0 = len(sent)
+paper.podsumowanie_dnia(dt.date(2026, 12, 18))
+assert len(sent) > n0 and "Podsumowanie dnia 18.12.2026" in sent[-1] and sent[-1].count("🟢") + sent[-1].count("🔴") + sent[-1].count("🟡") >= 1, sent[-1]
+print("test_paper (podsumowanie dnia): OK")

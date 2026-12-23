@@ -430,6 +430,41 @@ def statystyki():
     say("\n".join(L), html=True)
 
 
+# ------------------------------------------------------------------------------ daily summary
+def podsumowanie_dnia(day=None):
+    """One message after the session: a traffic light, the day's paper result after costs, the month, the year's
+    tax line, still-open positions and the IKE line ('nothing to do today' with the progress bar)."""
+    day = day or dt.datetime.now(NY).date()
+    led = load_ledger()
+    cl = [t for t in led["orb"]["closed"] if t.get("exit") is not None]
+    net = lambda t: t["usd"] - (t["entry"] + t["exit"]) * COST_SIDE * t["shares"]
+    today = [t for t in cl if t["date"] == str(day)]
+    month = [t for t in cl if t["date"][:7] == str(day)[:7]]
+    d_net = sum(net(t) for t in today)
+    m_net = sum(net(t) for t in month)
+    light = "🟡" if not today or abs(d_net) < 0.5 else ("🟢" if d_net > 0 else "🔴")
+    L = ["%s <b>Podsumowanie dnia %s</b>" % (light, day.strftime("%d.%m.%Y"))]
+    if today:
+        wins = [t for t in today if t["R"] > 0]
+        best = max(today, key=net); worst = min(today, key=net)
+        L += ["Bot ORB (papier): <b>%s</b>%s po kosztach" % (_usd(d_net), zl(d_net)),
+              "Transakcji: %d, na plusie %d (%d%%)" % (len(today), len(wins), round(100 * len(wins) / len(today))),
+              "Najlepsza: %s %s, najsłabsza: %s %s" % (best["symbol"], _usd(net(best)), worst["symbol"], _usd(net(worst)))]
+    else:
+        L.append("Bot ORB (papier): dziś bez zamkniętych transakcji")
+    L.append("Miesiąc: %s%s" % (_usd(m_net), zl(m_net)))
+    if led["orb"]["open"]:
+        L.append("Otwarte: " + ", ".join(led["orb"]["open"]))
+    L.append(belka_line(cl, day.year))
+    try:
+        import ike
+        L += ["", ike.krotko(day)]
+    except Exception as e:
+        print("ike:", e)
+    L.append("<i>Papier, bez prawdziwych pieniędzy. Werdykt bota ORB: 28.01.2027.</i>")
+    say("\n".join(L), html=True)
+
+
 # ------------------------------------------------------------------------------ summary
 def summary():
     led = load_ledger()
@@ -470,6 +505,8 @@ if __name__ == "__main__":
         summary()
     elif cmd == "statystyki":
         statystyki()
+    elif cmd == "dzien":
+        podsumowanie_dnia()
     elif cmd in ("ike", "ike-stan"):  # the IKE/IKZE plan assistant (ike.py) shares this workflow and its secrets
         import ike
         ike.dzien() if cmd == "ike" else ike.stan()
