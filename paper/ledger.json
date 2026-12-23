@@ -1,6 +1,24 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "INTC": {
+    "symbol": "INTC",
+    "date": "2026-12-23",
+    "time": "09:50",
+    "entry": 56.650001525878906,
+    "stop": 55.79,
+    "target": 58.37,
+    "shares": 58,
+    "bar": 3,
+    "bar_ts": "2026-12-23T09:45:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 2,
+    "news_score": 19,
+    "macro": [],
+    "name": "Intel Corporation"
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -422,7 +440,7 @@
    "BA": "2026-12-22",
    "DIS": "2026-12-21",
    "UNH": "2026-12-21",
-   "INTC": "2026-12-21",
+   "INTC": "2026-12-23",
    "NVDA": "2026-12-22",
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
