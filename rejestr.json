@@ -1,0 +1,20 @@
+[
+ {"data": "2026-12-20", "co": "ORB: wybicie z zakresu 15 min, 233 spółki USA", "prob": 1, "wynik": "nie", "plik": "WYNIKI.md"},
+ {"data": "2026-12-20", "co": "ORB: 24 warianty (zakres, stop, cel)", "prob": 24, "wynik": "nie", "plik": "WYNIKI.md"},
+ {"data": "2026-12-20", "co": "Strategie dzienne/miesięczne: trend 200 dni, rotacja, RSI(2), kupno po spadku", "prob": 26, "wynik": "nie", "plik": "WYNIKI.md"},
+ {"data": "2026-12-21", "co": "Kopiowanie funduszy z raportów 13F", "prob": 8, "wynik": "nie", "plik": "kopiowanie/WYNIKI.md"},
+ {"data": "2026-12-21", "co": "Strategie z filmów XTB", "prob": 4, "wynik": "nie", "plik": "kursy_xtb/WYNIKI.md"},
+ {"data": "2026-12-21", "co": "Strategie z kanałów YouTube (Data Trader i inne)", "prob": 6, "wynik": "nie", "plik": "kanaly_yt/WYNIKI.md"},
+ {"data": "2026-12-22", "co": "Zakupy insiderów (USA)", "prob": 3, "wynik": "nie", "plik": "insider/WYNIKI.md"},
+ {"data": "2026-12-23", "co": "Filtry ORB B2–B7 (rynek, VIX, historia spółki, makro, wyjście 60 min, spadki)", "prob": 6, "wynik": "nie", "plik": "ulepszenie_orb/WYNIKI.md"},
+ {"data": "2026-12-23", "co": "Rotacja ETF (C2) i czekanie na spadek −10% (C5)", "prob": 2, "wynik": "nie", "plik": "strategie_c/WYNIKI.md"},
+ {"data": "2026-12-23", "co": "IKE 25/35/40: spadek poniżej 10% (A1); poprawione 24.12 na cenach dziennych", "prob": 5, "wynik": "nie", "plik": "ike_historia/WYNIKI.md"},
+ {"data": "2026-12-23", "co": "IKE: EDO zamiast ETF obligacji (A3)", "prob": 3, "wynik": "częściowo", "plik": "ike_historia/WYNIKI.md"},
+ {"data": "2026-12-24", "co": "Cechy dnia dla ORB: luka, RVOL, zakres, VIX (R10)", "prob": 12, "wynik": "nie", "plik": "ulepszenie_orb/cechy_wynik.txt"},
+ {"data": "2026-12-24", "co": "Sklepy w Polsce: sezonowość akcji, sygnał ze sprzedaży, stop (3 branże)", "prob": 9, "wynik": "nie (stop tylko ogranicza spadki)", "plik": "sklepy/WYNIKI.md"},
+ {"data": "2026-12-24", "co": "Niespodzianki na GPW: kurs po skoku ±5 pkt", "prob": 2, "wynik": "nie", "plik": "raporty/WYNIKI.md"},
+ {"data": "2026-12-24", "co": "Reguły skanera: szczyt 52 tyg., luka, RSI<30, złoty krzyż, korekta w trendzie", "prob": 5, "wynik": "nie (RSI<30 odrzucona po sprawdzeniu na GPW)", "plik": "skaner/WYNIKI.md"},
+ {"data": "2027-01", "co": "Top Picks biur maklerskich kontra WIG (cały 2027)", "prob": 4, "wynik": "w toku", "plik": "top_picks/REGULA.md"},
+ {"data": "2027-03", "co": "Nastroje StockTwits: zmiana nastroju i tłum wpisów (po 60 sesjach)", "prob": 2, "wynik": "w toku", "plik": "nastroje/REGULA.md"},
+ {"data": "2027-03", "co": "Warianty ORB w cieniu (po 60 sesjach)", "prob": 0, "wynik": "w toku", "plik": "cien/REGULA.md"}
+]

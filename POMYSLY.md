@@ -8,7 +8,7 @@ na dziś, nie wynik. Status: „do testu”, „w teście”, „przeszedł”, 
 |---|---|---|---|---|
 | A1 | Podział 25/35/40 na historii od 2008 | najgorszy spadek < 10%? | wysoka wartość | **zrobione: nie** (po poprawce 24.12 na cenach dziennych: −10,0% do −16,9%), ike_historia/WYNIKI.md |
 | A2 | Przywracanie podziału raz w roku vs wpłatami | spadek i wynik obu wersji | średnia | **zrobione: bez różnicy**, wystarczą wpłaty |
-| A3 | Obligacje detaliczne EDO/COI w części bezpiecznej | spadek i wynik | wysoka wartość | **zrobione: 20/80 z EDO jedyny w limicie 10% we wszystkich scenariuszach** — decyzja Twoja |
+| A3 | Obligacje detaliczne EDO/COI w części bezpiecznej | spadek i wynik | wysoka wartość | **zrobione: 20/80 z EDO ma najmniejsze spadki** (po poprawce 24.12: −6,3% w zł, −11,4% bez pomocy złotego) |
 | A4 | IKE vs IKZE na 5 lat | liczby | wysoka wartość | **zrobione: IKZE trochę lepsze, o ile wypłata nie wpadnie w próg 32%** (ike_historia/ike_ikze.py) |
 | A5 | Limit wpłat IKE/IKZE | — | prosty | **zrobione** (w wiadomości o wpłacie, grudniowe przypomnienie) |
 | A6 | Miesięczny raport IKE | — | prosty | **zrobione** (pierwszy dzień roboczy miesiąca; bez inflacji — brak darmowego źródła danych) |
