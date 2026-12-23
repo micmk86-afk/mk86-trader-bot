@@ -29,3 +29,5 @@ jobs:
           python3 tests/test_komendy.py
           python3 tests/test_bez_przyszlosci.py
           python3 tests/porownaj_papier.py
+      - name: Kurs NBP (sprawdzenie połączenia, bez wpływu na wynik testów)
+        run: python3 -c "import paper; print('NBP USD przed 23.12.2026:', paper.nbp_usd('2026-12-23'))" || true

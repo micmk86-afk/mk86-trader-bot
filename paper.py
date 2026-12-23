@@ -55,6 +55,54 @@ def usdpln():
     return _PLN[0]
 
 
+_NBP = {}
+_EUR = []
+XTB_LIMIT_EUR = 100000.0   # XTB: 0% commission on stocks/ETFs up to this monthly turnover, then 0.2% (min 10 EUR)
+
+
+def nbp_usd(day):
+    """Official NBP average USD rate (table A) from the last business day before `day`, the rate PIT-38 uses.
+    None when the NBP API cannot be reached (then the Yahoo rate stands in)."""
+    day = dt.date.fromisoformat(str(day)[:10])
+    if day not in _NBP:
+        try:
+            a, b = day - dt.timedelta(days=10), day - dt.timedelta(days=1)
+            url = "https://api.nbp.pl/api/exchangerates/rates/a/usd/%s/%s/?format=json" % (a, b)
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"Accept": "application/json"}), timeout=15) as r:
+                _NBP[day] = json.loads(r.read())["rates"][-1]["mid"]
+        except Exception:
+            _NBP[day] = None
+    return _NBP[day]
+
+
+def eurusd():
+    if not _EUR:
+        try:
+            _EUR.append(chart("EURUSD=X", "1d", "1d")["meta"]["regularMarketPrice"])
+        except Exception:
+            _EUR.append(1.17)
+    return _EUR[0]
+
+
+def xtb_prowizje(closed):
+    """Extra XTB commission per closed trade (USD, both sides), in time order within each month: once the month's
+    turnover passes 100 000 EUR, every further side pays 0.2% (min 10 EUR). Returns {id(trade): usd}."""
+    rate = eurusd()
+    out, cum = {}, {}
+    for t in sorted(closed, key=lambda t: (t["date"], t.get("time", ""))):
+        m = t["date"][:7]
+        fee = 0.0
+        for px in (t["entry"], t["exit"]):
+            eur = px * t["shares"] / rate
+            before = cum.get(m, 0.0)
+            cum[m] = before + eur
+            over = cum[m] - max(before, XTB_LIMIT_EUR)
+            if over > 0:
+                fee += max(10.0, 0.002 * over) * rate
+        out[id(t)] = fee
+    return out, cum
+
+
 BELKA = 0.19  # Polish capital-gains tax on the year's net result (PIT-38); losses offset gains of the same year
 
 
@@ -64,14 +112,16 @@ def _zl_txt(x):
 
 def belka(closed, year):
     """Year-to-date result of closed trades in złoty after costs, the estimated tax and what is left.
-    Each trade uses the USD/PLN rate stored when it closed (officially: NBP rate of the day before)."""
+    Costs include the XTB commission above the monthly limit. Each trade uses the NBP rate of the business day
+    before it closed (stored at the close; the Yahoo rate when NBP was unreachable)."""
     rate_now = usdpln() or 0
+    fees, _ = xtb_prowizje([t for t in closed if t.get("exit") is not None])
     net = 0.0
     for t in closed:
         if t.get("exit") is None or not str(t.get("date", "")).startswith(str(year)):
             continue
-        usd = t["usd"] - (t["entry"] + t["exit"]) * COST_SIDE * t["shares"]
-        net += usd * (t.get("usdpln") or rate_now)
+        usd = t["usd"] - (t["entry"] + t["exit"]) * COST_SIDE * t["shares"] - fees.get(id(t), 0)
+        net += usd * (t.get("usdpln_nbp") or t.get("usdpln") or rate_now)
     tax = max(0.0, net) * BELKA
     return net, tax, net - tax
 
@@ -218,7 +268,7 @@ def _exit_scan(bars, pos, flat_by):
 def _close(book, led, sym, pos, exit_px, why, late=False):
     r_mult = (exit_px - pos["entry"]) / (pos["entry"] - pos["stop"])
     usd = (exit_px - pos["entry"]) * pos["shares"]
-    pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd, "usdpln": usdpln()})
+    pos.update({"exit": exit_px, "why": why, "R": r_mult, "usd": usd, "usdpln": usdpln(), "usdpln_nbp": nbp_usd(pos["date"])})
     book["closed"].append(pos)
     del book["open"][sym]
     save_ledger(led)
@@ -410,6 +460,7 @@ def statystyki():
                   cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
                   len(cl), wins, round(100 * wins / len(cl))),
               "wynik %s, po kosztach %s%s" % (_usd(gross), _usd(gross - cost), zl(gross - cost)),
+              "z prowizją XTB ponad 100 tys. EUR obrotu miesięcznie: %s" % _usd(gross - cost - sum(xtb_prowizje(cl)[0].values())),
               belka_line(cl, cl[-1]["date"][:4]),
               "kupione akcje za średnio %s dziennie; od 24.12 tylko za wolną gotówkę z konta 5 000 USD" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
               "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
@@ -452,7 +503,13 @@ def podsumowanie_dnia(day=None):
               "Najlepsza: %s %s, najsłabsza: %s %s" % (best["symbol"], _usd(net(best)), worst["symbol"], _usd(net(worst)))]
     else:
         L.append("Bot ORB (papier): dziś bez zamkniętych transakcji")
+    fees, cum = xtb_prowizje(cl)
+    m_fee = sum(fees[id(t)] for t in month)
     L.append("Miesiąc: %s%s" % (_usd(m_net), zl(m_net)))
+    turn = cum.get(str(day)[:7], 0)
+    L.append("Obrót w miesiącu: %s tys. EUR (bez prowizji XTB do 100 tys.)" % format(round(turn / 1000), ",").replace(",", " "))
+    if m_fee:
+        L.append("⚠️ Z prowizją XTB ponad limit: <b>%s</b>%s w tym miesiącu" % (_usd(m_net - m_fee), zl(m_net - m_fee)))
     if led["orb"]["open"]:
         L.append("Otwarte: " + ", ".join(led["orb"]["open"]))
     L.append(belka_line(cl, day.year))
