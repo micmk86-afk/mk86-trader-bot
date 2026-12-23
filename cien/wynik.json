@@ -1,0 +1,55 @@
+{
+ "od": "2026-12-28",
+ "sesji": 0,
+ "warianty": {
+  "V0": {
+   "nazwa": "baza",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V1": {
+   "nazwa": "filtr rynku (S&P 500 nad średnią 20 dni)",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V2": {
+   "nazwa": "tylko wybicia 11:00–11:59",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V3": {
+   "nazwa": "tylko czwartki",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V4": {
+   "nazwa": "gra na spadek",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V5": {
+   "nazwa": "limit portfela (2 na branżę, stop −3R dziennie)",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V6": {
+   "nazwa": "tylko przy 🟢 środowisku",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  }
+ }
+}

@@ -122,3 +122,26 @@ assert r["zmiana"] == 0.05 and r["razy"] > 4, r
 assert "🟢 sprzyjające" in rynki.srodowisko({"spx_nad_50": True, "spx_nad_200": True, "szerokosc_20": .7, "vix": 14})
 assert "🔴 trudne" in rynki.srodowisko({"spx_nad_50": False, "spx_nad_200": False, "szerokosc_20": .3, "vix": 31})
 print("test_dodatki (katalizatory, środowisko): OK")
+
+# shadow variants: the filters pick the right trades and the verdict waits for 60 sessions
+sys.path.insert(0, os.path.join(ROOT, "cien"))
+import cien
+import backtest as bt
+def _bar(t, o, h, l, c):
+    return (t, o, h, l, c, 1000)
+def _sesja(d, wybicie_o):
+    t0 = dt.datetime.combine(d, dt.time(9, 30), tzinfo=bt.NY)
+    bars = [_bar(t0 + dt.timedelta(minutes=5 * i), 100, 101, 99, 100) for i in range(78)]
+    i = int((dt.datetime.combine(d, wybicie_o) - dt.datetime.combine(d, dt.time(9, 30))).total_seconds() // 300) - 1
+    bars[i] = _bar(bars[i][0], 100, 102, 100, 101.5)
+    bars[i + 1] = _bar(bars[i + 1][0], 101.5, 105, 101.5, 104.8)
+    return bars
+d1, d2 = dt.date(2026, 12, 30), dt.date(2026, 12, 31)   # Wednesday, Thursday
+ses = {"AAPL": {d1: _sesja(d1, dt.time(11, 0)), d2: _sesja(d2, dt.time(10, 0))}}
+tlo = {dt.date(2026, 12, 29): {"swiatlo": "🚦 🟢 sprzyjające", "nad20": True},
+       dt.date(2026, 12, 30): {"swiatlo": "🚦 🔴 trudne", "nad20": False}}
+w = cien.policz(sesje=ses, tlo=tlo, branze={"AAPL": "Technology"})
+n = {v: x["n"] for v, x in w["warianty"].items()}
+assert n["V0"] == 2 and n["V2"] == 1 and n["V3"] == 1 and n["V1"] == 1 and n["V6"] == 1, n
+assert w["warianty"]["V0"]["sredni_R"] > 0 and "Za wcześnie" in cien.raport(w)
+print("test_dodatki (warianty w cieniu): OK")

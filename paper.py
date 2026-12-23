@@ -650,6 +650,13 @@ def summary():
             say(analiza_nastrojow.raport(), html=True)
         except Exception as e:
             print("nastroje:", e)
+        try:   # weekly: the shadow variants, judged only after 60 sessions (cien/REGULA.md)
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "cien"))
+            import cien
+            if os.path.exists(cien.PLIK):
+                say(cien.raport(json.load(open(cien.PLIK))), html=True)
+        except Exception as e:
+            print("cien:", e)
 
 
 if __name__ == "__main__":
