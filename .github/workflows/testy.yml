@@ -23,4 +23,5 @@ jobs:
         run: |
           python3 tests/test_paper.py
           python3 tests/test_ike.py
+          python3 tests/test_top_picks.py
           python3 tests/test_bez_przyszlosci.py

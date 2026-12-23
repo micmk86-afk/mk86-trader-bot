@@ -12,13 +12,14 @@ on:
     - cron: "7 14 * * 1-5"        # news and social mood for the watchlist before the open
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
     - cron: "41 8 * * 1-5"        # IKE/IKZE plan: reminder on the deposit day, warning at a 5% / 10% drop
+    - cron: "23 17 1 * *"         # brokers' Top Picks 2027 vs WIG, monthly (top_picks/REGULA.md); verdict 1 Jan 2028
   push:                           # a code change runs a test summary only when its message holds [test]
     branches: [main]
     paths-ignore: ["paper/**", "status/**", "data-5m/**"]
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, ike or ike-stan (ORB runs on its own in orb-live.yml)"
+        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, ike, ike-stan or toppicks (ORB runs on its own in orb-live.yml)"
         default: summary
 
 permissions:
@@ -50,6 +51,7 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "47 21 28 * *" ]; then job=verdict
           elif [ "${{ github.event.schedule }}" = "7 14 * * 1-5" ]; then job=collect
           elif [ "${{ github.event.schedule }}" = "41 8 * * 1-5" ]; then job=ike
+          elif [ "${{ github.event.schedule }}" = "23 17 1 * *" ]; then job=toppicks
           else job=summary; fi
           echo "job=$job" >> "$GITHUB_OUTPUT"
       - name: Run
@@ -63,6 +65,7 @@ jobs:
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
         run: |
           if [ "${{ steps.pick.outputs.job }}" = verdict ]; then python3 verdict.py
+          elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py
           else python3 paper.py ${{ steps.pick.outputs.job }}; fi
       - name: Save the paper ledger and the run status
         if: always()

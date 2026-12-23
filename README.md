@@ -51,3 +51,9 @@ Ostatni test automatyczny: zobacz `status/last-run.txt`.
   Wpłaty idą najpierw tam, gdzie brakuje do podziału. Ostrzega przy spadku portfela o 5% i 10% od szczytu.
 - Ustawienia i stan: `paper/ike.json` (tworzony przy pierwszym uruchomieniu). Stan portfela: zadanie `ike-stan`.
 - Testy: `tests/` (uruchamiane przez workflow `testy`). Porównanie z innymi projektami: `PORÓWNANIE.md`.
+
+## Rekomendacje „Top Picks 2027” kontra WIG (`top_picks/`)
+- Listy biur DM BOŚ, Erste Group i BM mBanku (z artykułów BiznesRadar.pl) śledzone na papierze przez cały 2027 rok:
+  równe kwoty, z dywidendami, po kosztach, kontra WIG. Reguły zapisane z góry: `top_picks/REGULA.md`.
+- Raport na Telegramie 1. dnia każdego miesiąca (zadanie `toppicks`), werdykt 1.01.2028. Zamknięcie WIG zapisuje
+  codziennie workflow `dane-5m` (`top_picks/wig.json`), bo Yahoo nie podaje historii indeksu.
