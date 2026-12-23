@@ -1,0 +1,9 @@
+Historia 2008-03-28 – 2026-12-23, 5000 ścieżek po 5 lat, wpłaty 500 zł/mies. (razem 30 000 zł)
+
+25/35/40 (obecny): spadek > 10% od szczytu: 76%; konto kiedyś > 10% poniżej wpłat: 6%; na koniec: mediana 34659 zł, zły 1 na 10 30288 zł, dobry 1 na 10 40616 zł
+25/35/40, obligacje i gotówka bez ryzyka walutowego (bliżej prawdziwego TBSP): spadek > 10% od szczytu: 5%; konto kiedyś > 10% poniżej wpłat: 0%; na koniec: mediana 33305 zł, zły 1 na 10 31351 zł, dobry 1 na 10 35271 zł
+25/35/40 NAJBLIŻEJ PRAWDY: TBSP bez waluty, XEON w zł (euro): spadek > 10% od szczytu: 16%; konto kiedyś > 10% poniżej wpłat: 0%; na koniec: mediana 33678 zł, zły 1 na 10 31112 zł, dobry 1 na 10 36691 zł
+20 VWCE / 80 EDO: spadek > 10% od szczytu: 0%; konto kiedyś > 10% poniżej wpłat: 0%; na koniec: mediana 35170 zł, zły 1 na 10 33609 zł, dobry 1 na 10 36640 zł
+25 VWCE / 75 EDO: spadek > 10% od szczytu: 1%; konto kiedyś > 10% poniżej wpłat: 0%; na koniec: mediana 35485 zł, zły 1 na 10 33525 zł, dobry 1 na 10 37353 zł
+
+EDO założone na 5% rocznie bez spadków (oprocentowanie zależy od inflacji; przy wcześniejszym wykupie jest opłata). Obligacje USA w zł zastępują TBSP przed 2022 r. Historia nie gwarantuje przyszłości.

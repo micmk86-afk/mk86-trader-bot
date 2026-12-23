@@ -11,21 +11,24 @@
   "co": "ORB: 24 warianty (zakres, stop, cel)",
   "prob": 24,
   "wynik": "nie",
-  "plik": "WYNIKI.md"
+  "plik": "WYNIKI.md",
+  "wniosek": "Szukanie najlepszych ustawień na tych samych danych daje wynik, który na nowych danych znika."
  },
  {
   "data": "2026-12-20",
   "co": "Strategie dzienne/miesięczne: trend 200 dni, rotacja, RSI(2), kupno po spadku",
   "prob": 26,
   "wynik": "nie",
-  "plik": "WYNIKI.md"
+  "plik": "WYNIKI.md",
+  "wniosek": "Żadna z popularnych strategii nie pokonała zwykłego trzymania szerokiego ETF-u po kosztach."
  },
  {
   "data": "2026-12-21",
   "co": "Kopiowanie funduszy z raportów 13F",
   "prob": 8,
   "wynik": "nie",
-  "plik": "kopiowanie/WYNIKI.md"
+  "plik": "kopiowanie/WYNIKI.md",
+  "wniosek": "Raporty funduszy wychodzą z opóźnieniem 45 dni; zanim je zobaczysz, ich przewaga jest już w cenie."
  },
  {
   "data": "2026-12-21",
@@ -46,14 +49,16 @@
   "co": "Zakupy insiderów (USA)",
   "prob": 3,
   "wynik": "nie",
-  "plik": "insider/WYNIKI.md"
+  "plik": "insider/WYNIKI.md",
+  "wniosek": "Nawet transakcje zarządów, które wiedzą najwięcej, nie dały zysku ponad koszty na naszych danych."
  },
  {
   "data": "2026-12-23",
   "co": "Filtry ORB B2–B7 (rynek, VIX, historia spółki, makro, wyjście 60 min, spadki)",
   "prob": 6,
   "wynik": "nie",
-  "plik": "ulepszenie_orb/WYNIKI.md"
+  "plik": "ulepszenie_orb/WYNIKI.md",
+  "wniosek": "Dokładanie filtrów do słabej reguły zwykle tylko zmniejsza liczbę transakcji, a nie poprawia wyniku."
  },
  {
   "data": "2026-12-23",
@@ -67,7 +72,8 @@
   "co": "IKE 25/35/40: spadek poniżej 10% (A1); poprawione 24.12 na cenach dziennych",
   "prob": 5,
   "wynik": "nie",
-  "plik": "ike_historia/WYNIKI.md"
+  "plik": "ike_historia/WYNIKI.md",
+  "wniosek": "Ceny miesięczne ukrywają spadki: najgorszy spadek liczony na cenach dziennych był o kilka punktów głębszy."
  },
  {
   "data": "2026-12-23",
@@ -88,28 +94,32 @@
   "co": "Sklepy w Polsce: sezonowość akcji, sygnał ze sprzedaży, stop (3 branże)",
   "prob": 9,
   "wynik": "nie (stop tylko ogranicza spadki)",
-  "plik": "sklepy/WYNIKI.md"
+  "plik": "sklepy/WYNIKI.md",
+  "wniosek": "To, że ludzie kupują więcej w grudniu, wiedzą wszyscy, więc kurs spółek handlowych już to uwzględnia."
  },
  {
   "data": "2026-12-24",
   "co": "Niespodzianki na GPW: kurs po skoku ±5 pkt",
   "prob": 2,
   "wynik": "nie",
-  "plik": "raporty/WYNIKI.md"
+  "plik": "raporty/WYNIKI.md",
+  "wniosek": "Po dużym skoku kursu na newsie nie opłaca się ani gonić, ani grać przeciw: rynek wycenia news od razu."
  },
  {
   "data": "2026-12-24",
   "co": "Reguły skanera: szczyt 52 tyg., luka, RSI<30, złoty krzyż, korekta w trendzie",
   "prob": 5,
   "wynik": "nie (RSI<30 odrzucona po sprawdzeniu na GPW)",
-  "plik": "skaner/WYNIKI.md"
+  "plik": "skaner/WYNIKI.md",
+  "wniosek": "Reguła, która wyszła dobrze na jednym rynku, musi przejść na drugim; RSI<30 nie przeszła na GPW."
  },
  {
   "data": "2026-12-24",
   "co": "Dzień decyzji Fed (pre-FOMC drift), SPY od 1994, ocena 2016–2026",
   "prob": 2,
   "wynik": "nie (działało 1994–2011, zniknęło)",
-  "plik": "fed/WYNIKI.md"
+  "plik": "fed/WYNIKI.md",
+  "wniosek": "Anomalia opisana w badaniu działała przez 18 lat i zniknęła po publikacji: rynek uczy się szybciej niż my."
  },
  {
   "data": "2026-12-24",
@@ -117,6 +127,14 @@
   "prob": 0,
   "wynik": "opis: w granicach założenia",
   "plik": "spread/spread.py"
+ },
+ {
+  "data": "2026-12-24",
+  "co": "RSI<30 na składzie S&P 500 z 2016 (bez błędu przeżywalności)",
+  "prob": 1,
+  "wynik": "nie (−0,03%)",
+  "plik": "przezywalnosc/WYNIKI.md",
+  "wniosek": "Testy na dzisiejszych zwycięzcach zawyżają wyniki ponad dwukrotnie; uczciwy test zaczyna od składu sprzed lat."
  },
  {
   "data": "2027-01",

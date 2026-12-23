@@ -72,7 +72,7 @@ jobs:
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
         run: |
           if [ "${{ steps.pick.outputs.job }}" = verdict ]; then python3 verdict.py
-          elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py; python3 dywidendy.py || true
+          elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py; python3 dywidendy.py || true; python3 raport_wiedzy.py || true
           elif [ "${{ steps.pick.outputs.job }}" = zapas ]; then python3 komendy.py --zapas
           elif [ "${{ steps.pick.outputs.job }}" = przypomnienie ]; then python3 komendy.py --przypomnienie
           elif [ "${{ steps.pick.outputs.job }}" = collect ]; then python3 paper.py collect; python3 rynki.py || true

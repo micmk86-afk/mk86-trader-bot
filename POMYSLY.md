@@ -89,3 +89,17 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | Kalendarz dywidend 20 spółek z GPW | /dywidendy, co miesiąc z Top Picks | zrobione |
 | Poprawka: Yahoo przy „całej historii” daje ceny miesięczne | ike_historia, raporty | spadki IKE przeliczone na cenach dziennych (DECYZJA.md) |
 | Poprawka: Eurostat zmienił bazę inflacji (koniec serii 2015=100 w 2025) | ike.py | bot bierze serię z najświeższym miesiącem |
+
+## Dziesięć zaawansowanych ulepszeń (24.12.2026)
+| # | Co | Gdzie | Wynik |
+|---|---|---|---|
+| 1 | Warianty bota w cieniu (filtr rynku, 11:00, czwartki, spadki, limit portfela, środowisko) | cien/, piątek | liczone od 28.12, ocena po 60 sesjach |
+| 2 | Strażnik danych (dzienne naprawdę dzienne, miesiące bez dziur) | straznik.py, testy co tydzień | od razu sprawdził wszystkie źródła |
+| 3 | Rejestr wszystkich testów z liczbą prób | rejestr.json, /wiedza | 18 testów, 119 prób, 0 zaliczonych |
+| 4 | Lista spółek bez błędu przeżywalności (skład S&P 500 z 2016) | przezywalnosc/ | dzisiejsi zwycięzcy +567% vs cały skład +240%; RSI<30 = 0 |
+| 5 | Dzień decyzji Fed od 1994 | fed/ | działało 1994–2011 (+0,26%), od 2016 zniknęło (−0,08%) |
+| 6 | Szacowany prawdziwy spread (Abdi–Ranaldo, świece 5-min) | spread/, piątek | 0,021% – w granicach założenia bota |
+| 7 | ORB a środowisko rynku | cien/ wariant V6, pole „kontekst” | ocena po 60 sesjach |
+| 8 | Ryzyko portfela (2 pozycje na branżę, stop −3R dziennie) | cien/ wariant V5 | ocena po 60 sesjach |
+| 9 | Symulacja planu IKE na 5 lat | ike_historia/symulacja.py, DECYZJA.md | 25/35/40: 16% szans na spadek > 10%; 20/80 EDO: 0% |
+| 10 | Comiesięczny raport wiedzy | raport_wiedzy.py, 1. dzień miesiąca, /wiedza | zrobione |

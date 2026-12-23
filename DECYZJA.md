@@ -69,3 +69,15 @@ dziennych spadki są większe: 25/35/40 od −10,0% do −16,9% (wcześniej −7
 i −11,4% bez pomocy złotego (wcześniej −4,1% i −8,8%). Wniosek: przy 25% akcji i obligacjach o zmiennej cenie limit
 10% nie jest osiągalny; 20/80 z EDO nadal ma najmniejsze spadki. Podział zostaje 25/35/40, dopóki właściciel nie
 zdecyduje inaczej.
+
+## 24.12.2026: symulacja planu na 5 lat (ike_historia/symulacja.txt) – do decyzji przed 11.01.2027
+500 zł miesięcznie przez 5 lat, 5 000 losowych ścieżek z prawdziwej historii od 2008 r.:
+
+| Podział | Szansa spadku > 10% od szczytu | Konto kiedyś > 10% poniżej wpłat | Na koniec (mediana / zły 1 na 10) |
+|---|---|---|---|
+| 25/35/40, wariant najbliższy prawdy (TBSP bez waluty, XEON w euro) | 16% | 0% | 33 678 / 31 112 zł |
+| 20 VWCE / 80 EDO | 0% | 0% | 35 170 / 33 609 zł |
+| 25 VWCE / 75 EDO | 1% | 0% | 35 485 / 33 525 zł |
+
+Wpłaty razem 30 000 zł. EDO założone na 5% rocznie (zależy od inflacji; wcześniejszy wykup kosztuje).
+**Podział nie zmieniony** – decyzja należy do właściciela planu.

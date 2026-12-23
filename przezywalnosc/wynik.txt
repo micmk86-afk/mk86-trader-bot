@@ -1,0 +1,3 @@
+Grupa B: 505 spółek w S&P 500 na 2016-12-30; bez danych w Yahoo (wycofane, przejęte): 113 (22%)
+P1: średni zwrot 2017–2026, grupa A (dzisiejsze duże spółki, 58): +566.8%; grupa B (387 z danymi): +239.8%; mediana A +229.0%, B +149.1%
+P2: RSI<30 na grupie B od 2021: 5144 sygnałów, średnio -0.03% po kosztach ponad SPY [95%: -0.56%; +0.55%] → NIEZALICZONA

@@ -153,3 +153,11 @@ odb = [(None, 100, 100.05, 99.95, 100.05 if i % 2 else 99.95, 1) for i in range(
 assert 0.0007 < sp.dzienny(odb) < 0.0013, sp.dzienny(odb)
 assert sp.dzienny([(None, 100, 100, 100, 100, 1)] * 40) == 0.0
 print("test_dodatki (spread): OK")
+
+# knowledge report: rotates through tests that have a plain-language conclusion; registry counts tries
+import raport_wiedzy, rejestr
+r = rejestr.wczytaj()
+a, b = raport_wiedzy.tekst(dt.date(2027, 1, 5), r), raport_wiedzy.tekst(dt.date(2027, 2, 5), r)
+assert "💡 Wniosek" in a and a != b and "Rejestr testów" in a
+assert rejestr.podsumowanie(r)["prob"] > 100
+print("test_dodatki (raport wiedzy, rejestr): OK")
