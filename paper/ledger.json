@@ -102,6 +102,40 @@
     "news_score": 9,
     "macro": [],
     "name": "The Walt Disney Company"
+   },
+   "XOM": {
+    "symbol": "XOM",
+    "date": "2026-12-23",
+    "time": "10:35",
+    "entry": 158.90220642089844,
+    "stop": 158.09,
+    "target": 160.53,
+    "shares": 61,
+    "bar": 12,
+    "bar_ts": "2026-12-23T10:30:00-05:00",
+    "mood": "neutralny",
+    "st_bull": 4,
+    "st_bear": 1,
+    "news_score": -2,
+    "macro": [],
+    "name": "ExxonMobil Holdings Corporation"
+   },
+   "LLY": {
+    "symbol": "LLY",
+    "date": "2026-12-23",
+    "time": "10:35",
+    "entry": 1332.3966064453125,
+    "stop": 1327.7,
+    "target": 1341.79,
+    "shares": 10,
+    "bar": 12,
+    "bar_ts": "2026-12-23T10:30:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 0,
+    "news_score": 12,
+    "macro": [],
+    "name": "Eli Lilly and Company"
    }
   },
   "closed": [
@@ -537,7 +571,7 @@
   ],
   "done": {
    "NFLX": "2026-12-23",
-   "XOM": "2026-12-22",
+   "XOM": "2026-12-23",
    "COIN": "2026-12-21",
    "AAPL": "2026-12-21",
    "MSFT": "2026-12-22",
@@ -553,7 +587,8 @@
    "TSLA": "2026-12-22",
    "AVGO": "2026-12-23",
    "PLTR": "2026-12-23",
-   "AMD": "2026-12-23"
+   "AMD": "2026-12-23",
+   "LLY": "2026-12-23"
   }
  },
  "rotation": {
