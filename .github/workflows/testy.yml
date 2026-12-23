@@ -35,4 +35,4 @@ jobs:
       - name: Kurs NBP (sprawdzenie połączenia, bez wpływu na wynik testów)
         run: python3 -c "import paper; print('NBP USD przed 23.12.2026:', paper.nbp_usd('2026-12-23'))" || true
       - name: Eurostat (inflacja do raportu IKE, sprawdzenie połączenia)
-        run: python3 -c "import ike; h = ike.hicp_pl(); print('HICP PL miesięcy:', len(h), 'ostatni:', max(h) if h else None, ike.HICP_BLAD)" || true
+        run: python3 -c "import ike; h = ike.hicp_pl(); print('HICP PL miesięcy:', len(h), 'ostatni:', max(h) if h else None, ike.HICP_BLAD, 'inflacja r/r:', ike.inflacja_rr())" || true

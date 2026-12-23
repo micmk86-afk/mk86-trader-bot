@@ -21,7 +21,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, dzien, ike, ike-stan, toppicks, zapas, rynki, wykres or szanse (ORB runs on its own in orb-live.yml)"
+        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, dzien, ike, ike-stan, toppicks, zapas, rynki, wykres, szanse or dywidendy (ORB runs on its own in orb-live.yml)"
         default: summary
 
 permissions:
@@ -72,11 +72,12 @@ jobs:
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
         run: |
           if [ "${{ steps.pick.outputs.job }}" = verdict ]; then python3 verdict.py
-          elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py
+          elif [ "${{ steps.pick.outputs.job }}" = toppicks ]; then python3 top_picks/sledz.py; python3 dywidendy.py || true
           elif [ "${{ steps.pick.outputs.job }}" = zapas ]; then python3 komendy.py --zapas
           elif [ "${{ steps.pick.outputs.job }}" = przypomnienie ]; then python3 komendy.py --przypomnienie
           elif [ "${{ steps.pick.outputs.job }}" = collect ]; then python3 paper.py collect; python3 rynki.py || true
           elif [ "${{ steps.pick.outputs.job }}" = rynki ]; then python3 rynki.py
+          elif [ "${{ steps.pick.outputs.job }}" = dywidendy ]; then python3 dywidendy.py
           elif [ "${{ steps.pick.outputs.job }}" = wykres ]; then pip install -q matplotlib && python3 wykresy.py
           else python3 paper.py ${{ steps.pick.outputs.job }}; fi
       - name: Save the paper ledger and the run status

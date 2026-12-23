@@ -79,3 +79,13 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
   nie przewaga.
 - Sezonowość samych zakupów jest silna i stała (grudzień +16% żywność, +24% nie-spożywcze, +52% elektronika), ale
   giełda zna ją z góry, więc nie daje sygnału kupna.
+
+## Wprowadzone 24.12.2026
+| Co | Gdzie | Wynik |
+|---|---|---|
+| Test niespodzianek (duży skok kursu ≥5 pkt ponad rynek, 31 spółek GPW, 2107 zdarzeń) | raporty/WYNIKI.md | niezaliczony: po skoku w górę ani w dół kurs nie „ciągnie dalej” ponad koszty |
+| Bot kontra 5 000 USD w S&P 500 | wykres i podpis w piątek | zrobione |
+| Polska w porannym panelu: inflacja i sprzedaż w sklepach rok do roku | /rynki | zrobione |
+| Kalendarz dywidend 20 spółek z GPW | /dywidendy, co miesiąc z Top Picks | zrobione |
+| Poprawka: Yahoo przy „całej historii” daje ceny miesięczne | ike_historia, raporty | spadki IKE przeliczone na cenach dziennych (DECYZJA.md) |
+| Poprawka: Eurostat zmienił bazę inflacji (koniec serii 2015=100 w 2025) | ike.py | bot bierze serię z najświeższym miesiącem |

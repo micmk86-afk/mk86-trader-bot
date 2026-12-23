@@ -20,7 +20,9 @@ assert [d.isoformat() for d, _ in c] == ["2027-01-04", "2027-01-05"]
 assert abs(c[0][1] - (100 - (100 + 102) * paper.COST_SIDE * 50)) < 1e-9
 assert wykresy.obsuniecie([(0, 10), (1, -5), (2, 3)]) == -15
 ike.PLIK = os.path.join(tmp, "ike.json")
-p, a, b = wykresy.rysuj(os.path.join(tmp, "w.png"))
+wykresy.spy_krzywa = lambda dni, **k: [(d, 10.0 * i) for i, d in enumerate(dni)]
+p, a, b, spy = wykresy.rysuj(os.path.join(tmp, "w.png"))
+assert len(spy) == len(a)
 assert os.path.getsize(p) > 5000
 
 # CSV journal with Polish decimal commas, one row per trade
@@ -71,3 +73,27 @@ s = {"2020-%02d" % m: 100.0 + (20 if m == 12 else 0) for m in range(1, 13)}
 prof, _ = analiza.t4(s)
 assert prof[12] > 0.15 and prof[1] < 0
 print("test_dodatki (VIX, sklepy): OK")
+
+# SPY comparison: 5 000 USD bought the session before the first trading day
+import importlib; importlib.reload(wykresy)
+c = {dt.date(2027, 1, 1): 100.0, dt.date(2027, 1, 4): 102.0, dt.date(2027, 1, 5): 99.0}
+k = wykresy.spy_krzywa([dt.date(2027, 1, 4), dt.date(2027, 1, 5)], closes=c)
+assert [round(v) for _, v in k] == [100, -50], k
+print("test_dodatki (S&P 500): OK")
+
+# Polish data line: inflation and retail sales year on year, with their month
+assert ike.inflacja_rr({"2025-11": 100.0, "2026-11": 103.0}) == ("2026-11", 0.030000000000000027) or \
+    abs(ike.inflacja_rr({"2025-11": 100.0, "2026-11": 103.0})[1] - 0.03) < 1e-12
+pl = rynki.polska(sprzedaz={"2025-10": 100.0, "2026-10": 102.5}, inflacja=("2026-11", 0.031))
+assert pl == ["🧺 inflacja 3,1% (listopad 2026)", "🛒 sprzedaż w sklepach +2,5% rok do roku (październik 2026)"], pl
+print("test_dodatki (Polska): OK")
+
+# dividend calendar: 12-month yield, usual month, the "soon" list
+import dywidendy
+dz = dt.date(2027, 5, 10)
+div = [(dt.date(2024, 6, 3), 2.0), (dt.date(2025, 6, 2), 2.5), (dt.date(2026, 6, 1), 3.0)]
+o = dywidendy.opis(div, 50.0, dzis=dz)
+assert abs(o["stopa"] - 0.06) < 1e-12 and o["miesiac"] == 6 and o["ostatnia"] == div[-1]
+txt = dywidendy.tabela({"PZU": o}, dzis=dz)
+assert "🟢 PZU: <b>6,0%</b>" in txt and "w tym lub następnym miesiącu: PZU" in txt, txt
+print("test_dodatki (dywidendy): OK")

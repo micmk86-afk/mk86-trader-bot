@@ -304,17 +304,32 @@ def hicp_pl():
     """Polish consumer price index by month from Eurostat (HICP, 2015=100): {'2026-10': 135.2, ...}; {} if unreachable."""
     if not _HICP:
         base = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
-        for q in ("?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=I15&lastTimePeriod=36",
-                  "?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=I15"):
-            try:
-                with urllib.request.urlopen(urllib.request.Request(base + q, headers={"User-Agent": "mk86-bot",
-                                            "Accept": "application/json"}), timeout=30) as r:
-                    _HICP.update(parse_hicp(json.loads(r.read())))
-                if _HICP:
-                    break
-            except Exception as e:
-                HICP_BLAD[:] = ["%s: %s" % (type(e).__name__, str(e)[:120])]
+        # Eurostat rebased the HICP (2015=100 ended with 2025); take whichever base has the latest month.
+        best = {}
+        for unit in ("I25", "I15"):
+            for q in ("?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=%s&lastTimePeriod=48" % unit,
+                      "?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=%s" % unit):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(base + q, headers={"User-Agent": "mk86-bot",
+                                                "Accept": "application/json"}), timeout=30) as r:
+                        h = parse_hicp(json.loads(r.read()))
+                    if h and (not best or max(h) > max(best)):
+                        best = h
+                    if h:
+                        break
+                except Exception as e:
+                    HICP_BLAD[:] = ["%s %s: %s" % (unit, type(e).__name__, str(e)[:120])]
+        _HICP.update(best)
     return _HICP
+
+
+def inflacja_rr(h=None):
+    """(month, consumer prices year on year) from the latest HICP month; None without data."""
+    h = h if h is not None else hicp_pl()
+    if not h:
+        return None
+    m = max(h); y, mm = m.split("-"); prev = "%d-%s" % (int(y) - 1, mm)
+    return (m, h[m] / h[prev] - 1) if prev in h else None
 
 
 HICP_BLAD = []

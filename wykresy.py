@@ -23,6 +23,38 @@ def krzywa(closed, fees=None):
     return out
 
 
+KAPITAL = 5000.0
+
+
+def spy_krzywa(dni, kapital=KAPITAL, closes=None):
+    """Idea: the bot against simply holding the S&P 500. Gain in USD of `kapital` bought in SPY at the close of the
+    session before the bot's first trading day, valued at each day's close: [(date, usd)]."""
+    if not dni:
+        return []
+    if closes is None:
+        import time, urllib.request
+        p1 = int(time.mktime((dni[0] - dt.timedelta(days=10)).timetuple()))
+        url = ("https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=%d&period2=%d&interval=1d"
+               % (p1, time.time() + 86400))
+        try:
+            d = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}),
+                                                  timeout=20).read())["chart"]["result"][0]
+            closes = {dt.datetime.fromtimestamp(t + 21600, dt.timezone.utc).date(): c
+                      for t, c in zip(d["timestamp"], d["indicators"]["adjclose"][0]["adjclose"]) if c}
+        except Exception:
+            return []
+    przed = [d for d in closes if d < dni[0]]
+    if not przed:
+        return []
+    c0 = closes[max(przed)]
+    out = []
+    for d in dni:
+        znane = [x for x in closes if x <= d]
+        if znane:
+            out.append((d, kapital * (closes[max(znane)] / c0 - 1)))
+    return out
+
+
 def obsuniecie(curve):
     peak, worst = 0.0, 0.0
     for _, v in curve:
@@ -45,6 +77,10 @@ def rysuj(path=OUT):
     if a:
         ax1.plot([d for d, _ in a], [v for _, v in a], "-o", color="#1f77b4", label="po kosztach 0,02%")
         ax1.plot([d for d, _ in b], [v for _, v in b], "-o", color="#d62728", label="z prowizją XTB ponad limit")
+        spy = spy_krzywa([d for d, _ in a])
+        if spy:
+            ax1.plot([d for d, _ in spy], [v for _, v in spy], "--", color="#7f7f7f",
+                     label="5 000 USD w S&P 500 (SPY)")
         ax1.axhline(0, color="grey", lw=0.8)
         ax1.fill_between([d for d, _ in a], [v for _, v in a], 0, where=[v < 0 for _, v in a], interpolate=True,
                          color="#d62728", alpha=0.08)
@@ -77,7 +113,7 @@ def rysuj(path=OUT):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     fig.savefig(path)
     plt.close(fig)
-    return path, a, b
+    return path, a, b, (spy if a else [])
 
 
 if __name__ == "__main__":

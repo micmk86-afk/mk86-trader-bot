@@ -634,9 +634,13 @@ def summary():
         say(lekcje.lekcja(), html=True)
         try:
             import wykresy
-            p, a, b = wykresy.rysuj()
-            cap = "📈 <b>Wykres tygodnia</b>" + ("\nBot ORB (papier): %+.0f USD po kosztach, %+.0f USD z prowizją XTB" % (
+            p, a, b, spy = wykresy.rysuj()
+            cap = "📈 <b>Wykres tygodnia</b>" + ("\n🤖 Bot ORB (papier): %+.0f USD po kosztach, %+.0f USD z prowizją XTB" % (
                 a[-1][1], b[-1][1]) if a else "")
+            if a and spy:   # the bot against simply holding the S&P 500 with the same 5 000 USD
+                lepszy = "bot lepszy" if a[-1][1] > spy[-1][1] else "trzymanie S&amp;P 500 lepsze"
+                cap += "\n📊 Te same 5 000 USD w S&amp;P 500: %+.0f USD → <b>%s</b> o %.0f USD" % (
+                    spy[-1][1], lepszy, abs(a[-1][1] - spy[-1][1]))
             notify.telegram_file(p, cap)
         except Exception as e:
             print("wykres:", e)

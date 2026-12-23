@@ -72,6 +72,36 @@ def pct(x):
     return ("%+.1f%%" % (100 * x)).replace(".", ",").replace("-", "−") if x is not None else "—"
 
 
+MIES_PL = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień",
+           "październik", "listopad", "grudzień"]
+
+
+def polska(sprzedaz=None, inflacja=None):
+    """Latest Polish consumer inflation (Eurostat HICP) and retail sales volume (Eurostat, sklepy/sprzedaz_pl.json),
+    both year on year, with the month they describe."""
+    out = []
+    try:
+        import ike
+        inf = inflacja if inflacja is not None else ike.inflacja_rr()
+        if inf:
+            out.append("🧺 inflacja %s (%s)" % (pct(inf[1]).lstrip("+"), MIES_PL[int(inf[0][5:]) - 1] + " " + inf[0][:4]))
+    except Exception:
+        pass
+    try:
+        if sprzedaz is None:
+            p = os.path.join(HERE, "sklepy", "sprzedaz_pl.json")
+            sprzedaz = json.load(open(p))["serie"].get("G47|VOL_SLS|NSA|I21", {}) if os.path.exists(p) else {}
+        s = {k: v for k, v in sprzedaz.items() if v is not None}
+        if s:
+            m = max(s); y, mm = m.split("-"); prev = "%d-%s" % (int(y) - 1, mm)
+            if prev in s:
+                out.append("🛒 sprzedaż w sklepach %s rok do roku (%s)" % (
+                    pct(s[m] / s[prev] - 1), MIES_PL[int(mm) - 1] + " " + y))
+    except Exception:
+        pass
+    return out
+
+
 def panel():
     L = ["🌍 <b>Rynki świata</b> (%s, ostatnie zamknięcie; dzień / miesiąc)" % dt.date.today().strftime("%d.%m.%Y"), ""]
     up = 0
@@ -87,6 +117,9 @@ def panel():
         c = closes(sym, "3mo")
         if c:
             L.append("%s: %s (%s dzień)" % (name, ("%.2f" % c[-1]).replace(".", ","), pct(zmiana(c))))
+    pl = polska()
+    if pl:
+        L += ["", "🇵🇱 <b>Polska</b>: " + "; ".join(pl)]
     k = kontekst()
     sek = {s: closes(s, "3mo") for s in SEKTORY}
     ranked = sorted(((zmiana(c, 5), s) for s, c in sek.items() if len(c) > 5), reverse=True)
