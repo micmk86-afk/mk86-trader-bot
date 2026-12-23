@@ -119,6 +119,23 @@
     "news_score": 14,
     "macro": [],
     "name": "NVIDIA Corporation"
+   },
+   "JPM": {
+    "symbol": "JPM",
+    "date": "2026-12-23",
+    "time": "12:45",
+    "entry": 308.9599914550781,
+    "stop": 307.86,
+    "target": 311.16,
+    "shares": 45,
+    "bar": 38,
+    "bar_ts": "2026-12-23T12:40:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 10,
+    "st_bear": 2,
+    "news_score": 18,
+    "macro": [],
+    "name": "JPMorgan Chase & Co."
    }
   },
   "closed": [
@@ -643,7 +660,7 @@
    "AAPL": "2026-12-21",
    "MSFT": "2026-12-22",
    "META": "2026-12-22",
-   "JPM": "2026-12-22",
+   "JPM": "2026-12-23",
    "BA": "2026-12-22",
    "DIS": "2026-12-23",
    "UNH": "2026-12-23",
