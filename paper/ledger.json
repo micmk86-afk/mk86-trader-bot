@@ -69,23 +69,6 @@
     "macro": [],
     "name": "Broadcom Inc."
    },
-   "PLTR": {
-    "symbol": "PLTR",
-    "date": "2026-12-23",
-    "time": "10:00",
-    "entry": 207.5449981689453,
-    "stop": 205.28,
-    "target": 212.07,
-    "shares": 22,
-    "bar": 5,
-    "bar_ts": "2026-12-23T09:55:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 6,
-    "st_bear": 3,
-    "news_score": 11,
-    "macro": [],
-    "name": "Palantir Technologies Inc."
-   },
    "AMD": {
     "symbol": "AMD",
     "date": "2026-12-23",
@@ -512,6 +495,27 @@
     "why": "zamkni\u0119cie przed ko\u0144cem sesji",
     "R": -0.07142538820146586,
     "usd": -3.5548553466796875
+   },
+   {
+    "symbol": "PLTR",
+    "date": "2026-12-23",
+    "time": "10:00",
+    "entry": 207.5449981689453,
+    "stop": 205.28,
+    "target": 212.07,
+    "shares": 22,
+    "bar": 5,
+    "bar_ts": "2026-12-23T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 3,
+    "news_score": 11,
+    "macro": [],
+    "name": "Palantir Technologies Inc.",
+    "exit": 205.28,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -49.82995971679685
    }
   ],
   "done": {
