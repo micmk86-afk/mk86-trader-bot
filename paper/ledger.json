@@ -69,22 +69,22 @@
     "macro": [],
     "name": "ExxonMobil Holdings Corporation"
    },
-   "LLY": {
-    "symbol": "LLY",
+   "TSLA": {
+    "symbol": "TSLA",
     "date": "2026-12-23",
-    "time": "10:35",
-    "entry": 1332.3966064453125,
-    "stop": 1327.7,
-    "target": 1341.79,
-    "shares": 10,
-    "bar": 12,
-    "bar_ts": "2026-12-23T10:30:00-05:00",
+    "time": "11:35",
+    "entry": 392.70001220703125,
+    "stop": 389.03,
+    "target": 400.04,
+    "shares": 13,
+    "bar": 24,
+    "bar_ts": "2026-12-23T11:30:00-05:00",
     "mood": "pozytywny",
     "st_bull": 6,
-    "st_bear": 0,
-    "news_score": 12,
+    "st_bear": 5,
+    "news_score": 1,
     "macro": [],
-    "name": "Eli Lilly and Company"
+    "name": "Tesla, Inc."
    }
   },
   "closed": [
@@ -579,6 +579,27 @@
     "why": "cel osi\u0105gni\u0119ty",
     "R": 2.0000026157946738,
     "usd": 99.40004333496037
+   },
+   {
+    "symbol": "LLY",
+    "date": "2026-12-23",
+    "time": "10:35",
+    "entry": 1332.3966064453125,
+    "stop": 1327.7,
+    "target": 1341.79,
+    "shares": 10,
+    "bar": 12,
+    "bar_ts": "2026-12-23T10:30:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 0,
+    "news_score": 12,
+    "macro": [],
+    "name": "Eli Lilly and Company",
+    "exit": 1327.7,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -46.966064453124545
    }
   ],
   "done": {
@@ -596,7 +617,7 @@
    "NVDA": "2026-12-22",
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
-   "TSLA": "2026-12-22",
+   "TSLA": "2026-12-23",
    "AVGO": "2026-12-23",
    "PLTR": "2026-12-23",
    "AMD": "2026-12-23",
