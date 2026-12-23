@@ -303,14 +303,21 @@ _HICP = {}
 def hicp_pl():
     """Polish consumer price index by month from Eurostat (HICP, 2015=100): {'2026-10': 135.2, ...}; {} if unreachable."""
     if not _HICP:
-        url = ("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
-               "?geo=PL&coicop=CP00&unit=I15&sinceTimePeriod=2026-01")
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mk86-bot"}), timeout=20) as r:
-                _HICP.update(parse_hicp(json.loads(r.read())))
-        except Exception:
-            pass
+        base = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
+        for q in ("?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=I15&lastTimePeriod=36",
+                  "?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=I15"):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(base + q, headers={"User-Agent": "mk86-bot",
+                                            "Accept": "application/json"}), timeout=30) as r:
+                    _HICP.update(parse_hicp(json.loads(r.read())))
+                if _HICP:
+                    break
+            except Exception as e:
+                HICP_BLAD[:] = ["%s: %s" % (type(e).__name__, str(e)[:120])]
     return _HICP
+
+
+HICP_BLAD = []
 
 
 def parse_hicp(js):
