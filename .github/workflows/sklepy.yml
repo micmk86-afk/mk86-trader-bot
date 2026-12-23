@@ -1,0 +1,34 @@
+name: sklepy
+
+# Raz w miesiącu (i na żądanie) pobiera z Eurostatu sprzedaż detaliczną w Polsce według branż
+# i zapisuje sklepy/sprzedaz_pl.json do badania sezonowości (sklepy/analiza.py). Nic nie wysyła na grupę.
+on:
+  schedule:
+    - cron: "23 9 12 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sprzedaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 sklepy/pobierz_sprzedaz.py
+      - name: Zapisz
+        run: |
+          git config user.name "sklepy"
+          git config user.email "sklepy@users.noreply.github.com"
+          git add sklepy/sprzedaz_pl.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "sklepy: sprzedaż detaliczna z Eurostatu"
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          exit 1
