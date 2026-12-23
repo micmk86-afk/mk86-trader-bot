@@ -59,3 +59,15 @@ notify._post = lambda url, data, headers=None: got.update(url=url, data=data, h=
 notify.telegram_file(p, "podpis")
 assert got["url"].endswith("/sendPhoto") and b'name="photo"; filename="w.png"' in got["data"] and b"podpis" in got["data"]
 print("test_dodatki: OK")
+
+# a high VIX adds the warning; the retail analysis helpers keep months straight
+rynki.CACHE = os.path.join(tmp, "k3.json")
+rynki.closes = lambda s, rng="1y": [100.0] * 199 + [110.0] if s != "^VIX" else [20.0, 31.0]
+assert "rynek nerwowy" in rynki.panel()
+sys.path.insert(0, os.path.join(ROOT, "sklepy"))
+import analiza
+assert analiza.poprzedni("2026-01", 2) == "2025-11" and analiza.poprzedni("2026-03", 12) == "2025-03"
+s = {"2020-%02d" % m: 100.0 + (20 if m == 12 else 0) for m in range(1, 13)}
+prof, _ = analiza.t4(s)
+assert prof[12] > 0.15 and prof[1] < 0
+print("test_dodatki (VIX, sklepy): OK")

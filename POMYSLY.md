@@ -68,3 +68,14 @@ na dziś, nie wynik. Status: „do testu”, „w teście”, „przeszedł”, 
 | R8 | Dziennik transakcji CSV do Excela | kopia.py, /dziennik | zrobione |
 | R9 | Krzywa kapitału i obsunięcie konta papierowego | wykres tygodnia | zrobione |
 | R10 | Test cech (luka otwarcia, RVOL, szerokość zakresu, VIX) z poprawką na wiele porównań | ulepszenie_orb/cechy.py | zrobione: żadna cecha bez pewnego wniosku; ponownie na nowych sesjach |
+
+## Sklepy w Polsce a giełda (24.12.2026) – sklepy/WYNIKI.md
+Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla porównania Inditex, H&M), elektronika
+(Action, AB, MediaMarkt, Allegro) oraz sprzedaż w sklepach z Eurostatu od 2000 r.
+- T1 sezonowość akcji (najlepsze miesiące z lat do 2013 sprawdzone od 2014): niezaliczona we wszystkich branżach;
+  w odzieży najlepsze miesiące odwróciły się w najgorsze.
+- T2 sygnał ze sprzedaży rok do roku: niezaliczony (w spożywczych wręcz szkodził).
+- T3 stop 15%: ogranicza spadek do ok. −40%, ale w spożywczych i odzieży od 2010 r. kosztuje zysk – to ubezpieczenie,
+  nie przewaga.
+- Sezonowość samych zakupów jest silna i stała (grudzień +16% żywność, +24% nie-spożywcze, +52% elektronika), ale
+  giełda zna ją z góry, więc nie daje sygnału kupna.

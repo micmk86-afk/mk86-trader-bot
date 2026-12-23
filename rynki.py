@@ -12,8 +12,8 @@ CACHE = os.path.join(HERE, "status", "kontekst.json")
 INDEKSY = [("^GSPC", "S&P 500"), ("^IXIC", "Nasdaq"), ("^RUT", "Russell 2000 (małe spółki USA)"),
            ("^STOXX50E", "Euro Stoxx 50"), ("^GDAXI", "DAX"), ("^FTSE", "FTSE 100"), ("^N225", "Nikkei"),
            ("000001.SS", "Szanghaj"), ("ETFBW20TR.WA", "WIG20 (ETF Beta WIG20TR)")]   # Yahoo has no WIG20 history
-INNE = [("^VIX", "VIX (strach)"), ("^TNX", "Obligacje USA 10 lat (%)"), ("DX-Y.NYB", "Dolar (indeks)"),
-        ("PLN=X", "USD/PLN"), ("GC=F", "Złoto"), ("CL=F", "Ropa"), ("BTC-USD", "Bitcoin")]
+INNE = [("^VIX", "😨 VIX (strach)"), ("^TNX", "🏦 Obligacje USA 10 lat (%)"), ("DX-Y.NYB", "💵 Dolar (indeks)"),
+        ("PLN=X", "💱 USD/PLN"), ("GC=F", "🥇 Złoto"), ("CL=F", "🛢 Ropa"), ("BTC-USD", "🪙 Bitcoin")]
 SEKTORY = {"XLK": "technologia", "XLF": "finanse", "XLE": "energia", "XLV": "zdrowie", "XLY": "dobra luksusowe",
            "XLP": "dobra codzienne", "XLI": "przemysł", "XLU": "usługi komunalne", "XLB": "surowce",
            "XLRE": "nieruchomości", "XLC": "media i internet"}
@@ -86,12 +86,12 @@ def panel():
     for sym, name in INNE:
         c = closes(sym, "3mo")
         if c:
-            L.append("• %s: %s (%s dzień)" % (name, ("%.2f" % c[-1]).replace(".", ","), pct(zmiana(c))))
+            L.append("%s: %s (%s dzień)" % (name, ("%.2f" % c[-1]).replace(".", ","), pct(zmiana(c))))
     k = kontekst()
     sek = {s: closes(s, "3mo") for s in SEKTORY}
     ranked = sorted(((zmiana(c, 5), s) for s, c in sek.items() if len(c) > 5), reverse=True)
     if ranked:
-        L += ["", "<b>Sektory USA, tydzień</b>: najlepsze %s; najsłabsze %s" % (
+        L += ["", "🏭 <b>Sektory USA, tydzień</b>: najlepsze %s; najsłabsze %s" % (
             ", ".join("%s %s" % (SEKTORY[s], pct(x)) for x, s in ranked[:2]),
             ", ".join("%s %s" % (SEKTORY[s], pct(x)) for x, s in ranked[-2:]))]
     n20, n50, n200 = k.get("spx_nad_20"), k.get("spx_nad_50"), k.get("spx_nad_200")
@@ -104,11 +104,15 @@ def panel():
     else:
         trend = "korekta (pod średnią 20 dni%s)" % (", nad 200" if n200 else "")
     vix = k.get("vix")
-    L += ["<b>Tło rynku</b>: trend S&amp;P 500 %s; %s sektorów nad średnią 20 dni; VIX %s (%s)" % (
+    L += ["🧭 <b>Tło rynku</b>: trend S&amp;P 500 %s; %s sektorów nad średnią 20 dni; VIX %s (%s)" % (
               trend, "%d%%" % round(100 * k["szerokosc_20"]) if k.get("szerokosc_20") is not None else "—",
               ("%.1f" % vix).replace(".", ",") if vix else "—",
               "spokój" if vix and vix < 15 else "normalnie" if vix and vix < 25 else "nerwowo" if vix else "brak danych"),
-          "<i>Tło rynku jest zapisywane przy każdej transakcji bota; po zebraniu danych sprawdzimy, czy coś z tego "
+          ]
+    if vix and vix >= 25:   # a nervous market: bigger daily swings (VIX measures expected volatility)
+        L.append("⚠️ <b>VIX %s – rynek nerwowy.</b> Ruchy są większe niż zwykle; sygnały bota traktuj ostrożniej." %
+                 ("%.1f" % vix).replace(".", ","))
+    L += ["<i>Tło rynku jest zapisywane przy każdej transakcji bota; po zebraniu danych sprawdzimy, czy coś z tego "
           "naprawdę pomaga. Wykresy same nie przewidują cen.</i>"]
     return "\n".join(L)
 

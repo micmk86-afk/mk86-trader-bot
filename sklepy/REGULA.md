@@ -38,3 +38,9 @@ jedną trzecią, a roczny zwrot niższy najwyżej o 1 punkt procentowy niż przy
 Profil sprzedaży według miesięcy dla każdej branży i średni wzrost rok do roku w latach.
 
 Wynik testu nie zmienia reguł bota ORB ani planu IKE; zaliczony test byłby tylko kandydatem do obserwacji.
+
+## Uzupełnienie (24.12.2026, po pobraniu danych, przed liczeniem wyników)
+Eurostat nie podaje dla Polski odzieży (G4771), a elektronika (G474) jest dopiero od 2021 r., za krótko na T2
+(potrzeba 12 + 36 miesięcy historii). Dlatego w T2 dla odzieży i elektroniki używamy najbliższej długiej serii:
+sprzedaż artykułów nie-spożywczych bez paliw (G47_NFOOD_X_G473, od 2000 r.). W T4 (opis) elektronika pokazana jest
+z G474 od 2021 r. Spożywcze bez zmian: G47_FOOD (od 2000 r.).

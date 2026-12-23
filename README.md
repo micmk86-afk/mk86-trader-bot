@@ -67,3 +67,7 @@ Wyniki pomysłów z listy: `POMYSLY.md`, `ike_historia/`, `ulepszenie_orb/WYNIKI
 /szanse – wartość oczekiwana, godziny i dni tygodnia, rozkład dni, symulacja miesiąca, kryterium Kelly'ego.
 /rynki – panel rynków świata (też codziennie przed otwarciem w USA). /dziennik – CSV z transakcjami.
 Piątek: wykres tygodnia. Co tydzień kopia stanu (Actions > kopia > Artifacts). Test cech: `ulepszenie_orb/cechy.py`.
+
+## Sklepy w Polsce a giełda (24.12.2026)
+`sklepy/`: reguły (REGULA.md), dane o sprzedaży z Eurostatu (workflow sklepy, co miesiąc), analiza i WYNIKI.md.
+Żaden wzór kupna ani sprzedaży nie przeszedł testu.

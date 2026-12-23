@@ -475,10 +475,10 @@ def statystyki():
     a = o["wszystko"]
     od, do = (dt.date.fromisoformat(x).strftime("%d.%m.%Y") for x in o["okres"])
     L = ["📊 <b>STATYSTYKI SPÓŁEK (reguła ORB)</b>", "",
-         "<b>Backtest</b> %s–%s, %s transakcji na %d spółkach, po kosztach 0,02%%:" % (
+         "🧪 <b>Backtest</b> %s–%s, %s transakcji na %d spółkach, po kosztach 0,02%%:" % (
              od, do, "{:,}".format(a["n"]).replace(",", " "), len(o["spolki"])),
          "trafione %d%%, wynik %s przy ryzyku 50 USD na transakcję" % (round(100 * a["win"]), _usd(a["usd"]["teraz"])), "",
-         "<b>Spółki z listy bota</b> (transakcje, zyskowne, wynik):"]
+         "🏢 <b>Spółki z listy bota</b> (transakcje, zyskowne, wynik):"]
     rows = sorted(WATCHLIST, key=lambda s: -o["spolki"].get(s, {"usd": {"teraz": -1e9}})["usd"]["teraz"])
     for sym in rows:
         s = o["spolki"].get(sym)
@@ -496,7 +496,7 @@ def statystyki():
         by_day = {}
         for t in cl:
             by_day[t["date"]] = by_day.get(t["date"], 0) + t["entry"] * t["shares"]
-        L += ["", "<b>Papier na żywo</b> %s–%s: %d transakcji, zyskowne %d (%d%%)" % (
+        L += ["", "📄 <b>Papier na żywo</b> %s–%s: %d transakcji, zyskowne %d (%d%%)" % (
                   cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
                   len(cl), wins, round(100 * wins / len(cl))),
               "wynik %s, po kosztach %s%s" % (_usd(gross), _usd(gross - cost), zl(gross - cost)),
@@ -504,7 +504,7 @@ def statystyki():
               belka_line(cl, cl[-1]["date"][:4]),
               "kupione akcje za średnio %s dziennie; od 24.12 tylko za wolną gotówkę z konta 5 000 USD" % _usd(sum(by_day.values()) / len(by_day)).lstrip("+"),
               "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
-    L += ["", "<b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
+    L += ["", "🛑 <b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
           "backtest: obecny %s, 10%% %s, 15%% %s" % (_usd(a["usd"]["teraz"]), _usd(a["usd"]["s10"]), _usd(a["usd"]["s15"])),
           "najgorsza pojedyncza strata: obecny %s, 10%% %s, 15%% %s" % (
               _usd(a["worst_usd"]["teraz"]), _usd(a["worst_usd"]["s10"]), _usd(a["worst_usd"]["s15"]))]
@@ -535,26 +535,26 @@ def szanse(o=None):
     a, d, mc = o["wszystko"], o["dni"], o["monte_carlo"]
     pct = lambda x: ("%d%%" % round(100 * x))
     L = ["📐 <b>RACHUNEK PRAWDOPODOBIEŃSTWA BOTA ORB</b> (backtest, %s transakcji)" % "{:,}".format(a["n"]).replace(",", " "), "",
-         "<b>Wartość oczekiwana</b> = trafienia × średni zysk − pudła × średnia strata",
+         "⚖️ <b>Wartość oczekiwana</b> = trafienia × średni zysk − pudła × średnia strata",
          "= %s × %s − %s × %s = <b>%s</b> na transakcję" % (pct(a["win"]), _r(a["avg_win_R"]), pct(1 - a["win"]),
                                                             _r(-a["avg_loss_R"]).replace("+", ""), _r(a["avg_R"], 3)), ""]
     g = o["godziny"]
-    L.append("<b>Godzina wybicia</b> (Nowy Jork): " + ", ".join(
+    L.append("🕘 <b>Godzina wybicia</b> (Nowy Jork): " + ", ".join(
         "%s %s" % (h[:2], _r(v["avg_R"])) for h, v in g.items() if v["n"] >= 100))
     t = o["dni_tygodnia"]
-    L.append("<b>Dzień tygodnia</b>: " + ", ".join("%s %s" % (k, _r(t[k]["avg_R"])) for k in ("pon", "wt", "śr", "czw", "pt") if k in t))
+    L.append("📅 <b>Dzień tygodnia</b>: " + ", ".join("%s %s" % (k, _r(t[k]["avg_R"])) for k in ("pon", "wt", "śr", "czw", "pt") if k in t))
     L.append("<i>Różnice między godzinami i dniami to w dużej części przypadek: przy wielu porównaniach któreś zawsze "
              "wypadnie dobrze. Sprawdzamy je tylko na nowych sesjach.</i>")
-    L += ["", "<b>Dni handlu</b>: %d z %d na plusie (%s), średnio %s na transakcję w dniu" % (
+    L += ["", "📆 <b>Dni handlu</b>: %d z %d na plusie (%s), średnio %s na transakcję w dniu" % (
               d["na_plusie"], d["n"], pct(d["na_plusie"] / d["n"]), _r(d["sredni_R"])),
           "najlepszy dzień %s, najgorszy %s, najdłuższa seria dni na minusie: %d" % (
               _r(d["najlepszy_R"]), _r(d["najgorszy_R"]), d["seria_strat"]), "",
-          "<b>Symulacja miesiąca</b> (%d losowych dni z historii × %d transakcje, ryzyko %d USD, 4 000 prób):" % (
+          "🎲 <b>Symulacja miesiąca</b> (%d losowych dni z historii × %d transakcje, ryzyko %d USD, 4 000 prób):" % (
               mc["dni"], mc["transakcji_dziennie"], mc["ryzyko_usd"]),
           "szansa miesiąca na minusie: <b>%s</b>; typowo %s, zły miesiąc (5%%) %s, dobry (95%%) %s" % (
               pct(mc["szansa_straty"]), _usd(mc["mediana_usd"]), _usd(mc["zly_5proc_usd"]), _usd(mc["dobry_95proc_usd"])),
           "typowe obsunięcie w ciągu miesiąca: %s" % _usd(mc["typowe_obsuniecie_usd"]), "",
-          "<b>Kryterium Kelly'ego</b> (jaką część konta ryzykować): %s" % (
+          "💼 <b>Kryterium Kelly'ego</b> (jaką część konta ryzykować): %s" % (
               "%.1f%%" % (100 * o["kelly"]) if o["kelly"] > 0 else "0% – przy ujemnej wartości oczekiwanej nie ryzykować nic"),
           "<i>To statystyka z przeszłości, nie prognoza. Nie porada inwestycyjna.</i>"]
     say("\n".join(L), html=True)
