@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary, verdict, collect, demo, grupa or cel (ORB runs on its own in orb-live.yml)"
+        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel or statystyki (ORB runs on its own in orb-live.yml)"
         default: summary
 
 permissions:

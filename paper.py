@@ -7,6 +7,7 @@
   python3 paper.py rotation   after the close: monthly top-3 ETF momentum; says what to hold when it changes
   python3 paper.py demo       one example KUP and SPRZEDAJ message, to check the format
   python3 paper.py summary    the paper ledger so far: trades, win rate, result in R and in dollars
+  python3 paper.py statystyki per-company backtest statistics, the paper result and the 10% / 15% stop variants
 
 Every message is marked PAPIER. The ledger lives in paper/ledger.json, so the results can be checked
 later against the backtest. Without Telegram/WhatsApp settings the messages are only printed.
@@ -26,6 +27,7 @@ import harmonogram_czas
 import makro
 import notify
 import sentiment
+import statystyki_spolek
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "paper", "ledger.json")
@@ -37,6 +39,15 @@ RISK_ETFS = ["SPY", "QQQ", "IWM", "DIA", "MDY", "EFA", "EEM", "VGK", "EWJ", "HYG
 RISK_USD = 50.0        # paper risk per ORB trade
 OR_MIN, TARGET_R = 15, 2.0
 BACKTEST_WIN, BACKTEST_N = 0.407, 7436   # WYNIKI.md: share of winning ORB trades in the backtest
+COST_SIDE, XTB_PLN_SIDE = 0.0002, 0.005   # costs per side: backtest assumption, XTB account in PLN (FX conversion)
+
+
+def odds(sym):
+    """Win share for this company (paper/odds.json), its sector when it has too few trades, else all."""
+    try:
+        return statystyki_spolek.odds_for(sym) or (BACKTEST_WIN, BACKTEST_N)
+    except Exception:
+        return BACKTEST_WIN, BACKTEST_N
 WARSAW_TZ = ZoneInfo("Europe/Warsaw")
 _NAMES = {}
 
@@ -162,7 +173,10 @@ def _close(book, led, sym, pos, exit_px, why, late=False):
     why_txt = ("Sesja %s, zamknięta z opóźnieniem: " % pos["date"] if late else "") + why
     say(notify.signal_html("SPRZEDAJ", sym, pos.get("name") or full_name(sym), exit_px, details=[
         "Powód: %s" % why_txt,
-        ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ",")]), html=True)
+        ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ","),
+        ("Po kosztach: %+.2f USD (konto XTB w PLN: ok. %+.0f USD)" % (
+            usd - 2 * COST_SIDE * pos["entry"] * pos["shares"],
+            usd - 2 * XTB_PLN_SIDE * pos["entry"] * pos["shares"])).replace(".", ",")]), html=True)
 
 
 def close_stale(book, today, led):
@@ -236,10 +250,13 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 save_ledger(led)  # before the message, so a crash cannot make the next run send it again
                 t_pl = dt.datetime.combine(dt.date.fromisoformat(today), end, NY).astimezone(WARSAW_TZ).strftime("%H:%M")
                 extra = [ln for ln in mood_text.split("\n") if ln]
-                say(notify.signal_html("KUP", sym, pos["name"], entry, stop, pos["target"], details=[
-                    "%d akcji, ryzyko ok. %.0f USD" % (shares, shares * risk),
-                    "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)],
-                    odds=(BACKTEST_WIN, BACKTEST_N), extra=extra), html=True)
+                details = ["%d akcji, ryzyko ok. %.0f USD" % (shares, shares * risk),
+                           "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)]
+                late = (now - dt.datetime.combine(now.date(), end, NY)).total_seconds() / 60
+                if late > 10:  # a missed run caught up: the price in the message is from the breakout
+                    details.append("⚠️ Sygnał spóźniony o %d min, cena teraz może być inna" % late)
+                say(notify.signal_html("KUP", sym, pos["name"], entry, stop, pos["target"], details=details,
+                    odds=odds(sym), extra=extra), html=True)
                 break
     pos = book["open"].get(sym)
     if pos is None or pos["date"] != today:
@@ -291,6 +308,63 @@ def rotation(force=False):
     say("\n".join(lines))
 
 
+# ------------------------------------------------------------------------------ statystyki
+def _usd(x):
+    return ("{:+,.0f} USD".format(x)).replace(",", " ").replace("-", "−")
+
+
+def statystyki():
+    """Per-company backtest statistics, the paper result so far and the 10% / 15% stop variants, to the chat."""
+    o = statystyki_spolek.load_odds()
+    if not o:
+        print("brak paper/odds.json, uruchom statystyki_spolek.py")
+        return
+    led = load_ledger()
+    cl = [t for t in led["orb"]["closed"] if t.get("exit") is not None]
+    a = o["wszystko"]
+    od, do = (dt.date.fromisoformat(x).strftime("%d.%m.%Y") for x in o["okres"])
+    L = ["📊 <b>STATYSTYKI SPÓŁEK (reguła ORB)</b>", "",
+         "<b>Backtest</b> %s–%s, %s transakcji na %d spółkach, po kosztach 0,02%%:" % (
+             od, do, "{:,}".format(a["n"]).replace(",", " "), len(o["spolki"])),
+         "trafione %d%%, wynik %s przy ryzyku 50 USD na transakcję" % (round(100 * a["win"]), _usd(a["usd"]["teraz"])), "",
+         "<b>Spółki z listy bota</b> (transakcje, zyskowne, wynik):"]
+    rows = sorted(WATCHLIST, key=lambda s: -o["spolki"].get(s, {"usd": {"teraz": -1e9}})["usd"]["teraz"])
+    for sym in rows:
+        s = o["spolki"].get(sym)
+        if not s:
+            continue
+        live = [t for t in cl if t["symbol"] == sym]
+        tail = ("; papier: %d tr., %s" % (len(live), _usd(sum(t["usd"] for t in live)))) if live else ""
+        L.append("%s %s: %d tr., %d%%, %s%s" % ("🟩" if s["usd"]["teraz"] > 0 else "🟧", notify.esc(sym), s["n"],
+                                              round(100 * s["win"]), _usd(s["usd"]["teraz"]), tail))
+    L.append("<i>~30 transakcji na spółkę to mało: różnice między spółkami są w dużej części przypadkiem.</i>")
+    if cl:
+        wins = sum(t["usd"] > 0 for t in cl)
+        gross = sum(t["usd"] for t in cl)
+        cost = sum(2 * COST_SIDE * t["entry"] * t["shares"] for t in cl)
+        xtb = sum(2 * XTB_PLN_SIDE * t["entry"] * t["shares"] for t in cl)
+        L += ["", "<b>Papier na żywo</b> %s–%s: %d transakcji, zyskowne %d (%d%%)" % (
+                  cl[0]["date"][8:10] + "." + cl[0]["date"][5:7], cl[-1]["date"][8:10] + "." + cl[-1]["date"][5:7],
+                  len(cl), wins, round(100 * wins / len(cl))),
+              "wynik %s, po kosztach %s, na koncie XTB w PLN ok. %s" % (_usd(gross), _usd(gross - cost), _usd(gross - xtb)),
+              "najgorsza transakcja %s, najlepsza %s" % (_usd(min(t["usd"] for t in cl)), _usd(max(t["usd"] for t in cl)))]
+    L += ["", "<b>Stop-loss 10% lub 15% zamiast obecnego</b> (te same zakupy i cele):",
+          "backtest: obecny %s, 10%% %s, 15%% %s" % (_usd(a["usd"]["teraz"]), _usd(a["usd"]["s10"]), _usd(a["usd"]["s15"])),
+          "najgorsza pojedyncza strata: obecny %s, 10%% %s, 15%% %s" % (
+              _usd(a["worst_usd"]["teraz"]), _usd(a["worst_usd"]["s10"]), _usd(a["worst_usd"]["s15"]))]
+    try:
+        pv = [r for r in statystyki_spolek.paper_variants(cl, lambda s: chart(s, "1mo", "5m")) if r["s10"] is not None]
+        if pv:
+            L.append("papier (%d zakończonych): obecny %s, 10%% %s, 15%% %s" % (
+                len(pv), _usd(sum(r["teraz"] for r in pv)), _usd(sum(r["s10"] for r in pv)), _usd(sum(r["s15"] for r in pv))))
+    except Exception as e:
+        print("warianty papieru:", e)
+    L += ["<i>W ciągu jednej sesji akcje rzadko spadają o 10%, więc taki stop prawie nie działa: strata rośnie, "
+          "bo słabe pozycje trzymamy do końca dnia.</i>", "",
+          "<i>Dane 5-minutowe są dostępne tylko z ostatnich miesięcy, nie z lat. Nie porada inwestycyjna.</i>"]
+    say("\n".join(L), html=True)
+
+
 # ------------------------------------------------------------------------------ summary
 def summary():
     led = load_ledger()
@@ -324,6 +398,8 @@ if __name__ == "__main__":
         rotation(force="--force" in sys.argv)
     elif cmd == "summary":
         summary()
+    elif cmd == "statystyki":
+        statystyki()
     elif cmd == "cel":  # where messages go now; the log says only group or private chat, never the number
         chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
         print("grupa:", "tak" if chat.startswith("-") else "nie (prywatny czat)")
@@ -333,7 +409,7 @@ if __name__ == "__main__":
     elif cmd == "demo":  # one example of each message, to see the format
         say(notify.signal_html("KUP", "XOM", full_name("XOM"), 155.35, 154.50, 157.05, details=[
             "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "58 akcji, ryzyko ok. 49 USD",
-            "Wybicie o 10:05 w Nowym Jorku (16:05 w Polsce)"], odds=(BACKTEST_WIN, BACKTEST_N),
+            "Wybicie o 10:05 w Nowym Jorku (16:05 w Polsce)"], odds=odds("XOM"),
             extra=["Nastroje: pozytywny; StockTwits 71% byków (5/7)"]), html=True)
         say(notify.signal_html("SPRZEDAJ", "XOM", full_name("XOM"), 157.05, details=[
             "PRZYKŁAD wyglądu wiadomości, to nie jest sygnał", "Powód: cel osiągnięty",

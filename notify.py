@@ -176,9 +176,11 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
     if levels or details:
         parts.append("\n".join(levels + [esc(d) for d in details]))
     if odds:
-        win, n = odds
-        parts.append("🟩 Zysk w historii: %d%% podobnych transakcji\n🟧 Strata w historii: %d%% podobnych transakcji\n"
-                     "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (round(100 * win), 100 - round(100 * win), "{:,}".format(n).replace(",", " ")))
+        win, n = odds[0], odds[1]
+        src = odds[2] if len(odds) > 2 else "podobnych"
+        parts.append("🟩 Zysk w historii: %d%% transakcji %s\n🟧 Strata w historii: %d%% transakcji %s\n"
+                     "<i>(backtest na %s transakcjach, nie prognoza)</i>" % (
+                         round(100 * win), esc(src), 100 - round(100 * win), esc(src), "{:,}".format(n).replace(",", " ")))
     if extra:
         bold = lambda e: "<b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
         parts.append("\n".join(bold(e) for e in extra))
