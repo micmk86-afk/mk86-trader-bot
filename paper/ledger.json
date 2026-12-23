@@ -1,23 +1,6 @@
 {
  "orb": {
   "open": {
-   "UNH": {
-    "symbol": "UNH",
-    "date": "2026-12-23",
-    "time": "09:55",
-    "entry": 349.114990234375,
-    "stop": 345.77,
-    "target": 355.8,
-    "shares": 14,
-    "bar": 4,
-    "bar_ts": "2026-12-23T09:50:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 4,
-    "st_bear": 0,
-    "news_score": 1,
-    "macro": [],
-    "name": "UnitedHealth Group Incorporated"
-   },
    "AVGO": {
     "symbol": "AVGO",
     "date": "2026-12-23",
@@ -102,23 +85,6 @@
     "news_score": 5,
     "macro": [],
     "name": "Coinbase Global, Inc."
-   },
-   "NVDA": {
-    "symbol": "NVDA",
-    "date": "2026-12-23",
-    "time": "12:30",
-    "entry": 136.58999633789062,
-    "stop": 135.09,
-    "target": 139.59,
-    "shares": 33,
-    "bar": 35,
-    "bar_ts": "2026-12-23T12:25:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 18,
-    "st_bear": 1,
-    "news_score": 14,
-    "macro": [],
-    "name": "NVIDIA Corporation"
    },
    "JPM": {
     "symbol": "JPM",
@@ -651,6 +617,48 @@
     "why": "stop-loss",
     "R": -1.0,
     "usd": -46.966064453124545
+   },
+   {
+    "symbol": "NVDA",
+    "date": "2026-12-23",
+    "time": "12:30",
+    "entry": 136.58999633789062,
+    "stop": 135.09,
+    "target": 139.59,
+    "shares": 33,
+    "bar": 35,
+    "bar_ts": "2026-12-23T12:25:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 18,
+    "st_bear": 1,
+    "news_score": 14,
+    "macro": [],
+    "name": "NVIDIA Corporation",
+    "exit": 139.59,
+    "why": "cel osi\u0105gni\u0119ty",
+    "R": 2.000007324236638,
+    "usd": 99.00012084960949
+   },
+   {
+    "symbol": "UNH",
+    "date": "2026-12-23",
+    "time": "09:55",
+    "entry": 349.114990234375,
+    "stop": 345.77,
+    "target": 355.8,
+    "shares": 14,
+    "bar": 4,
+    "bar_ts": "2026-12-23T09:50:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 4,
+    "st_bear": 0,
+    "news_score": 1,
+    "macro": [],
+    "name": "UnitedHealth Group Incorporated",
+    "exit": 345.77,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -46.829863281250255
    }
   ],
   "done": {

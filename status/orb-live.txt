@@ -1,2 +1,2 @@
-2026-12-23 18:02 UTC  job=orb
-wyslane: nic
+2026-12-23 18:10 UTC  job=orb
+wyslane: Telegram, Telegram
