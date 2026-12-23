@@ -57,7 +57,8 @@ def daily_bars():
 
 def all_sessions():
     """Sesje każdej spółki: stare pliki data/ (60 dni do 18.12.2026) i codzienne data-5m/; data-5m wygrywa."""
-    files = {f[:-8]: f for f in os.listdir(os.path.join(HERE, "data")) if f.endswith(".json.gz")}
+    d = os.path.join(HERE, "data")  # tylko lokalnie; na GitHubie wszystko jest w data-5m/
+    files = {f[:-8]: f for f in os.listdir(d) if f.endswith(".json.gz")} if os.path.isdir(d) else {}
     daily = daily_bars()
     out = {}
     for sym in sorted(set(files) | set(daily)):
