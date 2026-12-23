@@ -1,0 +1,7 @@
+Sesje: 2026-09-25 – 2026-12-22 (61 dni), spółek: 257
+B2 SPY > średnia 20                              dni=20 n= 2870  średnio +0.015R  CI [-0.138, +0.165]  baza -0.056R  trafność 44%  → odpada
+B3 VIX < 20                                      dni=38 n= 5139  średnio -0.069R  CI [-0.172, +0.036]  baza -0.056R  trafność 41%  → odpada
+B4 dobre spółki (ocena w 2. połowie, 111 spółek) dni=31 n= 1909  średnio -0.096R  CI [-0.279, +0.074]  baza -0.082R  trafność 40%  → odpada
+B5 bez dni makro (tylko od 4.12)                 dni=10 n= 1419  średnio +0.084R  CI [-0.270, +0.359]  baza -0.060R  trafność 46%  → odpada
+B6 wyjście po 60 min                             dni=61 n= 8496  średnio -0.058R  CI [-0.130, +0.015]  baza -0.056R  trafność 45%  → odpada
+B7 gra na spadek                                 dni=61 n= 8547  średnio +0.037R  CI [-0.116, +0.186]  baza -0.056R  trafność 44%  → odpada

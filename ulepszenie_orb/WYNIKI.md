@@ -15,3 +15,19 @@ Dane: 47 sesji z pomiarami (15.10–22.12.2026, po 14 sesjach rozgrzewki), 233 s
 - Przy prowizji 0,2% na stronę każdy wariant traci wyraźnie: dla gry dziennej koszt jest ważniejszy niż reguła wejścia.
 
 Nic nie zmienia się w bocie.
+
+## B2–B7: filtry i warianty ORB (23.12.2026, `filtry.py`, 61 sesji, 257 spółek, koszt 0,02% za stronę)
+Przedziały ufności z losowania całych dni. Baza: −0,056R na transakcję.
+
+| Pomysł | Dni | Średnio | 95% CI | Werdykt |
+|---|---|---|---|---|
+| B2 tylko gdy SPY > średnia 20 sesji | 20 | +0,015R | [−0,138; +0,165] | odpada (niepewne) |
+| B3 tylko gdy VIX < 20 | 38 | −0,069R | [−0,172; +0,036] | odpada |
+| B4 spółki z dobrą historią (wybór w 1. połowie, ocena w 2.) | 31 | −0,096R | [−0,279; +0,074] | odpada: dobra przeszłość nie przeszła na przyszłość |
+| B5 bez dni CPI/Fed/rynku pracy | 10 | +0,084R | [−0,270; +0,359] | odpada (za mało dni) |
+| B6 wyjście po 60 minutach | 61 | −0,058R | [−0,130; +0,015] | odpada |
+| B7 gra na spadek (przebicie dołem) | 61 | +0,037R | [−0,116; +0,186] | odpada (niepewne; w XTB tylko przez CFD) |
+
+Uwaga do własnej metody: przy losowaniu pojedynczych transakcji B5 i B7 wyglądały na „przechodzące”
+(CI powyżej zera). Po losowaniu całych dni pewność znika — wszystkie spółki jednego dnia zależą od rynku.
+B2 i B7 mają dodatnią średnią: sprawdzimy je ponownie na nowych sesjach (`--od=2026-12-24`, po 60 sesjach).
