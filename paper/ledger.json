@@ -18,23 +18,6 @@
     "macro": [],
     "name": "UnitedHealth Group Incorporated"
    },
-   "NFLX": {
-    "symbol": "NFLX",
-    "date": "2026-12-23",
-    "time": "10:00",
-    "entry": 64.06999969482422,
-    "stop": 63.72,
-    "target": 64.77,
-    "shares": 142,
-    "bar": 5,
-    "bar_ts": "2026-12-23T09:55:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 10,
-    "st_bear": 1,
-    "news_score": 4,
-    "macro": [],
-    "name": "Netflix, Inc."
-   },
    "AVGO": {
     "symbol": "AVGO",
     "date": "2026-12-23",
@@ -575,6 +558,27 @@
     "why": "stop-loss",
     "R": -1.0,
     "usd": -49.88008850097661
+   },
+   {
+    "symbol": "NFLX",
+    "date": "2026-12-23",
+    "time": "10:00",
+    "entry": 64.06999969482422,
+    "stop": 63.72,
+    "target": 64.77,
+    "shares": 142,
+    "bar": 5,
+    "bar_ts": "2026-12-23T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 10,
+    "st_bear": 1,
+    "news_score": 4,
+    "macro": [],
+    "name": "Netflix, Inc.",
+    "exit": 64.77,
+    "why": "cel osi\u0105gni\u0119ty",
+    "R": 2.0000026157946738,
+    "usd": 99.40004333496037
    }
   ],
   "done": {
