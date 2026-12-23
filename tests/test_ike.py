@@ -31,6 +31,12 @@ def main():
     for k in px: px[k] *= 1.25                        # recovery to a new peak resets the alerts
     ike.dzien(dt.date(2027, 2, 18)); assert ike.wczytaj()["stan"]["alerty"] == []
     ike.stan(); assert "stan portfela" in sent[-1]
+    assert "Wpłacone w 2027: 1 000,00 zł" in sent[2] or any("Wpłacone w 2027: 1 000,00 zł" in t for t in sent), sent
+    n = len(sent); ike.dzien(dt.date(2027, 3, 1)); assert len(sent) == n + 1 and "raport miesięczny" in sent[-1]
+    ike.dzien(dt.date(2027, 3, 2)); assert len(sent) == n + 1               # one report a month
+    ike.dzien(dt.date(2027, 12, 10)); assert "ostatnia wpłata liczona do limitu 2027" in sent[-1], sent[-1]
+    c = ike.wczytaj(); del c["stan"]["wplaty_rok"]; del c["limity"]; ike.zapisz(c)
+    assert ike.wczytaj()["stan"]["wplaty_rok"] == {} and "2027" in ike.wczytaj()["limity"]   # older file still loads
     print("test_ike: OK,", len(sent), "wiadomości")
     print(sent[1])
 

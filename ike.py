@@ -33,15 +33,27 @@ DOMYSLNE = {
               "ETFBTBSP.WA": "Beta ETF Obligacji Skarbowych (polskie obligacje)",
               "XEON.DE": "Xtrackers EUR Overnight (euro-gotówka)"},
     "progi_spadku": [0.05, 0.10],
+    # roczne limity wpłat (obwieszczenia MRPiPS): IKE, IKZE dla osób bez działalności
+    "limity": {"2026": {"IKE": 28260, "IKZE": 11304}, "2027": {"IKE": 30099, "IKZE": 12039.60}},
     "stan": {"jednostki": {}, "wplaty_zl": 0.0, "jednostki_portfela": 0.0, "szczyt_ceny": 0.0,
-             "ostatnia_wplata": None, "alerty": []},
+             "ostatnia_wplata": None, "alerty": [], "wplaty_rok": {}, "raport_miesiac": None},
 }
+
+
+def _uzupelnij(c):
+    """Older ike.json files lack the newer keys."""
+    d = json.loads(json.dumps(DOMYSLNE))
+    for k, v in d.items():
+        c.setdefault(k, v)
+    for k, v in d["stan"].items():
+        c["stan"].setdefault(k, v)
+    return c
 
 
 def wczytaj():
     if os.path.exists(PLIK):
         with open(PLIK) as f:
-            return json.load(f)
+            return _uzupelnij(json.load(f))
     return json.loads(json.dumps(DOMYSLNE))
 
 
@@ -126,6 +138,15 @@ def dzien(dzis=None):
         st["jednostki_portfela"] += c["kwota_zl"] / cena_j
         st["wplaty_zl"] += c["kwota_zl"]
         st["ostatnia_wplata"] = dzis.strftime("%Y-%m")
+        rok = str(dzis.year)
+        st["wplaty_rok"][rok] = st["wplaty_rok"].get(rok, 0) + c["kwota_zl"]
+        lim = c["limity"].get(rok)
+        if lim:  # A5: the yearly deposit limit (the plan's deposits go to IKE first, then IKZE)
+            L += ["", "📏 Wpłacone w %s: %s; limit IKE %s, IKZE %s" % (
+                rok, zl(st["wplaty_rok"][rok]), zl(lim["IKE"]), zl(lim["IKZE"]))]
+            if dzis.month == 12:
+                L.append("To ostatnia wpłata liczona do limitu %s. Wpłata na IKZE do 31.12 obniża podatek za ten rok "
+                         "(odliczenie w PIT)." % rok)
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
               "Jeśli kupisz inaczej, napisz mi, a poprawię stan.</i>"]
@@ -151,16 +172,23 @@ def dzien(dzis=None):
     zapisz(c)
     for m in msgs:
         wyslij(m)
+    miesiac = dzis.strftime("%Y-%m")
+    if (not msgs and dzis.weekday() < 5 and dzis.day <= 7 and st["wplaty_zl"]   # A6: first working day of the month
+            and st.get("raport_miesiac") != miesiac):
+        c["stan"]["raport_miesiac"] = miesiac
+        zapisz(c)
+        stan(tytul="📒 <b>IKE/IKZE: raport miesięczny</b>")
+        return
     if not msgs:
         print("IKE: bez wiadomości, wartość %s" % zl(wart))
 
 
-def stan():
+def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
     c = wczytaj()
     st = c["stan"]
     ceny = ceny_pln(c["podzial"])
     wart = wartosc(c, ceny)
-    L = ["📒 <b>IKE/IKZE: stan portfela</b>", ""]
+    L = [tytul, ""]
     if not st["wplaty_zl"]:
         L.append("Jeszcze bez wpłat. Pierwsze przypomnienie przyjdzie %d. dnia miesiąca." % c["dzien_wplaty"])
     else:
