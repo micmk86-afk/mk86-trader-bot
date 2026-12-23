@@ -41,3 +41,12 @@ jest zapisywana z 0 akcji i liczy się tylko do statystyki w R.
 **Progi werdyktu się nie zmieniają:** średni wynik w R i porównanie z SPY liczone są dalej jak zapisano wyżej
 (ryzyko 50 USD na transakcję). Werdykt pokazuje dodatkowo realny wynik konta w USD.
 Transakcje są w USD; przewalutowanie z PLN dotyczy tylko wpłat i wypłat, więc kwoty w zł są wyłącznie informacją.
+
+## Zapisane 23.12.2026: rezygnujemy z CFD i opcji
+- **CFD:** według XTB 79% rachunków detalicznych traci na CFD; nasz ORB z dźwignią (dawna wielkość pozycji)
+  stracił 39,6% konta w 61 sesjach. Nie używamy CFD w żadnej formie.
+- **Opcje (XTB od 2.12.2026):** brak darmowej historii cen opcji, więc nie da się ich uczciwie przetestować;
+  dźwignia i codzienna utrata wartości czasowej. Nie używamy.
+- **Prowizja XTB:** 0% do 100 000 EUR obrotu miesięcznie, powyżej 0,2% (min. 10 EUR za zlecenie). Gra dzienna
+  nawet na koncie 5 000 USD przekracza ten limit, co w teście dało −92,7% konta w 61 sesjach.
+- Dodatkowa reguła do oceny na nowych danych: `ulepszenie_orb/POZNE_WEJSCIA.md`.

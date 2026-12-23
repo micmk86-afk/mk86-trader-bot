@@ -136,6 +136,12 @@ def build(led, spy=None):
         for h in hist:
             eq *= 1 + h["return"]
         lines.append("Rotacja ETF: %d mies., %+.1f%%" % (len(hist), 100 * (eq - 1)))
+    try:  # pre-registered extra rule, judged only on sessions from 24.12.2026 (ulepszenie_orb/POZNE_WEJSCIA.md)
+        sys.path.insert(0, os.path.join(HERE, "ulepszenie_orb"))
+        import pozne_wejscia
+        lines += pozne_wejscia.evaluate()
+    except Exception as e:
+        lines.append("Reguła „późne wejścia”: nie udało się policzyć (%s)" % type(e).__name__)
     lines += ["", "WERDYKT: %s" % verdict, "Dlaczego: %s" % why]
     if verdict.startswith("TAK"):
         lines.append("Jeśli już, to tylko kwota, której stratę zniesiesz, na koncie w USD, i dalej z limitem straty dziennej.")
