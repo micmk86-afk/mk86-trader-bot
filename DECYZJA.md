@@ -50,3 +50,9 @@ Transakcje są w USD; przewalutowanie z PLN dotyczy tylko wpłat i wypłat, wię
 - **Prowizja XTB:** 0% do 100 000 EUR obrotu miesięcznie, powyżej 0,2% (min. 10 EUR za zlecenie). Gra dzienna
   nawet na koncie 5 000 USD przekracza ten limit, co w teście dało −92,7% konta w 61 sesjach.
 - Dodatkowa reguła do oceny na nowych danych: `ulepszenie_orb/POZNE_WEJSCIA.md`.
+
+## Dodane 23.12.2026: dzienny limit straty −3R (tylko obserwacja)
+Pomysł z ochron „StoplossGuard” i „MaxDrawdown” we Freqtrade: gdy straty z zamkniętych transakcji dnia sięgną
+−3R, wiadomość KUP mówi, że na prawdziwym koncie trzeba skończyć na ten dzień. Papier dalej zapisuje transakcje
+(oznaczone „po_limicie”), żeby statystyka była pełna, a werdykt pokazuje, jak wypadły transakcje po limicie.
+Progi werdyktu się nie zmieniają. Limit −3R ustalony z góry, bez dopasowywania do danych.

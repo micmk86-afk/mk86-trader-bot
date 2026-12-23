@@ -1,0 +1,38 @@
+"""Test asystenta IKE na sztucznych cenach: wpłaty, podział, ostrzeżenia 5% i 10%."""
+import datetime as dt, os, sys, tempfile
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import ike
+
+def main():
+    ike.PLIK = os.path.join(tempfile.mkdtemp(), "ike.json")
+    sent = []
+    ike.notify.send = lambda t, html=False: sent.append(t) or "test"
+    px = {"VWCE.DE": 600.0, "ETFBTBSP.WA": 230.0, "XEON.DE": 600.0}
+    ike.ceny_pln = lambda syms: dict(px)
+    ike.dzien(dt.date(2027, 1, 9))                    # before the deposit day: nothing
+    assert not sent, sent
+    ike.dzien(dt.date(2027, 1, 11))                   # 10th was a Sunday-like miss: first working day after
+    assert len(sent) == 1 and "dzień wpłaty" in sent[0], sent
+    c = ike.wczytaj(); v = ike.wartosc(c, px)
+    assert abs(v - 500) < 1e-6, v
+    ike.dzien(dt.date(2027, 1, 12))                   # same month: no second reminder
+    assert len(sent) == 1
+    px["VWCE.DE"] *= 1.5                              # stocks up: next money should go to bonds/cash only
+    ike.dzien(dt.date(2027, 2, 10))
+    c = ike.wczytaj()
+    assert c["stan"]["jednostki"]["VWCE.DE"] * 1 == c["stan"]["jednostki"]["VWCE.DE"]
+    share = c["stan"]["jednostki"]["VWCE.DE"] * px["VWCE.DE"] / ike.wartosc(c, px)
+    assert abs(share - 0.25) < 0.01, share            # contribution restored the 25% weight
+    for k in px: px[k] *= 0.94                        # -6%: one warning
+    ike.dzien(dt.date(2027, 2, 15)); assert "spadek portfela 6%" in sent[-1], sent[-1]
+    n = len(sent); ike.dzien(dt.date(2027, 2, 16)); assert len(sent) == n   # no repeat
+    for k in px: px[k] *= 0.95                        # about -10.7%: the limit message
+    ike.dzien(dt.date(2027, 2, 17)); assert "⛔" in sent[-1], sent[-1]
+    for k in px: px[k] *= 1.25                        # recovery to a new peak resets the alerts
+    ike.dzien(dt.date(2027, 2, 18)); assert ike.wczytaj()["stan"]["alerty"] == []
+    ike.stan(); assert "stan portfela" in sent[-1]
+    print("test_ike: OK,", len(sent), "wiadomości")
+    print(sent[1])
+
+if __name__ == "__main__":
+    main()

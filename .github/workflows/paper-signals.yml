@@ -11,13 +11,14 @@ on:
     - cron: "52 21 * * 5"         # weekly summary on Friday
     - cron: "7 14 * * 1-5"        # news and social mood for the watchlist before the open
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
+    - cron: "41 8 * * 1-5"        # IKE/IKZE plan: reminder on the deposit day, warning at a 5% / 10% drop
   push:                           # a code change runs a test summary only when its message holds [test]
     branches: [main]
     paths-ignore: ["paper/**", "status/**", "data-5m/**"]
   workflow_dispatch:
     inputs:
       job:
-        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel or statystyki (ORB runs on its own in orb-live.yml)"
+        description: "orb, rotation, summary, verdict, collect, demo, grupa, cel, statystyki, ike or ike-stan (ORB runs on its own in orb-live.yml)"
         default: summary
 
 permissions:
@@ -48,6 +49,7 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "52 21 * * 5" ]; then job=summary
           elif [ "${{ github.event.schedule }}" = "47 21 28 * *" ]; then job=verdict
           elif [ "${{ github.event.schedule }}" = "7 14 * * 1-5" ]; then job=collect
+          elif [ "${{ github.event.schedule }}" = "41 8 * * 1-5" ]; then job=ike
           else job=summary; fi
           echo "job=$job" >> "$GITHUB_OUTPUT"
       - name: Run
@@ -67,7 +69,11 @@ jobs:
         run: |
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
-          for f in paper/ledger.json paper/sentiment.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in paper/ledger.json paper/sentiment.json paper/ike.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "paper ledger update"
-          git push
+          for i in 1 2 3; do   # orb-live and dane-5m push to main too: rebase and retry instead of failing
+            if git pull -q --rebase origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1

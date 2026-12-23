@@ -38,6 +38,7 @@ RISK_ETFS = ["SPY", "QQQ", "IWM", "DIA", "MDY", "EFA", "EEM", "VGK", "EWJ", "HYG
              "DBC", "USO", "VNQ", "XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB"]
 RISK_USD = 50.0        # paper risk per ORB trade
 ACCOUNT_USD = 5000.0   # paper account: shares are bought only with the cash not already in open positions
+DAY_LOSS_LIMIT_R = -3.0  # observation only (DECYZJA.md 23.12.2026): a real account would stop for the day here
 OR_MIN, TARGET_R = 15, 2.0
 BACKTEST_WIN, BACKTEST_N = 0.407, 7436   # WYNIKI.md: share of winning ORB trades in the backtest
 COST_SIDE = 0.0002   # cost per side on a USD account (spread); PLN conversion happens only on deposits/withdrawals
@@ -272,6 +273,12 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                         else "Brak wolnej gotówki na koncie %.0f USD: transakcja liczona tylko do statystyki (w R)" % ACCOUNT_USD)
                 details = [size,
                            "Wybicie o %s w Nowym Jorku (%s w Polsce)" % (pos["time"], t_pl)]
+                day_r = sum(t["R"] for t in book["closed"] if t["date"] == today and t.get("R") is not None)
+                if day_r <= DAY_LOSS_LIMIT_R:  # paper keeps trading for the statistics, the message says stop
+                    pos["po_limicie"] = True
+                    save_ledger(led)
+                    details.append(("⛔ Dzienny limit straty osiągnięty (dziś %.1fR): na prawdziwym koncie dziś już "
+                                    "nie wchodź" % day_r).replace(".", ","))
                 late = (now - dt.datetime.combine(now.date(), end, NY)).total_seconds() / 60
                 if late > 10:  # a missed run caught up: the price in the message is from the breakout
                     details.append("⚠️ Sygnał spóźniony o %d min, cena teraz może być inna" % late)
@@ -424,6 +431,9 @@ if __name__ == "__main__":
         summary()
     elif cmd == "statystyki":
         statystyki()
+    elif cmd in ("ike", "ike-stan"):  # the IKE/IKZE plan assistant (ike.py) shares this workflow and its secrets
+        import ike
+        ike.dzien() if cmd == "ike" else ike.stan()
     elif cmd == "cel":  # where messages go now; the log says only group or private chat, never the number
         chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
         print("grupa:", "tak" if chat.startswith("-") else "nie (prywatny czat)")

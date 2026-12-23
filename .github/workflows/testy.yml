@@ -1,0 +1,26 @@
+name: testy
+
+# Każda zmiana kodu uruchamia testy: papierowy ORB na sztucznych świecach, zgodność bota na żywo z backtestem
+# (bez zaglądania w przyszłość) na prawdziwych sesjach z data-5m/ i asystent IKE/IKZE. Nic nie wysyła.
+on:
+  push:
+    branches: [main]
+    paths: ["**.py", ".github/workflows/**"]
+  workflow_dispatch:
+
+jobs:
+  testy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testy
+        env:
+          N_SESJI: "300"
+        run: |
+          python3 tests/test_paper.py
+          python3 tests/test_ike.py
+          python3 tests/test_bez_przyszlosci.py

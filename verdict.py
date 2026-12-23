@@ -136,6 +136,11 @@ def build(led, spy=None):
         for h in hist:
             eq *= 1 + h["return"]
         lines.append("Rotacja ETF: %d mies., %+.1f%%" % (len(hist), 100 * (eq - 1)))
+    after = [r for t, r in zip(cl, r2) if t.get("po_limicie")]
+    if after:  # observation only: trades the daily loss limit would have skipped (DECYZJA.md 23.12.2026)
+        before = [r for t, r in zip(cl, r2) if not t.get("po_limicie")]
+        lines.append("Dzienny limit straty −3R (obserwacja): %d transakcji po limicie, średnio %+.3fR; pozostałe %+.3fR" % (
+            len(after), statistics.fmean(after), statistics.fmean(before) if before else 0))
     try:  # pre-registered extra rule, judged only on sessions from 24.12.2026 (ulepszenie_orb/POZNE_WEJSCIA.md)
         sys.path.insert(0, os.path.join(HERE, "ulepszenie_orb"))
         import pozne_wejscia

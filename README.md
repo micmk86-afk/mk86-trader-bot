@@ -44,3 +44,10 @@ Ostatni test automatyczny: zobacz `status/last-run.txt`.
 - `statystyki_spolek.py` przelicza z tego `paper/odds.json`: odsetek zyskownych transakcji ORB osobno dla każdej spółki
   (od 30 transakcji), inaczej dla jej branży. Z tego bierze wiadomość KUP.
 - `python3 paper.py statystyki` wysyła zestawienie spółek, wynik papieru i warianty stopu 10% / 15%.
+
+## Asystent planu IKE/IKZE (`ike.py`)
+- Codziennie rano (workflow `paper-signals`, zadanie `ike`): w dniu wpłaty (domyślnie 10., albo pierwszy dzień roboczy po nim)
+  wysyła, co kupić za 500 zł: 25% VWCE (akcje świata), 35% ETFBTBSP (polskie obligacje), 40% XEON (euro-gotówka).
+  Wpłaty idą najpierw tam, gdzie brakuje do podziału. Ostrzega przy spadku portfela o 5% i 10% od szczytu.
+- Ustawienia i stan: `paper/ike.json` (tworzony przy pierwszym uruchomieniu). Stan portfela: zadanie `ike-stan`.
+- Testy: `tests/` (uruchamiane przez workflow `testy`). Porównanie z innymi projektami: `PORÓWNANIE.md`.
