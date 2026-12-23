@@ -1,23 +1,6 @@
 {
  "orb": {
   "open": {
-   "INTC": {
-    "symbol": "INTC",
-    "date": "2026-12-23",
-    "time": "09:50",
-    "entry": 56.650001525878906,
-    "stop": 55.79,
-    "target": 58.37,
-    "shares": 58,
-    "bar": 3,
-    "bar_ts": "2026-12-23T09:45:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 5,
-    "st_bear": 2,
-    "news_score": 19,
-    "macro": [],
-    "name": "Intel Corporation"
-   },
    "UNH": {
     "symbol": "UNH",
     "date": "2026-12-23",
@@ -68,23 +51,6 @@
     "news_score": 8,
     "macro": [],
     "name": "Broadcom Inc."
-   },
-   "AMD": {
-    "symbol": "AMD",
-    "date": "2026-12-23",
-    "time": "10:15",
-    "entry": 479.1600036621094,
-    "stop": 473.26,
-    "target": 490.96,
-    "shares": 8,
-    "bar": 8,
-    "bar_ts": "2026-12-23T10:10:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 15,
-    "st_bear": 1,
-    "news_score": 2,
-    "macro": [],
-    "name": "Advanced Micro Devices, Inc."
    },
    "DIS": {
     "symbol": "DIS",
@@ -567,6 +533,48 @@
     "why": "stop-loss",
     "R": -1.0,
     "usd": -49.82995971679685
+   },
+   {
+    "symbol": "AMD",
+    "date": "2026-12-23",
+    "time": "10:15",
+    "entry": 479.1600036621094,
+    "stop": 473.26,
+    "target": 490.96,
+    "shares": 8,
+    "bar": 8,
+    "bar_ts": "2026-12-23T10:10:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 15,
+    "st_bear": 1,
+    "news_score": 2,
+    "macro": [],
+    "name": "Advanced Micro Devices, Inc.",
+    "exit": 473.26,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -47.20002929687507
+   },
+   {
+    "symbol": "INTC",
+    "date": "2026-12-23",
+    "time": "09:50",
+    "entry": 56.650001525878906,
+    "stop": 55.79,
+    "target": 58.37,
+    "shares": 58,
+    "bar": 3,
+    "bar_ts": "2026-12-23T09:45:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 2,
+    "news_score": 19,
+    "macro": [],
+    "name": "Intel Corporation",
+    "exit": 55.79,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -49.88008850097661
    }
   ],
   "done": {
