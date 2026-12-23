@@ -85,6 +85,23 @@
     "news_score": 1,
     "macro": [],
     "name": "Tesla, Inc."
+   },
+   "COIN": {
+    "symbol": "COIN",
+    "date": "2026-12-23",
+    "time": "11:40",
+    "entry": 97.69499969482422,
+    "stop": 96.71,
+    "target": 99.66,
+    "shares": 50,
+    "bar": 25,
+    "bar_ts": "2026-12-23T11:35:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 11,
+    "st_bear": 4,
+    "news_score": 5,
+    "macro": [],
+    "name": "Coinbase Global, Inc."
    }
   },
   "closed": [
@@ -605,7 +622,7 @@
   "done": {
    "NFLX": "2026-12-23",
    "XOM": "2026-12-23",
-   "COIN": "2026-12-21",
+   "COIN": "2026-12-23",
    "AAPL": "2026-12-21",
    "MSFT": "2026-12-22",
    "META": "2026-12-22",
