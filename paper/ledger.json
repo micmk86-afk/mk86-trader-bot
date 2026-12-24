@@ -197,34 +197,6 @@
     "branza": "Financial Services",
     "name": "Coinbase Global, Inc."
    },
-   "XOM": {
-    "symbol": "XOM",
-    "date": "2026-12-24",
-    "time": "10:10",
-    "entry": 160.22999572753906,
-    "stop": 159.71,
-    "target": 161.27,
-    "shares": 0,
-    "bar": 7,
-    "bar_ts": "2026-12-24T10:05:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 2,
-    "st_bear": 1,
-    "news_score": 2,
-    "macro": [],
-    "cena_sygnal": 160.19,
-    "kontekst": {
-     "vix": 15.35,
-     "spx_nad_20": true,
-     "spx_nad_50": true,
-     "spx_nad_200": true,
-     "spx_1d": 0.54,
-     "szerokosc_20": 0.73,
-     "rentownosc_10l": 5.03
-    },
-    "branza": "Energy",
-    "name": "ExxonMobil Holdings Corporation"
-   },
    "LLY": {
     "symbol": "LLY",
     "date": "2026-12-24",
@@ -252,6 +224,34 @@
     },
     "branza": "Healthcare",
     "name": "Eli Lilly and Company"
+   },
+   "NFLX": {
+    "symbol": "NFLX",
+    "date": "2026-12-24",
+    "time": "11:10",
+    "entry": 65.63500213623047,
+    "stop": 65.2,
+    "target": 66.51,
+    "shares": 2,
+    "bar": 19,
+    "bar_ts": "2026-12-24T11:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 9,
+    "st_bear": 1,
+    "news_score": 5,
+    "macro": [],
+    "cena_sygnal": 65.685,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Communication Services",
+    "name": "Netflix, Inc."
    }
   },
   "closed": [
@@ -1031,10 +1031,44 @@
     "usd": 0.6800061035156375,
     "usdpln": 4.129,
     "usdpln_nbp": 4.1542
+   },
+   {
+    "symbol": "XOM",
+    "date": "2026-12-24",
+    "time": "10:10",
+    "entry": 160.22999572753906,
+    "stop": 159.71,
+    "target": 161.27,
+    "shares": 0,
+    "bar": 7,
+    "bar_ts": "2026-12-24T10:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 2,
+    "st_bear": 1,
+    "news_score": 2,
+    "macro": [],
+    "cena_sygnal": 160.19,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Energy",
+    "name": "ExxonMobil Holdings Corporation",
+    "exit": 159.71,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -0.0,
+    "usdpln": 4.1302,
+    "usdpln_nbp": 4.1542
    }
   ],
   "done": {
-   "NFLX": "2026-12-23",
+   "NFLX": "2026-12-24",
    "XOM": "2026-12-24",
    "COIN": "2026-12-24",
    "AAPL": "2026-12-24",
