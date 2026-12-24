@@ -135,6 +135,32 @@ def postep(c):
                                        zl(st["wplaty_zl"]).replace(",00", ""))
 
 
+def wielkanoc(rok):
+    """Easter Sunday (Gregorian, anonymous algorithm)."""
+    a, b, c = rok % 19, rok // 100, rok % 100
+    d, e = b // 4, b % 4
+    g = (8 * b + 13) // 25
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 19 * l) // 433
+    mies = (h + l - 7 * m + 90) // 25
+    return dt.date(rok, mies, (h + l - 7 * m + 33 * mies + 19) % 32)
+
+
+def swieta_gpw(rok):
+    """Days the Warsaw exchange is closed besides weekends (fixed holidays, Good Friday, Easter Monday, Corpus Christi,
+    Christmas Eve and New Year's Eve)."""
+    w = wielkanoc(rok)
+    stale = [(1, 1), (1, 6), (5, 1), (5, 3), (8, 15), (11, 1), (11, 11), (12, 24), (12, 25), (12, 26), (12, 31)]
+    return {dt.date(rok, m, d) for m, d in stale} | {w - dt.timedelta(days=2), w + dt.timedelta(days=1),
+                                                      w + dt.timedelta(days=60)}
+
+
+def roboczy(d):
+    return d.weekday() < 5 and d not in swieta_gpw(d.year)
+
+
 def nastepna_wplata(c, dzis):
     """The next deposit reminder date (the deposit day, moved to Monday at a weekend)."""
     dzis = max(dzis, dt.date.fromisoformat(c.get("start", "2000-01-01")))
@@ -142,7 +168,7 @@ def nastepna_wplata(c, dzis):
     if c["stan"]["ostatnia_wplata"] == dzis.strftime("%Y-%m") or dzis.day > c["dzien_wplaty"]:
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     d = dt.date(y, m, c["dzien_wplaty"])
-    while d.weekday() >= 5:
+    while not roboczy(d):
         d += dt.timedelta(days=1)
     return d
 
@@ -176,7 +202,7 @@ def plan_zakupu(c, ceny):
 
 def czy_dzien_wplaty(c, dzis):
     """Dzień wpłaty albo pierwszy dzień roboczy po nim, raz w miesiącu."""
-    return (dzis >= dt.date.fromisoformat(c.get("start", "2000-01-01")) and dzis.weekday() < 5 and dzis.day >= c["dzien_wplaty"]
+    return (dzis >= dt.date.fromisoformat(c.get("start", "2000-01-01")) and roboczy(dzis) and dzis.day >= c["dzien_wplaty"]
             and c["stan"]["ostatnia_wplata"] != dzis.strftime("%Y-%m"))
 
 
@@ -194,7 +220,9 @@ def dzien(dzis=None):
     st = c["stan"]
     ceny = ceny_pln(c["podzial"])
     msgs = []
+    stala_kwota = c["kwota_zl"]
     if czy_dzien_wplaty(c, dzis):
+        c["kwota_zl"] = st.get("kwota_jednorazowa", {}).get(dzis.strftime("%Y-%m"), stala_kwota)   # /kwota
         plan = plan_zakupu(c, ceny)
         wart0 = wartosc(c, ceny)
         cena_j = wart0 / st["jednostki_portfela"] if st["jednostki_portfela"] else 1.0
@@ -246,7 +274,14 @@ def dzien(dzis=None):
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
               "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 XEON 200.</i>"]
+        if c["kwota_zl"] != stala_kwota:
+            L.insert(1, "✏️ W tym miesiącu kwota jednorazowa (/kwota); od następnego wraca %s." % zl(stala_kwota))
+        c["kwota_zl"] = stala_kwota
         msgs.append("\n".join(L))
+    msgs += przed_wplata(c, dzis, ceny)
+    kwartal = podsumowanie_kwartalu(c, dzis, ceny)
+    if kwartal:
+        msgs.append(kwartal)
     wart = wartosc(c, ceny)
     if st["jednostki_portfela"] > 0:
         cena_j = wart / st["jednostki_portfela"]
@@ -290,6 +325,85 @@ def dzien(dzis=None):
         print("IKE: bez wiadomości, wartość %s" % zl(wart))
 
 
+def przed_wplata(c, dzis, ceny):
+    """1 and 2: the working day before the deposit, a reminder to send the transfer, with a check that every price is
+    there; three days before, a silent check that warns only if something is wrong."""
+    if dzis < dt.date.fromisoformat(c.get("start", "2000-01-01")) - dt.timedelta(days=5) or not roboczy(dzis):
+        return []
+    st = c["stan"]
+    nast = nastepna_wplata(c, dzis + dt.timedelta(days=1))
+    if nast <= dzis:
+        return []
+    dni_rob = sum(1 for k in range(1, (nast - dzis).days + 1) if roboczy(dzis + dt.timedelta(days=k)))
+    brak = [s.split(".")[0] for s in c["podzial"] if not ceny.get(s) or ceny[s] <= 0]
+    mies = nast.strftime("%Y-%m")
+    kwota = st.get("kwota_jednorazowa", {}).get(mies, c["kwota_zl"])
+    out = []
+    if dni_rob == 1 and st.get("przypomnienie_przelew") != mies:
+        st["przypomnienie_przelew"] = mies
+        out.append("📅 <b>Jutro (%s) dzień wpłaty IKE</b>\nZrób dziś przelew %s do XTB, żeby pieniądze były na miejscu. "
+                   "Kwoty do kupienia przyślę jutro rano.\n%s" % (
+                       nast.strftime("%d.%m"), zl(kwota),
+                       "⚠️ Nie mam dziś ceny: %s. Jutro sprawdź ją w XTB przed zakupem." % ", ".join(brak) if brak
+                       else "✅ Próba generalna: ceny wszystkich ETF-ów są dostępne."))
+    elif dni_rob == 3 and brak and st.get("proba_ostrzezenie") != mies:
+        st["proba_ostrzezenie"] = mies
+        out.append("⚠️ <b>IKE: próba przed wpłatą %s</b>\nNie mam ceny: %s. Jeśli to się nie zmieni, w dniu wpłaty "
+                   "sprawdź cenę w XTB." % (nast.strftime("%d.%m"), ", ".join(brak)))
+    return out
+
+
+def ustaw_kwote(c, args, dzis=None):
+    """/kwota 300: a one-off amount for the next deposit; /kwota alone shows the plan; /kwota 500 back to normal."""
+    dzis = dzis or dt.date.today()
+    mies = nastepna_wplata(c, dzis).strftime("%Y-%m")
+    jedn = c["stan"].setdefault("kwota_jednorazowa", {})
+    if not args:
+        return "✏️ Następna wpłata (%s): %s. Zmień jednorazowo: <code>/kwota 300</code>" % (
+            mies, zl(jedn.get(mies, c["kwota_zl"])))
+    try:
+        kw = float(args[0].replace(",", ".").rstrip("zł"))
+    except ValueError:
+        return "✏️ Podaj kwotę, np. <code>/kwota 300</code>"
+    if not 0 <= kw <= 30000:
+        return "✏️ Kwota musi być od 0 do 30 000 zł."
+    if kw == c["kwota_zl"]:
+        jedn.pop(mies, None)
+    else:
+        jedn[mies] = kw
+    zapisz(c)
+    return ("✅ Wpłata za %s: %s (jednorazowo; potem znów %s). Seria wpłat się nie przerywa%s." % (
+        mies, zl(kw), zl(c["kwota_zl"]), "" if kw else ", ale przy 0 zł nic nie kupię"))
+
+
+def historia_csv(c):
+    """/historia: deposits and daily values as CSV for a spreadsheet."""
+    st = c["stan"]
+    L = ["typ;data;kwota_zl;wartosc_zl;wplacone_zl"]
+    L += ["wpłata;%s;%s;;" % (m, ("%.2f" % k).replace(".", ",")) for m, k in st.get("wplaty_lista", [])]
+    L += ["wartość;%s;;%s;%s" % (d, ("%.2f" % w).replace(".", ","), ("%.2f" % p).replace(".", ","))
+          for d, w, p in st.get("historia", [])]
+    return "\n".join(L) + "\n"
+
+
+def podsumowanie_kwartalu(c, dzis, ceny):
+    """10: once, at the start of April after the first deposit, a short look back at the first quarter."""
+    st = c["stan"]
+    start = dt.date.fromisoformat(c.get("start", "2000-01-01"))
+    if not (dzis.year == start.year and dzis.month == 4 and roboczy(dzis)) or st.get("kwartal_1") or not st["wplaty_zl"]:
+        return None
+    st["kwartal_1"] = dzis.isoformat()
+    wart = wartosc(c, ceny)
+    potw = len([m for m, _ in st.get("wplaty_lista", [])])
+    return "\n".join([
+        "🗓 <b>IKE: pierwszy kwartał za Tobą</b>", "",
+        "Wpłaty: %d, razem %s; wartość dziś %s (%s%s)." % (potw, zl(st["wplaty_zl"]), zl(wart),
+                                                        "+" if wart >= st["wplaty_zl"] else "",
+                                                        zl(wart - st["wplaty_zl"])),
+        "Pytania do siebie: czy zakup zajmował mniej niż 15 minut? Czy spadki mnie stresowały? Czy coś uprościć?",
+        "Odpisz, co zmienić, a poprawimy plan. Podział zmieniamy tylko na Twoją decyzję."])
+
+
 def potwierdz_zakup(c, args):
     """/kupione: confirms this month's purchase; '/kupione VWCE 120 TBSP 180 XEON 200' corrects the amounts (zł)."""
     op = c["stan"].get("ostatni_plan")
@@ -297,23 +411,33 @@ def potwierdz_zakup(c, args):
         return "✍️ Nie ma jeszcze zakupu do potwierdzenia: pierwszy będzie w dniu wpłaty."
     kody = {s.split(".")[0].replace("ETFB", ""): s for s in op["pozycje"]}
     zmiany = {}
+    kursy = {}
     for k, v in zip(args[::2], args[1::2]):
         sym = kody.get(k.upper().replace("ETFB", ""))
         try:
-            kw = float(v.replace(",", ".").rstrip("zł"))
+            kw, _, cena = v.partition("@")
+            kw = float(kw.replace(",", ".").rstrip("zł"))
+            if cena:
+                kursy[sym] = float(cena.replace(",", ".").rstrip("zł"))
         except ValueError:
             sym = None
         if not sym:
             return "✍️ Nie rozumiem „%s %s”. Przykład: <code>/kupione VWCE 120 TBSP 180 XEON 200</code>" % (k, v)
         zmiany[sym] = kw
-    for sym, kw in zmiany.items():   # replace the planned amount with the real one, at that day's price
+    roznice = []
+    for sym, kw in zmiany.items():   # replace the planned amount and units with the real ones
         plan_kw, cena = op["pozycje"][sym]
-        c["stan"]["jednostki"][sym] = max(0.0, c["stan"]["jednostki"].get(sym, 0) + (kw - plan_kw) / cena)
+        prawdziwa = kursy.get(sym, cena)
+        c["stan"]["jednostki"][sym] = max(0.0, c["stan"]["jednostki"].get(sym, 0) - plan_kw / cena + kw / prawdziwa)
         op["pozycje"][sym][0] = kw
+        if sym in kursy:
+            roznice.append("%s: kupione po %s, bot liczył %s (%s)" % (
+                sym.split(".")[0], zl(prawdziwa), zl(cena), ("%+.2f%%" % (100 * (prawdziwa / cena - 1))).replace(".", ",")))
     op["kupione"] = True
     zapisz(c)
     return ("✅ Zapisane: zakup z %s potwierdzony%s." % (op["miesiac"], (", kwoty poprawione: " + ", ".join(
-        "%s %s" % (s.split(".")[0], zl(k)) for s, k in zmiany.items())) if zmiany else " zgodnie z planem"))
+        "%s %s" % (s.split(".")[0], zl(k)) for s, k in zmiany.items())) if zmiany else " zgodnie z planem") +
+        ("\n🔎 " + "\n🔎 ".join(roznice) if roznice else ""))
 
 
 def lokata(c, dzis=None):
@@ -333,7 +457,7 @@ def kalendarz_ics(c, rok):
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//mk86//IKE//PL", "CALSCALE:GREGORIAN"]
     for m in range(1, 13):
         d = dt.date(rok, m, c["dzien_wplaty"])
-        while d.weekday() > 4:
+        while not roboczy(d):
             d += dt.timedelta(days=1)
         if d < dt.date.fromisoformat(c.get("start", "2000-01-01")):
             continue
@@ -378,6 +502,10 @@ def przeglad_roku(c, rok):
     i = inflacja_rr()
     if i:
         L.append("🧺 Inflacja (ostatni miesiąc %s): %s rok do roku" % (i[0], ("%.1f%%" % (100 * i[1])).replace(".", ",")))
+        nowa = round(c["kwota_zl"] * (1 + max(i[1], 0)) / 10) * 10
+        if nowa > c["kwota_zl"]:
+            L.append("💡 Propozycja: podnieś wpłatę o inflację z %s do %s, żeby realnie odkładać tyle samo. "
+                     "Decyzja jest Twoja: odpisz, jeśli chcesz zmienić stałą kwotę." % (zl(c["kwota_zl"]), zl(nowa)))
     ter = koszty_aktualne()
     L.append("🔎 Koszty: opłata VWCE (TER) %s; przewalutowanie XTB było 0,5%% – sprawdź tabelę opłat XTB, czy się nie "
              "zmieniło." % (("%.2f%%" % ter).replace(".", ",") + (" – <b>zmiana!</b> (było 0,14%)" if abs(ter - 0.14) > 0.005 else

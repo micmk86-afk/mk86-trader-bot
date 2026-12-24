@@ -78,3 +78,31 @@ assert len(c["plan_kryzysowy"]) >= 3
 print("test_ike (kupione, lokata, kalendarz): OK")
 assert any("stop-loss" in x for x in ike.wczytaj()["plan_kryzysowy"])   # the crisis plan forbids ETF stop-losses
 print("test_ike (plan na kryzys): OK")
+
+# holidays, day-before reminder, /kwota, /historia, real price in /kupione, first-quarter review
+assert ike.wielkanoc(2027) == dt.date(2027, 3, 28) and ike.wielkanoc(2026) == dt.date(2026, 4, 5)
+assert not ike.roboczy(dt.date(2027, 11, 11)) and not ike.roboczy(dt.date(2027, 3, 29)) and ike.roboczy(dt.date(2027, 3, 30))
+c = ike.wczytaj()
+c["stan"].update({"ostatnia_wplata": "", "wplaty_zl": 0, "wplaty_lista": [], "historia": []})
+assert ike.nastepna_wplata(c, dt.date(2027, 11, 9)) == dt.date(2027, 11, 10)
+ike.PLIK = os.path.join(tempfile.mkdtemp(), "ike.json")
+ceny = {s: 100.0 for s in c["podzial"]}
+m = ike.przed_wplata(c, dt.date(2027, 1, 8), ceny)
+assert len(m) == 1 and "Jutro (11.01)" in m[0] and "500,00 zł" in m[0], m
+assert ike.przed_wplata(c, dt.date(2027, 1, 8), ceny) == []                      # once a month
+c["stan"].pop("przypomnienie_przelew", None)
+t = ike.ustaw_kwote(c, ["300"], dt.date(2027, 1, 8))
+assert "300,00 zł" in t and c["stan"]["kwota_jednorazowa"] == {"2027-01": 300.0}
+assert "300,00 zł" in ike.przed_wplata(c, dt.date(2027, 1, 8), ceny)[0]
+ike.ustaw_kwote(c, ["500"], dt.date(2027, 1, 8)); assert c["stan"]["kwota_jednorazowa"] == {}
+c["stan"]["wplaty_lista"] = [["2027-01", 500]]; c["stan"]["historia"] = [["2027-01-11", 500.0, 500]]
+assert ike.historia_csv(c).count("\n") == 3
+c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "XEON.DE": 0.0}
+c["stan"]["ostatni_plan"] = {"miesiac": "2027-01", "kupione": False,
+                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "XEON.DE": [200.0, 400.0]}}
+t = ike.potwierdz_zakup(c, ["VWCE", "125@127,5"])
+assert "+2,00%" in t and abs(c["stan"]["jednostki"]["VWCE.DE"] - (1.0 - 1 + 125 / 127.5)) < 1e-9, t
+c["stan"]["wplaty_zl"] = 1500
+assert "pierwszy kwartał" in ike.podsumowanie_kwartalu(c, dt.date(2027, 4, 1), {s: 0.0 for s in c["podzial"]})
+assert ike.podsumowanie_kwartalu(c, dt.date(2027, 4, 2), ceny) is None
+print("test_ike (święta, przelew, kwota, historia, cena, kwartał): OK")

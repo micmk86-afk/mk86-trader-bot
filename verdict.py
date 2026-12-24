@@ -176,6 +176,13 @@ def main():
                   open(os.path.join(HERE, "status", "orb_cisza.json"), "w"))
         text += ("\n\n🛑 Reguła zakończenia: po %d sesjach wynik jest wyraźnie ujemny, więc bot przestaje wysyłać "
                  "pojedyncze sygnały KUP/SPRZEDAJ. Papier liczy dalej w tle, a asystent IKE działa bez zmian." % dni)
+    try:   # 9: one message with the shadow variants too
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("cien", os.path.join(HERE, "cien", "cien.py"))
+        cien = importlib.util.module_from_spec(spec); spec.loader.exec_module(cien)
+        text += "\n\n" + cien.raport(json.load(open(cien.PLIK)))
+    except Exception as e:
+        print("cień: %s" % e)
     try:
         print("[%s]\n%s" % (notify.send(text), text))
     except RuntimeError as e:

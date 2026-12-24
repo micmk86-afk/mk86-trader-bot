@@ -93,3 +93,10 @@ jobs:
             sleep 5
           done
           echo "push failed" >&2; exit 1
+      - name: Alert when the job fails
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 -c "import notify; notify.send('⚠️ Bot – zadanie ${{ github.workflow }} nie powiodło się (${{ github.run_id }}). Sprawdzę i naprawię; Twoje IKE nic nie traci.')" || true

@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo podaj kwoty)\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -38,6 +38,17 @@ def komenda(text):
 
 
 def odpowiedz(cmd, args=()):
+    if cmd in ("kwota", "historia"):
+        import ike
+        c = ike.wczytaj()
+        if cmd == "kwota":
+            notify.send(ike.ustaw_kwote(c, list(args)), html=True)
+        else:
+            plik = os.path.join(HERE, "status", "ike_historia.csv")
+            os.makedirs(os.path.dirname(plik), exist_ok=True)
+            open(plik, "w", encoding="utf-8-sig").write(ike.historia_csv(c))
+            notify.telegram_file(plik, "📄 Historia IKE: wpłaty i wartość dzień po dniu (otwórz w Excelu).", kind="document")
+        return True
     if cmd in ("kupione", "kryzys", "kalendarz"):
         import ike
         c = ike.wczytaj()
@@ -135,7 +146,7 @@ def obsluz():
         if (dt.datetime.now().timestamp() - m.get("date", 0)) > 6 * 3600:   # stale (bot was off): skip
             continue
         cmd = komenda(m.get("text"))
-        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel", "kupione") else cmd
+        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel", "kupione", "kwota") else cmd
         if cmd and klucz not in seen and odpowiedz(cmd, (m.get("text") or "").split()[1:]):   # repeats answer once
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)

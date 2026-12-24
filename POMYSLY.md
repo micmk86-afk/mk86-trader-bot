@@ -143,3 +143,17 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | 6 | Kontrola kosztów raz w roku (TER VWCE z justETF) | styczniowy przegląd | zrobione |
 | 7 | Plan na 10, 20 i 30 lat | /horyzont | zrobione |
 | 8 | Piątkowa linijka o IKE ze zmianą tygodnia | podsumowanie dnia | zrobione |
+
+## Piąta porcja: niezawodność przed pierwszą wpłatą (24.12.2026)
+| # | Co | Status |
+|---|---|---|
+| 1 | Przypomnienie o przelewie dzień roboczy przed wpłatą | zrobione |
+| 2 | Próba generalna cen (dzień przed; 3 dni przed tylko przy problemie) | zrobione; skrypt tests/proba_generalna.py |
+| 3 | Alarm na Telegramie, gdy zadanie na GitHubie się wysypie | zrobione (paper-signals, orb-live, komendy) |
+| 4 | Święta GPW w terminach wpłat i kalendarzu | zrobione |
+| 5 | /kwota 300 – jednorazowo inna wpłata | zrobione |
+| 6 | Propozycja podwyżki wpłaty o inflację w styczniu | zrobione (decyzja właściciela) |
+| 7 | /historia – CSV do Excela | zrobione |
+| 8 | Prawdziwa cena zakupu w /kupione (VWCE 120@755,10) | zrobione |
+| 9 | Warianty w cieniu w miesięcznym werdykcie | zrobione |
+| 10 | Podsumowanie pierwszego kwartału (kwiecień 2027) | zrobione |

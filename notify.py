@@ -74,7 +74,7 @@ def telegram_file(path, caption="", kind="photo"):
         parts.append(('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n%s\r\n' % (b, k, v)).encode())
     name = os.path.basename(path)
     ctype = "image/png" if name.endswith(".png") else "text/csv" if name.endswith(".csv") else \
-        "text/calendar" if name.endswith(".ics") else "application/octet-stream"
+        "text/calendar" if name.endswith(".ics") else "text/csv" if name.endswith(".csv") else "application/octet-stream"
     parts.append(('--%s\r\nContent-Disposition: form-data; name="%s"; filename="%s"\r\nContent-Type: %s\r\n\r\n'
                   % (b, kind, name, ctype)).encode() + open(path, "rb").read() + b"\r\n")
     parts.append(("--%s--\r\n" % b).encode())

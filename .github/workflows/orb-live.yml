@@ -68,3 +68,10 @@ jobs:
             [ "$(date -u +%s)" -ge "$endts" ] && break
             sleep 120
           done
+      - name: Alert when the job fails
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 -c "import notify; notify.send('⚠️ Bot – zadanie ${{ github.workflow }} nie powiodło się (${{ github.run_id }}). Sprawdzę i naprawię; Twoje IKE nic nie traci.')" || true
