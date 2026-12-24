@@ -160,7 +160,7 @@
  {
   "data": "2026-12-24",
   "co": "Zjawiska z badań: momentum 12–1, niska zmienność, dryf po wynikach (S&P 500 bez błędu przeżywalności)",
-  "prob": "3",
+  "prob": 3,
   "wynik": "nie",
   "plik": "czynniki/WYNIKI.md",
   "wniosek": "Nawet najlepiej udokumentowane zjawiska z badań dały w dużych spółkach USA wynik za mały, by odróżnić go od przypadku."
