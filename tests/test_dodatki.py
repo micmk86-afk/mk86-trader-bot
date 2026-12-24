@@ -179,3 +179,10 @@ json.dump({"wlaczone": True}, open(paper.ORB_CISZA, "w"))
 assert "zakończony" in paper.wyciszone()
 paper.say = _stare
 print("test_dodatki (cisza, koniec ORB): OK")
+
+# Friday lessons: IKE course, then the investor school, then the usual lessons
+import lekcje
+assert "Kurs IKE, lekcja 1" in lekcje.lekcja(dt.date(2027, 1, 8))
+assert "Szkoła inwestora, lekcja 1 z 24" in lekcje.lekcja(dt.date(2027, 3, 5))
+assert "Lekcja tygodnia" in lekcje.lekcja(dt.date(2027, 9, 3))
+print("test_dodatki (lekcje i szkoła): OK")
