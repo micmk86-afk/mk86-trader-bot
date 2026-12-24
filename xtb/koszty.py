@@ -77,6 +77,26 @@ def stawka(symbol, domyslna=None):
         return domyslna
 
 
+def stopy_bazowe():
+    """Latest SOFR and €STR (FRED, % a year); None if unreachable."""
+    u = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR,ECBESTRVOLWGTTRMDMNRT"
+    req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+    sofr = estr = None
+    for linia in urllib.request.urlopen(req, timeout=30).read().decode().splitlines()[1:]:
+        d, a, b = (linia.split(",") + ["", ""])[:3]
+        sofr = float(a) if a.strip() not in ("", ".") else sofr
+        estr = float(b) if b.strip() not in ("", ".") else estr
+    return sofr, estr
+
+
+def sprawdz_wzor(stawki, sofr, estr, tol=0.0006):
+    """Compare XTB's table with its own formula (base rate + markup, 360-day year); list of mismatches."""
+    wzory = [("AAPL.US", "dlugie", -(sofr + 4.5) / 360), ("AAPL.US", "krotkie", min(0, -(4.5 - sofr) / 360)),
+             ("US500", "dlugie", -(sofr + 4.0) / 360), ("DE40", "dlugie", -(estr + 4.0) / 360),
+             ("DE40", "krotkie", min(0, (estr - 4.0) / 360))]
+    return [(s, k, w, stawki[s][k]) for s, k, w in wzory if s in stawki and abs(stawki[s][k] - w) > tol]
+
+
 def main(pliki=None):
     stawki, od = {}, None
     for p in pliki or pobierz():
@@ -93,6 +113,18 @@ def main(pliki=None):
     json.dump(w, open(PLIK, "w"), indent=0, sort_keys=True)
     zm = zmiany(stare["stawki"], stawki) if stare else []
     print("XTB: %d stawek (nowych z tabel: %d), od %s, zmian ważnych: %d" % (len(razem), len(stawki), w["od"], len(zm)))
+    try:   # automatic check: does the table match XTB's own formula with today's central-bank rates?
+        sofr, estr = stopy_bazowe()
+        zle = sprawdz_wzor(razem, sofr, estr) if sofr and estr else []
+        print("XTB: wzór sprawdzony (SOFR %s, €STR %s), niezgodności: %d" % (sofr, estr, len(zle)))
+        if zle and "--bez-wiadomosci" not in sys.argv:
+            sys.path.insert(0, ROOT)
+            import notify
+            notify.send("🔎 Stawki XTB nie pasują do ich wzoru: " + "; ".join(
+                "%s %s: tabela %.5f%%, wzór %.5f%%" % (a, b, t, wz) for a, b, wz, t in zle) +
+                ". Możliwe, że XTB zmieniło marżę albo tabela jest nieaktualna.")
+    except Exception as e:
+        print("XTB: wzoru nie sprawdzono (%s)" % type(e).__name__)
     if zm and "--bez-wiadomosci" not in sys.argv:
         sys.path.insert(0, ROOT)
         import notify

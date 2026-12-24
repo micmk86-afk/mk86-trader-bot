@@ -331,6 +331,18 @@ def dzien(dzis=None):
         print("IKE: bez wiadomości")
 
 
+def sciaga_pierwsza():
+    """The step-by-step guide for the first deposit (PIERWSZA_WPLATA.md) as a Telegram message."""
+    import re
+    t = open(os.path.join(HERE, "PIERWSZA_WPLATA.md"), encoding="utf-8").read()
+    t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    t = re.sub(r"^# (.+)$", r"📘 <b>\1</b>", t, flags=re.M)
+    t = re.sub(r"^## (.+)$", r"\n<b>\1</b>", t, flags=re.M)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
 def przed_wplata(c, dzis, ceny):
     """1 and 2: the working day before the deposit, a reminder to send the transfer, with a check that every price is
     there; three days before, a silent check that warns only if something is wrong."""
@@ -352,6 +364,9 @@ def przed_wplata(c, dzis, ceny):
                        nast.strftime("%d.%m"), zl(kwota),
                        "⚠️ Nie mam dziś ceny: %s. Jutro sprawdź ją w XTB przed zakupem." % ", ".join(brak) if brak
                        else "✅ Próba generalna: ceny wszystkich ETF-ów są dostępne."))
+    elif dni_rob == 3 and not st.get("wplaty_zl") and not st.get("sciaga_wyslana"):
+        st["sciaga_wyslana"] = mies   # before the very first deposit: the step-by-step guide, once
+        out.append(sciaga_pierwsza())
     elif dni_rob == 3 and brak and st.get("proba_ostrzezenie") != mies:
         st["proba_ostrzezenie"] = mies
         out.append("⚠️ <b>IKE: próba przed wpłatą %s</b>\nNie mam ceny: %s. Jeśli to się nie zmieni, w dniu wpłaty "

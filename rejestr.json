@@ -179,5 +179,13 @@
   "prob": 0,
   "wynik": "w toku",
   "plik": "cien/REGULA.md"
+ },
+ {
+  "data": "2026-12-24",
+  "co": "Dodatnie swapy XTB (carry trade, 8 par walutowych, 5 lat)",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "swapy/WYNIKI.md",
+  "wniosek": "Średnio ok. +1,7% rocznie przy najgorszym roku do −27%; XEON daje więcej prawie bez ryzyka."
  }
 ]

@@ -106,3 +106,8 @@ c["stan"]["wplaty_zl"] = 1500
 assert "pierwszy kwartał" in ike.podsumowanie_kwartalu(c, dt.date(2027, 4, 1), {s: 0.0 for s in c["podzial"]})
 assert ike.podsumowanie_kwartalu(c, dt.date(2027, 4, 2), ceny) is None
 print("test_ike (święta, przelew, kwota, historia, cena, kwartał): OK")
+import datetime as _dt, json as _json
+_c = _json.loads(_json.dumps(ike.DOMYSLNE))
+_w = [d for d in range(4, 12) if any("Pierwsza wpłata" in m for m in ike.przed_wplata(_c, _dt.date(2027, 1, d), {s: 1.0 for s in _c["podzial"]}))]
+assert _w == [5], _w   # the guide goes out once, three working days before the first deposit
+print("test_ike (ściąga pierwszej wpłaty): OK")
