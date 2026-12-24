@@ -5,7 +5,7 @@ paper.live_price = lambda sym: None   # no network in tests
 paper.kontekst_rynku = lambda: {}
 paper.nbp_usd = lambda d: None
 NY = paper.NY; tmp = tempfile.mkdtemp(); paper.LEDGER = os.path.join(tmp, "l.json")
-sent = []; paper.notify.send = lambda t, html=False: sent.append(t) or "test"
+sent = []; paper.notify.send = lambda t, html=False, **k: sent.append(t) or "test"
 paper.sentiment.snapshot = lambda s: {"mood": "pozytywny"}; paper.sentiment.line = lambda s: "nastroje: pozytywny; StockTwits 71% byków (5/7)\n📰 AT&T <deal> headline"; paper.full_name = lambda s: "Exxon Mobil Corporation"; paper.makro.events = lambda d: ["decyzja Fed o stopach (20:00 czasu PL)"]
 def mk(d, h, m, o, hi, lo, c): return (dt.datetime(2026, 12, d, h, m, tzinfo=NY), o, hi, lo, c)
 R = [mk(18,9,30,100,101,99,100), mk(18,9,35,100,101,99.5,100.5), mk(18,9,40,100.5,101,100,100.8)]

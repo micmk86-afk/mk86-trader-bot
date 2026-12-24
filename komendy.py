@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/xtb VWCE 0,16 … – porównaj stan z kontem XTB\n/etf – ranking tanich ETF-ów na świat\n/przerwa 3 – co kosztuje przerwa we wpłatach\n/emerytura 1986 – IKE do 60. urodzin\n\n<b>Handel i dyscyplina</b>\n/przed – lista przed transakcją\n/transakcja AAPL -1 kliknąłem – dziennik (w R)\n/dyscyplina – ocena tygodnia\n/dzwignia 5 – co robi dźwignia\n/seria – normalna seria strat\n/emocje – ile kosztuje panika\n/status – czy bot działa\n/menu – przyciski\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -37,7 +37,71 @@ def komenda(text):
     return text.split()[0][1:].split("@")[0].lower()
 
 
+MENU = [["/ike", "/stan", "/rynki"], ["/przed", "/dyscyplina", "/katalizatory"], ["/kupione", "/kryzys", "/pomoc"]]
+
+# 6.5: plain-language questions mapped to commands
+PYTANIA = [(("przed transakcj", "czy kupić", "kliknąć", "kliknac"), "przed"), (("ile mam", "ike", "portfel", "konto", "oszczędności"), "ike"), (("orb", "bot", "sygnał", "wynik"), "stan"),
+           (("rynek", "rynki", "giełda dziś"), "rynki"), (("kryzys", "spad", "panik"), "kryzys"),
+           (("wydarzen", "fed", "stopy"), "katalizatory"),
+           (("pomoc", "co umiesz", "komend"), "pomoc")]
+
+
+def z_pytania(text):
+    t = (text or "").lower()
+    for slowa, cmd in PYTANIA:
+        if any(w in t for w in slowa):
+            return cmd
+    return None
+
+
+def status_tekst():
+    """7.1: when each part last ran (status files written by the workflows)."""
+    L = ["🩺 <b>Stan bota</b>"]
+    for nazwa, plik in (("ostatnie zadanie", "status/last-run.txt"), ("komendy", "status/telegram-offset.txt"),
+                        ("tryb ciszy", "status/cisza.json"), ("koniec sygnałów ORB", "status/orb_cisza.json")):
+        p = os.path.join(HERE, plik)
+        if os.path.exists(p):
+            kiedy = dt.datetime.fromtimestamp(os.path.getmtime(p)).strftime("%d.%m %H:%M")
+            L.append("• %s: %s" % (nazwa, kiedy))
+        else:
+            L.append("• %s: brak" % nazwa)
+    L.append("Gdy zadanie na GitHubie się wysypie, dostaniesz osobny alarm ⚠️.")
+    return "\n".join(L)
+
+
 def odpowiedz(cmd, args=()):
+    if cmd in ("przed", "dzwignia", "transakcja", "dyscyplina", "seria", "emocje"):
+        import dyscyplina as d
+        txt = {"przed": d.przed, "dyscyplina": d.zgodnosc, "seria": d.seria, "emocje": d.emocje}.get(cmd)
+        notify.send(txt() if txt else (d.dzwignia(list(args)) if cmd == "dzwignia" else d.transakcja(list(args))), html=True)
+        return True
+    if cmd in ("xtb", "etf"):
+        import ike
+        notify.send(ike.porownaj_xtb(ike.wczytaj(), list(args)) if cmd == "xtb" else ike.ranking_etf(), html=True)
+        return True
+    if cmd in ("przerwa", "emerytura"):
+        import importlib.util, ike
+        spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
+        sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
+        c = ike.wczytaj()
+        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+        pdz = {mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None
+        try:
+            n = int(args[0]) if args else (3 if cmd == "przerwa" else 0)
+        except ValueError:
+            n = 0
+        if cmd == "przerwa":
+            notify.send(sym2.przerwa_tekst(max(1, min(n, 24)), pdz, c["kwota_zl"]), html=True)
+        else:
+            notify.send(sym2.emerytura_tekst(n, pdz, c["kwota_zl"]) if n > 1900 else
+                        "🧓 Podaj rok urodzenia, np. <code>/emerytura 1986</code> (zostaje tylko w tej rozmowie).", html=True)
+        return True
+    if cmd == "menu":
+        notify.send("📱 Przyciski są pod polem wpisywania.", html=True, przyciski=MENU)
+        return True
+    if cmd == "status":
+        notify.send(status_tekst(), html=True)
+        return True
     if cmd in ("kwota", "historia"):
         import ike
         c = ike.wczytaj()
@@ -145,8 +209,9 @@ def obsluz():
             continue
         if (dt.datetime.now().timestamp() - m.get("date", 0)) > 6 * 3600:   # stale (bot was off): skip
             continue
-        cmd = komenda(m.get("text"))
-        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel", "kupione", "kwota") else cmd
+        cmd = komenda(m.get("text")) or z_pytania(m.get("text"))
+        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel", "kupione", "kwota", "transakcja", "xtb",
+                                                                 "dzwignia", "przerwa", "emerytura") else cmd
         if cmd and klucz not in seen and odpowiedz(cmd, (m.get("text") or "").split()[1:]):   # repeats answer once
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)

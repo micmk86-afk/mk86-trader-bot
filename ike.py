@@ -208,7 +208,7 @@ def czy_dzien_wplaty(c, dzis):
 
 def wyslij(tekst):
     try:
-        print("[%s]\n%s" % (notify.send(tekst, html=True), tekst))
+        print("[%s]\n%s" % (notify.send(tekst, html=True, kanal="ike"), tekst))
     except RuntimeError as e:
         print("[nie wysłano] %s\n%s" % (e, tekst))
         raise SystemExit(1)
@@ -260,6 +260,7 @@ def dzien(dzis=None):
                 L.append("To ostatnia wpłata liczona do limitu %s. Wpłata na IKZE do 31.12 obniża podatek za ten rok "
                          "(odliczenie w PIT)." % rok)
         fx = sum(kw for sym, kw in plan.items() if not sym.endswith(".WA")) * 0.005
+        st["koszty_fx_zl"] = st.get("koszty_fx_zl", 0.0) + fx
         if fx >= 0.01:   # XTB converts PLN to EUR for ETFs quoted in euro, at 0.5%
             L.append("💱 Przewalutowanie w XTB (0,5%% na ETF-ach w euro): ok. %s" % zl(fx))
         L += ["", postep(c)]
@@ -279,6 +280,9 @@ def dzien(dzis=None):
         c["kwota_zl"] = stala_kwota
         msgs.append("\n".join(L))
     msgs += przed_wplata(c, dzis, ceny)
+    rynek = alarm_rynku(c, ceny, dzis)
+    if rynek:
+        msgs.append(rynek)
     kwartal = podsumowanie_kwartalu(c, dzis, ceny)
     if kwartal:
         msgs.append(kwartal)
@@ -320,6 +324,8 @@ def dzien(dzis=None):
         stan(tytul="📒 <b>IKE/IKZE: raport miesięczny</b>")
         if dzis.month == 1:
             wyslij(przeglad_roku(c, dzis.year - 1))
+        if dzis.month in (1, 4, 7, 10):
+            wyslij(ranking_etf())
         return
     if not msgs:
         print("IKE: bez wiadomości, wartość %s" % zl(wart))
@@ -483,6 +489,102 @@ def koszty_aktualne():
         return None
 
 
+TER = {"VWCE.DE": 0.0014, "ETFBTBSP.WA": 0.0060, "XEON.DE": 0.0010}   # yearly fund fees, approximate (VWCE: justETF 21.12.2026)
+
+
+def koszty_tekst(c, wart):
+    """4.4: costs paid so far, in złoty: currency conversion at purchases plus the funds' yearly fees (estimate)."""
+    st = c["stan"]
+    lat = len(st.get("wplaty_lista", [])) / 12
+    ter = sum(wart * c["podzial"][s] * TER.get(s, 0.002) for s in c["podzial"]) * lat / 2   # average balance ≈ half
+    return "💸 Koszty do dziś: przewalutowanie ok. %s, opłaty funduszy ok. %s (szacunek)" % (
+        zl(st.get("koszty_fx_zl", 0.0)), zl(ter))
+
+
+def odchylenie_podzialu(c, ceny):
+    """4.2: how far the holdings are from the target split, and how many deposits close the gap without selling."""
+    st = c["stan"]
+    wart = wartosc(c, ceny)
+    if not wart:
+        return None
+    teraz = {s: st["jednostki"].get(s, 0) * ceny[s] / wart for s in c["podzial"]}
+    naj = max(c["podzial"], key=lambda s: abs(teraz[s] - c["podzial"][s]))
+    odch = teraz[naj] - c["podzial"][naj]
+    brak = sum(max(0.0, c["podzial"][s] * wart - teraz[s] * wart) for s in c["podzial"])
+    n = int(-(-brak // c["kwota_zl"])) if brak > 1 else 0
+    return "⚖️ Podział: największe odchylenie %s %s pkt od celu; wyrównanie samymi wpłatami: %s" % (
+        naj.split(".")[0], ("%+.1f" % (100 * odch)).replace(".", ","),
+        "nie trzeba" if n == 0 else "ok. %d wpłat(y), bez sprzedaży" % n)
+
+
+def porownaj_xtb(c, args):
+    """4.3: /xtb VWCE 0,1657 TBSP 0,7584 XEON 0,2985 – units from the XTB account against the bot's record."""
+    if not args or len(args) % 2:
+        return ("🔁 Wpisz liczbę jednostek z XTB, np. <code>/xtb VWCE 0,1657 TBSP 0,7584 XEON 0,2985</code>. "
+                "Porównam ze stanem w bocie i poprawię go na Twoje dane.")
+    kody = {s.split(".")[0].replace("ETFB", ""): s for s in c["podzial"]}
+    L = ["🔁 <b>Porównanie z XTB</b>"]
+    for k, v in zip(args[::2], args[1::2]):
+        sym = kody.get(k.upper().replace("ETFB", ""))
+        try:
+            j = float(v.replace(",", "."))
+        except ValueError:
+            sym = None
+        if not sym:
+            return "🔁 Nie rozumiem „%s %s”." % (k, v)
+        bot = c["stan"]["jednostki"].get(sym, 0)
+        L.append("%s: XTB %s, bot %s %s" % (k.upper(), ("%.4f" % j).replace(".", ","), ("%.4f" % bot).replace(".", ","),
+                                            "✅" if abs(j - bot) < 1e-4 else "→ poprawione na dane z XTB"))
+        c["stan"]["jednostki"][sym] = j
+    zapisz(c)
+    return "\n".join(L)
+
+
+def alarm_rynku(c, ceny, dzis):
+    """4.5: when world stocks (VWCE) fall 20% from their peak, one calm message: the plan now buys cheaper."""
+    st = c["stan"]
+    p = ceny.get("VWCE.DE")
+    if not p or not st["wplaty_zl"]:
+        return None
+    st["szczyt_vwce"] = max(st.get("szczyt_vwce", p), p)
+    spadek = p / st["szczyt_vwce"] - 1
+    if spadek > -0.10:
+        st.pop("alarm_vwce", None)
+    if spadek <= -0.20 and not st.get("alarm_vwce"):
+        st["alarm_vwce"] = dzis.isoformat()
+        return ("🌍 <b>Akcje świata (VWCE) −%d%% od szczytu</b>\nTo rzadka okazja w długim planie: każda wpłata kupuje "
+                "teraz akcje taniej. Podziału nie zmieniamy, nic nie sprzedajemy; kolejne wpłaty zrobią swoje.\n"
+                "<i>To informacja, nie porada inwestycyjna.</i>" % round(-100 * spadek))
+    return None
+
+
+ETF_LISTA = {"VWCE (FTSE All-World)": "IE00BK5BQT80", "FWRA (FTSE All-World, nowszy)": "IE000716YHJ7",
+             "SPYY (MSCI ACWI)": "IE00B3YLTY66", "IWDA (MSCI World, bez rynków wschodzących)": "IE00B4L5Y983"}
+
+
+def ter_isin(isin):
+    try:
+        req = urllib.request.Request("https://www.justetf.com/en/etf-profile.html?isin=" + isin,
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+        import re
+        m = re.search(r"TER[^0-9]{0,200}?(\d+[.,]\d+)\s*%\s*p\.a\.", html)
+        return float(m.group(1).replace(",", ".")) if m else None
+    except Exception:
+        return None
+
+
+def ranking_etf():
+    """4.9: every quarter, the yearly fee of world-equity ETFs available in XTB (justETF)."""
+    wyn = sorted(((ter_isin(i), n) for n, i in ETF_LISTA.items()), key=lambda x: (x[0] is None, x[0] or 9))
+    L = ["🏷 <b>Ranking tanich ETF-ów na akcje świata</b> (opłata roczna, justETF)"]
+    for t, n in wyn:
+        L.append("• %s: %s" % (n, ("%.2f%%" % t).replace(".", ",") if t is not None else "nie udało się sprawdzić"))
+    L.append("Różnica 0,1 pkt to ok. 30 zł rocznie na 30 000 zł. Zmiana funduszu tylko Twoją decyzją; nie sprzedawaj "
+             "VWCE z tego powodu, nowy fundusz można co najwyżej dokupować.")
+    return "\n".join(L)
+
+
 def przeglad_roku(c, rok):
     """January: one report on the past year – result, deposits, conversion cost, inflation, does the split still fit."""
     st = c["stan"]; h = st.get("historia", [])
@@ -510,6 +612,12 @@ def przeglad_roku(c, rok):
     L.append("🔎 Koszty: opłata VWCE (TER) %s; przewalutowanie XTB było 0,5%% – sprawdź tabelę opłat XTB, czy się nie "
              "zmieniło." % (("%.2f%%" % ter).replace(".", ",") + (" – <b>zmiana!</b> (było 0,14%)" if abs(ter - 0.14) > 0.005 else
                                                                    " (bez zmian)") if ter else "nie udało się sprawdzić (było 0,14%)"))
+    try:
+        od = odchylenie_podzialu(c, ceny_pln(c["podzial"]))
+        if od:
+            L.append(od)
+    except Exception:
+        pass
     L += ["", "❓ Czy podział nadal pasuje? Spadek, który zniesiesz, i cel się nie zmieniły? Sprawdź /podzial, np. "
           "<code>/podzial 20 80</code>. Zmiana podziału tylko Twoją decyzją.",
           "<i>To informacja, nie porada inwestycyjna.</i>"]
@@ -564,6 +672,7 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
         if zostalo:
             L.append("🔭 Prognoza na koniec planu (za %d mies.): ok. %s (słabo %s, dobrze %s)" % (
                 zostalo, zl(mid).replace(",00", ""), zl(lo).split(",")[0] + " zł", zl(hi).split(",")[0] + " zł"))
+        L.append(koszty_tekst(c, wart))
         L.append("")
         for s, w in c["podzial"].items():
             v = st["jednostki"].get(s, 0) * ceny[s]

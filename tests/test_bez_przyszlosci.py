@@ -15,7 +15,7 @@ def main():
     daily = ss.daily_bars()
     pairs = [(s, d, bs) for s in paper.WATCHLIST for d, bs in bt.sessions(daily.get(s, [])).items()]
     random.Random(5).shuffle(pairs)
-    paper.notify.send = lambda t, html=False: "test"
+    paper.notify.send = lambda t, html=False, **k: "test"
     paper.sentiment.snapshot = lambda s: {"mood": "test"}
     paper.sentiment.line = lambda s: ""
     paper.makro.events = lambda d: []

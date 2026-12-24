@@ -35,9 +35,11 @@ def _post(url, data, headers=None):
         return r.status, r.read().decode("utf-8", "replace")
 
 
-def telegram(text, html=False):
+def telegram(text, html=False, kanal=None, przyciski=None):
     token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
-    chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    # 6.8: TELEGRAM_CHAT_ID_IKE (optional secret) sends IKE messages to their own group; otherwise the main chat
+    chat = ((os.environ.get("TELEGRAM_CHAT_ID_%s" % kanal.upper()) if kanal else "") or
+            os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     if not (token and chat):
         raise RuntimeError("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set")
     # never put the token itself in an error message
@@ -49,6 +51,9 @@ def telegram(text, html=False):
     fields = {"chat_id": chat, "text": text}
     if html:
         fields["parse_mode"] = "HTML"
+    if przyciski:   # 6.1: a keyboard of command buttons under the input field
+        fields["reply_markup"] = json.dumps({"keyboard": [[{"text": b} for b in rzad] for rzad in przyciski],
+                                             "resize_keyboard": True, "is_persistent": True})
     body = urllib.parse.urlencode(fields).encode()
     try:
         status, resp = _post("https://api.telegram.org/bot%s/sendMessage" % token, body)
@@ -166,14 +171,14 @@ def plain(text):
     return _html.unescape(re.sub(r"</?[a-z]+>", "", text))
 
 
-def send(text, html=False):
+def send(text, html=False, kanal=None, przyciski=None):
     """Try each channel in order; return the name of the one that worked, or raise.
     html=True: text uses Telegram's HTML tags (<b>, <i>); other channels get it without them."""
     errors = []
     for name, fn in CHANNELS:
         try:
             if fn is telegram:
-                fn(text, html=html)
+                fn(text, html=html, kanal=kanal, przyciski=przyciski)
             else:
                 fn(plain(text) if html else text)
             return name

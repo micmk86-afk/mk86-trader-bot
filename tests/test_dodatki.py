@@ -47,7 +47,7 @@ assert abs(ike.realnie(1010, [["2027-01", 1000]], h)[0] - (1010 - 1020)) < 1e-9
 
 # the probability message and the expected value in a buy signal
 sent = []
-paper.notify.send = lambda t, html=False: sent.append(t) or "test"
+paper.notify.send = lambda t, html=False, **k: sent.append(t) or "test"
 o = ss.load_odds()
 if o and "monte_carlo" in o:
     paper.szanse(o); assert "Wartość oczekiwana" in sent[-1] and "Kelly" in sent[-1]

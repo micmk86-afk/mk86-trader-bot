@@ -6,7 +6,7 @@ import ike
 def main():
     ike.PLIK = os.path.join(tempfile.mkdtemp(), "ike.json")
     sent = []
-    ike.notify.send = lambda t, html=False: sent.append(t) or "test"
+    ike.notify.send = lambda t, html=False, **k: sent.append(t) or "test"
     px = {"VWCE.DE": 600.0, "ETFBTBSP.WA": 230.0, "XEON.DE": 600.0}
     ike.ceny_pln = lambda syms: dict(px)
     ike.dzien(dt.date(2026, 12, 24)); assert not sent, sent   # before the plan starts: nothing

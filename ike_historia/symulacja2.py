@@ -190,6 +190,42 @@ def horyzont_tekst(podzial=None, kwota=500.0, sciezek=400):
     return "\n".join(L)
 
 
+def koniec(lata, podzial=None, kwota=500.0, sciezek=300, seed=11):
+    """Median and 1-in-10 end value after `lata` years of monthly deposits (sorted list of end values)."""
+    w = podzial or {"VWCE": .25, "TBSP": .35, "XEON": .40}
+    rows = dane(); rnd = random.Random(seed); out = []
+    for _ in range(sciezek):
+        path = []
+        while len(path) < max(1, int(252 * lata)):
+            s0 = rnd.randrange(0, len(rows) - BLOK); path += rows[s0:s0 + BLOK]
+        out.append(przebieg(path[:max(1, int(252 * lata))], w)[1] * kwota / WPLATA)
+    return sorted(out)
+
+
+def przerwa_tekst(mies, podzial=None, kwota=500.0, lata=5):
+    """4.7: what pausing deposits for `mies` months costs at the end of the plan."""
+    pelny = koniec(lata, podzial, kwota)
+    k = pelny[len(pelny) // 2] / (kwota * 12 * lata)   # typical growth of one deposited złoty
+    strata = mies * kwota * k
+    zl = lambda x: "{:,.0f} zł".format(x).replace(",", " ")
+    return ("⏸ <b>Przerwa we wpłatach: %d mies.</b>\nNie wpłacisz %s; na koniec %d-letniego planu typowo zabraknie ok. %s "
+            "(z zyskiem, który by przyniosły). Seria wpłat się przerwie, ale plan działa dalej; lepiej mniejsza kwota "
+            "(/kwota 100) niż zero." % (mies, zl(mies * kwota), lata, zl(strata)))
+
+
+def emerytura_tekst(rok_urodzenia, podzial=None, kwota=500.0, od_roku=2027):
+    """4.8: IKE is tax-free at 60: the plan kept until then."""
+    lata = max(1, rok_urodzenia + 60 - od_roku)
+    if lata > 45:
+        return "Podaj rok urodzenia, np. <code>/emerytura 1986</code>."
+    k = koniec(lata, podzial, kwota, sciezek=200)
+    zl = lambda x: "{:,.0f} zł".format(x).replace(",", " ")
+    return ("🧓 <b>IKE do 60. urodzin (%d r.)</b>\n%d lat po %s miesięcznie: wpłaty %s, typowo <b>%s</b>, gorzej (1 na 10) "
+            "%s. Po 60. roku życia (albo 55. z prawem do emerytury) wypłata z IKE jest bez podatku Belki.\n"
+            "<i>Losowane kawałki historii 2008–2025, bez inflacji i podwyżek wpłat; historia nie gwarantuje przyszłości.</i>"
+            % (rok_urodzenia + 60, lata, zl(kwota), zl(kwota * 12 * lata), zl(k[len(k) // 2]), zl(k[len(k) // 10])))
+
+
 def podzial_tekst(liczby, sciezek=600):
     """/podzial 20 80 → VWCE/EDO; /podzial 25 35 40 → VWCE/TBSP/XEON. Message text in Polish."""
     global SCIEZEK

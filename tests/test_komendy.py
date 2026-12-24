@@ -19,7 +19,7 @@ assert open(komendy.OFFSET).read() == "11"
 assert komendy.komenda("/Wynik@bot x") == "wynik" and komendy.komenda("tekst") is None
 
 sent = []
-komendy.notify.send = lambda t, html=False: sent.append(t)
+komendy.notify.send = lambda t, html=False, **k: sent.append(t)
 d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, "data-5m")); os.makedirs(os.path.join(d, "paper"))
 komendy.HERE = d
 day = dt.date(2027, 1, 5)
@@ -55,3 +55,16 @@ sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
 assert "Napisz udziały" in sym2.podzial_tekst(["50", "20"]) and "Napisz udziały" in sym2.podzial_tekst(["abc"])
 assert komendy.komenda("/podzial 20 80") == "podzial"
 print("test_komendy (podzial): OK")
+
+# every new command answers, plain-language questions map to commands
+import tempfile, dyscyplina, ike
+komendy = importlib.reload(komendy)
+dyscyplina.PLIK = os.path.join(tempfile.mkdtemp(), "d.json")
+ike.PLIK = os.path.join(tempfile.mkdtemp(), "ike.json")
+for cmd, args in (("przed", ()), ("dzwignia", ("10",)), ("transakcja", ("AAPL", "-1", "kliknąłem")), ("dyscyplina", ()),
+                  ("seria", ()), ("emocje", ()), ("xtb", ()), ("status", ()), ("menu", ()), ("emerytura", ())):
+    sent.clear()
+    assert komendy.odpowiedz(cmd, args) and sent, cmd
+assert komendy.z_pytania("Ile mam w IKE?") == "ike" and komendy.z_pytania("czy kliknąć ten sygnał") == "przed"
+assert komendy.z_pytania("dzień dobry") is None
+print("test_komendy (nowe komendy i pytania): OK")
