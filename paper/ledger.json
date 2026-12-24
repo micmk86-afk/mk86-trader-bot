@@ -252,6 +252,34 @@
     },
     "branza": "Energy",
     "name": "ExxonMobil Holdings Corporation"
+   },
+   "LLY": {
+    "symbol": "LLY",
+    "date": "2026-12-24",
+    "time": "10:30",
+    "entry": 1345.3199462890625,
+    "stop": 1338.65,
+    "target": 1358.66,
+    "shares": 0,
+    "bar": 11,
+    "bar_ts": "2026-12-24T10:25:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 1,
+    "news_score": 2,
+    "macro": [],
+    "cena_sygnal": 1345.935,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Healthcare",
+    "name": "Eli Lilly and Company"
    }
   },
   "closed": [
@@ -1018,7 +1046,7 @@
    "AVGO": "2026-12-23",
    "PLTR": "2026-12-24",
    "AMD": "2026-12-24",
-   "LLY": "2026-12-23"
+   "LLY": "2026-12-24"
   }
  },
  "rotation": {
