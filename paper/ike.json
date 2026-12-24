@@ -1,0 +1,59 @@
+{
+ "dzien_wplaty": 10,
+ "start": "2027-01-01",
+ "kwota_zl": 500,
+ "podzial": {
+  "VWCE.DE": 0.25,
+  "ETFBTBSP.WA": 0.35,
+  "XEON.DE": 0.4
+ },
+ "nazwy": {
+  "VWCE.DE": "Vanguard FTSE All-World (akcje całego świata)",
+  "ETFBTBSP.WA": "Beta ETF Obligacji Skarbowych (polskie obligacje)",
+  "XEON.DE": "Xtrackers EUR Overnight (euro-gotówka)"
+ },
+ "progi_spadku": [
+  0.05,
+  0.07,
+  0.1
+ ],
+ "limity": {
+  "2026": {
+   "IKE": 28260,
+   "IKZE": 11304
+  },
+  "2027": {
+   "IKE": 30099,
+   "IKZE": 12039.6
+  }
+ },
+ "stan": {
+  "jednostki": {},
+  "wplaty_zl": 0.0,
+  "jednostki_portfela": 0.0,
+  "szczyt_ceny": 0.0,
+  "ostatnia_wplata": null,
+  "alerty": [],
+  "wplaty_rok": {},
+  "raport_miesiac": null,
+  "seria": 0,
+  "kamienie": []
+ },
+ "cel_zl": 30000,
+ "kamienie_zl": [
+  1000,
+  5000,
+  10000,
+  20000,
+  30000
+ ],
+ "plan_kryzysowy": [
+  "Nie sprzedaję w panice: spadki o 10–20% zdarzają się co kilka lat, a plan trwa 5 lat.",
+  "Wpłacam dalej 500 zł: przy spadku za tę samą kwotę kupuję więcej jednostek.",
+  "Nie sprawdzam konta codziennie; wystarczy raport miesięczny i piątkowa linijka. Częste patrzenie na spadki kusi, żeby coś zrobić, a w tym planie najlepiej nie robić nic.",
+  "Nie ustawiam stop-lossów na ETF-ach w IKE: przy szerokim koszyku sprzedają na dołku tuż przed odbiciem, a w naszych testach zwykle obniżały wynik. Spadek ogranicza podział (25% akcji), nie automatyczna sprzedaż.",
+  "Podział zmieniam tylko spokojnie, po co najmniej tygodniu, i tylko jeśli spadek był dla mnie za duży (sprawdzam /podzial).",
+  "Poduszka finansowa jest poza IKE, więc nie muszę niczego wypłacać."
+ ],
+ "lokata_proc": 4.0
+}
