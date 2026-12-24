@@ -1,0 +1,6 @@
+Spółki w S&P 500 w latach 2016–2026: 770; bez danych w Yahoo (wycofane, przejęte): 168 (22%)
+F1 momentum 12–1: 106 obs., średnio +0.16% ponad porównanie [95%: -0.63%; +0.91%], 2022–2026: +0.58% → NIEZALICZONE
+F2 niska zmienność: 106 obs., średnio -0.20% ponad porównanie [95%: -0.86%; +0.45%], 2022–2026: -0.32% → NIEZALICZONE
+   F2 opis: najgorszy spadek -19% (wszystkie spółki -27%); 1 zł → 2.15 zł (wszystkie 2.50 zł)
+F3 dryf po wynikach (SUE top 10%, 60 sesji, minus SPY): 1523 obs., średnio +0.46% ponad porównanie [95%: -0.40%; +1.37%], 2022–2026: +0.44% → NIEZALICZONE
+   F3: spółek z danymi EPS w SEC: 598, niespodzianek: 23253
