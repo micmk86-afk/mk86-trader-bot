@@ -55,6 +55,16 @@ def przed():
                          pl(d["limit_dzienny_R"]), d["chlodzenie_h"])])
 
 
+# Overnight financing from XTB's tables in force from 21.12.2026 (public documents, daily rates, charged every night
+# including weekends): stock/ETF CFD long = base rate + 4.5 pp a year; index CFD long DE40 and US500 per day.
+XTB_NOC = {"akcje USA (CFD)": 0.0002411, "akcje/ETF w euro (CFD)": 0.0001929, "US500": 0.00022722, "DE40": 0.00017897}
+
+
+def koszt_nocy(dni=30, nominal=1000.0, rodzaj="akcje USA (CFD)"):
+    """Financing a long CFD costs per `dni` calendar days on `nominal` (account currency)."""
+    return nominal * XTB_NOC[rodzaj] * dni
+
+
 def dzwignia(args):
     try:
         x = liczba(args[0]) if args else 5.0
@@ -62,7 +72,12 @@ def dzwignia(args):
         return "Podaj dźwignię, np. <code>/dzwignia 5</code>"
     return ("⚖️ <b>Dźwignia 1:%s</b>\nRuch kursu o 1%% to %s%% Twojego depozytu. Ruch o %s%% przeciw Tobie zabiera "
             "cały depozyt.\nWedług ostrzeżeń KNF większość klientów detalicznych traci na CFD. Na start: bez dźwigni "
-            "albo z ryzykiem 0,5%% konta na transakcję." % (pl(x), pl(x), pl(100 / x, "%.1f")))
+            "albo z ryzykiem 0,5%% konta na transakcję.\n\n🌙 <b>Koszt trzymania przez noc (tabele XTB od 21.12.2026)</b>: "
+            "kupiona akcja USA na CFD kosztuje ok. %s%% wartości pozycji dziennie, czyli ok. %s%% rocznie (liczone "
+            "także w weekendy). Przy dźwigni 1:%s to ok. %s%% Twojego depozytu rocznie. Dlatego CFD tylko w ciągu dnia "
+            "(nasze ORB zamyka o 15:55), a na lata zwykłe ETF-y w IKE (VWCE: 0,14%% rocznie)." % (
+                pl(x), pl(x), pl(100 / x, "%.1f"), pl(XTB_NOC["akcje USA (CFD)"] * 100, "%.4f"),
+                pl(XTB_NOC["akcje USA (CFD)"] * 36500, "%.1f"), pl(x), pl(XTB_NOC["akcje USA (CFD)"] * 36500 * x, "%.0f")))
 
 
 def _cena_sygnalu(ticker, dzien):
