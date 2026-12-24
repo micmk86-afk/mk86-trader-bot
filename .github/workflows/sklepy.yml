@@ -20,11 +20,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 sklepy/pobierz_sprzedaz.py
+      - run: python3 sklepy/pobierz_inflacje.py || true
       - name: Zapisz
         run: |
           git config user.name "sklepy"
           git config user.email "sklepy@users.noreply.github.com"
-          git add sklepy/sprzedaz_pl.json
+          git add sklepy/sprzedaz_pl.json ike_historia/inflacja_pl.json 2>/dev/null || git add sklepy/sprzedaz_pl.json
           git diff --cached --quiet && exit 0
           git commit -qm "sklepy: sprzedaż detaliczna z Eurostatu"
           for i in 1 2 3; do

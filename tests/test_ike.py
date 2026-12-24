@@ -46,3 +46,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# a stale index is extended with the monthly rates
+h = ike.przedluz({"2025-11": 100.0, "2025-12": 101.0}, {"2025-12": 0.9, "2026-01": 1.0, "2026-02": 0.5})
+assert abs(h["2026-01"] - 102.01) < 1e-9 and abs(h["2026-02"] - 102.52005) < 1e-6 and len(h) == 4
+print("test_ike (przedłużenie inflacji): OK")

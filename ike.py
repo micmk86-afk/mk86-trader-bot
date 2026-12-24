@@ -319,8 +319,30 @@ def hicp_pl():
                         break
                 except Exception as e:
                     HICP_BLAD[:] = ["%s %s: %s" % (unit, type(e).__name__, str(e)[:120])]
+        if best:   # extend a stale index with the monthly rates, which do not depend on the base year
+            try:
+                with urllib.request.urlopen(urllib.request.Request(
+                        base.replace("prc_hicp_midx", "prc_hicp_mmor") + "?format=JSON&lang=EN&geo=PL&coicop=CP00"
+                        "&unit=RCH_M&lastTimePeriod=24", headers={"User-Agent": "mk86-bot", "Accept": "application/json"}),
+                        timeout=30) as r:
+                    best = przedluz(best, parse_hicp(json.loads(r.read())))
+            except Exception as e:
+                HICP_BLAD[:] = ["RCH_M %s: %s" % (type(e).__name__, str(e)[:120])]
         _HICP.update(best)
     return _HICP
+
+
+def przedluz(indeks, mies_zmiany):
+    """Index {month: value} extended forward with monthly % changes {month: 0.4, ...} for the months it lacks."""
+    out = dict(indeks)
+    for m in sorted(mies_zmiany):
+        if m > max(out):
+            y, mm = map(int, m.split("-"))
+            prev = "%d-%02d" % (y - (mm == 1), 12 if mm == 1 else mm - 1)
+            if prev not in out:
+                break
+            out[m] = out[prev] * (1 + mies_zmiany[m] / 100)
+    return out
 
 
 def inflacja_rr(h=None):
