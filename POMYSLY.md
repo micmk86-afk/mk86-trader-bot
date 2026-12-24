@@ -157,3 +157,17 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | 8 | Prawdziwa cena zakupu w /kupione (VWCE 120@755,10) | zrobione |
 | 9 | Warianty w cieniu w miesięcznym werdykcie | zrobione |
 | 10 | Podsumowanie pierwszego kwartału (kwiecień 2027) | zrobione |
+
+## Szósta porcja: 7 sektorów × 10 pomysłów (24.12.2026)
+Zrobione: 1.3 (już było), 1.4 V7, 1.5→V9, 1.6 (już było), 1.7 V8, 1.8 seria strat, 1.9–1.10 /transakcja, 1.1–1.2 ORB
+na DE40 i US500 w cieniu; 2.1–2.2 AI filtr (test + V9), 2.3 (filtry rynku V1/V6), 2.4 uczciwy.py, 2.5 (koszty XTB już
+były), 2.7 małpa, 2.8 /slepe, 2.9 próg istotności, 2.10 KOLEJKA.md i /pomysl; 3.1 szacunek wyników z SEC, 3.3 i 3.7
+w porannym skrócie, 3.5 archiwum GPW, 3.6 (jakość 5 min już była), 3.9 dziwne świece; 4.1 (już było), 4.2–4.5,
+4.6 (już było), 4.7 /przerwa, 4.8 /emerytura, 4.9 /etf, 4.10 (wykres tygodnia już był); 5.1–5.10 dyscyplina.py;
+6.1 /menu, 6.2 poranek, 6.5 pytania, 6.6 pytanie tygodnia, 6.7 (/cisza już była), 6.8 osobna grupa IKE (sekret),
+6.9 (przegląd roku już był), 6.10 (WhatsApp od stycznia); 7.1 /status, 7.2 (ponawianie w pobieraniu już było),
+7.3 (kopia --sprawdz co sobotę), 7.4 testy komend, 7.5/7.9 koszt 0 zł w /status, 7.6 /urlop, 7.8 requirements.txt,
+7.10 instrukcja w PRZEWODNIK.md.
+Czeka na właściciela: 3.2 (plik eksportu z xStation), 3.4 (streszczenia AI wymagają klucza API), 7.7 (prywatność stanu
+IKE w publicznym repo – decyzja). Odpuszczone z powodem: 3.8 (dane o krótkiej sprzedaży nie są darmowe), 3.10 (baza
+SQLite niepotrzebna przy tej ilości danych), 6.3/6.4 (wykres w sygnale i PDF spowolniłyby sygnały; jest wykres tygodnia).

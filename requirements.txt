@@ -1,0 +1,4 @@
+# The bot runs on the Python standard library; these are installed only by the jobs that need them.
+matplotlib==3.10.*      # weekly chart (paper-signals, summary)
+pyyaml==6.*             # workflow check in the tests
+scikit-learn==1.10.0    # shadow variant V9: the AI filter model (ai_filtr/model.pkl needs this exact version)

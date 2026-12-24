@@ -66,6 +66,7 @@ def status_tekst():
         else:
             L.append("• %s: brak" % nazwa)
     L.append("Gdy zadanie na GitHubie się wysypie, dostaniesz osobny alarm ⚠️.")
+    L.append("Koszt działania: 0 zł (publiczne repozytorium ma bez limitu minut GitHub Actions).")
     return "\n".join(L)
 
 

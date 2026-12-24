@@ -26,3 +26,12 @@ ryzyka, a nie do szukania „pewnych” wejść.
 
 ## Co naprawdę działa w długim terminie (i jest w planie IKE)
 Regularne wpłaty, szeroki ETF, niskie koszty, podział dopasowany do akceptowanego spadku, brak podatku w IKE.
+
+## Jak postawić bota od zera (7.10)
+1. Sklonuj repozytorium (albo jego kopię) na swoje konto GitHub; wszystko działa w GitHub Actions, bez serwera.
+2. W Settings → Secrets → Actions dodaj: `TELEGRAM_BOT_TOKEN` (nowy token od @BotFather) i `TELEGRAM_CHAT_ID`
+   (id grupy). Opcjonalnie `TELEGRAM_CHAT_ID_IKE` (osobna grupa na IKE) i sekrety WhatsApp (od stycznia).
+3. W Actions włącz workflowy; pierwszy test: Actions → paper-signals → Run workflow → job `demo`.
+4. Stan (portfel IKE, dziennik, papier) jest w `paper/` i `status/`; kopię sprawdza `python3 kopia.py --sprawdz`.
+5. Zależności: patrz `requirements.txt` (bot działa na samym Pythonie; biblioteki instalują tylko zadania, które ich
+   potrzebują). Testy: `python3 tests/test_ike.py` i pozostałe w `tests/`, próba IKE: `python3 tests/proba_generalna.py`.

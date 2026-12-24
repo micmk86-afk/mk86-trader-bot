@@ -5,7 +5,7 @@ wpadał do września przy czasie letnim. Strażnik łapie takie błędy: dane dz
 i przerwy nie dłuższe niż 8 dni (najdłuższe prawdziwe zamknięcie: 11.09.2001), miesięczne – żadnego brakującego miesiąca.
 python3 straznik.py   (co tydzień w workflow testy; kod wyjścia 1 przy błędzie)
 """
-import datetime as dt, importlib.util, os, statistics as st, sys
+import json, datetime as dt, importlib.util, os, statistics as st, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -80,8 +80,26 @@ def sprawdzenia():
     ]
 
 
+def dziwne_swiece(prog=0.4):
+    """3.9: daily moves above 40% in the stored daily data (data-daily): a data error or a real event to check."""
+    import glob, gzip
+    out = []
+    for p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data-daily", "*.json.gz"))):
+        try:
+            d = json.load(gzip.open(p))["chart"]["result"][0]
+            c = [x for x in d["indicators"]["adjclose"][0]["adjclose"] if x]
+        except Exception:
+            continue
+        sk = [i for i in range(1, len(c)) if abs(c[i] / c[i - 1] - 1) > prog]
+        if sk:
+            out.append("%s (%d)" % (os.path.basename(p).split(".")[0], len(sk)))
+    return out
+
+
 def main():
     bledy = 0
+    dz = dziwne_swiece()
+    print("%s %-32s %s" % ("INFO", "dziwne świece > 40% dziennie", ", ".join(dz[:10]) if dz else "brak"))
     for nazwa, f, typ, lat in sprawdzenia():
         try:
             dane = f()

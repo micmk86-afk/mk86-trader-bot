@@ -36,6 +36,7 @@ jobs:
           python3 cien/cien.py || echo "warianty w cieniu nie policzone" >&2   # shadow ORB variants (cien/REGULA.md)
           python3 spread/spread.py || echo "spread nie policzony" >&2   # estimated real spread
           python3 cien/indeksy.py || echo "indeksy XTB nie policzone" >&2   # ORB on DE40 and US500 in the shadow
+          if [ "$(date -u +%u)" = 5 ]; then python3 gpw_archiwum.py || echo "archiwum GPW nie zapisane" >&2; fi   # weekly
       - name: Alarm, gdy bot ORB dziś nie działał
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -53,6 +54,7 @@ jobs:
           git config user.name "dane-5m"
           git config user.email "dane-5m@users.noreply.github.com"
           git add data-5m paper/odds.json top_picks/wig.json nastroje/dane katalizatory/reakcje.json cien/wynik.json cien/indeksy.json spread/wynik.json
+          [ -d data-gpw ] && git add data-gpw
           git diff --cached --quiet && exit 0
           git commit -qm "dane 5m: nowa sesja, statystyki spółek"
           for i in 1 2 3; do
