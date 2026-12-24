@@ -128,8 +128,10 @@ if __name__ == "__main__":
         import paper
         if paper.urlop():
             print("poranek: %s" % paper.urlop()); sys.exit(0)
+        if paper.spokojnie() and dt.date.today().weekday() != 0:
+            print("poranek: tryb spokojny, tylko w poniedziałki"); sys.exit(0)
         t = tekst()
         try:
-            print("[%s]\n%s" % (notify.send(t, html=True), t))
+            print("poranek: wysłano (%s)" % notify.send(t, html=True))   # never the text: public log
         except RuntimeError as e:
-            print("[nie wysłano] %s\n%s" % (e, t))
+            print("poranek: nie wysłano (%s)" % e)

@@ -3,6 +3,7 @@ import datetime as dt, json, os, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import paper, ike, wykresy, kopia, rynki, notify, statystyki_spolek as ss
+import json as _j, tempfile as _t, os as _o; paper.SPOKOJNIE = _o.path.join(_t.mkdtemp(), 's.json'); _j.dump({'wlaczone': False}, open(paper.SPOKOJNIE, 'w'))
 
 tmp = tempfile.mkdtemp()
 paper.LEDGER = os.path.join(tmp, "l.json")

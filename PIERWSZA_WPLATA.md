@@ -24,6 +24,10 @@ Plan: 500 zł miesięcznie, podział 25% VWCE / 35% ETFBTBSP / 40% XEON (decyzja
 9. Sprawdź **/ike**: pokaże stan portfela. Dane są prywatne (nie trafiają do publicznego repozytorium), a w niedzielę
    dostaniesz ich kopię na Telegram.
 
+## Zanim zaczniesz
+- Sprawdź **/poduszka**: poza IKE powinny być odłożone 3–6 miesięcy wydatków. Do IKE idą tylko pieniądze, których
+  przez lata nie potrzebujesz.
+
 ## Czego nie robić
 - Nie kupuj na zwykłym rachunku ani CFD: tylko prawdziwe ETF-y na rachunku IKE.
 - Nie ustawiaj stop-lossów na ETF-ach w IKE.

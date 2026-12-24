@@ -2,6 +2,7 @@
 import sys, os, json, tempfile, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import paper
 paper.live_price = lambda sym: None   # no network in tests
+paper.SPOKOJNIE = os.path.join(tempfile.mkdtemp(), 's.json'); json.dump({'wlaczone': False}, open(paper.SPOKOJNIE, 'w'))
 paper.kontekst_rynku = lambda: {}
 paper.nbp_usd = lambda d: None
 NY = paper.NY; tmp = tempfile.mkdtemp(); paper.LEDGER = os.path.join(tmp, "l.json")

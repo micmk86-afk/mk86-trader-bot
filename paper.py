@@ -204,10 +204,21 @@ def wyciszone():
                 return powod
         except Exception:
             pass
-    return urlop()
+    return urlop() or ("tryb spokojny (/spokojnie)" if spokojnie() else None)
 
 
 URLOP = os.path.join(HERE, "status", "urlop.json")
+SPOKOJNIE = os.path.join(HERE, "status", "spokojnie.json")
+
+
+def spokojnie():
+    """Calm mode, ON by default: no single paper signals, the day summary only on Fridays, no market panel, dividend
+    or knowledge messages, the morning brief only on Mondays. IKE, alarms, verdicts and XTB cost changes still come.
+    /spokojnie switches it."""
+    try:
+        return bool(json.load(open(SPOKOJNIE)).get("wlaczone", True))
+    except Exception:
+        return True
 
 
 def urlop(dzis=None):
@@ -744,7 +755,10 @@ if __name__ == "__main__":
     elif cmd == "statystyki":
         statystyki()
     elif cmd == "dzien":
-        podsumowanie_dnia()
+        if spokojnie() and dt.date.today().weekday() != 4:
+            print("tryb spokojny: podsumowanie dnia tylko w piątki")
+        else:
+            podsumowanie_dnia()
     elif cmd == "szanse":
         szanse()
     elif cmd in ("ike", "ike-stan"):  # the IKE/IKZE plan assistant (ike.py) shares this workflow and its secrets

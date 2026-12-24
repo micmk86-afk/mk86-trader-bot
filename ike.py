@@ -331,6 +331,66 @@ def dzien(dzis=None):
         print("IKE: bez wiadomości")
 
 
+def _liczba(x):
+    return float(x.replace(" ", "").replace(",", ".").rstrip("złZŁ"))
+
+
+def ikze_tekst(c, args=()):
+    """/ikze [12|32]: what IKZE would give on top of the plan (tax refund) and its catch, for an employee."""
+    try:
+        prog = _liczba(args[0]) if args else 12.0
+    except ValueError:
+        prog = 12.0
+    rok = c["kwota_zl"] * 12
+    lim = c["limity"].get(str(dt.date.today().year + (1 if dt.date.today().month == 12 else 0)), {}).get("IKZE")
+    zwrot = rok * prog / 100
+
+    def f(x):
+        return zl(x).replace(",00 zł", " zł")
+    return "\n".join([
+        "🧾 <b>IKZE obok IKE</b> (przy podatku %s%%)" % pl1(prog),
+        "Wpłaty na IKZE odliczasz od dochodu w zeznaniu PIT. %s rocznie (500 zł miesięcznie) to ok. <b>%s zwrotu "
+        "podatku</b> co roku, z góry i bez ryzyka. Limit IKZE: %s." % (f(rok), f(zwrot), f(lim) if lim else "?"),
+        "",
+        "<b>Haczyk:</b>",
+        "• Pieniądze są na IKZE do <b>65. roku życia</b>. Wtedy płacisz 10% podatku od całości.",
+        "• Wypłata wcześniej: całość doliczana do dochodu i opodatkowana, ulga przepada.",
+        "• IKE możesz wypłacić wcześniej (tracisz tylko zwolnienie z podatku od zysku).",
+        "",
+        "<b>Dla Twojego planu (ok. 5 lat):</b> zostaw te 500 zł na IKE, bo IKZE zamroziłoby je do 65. roku życia. "
+        "IKZE ma sens tylko dla <i>dodatkowych</i> pieniędzy, których na pewno nie ruszysz do emerytury; wtedy zwrot "
+        "z PIT warto wpłacać z powrotem na IKZE. Wpłata liczy się do ulgi za rok, w którym dotarła (do 31.12).",
+        "Podział (25/35/40) byłby taki sam na obu kontach."])
+
+
+def pl1(x):
+    return ("%g" % x).replace(".", ",")
+
+
+def poduszka_tekst(c, args=()):
+    """/poduszka WYDATKI ODLOZONE: how many months of expenses are set aside outside IKE (kept private)."""
+    st = c["stan"]
+    if len(args) >= 2:
+        try:
+            wyd, odl = _liczba(args[0]), _liczba(args[1])
+        except ValueError:
+            wyd = odl = None
+        if wyd and wyd > 0 and odl is not None:
+            st["poduszka"] = {"miesiace": round(odl / wyd, 1), "data": dt.date.today().isoformat()}
+            zapisz(c)
+    p = st.get("poduszka")
+    if not p:
+        return ("🛟 <b>Poduszka finansowa</b>\nNapisz <code>/poduszka 3000 9000</code>: miesięczne wydatki i ile masz "
+                "odłożone poza IKE (konto oszczędnościowe, lokata). Zapiszę tylko liczbę miesięcy, prywatnie.")
+    m = p["miesiace"]
+    ocena = ("✅ Dobrze: masz zapas na %s mies.. Plan IKE może spokojnie trwać." if m >= 6 else
+             "🟡 Masz zapas na %s mies.. Cel to 3–6; dokładaj po trochu poza IKE." if m >= 3 else
+             "🔴 Zapas tylko na %s mies.. Najpierw poduszka (3 miesiące wydatków), potem IKE: inaczej jedna "
+             "awaria może zmusić Cię do sprzedaży na dołku.")
+    return "🛟 <b>Poduszka finansowa</b> (stan z %s)\n%s" % (
+        dt.date.fromisoformat(p["data"]).strftime("%d.%m.%Y"), ocena % pl1(m))
+
+
 def sciaga_pierwsza():
     """The step-by-step guide for the first deposit (PIERWSZA_WPLATA.md) as a Telegram message."""
     import re
