@@ -210,6 +210,8 @@ def dzien(dzis=None):
             L.append("🔵 <b>%s</b> (%s): %s ≈ %s jedn. po %s" % (
                 notify.esc(c["nazwy"].get(s, s)), notify.esc(s.split(".")[0]), zl(kw),
                 ("%.4f" % j).replace(".", ","), zl(ceny[s])))
+        L.append("🛒 Kupuj zleceniem z limitem (cena podana wyżej, ewentualnie o grosz wyżej), nie „po każdej cenie”: "
+                 "ETFBTBSP ma mały obrót na GPW, więc zlecenie bez limitu może kupić drożej.")
         st["jednostki_portfela"] += c["kwota_zl"] / cena_j
         prev_m = (dzis.replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
         st["seria"] = st.get("seria", 0) + 1 if st["ostatnia_wplata"] == prev_m else 1
