@@ -95,3 +95,7 @@ tylko nową decyzją zapisaną tutaj. Niezależnie od tego komenda /cisza włąc
   i jedno IKZE**. Wariant z EDO to np. IKE-Obligacje (EDO) + IKZE w XTB (VWCE).
 - Symulacja z prawdziwą inflacją (ike_historia/symulacja2.txt): 25/35/40 – 18% szans na spadek > 10%, mediana
   33 463 zł; 20/80 EDO – 0%, mediana 34 890 zł; 30/70 EDO – 6%, mediana 35 466 zł.
+
+## 24.12.2026: DECYZJA WŁAŚCICIELA – zostaje wariant A
+Podział IKE 25% VWCE / 35% ETFBTBSP / 40% XEON, wszystko w XTB (PLAN_11_01.md, wariant A). Pierwsza wpłata 11.01.2027.
+Asystent IKE bez zmian (był już tak ustawiony). Wariant z EDO odłożony.
