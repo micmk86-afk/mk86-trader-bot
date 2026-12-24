@@ -648,6 +648,17 @@ def podsumowanie_dnia(day=None):
     try:
         import ike
         L += ["", ike.krotko(day)]
+        seria = 0   # 1.8: an abnormal losing streak (longer than 9 in 10 simulated runs) says: check the strategy
+        for t in reversed(led["orb"]["closed"]):
+            if t.get("R") is None:
+                continue
+            if t["R"] < -0.5:
+                seria += 1
+            else:
+                break
+        if seria >= 8:
+            L += ["⚠️ Bot ORB: %d stopów z rzędu, dłużej niż w 9 na 10 symulacji (/seria). Na prawdziwym koncie przerwa "
+                  "do miesięcznego werdyktu." % seria]
     except Exception as e:
         print("ike:", e)
     L.append("<i>Papier, bez prawdziwych pieniędzy. Werdykt bota ORB: 28.01.2027.</i>")

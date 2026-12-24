@@ -19,7 +19,47 @@ CFG = {"or_min": 15, "stop": "mid", "r": 2.0, "cost": 0.0002}
 PLIK = os.path.join(HERE, "cien", "wynik.json")
 NAZWY = {"V0": "baza", "V1": "filtr rynku (S&P 500 nad średnią 20 dni)", "V2": "tylko wybicia 11:00–11:59",
          "V3": "tylko czwartki", "V4": "gra na spadek", "V5": "limit portfela (2 na branżę, stop −3R dziennie)",
-         "V6": "tylko przy 🟢 środowisku"}
+         "V6": "tylko przy 🟢 środowisku", "V7": "połowa na 1R, reszta ze stopem na wejściu",
+         "V8": "tylko przy wysokim obrocie (RVOL ≥ 2)"}
+
+
+def polowa(bs, t, cost=CFG["cost"]):
+    """V7: the same entry; half closed at +1R, the other half's stop moves to the entry, target 2R, flat at 15:55."""
+    i = next((k for k, b in enumerate(bs) if b[0].strftime("%H:%M") == t["time"]), None)
+    if i is None:
+        return None
+    e, s0 = t["entry"], t["stop"]
+    r = e - s0
+    jeden, cel = e + r, t["target"]
+    flat = dt.time(12, 55) if bs[0][0].date() in bt.harmonogram_czas.WCZESNIEJSZE_ZAMKNIECIE else dt.time(15, 55)
+    pol, stop = None, s0
+    for b in bs[i + 1:]:
+        tt, o, h, l, c, _ = b
+        if tt.time() >= flat:
+            px = o; break
+        if l <= stop:
+            px = min(o, stop); break
+        if pol is None and h >= jeden:
+            pol, stop = jeden, e
+        if h >= cel:
+            px = cel; break
+    else:
+        px = bs[-1][4]
+    reszta = (px * (1 - cost) - e * (1 + cost)) / r
+    if pol is None:
+        return reszta
+    return 0.5 * (pol * (1 - cost) - e * (1 + cost)) / r + 0.5 * reszta
+
+
+def rvol(sesje_sym, d, n=20):
+    """Volume of the first 15 minutes against the median of the previous n sessions."""
+    wol = lambda bs: sum(b[5] for b in bs[:3])
+    prev = [wol(sesje_sym[x]) for x in sorted(k for k in sesje_sym if k < d)[-n:]]
+    if len(prev) < 10:
+        return None
+    prev.sort()
+    med = prev[len(prev) // 2]
+    return wol(sesje_sym[d]) / med if med else None
 
 
 def srodowisko_dni(spx, vix, sektory):
@@ -72,6 +112,12 @@ def transakcje(sesje, tlo, branze):
                     out["V3"].append(t)
                 if t_prev and "🟢" in t_prev["swiatlo"]:
                     out["V6"].append(t)
+                r7 = polowa(bs, t)
+                if r7 is not None:
+                    out["V7"].append(dict(t, R=r7))
+                rv = rvol(sesje[sym], d)
+                if rv is not None and rv >= 2:
+                    out["V8"].append(t)
             s = filtry.short_day(bs, CFG)
             if s:
                 out["V4"].append(dict(s, sym=sym, d=d))
@@ -86,8 +132,8 @@ def transakcje(sesje, tlo, branze):
     return out, dni
 
 
-def przedzial(ts, poziom=0.992, boots=4000, seed=11):
-    """Mean R and its interval from resampling whole days (99.2% = 95% corrected for six variants)."""
+def przedzial(ts, poziom=0.99375, boots=4000, seed=11):
+    """Mean R and its interval from resampling whole days (99.375% = 95% corrected for eight variants)."""
     if not ts:
         return None, None, None
     po_dniach = {}
@@ -137,6 +183,14 @@ def raport(w):
         L.append("• %s %s: %d transakcji, średnio %+.3fR%s" % (v, x["nazwa"], x["n"], x["sredni_R"], ocena))
     if w["sesji"] < SESJI_DO_OCENY:
         L.append("<i>Za wcześnie na wnioski: liczby z kilku sesji to głównie przypadek.</i>")
+    try:   # 1.1 and 1.2: the same ORB on the XTB indices
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("indeksy", os.path.join(HERE, "cien", "indeksy.py"))
+        ind = importlib.util.module_from_spec(spec); spec.loader.exec_module(ind)
+        if os.path.exists(ind.PLIK):
+            L += ["", ind.raport(json.load(open(ind.PLIK)))]
+    except Exception as e:
+        print("indeksy: %s" % e)
     return "\n".join(L)
 
 

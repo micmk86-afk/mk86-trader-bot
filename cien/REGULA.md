@@ -18,3 +18,14 @@ samych 20 spółkach kandydatów z wcześniejszych testów. Wszystkie dane: zapi
 losowania całych dni z poprawką na 6 wariantów (99,2%). **Zaliczony** wariant musi mieć przedział cały powyżej zera
 **i** średnią wyższą niż V0. Przy zaliczeniu wariant może zastąpić regułę dopiero po zapisaniu tego w DECYZJA.md
 i dalszym papierze. Wynik dopisujemy do rejestr.json.
+
+## Dopisek 24.12.2026 (przed pierwszą sesją cienia 28.12, przed jakimikolwiek danymi)
+- **V7 – połowa na 1R:** to samo wejście co V0; połowa pozycji zamykana na +1R, stop reszty przesuwany na cenę
+  wejścia, cel reszty 2R, zamknięcie o 15:55 (12:55 w krótkie dni). Koszt jak w V0.
+- **V8 – wysoki obrót:** tylko transakcje V0, w których obrót pierwszych 15 minut jest co najmniej 2 razy większy
+  niż mediana z 20 poprzednich sesji tej spółki (co najmniej 10 sesji historii).
+- Przy ośmiu wariantach przedział liczony na poziomie 99,375% (poprawka Bonferroniego), reszta reguły bez zmian.
+- **Indeksy XTB (pomysły 1.1, 1.2):** to samo ORB tylko na kupno na DE40 (DAX, zakres 9:00–9:15 we Frankfurcie,
+  wejścia do 16:00, zamknięcie 17:25) i US500 (S&P 500, godziny jak V0). Stop w połowie zakresu, cel 2R, koszt
+  0,005% na stronę (spread CFD w XTB). Od 28.12.2026, ocena po 60 sesjach na każdym indeksie: zaliczony, gdy
+  dolna granica przedziału 99,375% (losowanie dni) jest powyżej zera. Wynik w cien/indeksy.json.
