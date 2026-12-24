@@ -72,3 +72,8 @@ import paper; paper.URLOP = os.path.join(tempfile.mkdtemp(), "u.json")
 for cmd, args in (("slepe", ()), ("pomysl", ()), ("urlop", ("0",))):
     sent.clear(); assert komendy.odpowiedz(cmd, args) and sent, cmd
 print("test_komendy (ślepe, pomysł, urlop): OK")
+import prywatne
+prywatne.KAT = tempfile.mkdtemp(); prywatne.META = os.path.join(prywatne.KAT, "meta.json")
+out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
+assert komendy.odpowiedz("kopia", ()) and "nie ma czego" in out[-1], out
+print("test_komendy (kopia): OK")

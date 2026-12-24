@@ -12,7 +12,7 @@ Telegram commands (komendy.py):
 import datetime as dt, gzip, json, os, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PLIK = os.path.join(HERE, "paper", "dyscyplina.json")
+PLIK = os.path.join(HERE, "prywatne", "dyscyplina.json")   # private (prywatne.py)
 DOMYSLNE = {"limit_dzienny_R": -2.0, "limit_tygodniowy_transakcji": 10, "chlodzenie_h": 24,
             "max_konto_handel_proc": 5, "wpisy": []}
 LISTA = [

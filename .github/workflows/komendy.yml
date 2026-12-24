@@ -25,6 +25,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Przywróć prywatny stan (cache, poza repozytorium)
+        uses: actions/cache/restore@v4
+        with:
+          path: prywatne
+          key: prywatne-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: prywatne-
+      - name: Odcisk prywatnego stanu
+        id: przed
+        run: echo "h=$(cat prywatne/*.json 2>/dev/null | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
       - name: Wykresy (matplotlib)
         run: pip install -q matplotlib
       - name: Komendy
@@ -32,11 +41,22 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 komendy.py
+      - name: Odcisk po zmianach
+        if: always()
+        id: po
+        run: echo "h=$(cat prywatne/*.json 2>/dev/null | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+      - name: Zapisz prywatny stan (cache, poza repozytorium)
+        if: always() && steps.po.outputs.h != steps.przed.outputs.h
+        uses: actions/cache/save@v4
+        with:
+          path: prywatne
+          key: prywatne-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Zapisz
         run: |
           git config user.name "komendy"
           git config user.email "komendy@users.noreply.github.com"
-          for f in status/telegram-offset.txt status/cisza.json status/urlop.json status/kolejka.json paper/ike.json paper/dyscyplina.json; do [ -f "$f" ] && git add "$f"; done
+          for f in status/telegram-offset.txt status/cisza.json status/urlop.json status/kolejka.json; do [ -f "$f" ] && git add "$f"; done
+          if git diff --cached --name-only | grep -q '^prywatne/'; then echo "BLOKADA: prywatne pliki nie idą do repozytorium" >&2; exit 1; fi
           git diff --cached --quiet && exit 0
           git commit -qm "komendy: offset"
           for i in 1 2 3; do

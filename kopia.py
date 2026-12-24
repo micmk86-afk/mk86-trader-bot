@@ -7,7 +7,7 @@ python3 kopia.py --wyslij    wysyła dziennik.csv na grupę (komenda /dziennik)
 import csv, json, os, shutil, sys, datetime as dt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PLIKI = ["paper/ledger.json", "paper/ike.json", "paper/odds.json", "paper/sentiment.json", "top_picks/wig.json",
+PLIKI = ["paper/ledger.json", "paper/odds.json", "paper/sentiment.json", "top_picks/wig.json",
          "status/telegram-offset.txt"]
 POLA = ["date", "time", "symbol", "entry", "stop", "target", "exit", "why", "shares", "R", "usd", "usdpln",
         "usdpln_nbp", "cena_sygnal", "mood", "macro", "po_limicie", "kontekst"]
@@ -53,7 +53,7 @@ def sprawdz():
                 bledy.append("pozycja otwarta od dawna: %s %s" % (s, p["date"]))
     except FileNotFoundError:
         pass
-    ike_p = os.path.join(HERE, "paper", "ike.json")
+    ike_p = os.path.join(HERE, "prywatne", "ike.json")
     if os.path.exists(ike_p):
         st = json.load(open(ike_p))["stan"]
         if any(v < 0 for v in st.get("jednostki", {}).values()):

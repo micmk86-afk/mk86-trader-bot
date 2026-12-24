@@ -28,6 +28,7 @@ jobs:
           python3 tests/test_ike.py
           python3 tests/test_top_picks.py
           python3 tests/test_komendy.py
+          python3 tests/test_prywatne.py
           python3 tests/test_bez_przyszlosci.py
           python3 tests/porownaj_papier.py
           python3 tests/test_dodatki.py

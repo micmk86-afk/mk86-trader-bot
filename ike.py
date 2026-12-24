@@ -6,7 +6,7 @@
   python3 ike.py stan     wysyła stan portfela: wartość, wpłaty, zysk, spadek od szczytu, podział
   python3 ike.py kupione SYMBOL JEDNOSTKI   poprawka, gdy kupiłeś inaczej niż w przypomnieniu
 
-Ustawienia i stan: paper/ike.json. Bot nie składa zleceń: zakłada, że kupiłeś to, co podpowiedział
+Ustawienia i stan: prywatne/ike.json (poza publicznym repozytorium, patrz prywatne.py). Bot nie składa zleceń: zakłada, że kupiłeś to, co podpowiedział
 (model portfela), dopóki nie poprawisz tego komendą „kupione”.
 
 Podział: nowe wpłaty idą najpierw tam, gdzie brakuje do docelowych proporcji (tak przywracają podział
@@ -22,7 +22,7 @@ import urllib.request
 import notify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PLIK = os.path.join(HERE, "paper", "ike.json")
+PLIK = os.path.join(HERE, "prywatne", "ike.json")   # private: not in the public repo (prywatne.py)
 DOMYSLNE = {
     "dzien_wplaty": 10,
     "start": "2027-01-01",   # pierwsza wpłata w styczniu 2027 (wcześniej żadnych przypomnień)
@@ -208,9 +208,9 @@ def czy_dzien_wplaty(c, dzis):
 
 def wyslij(tekst):
     try:
-        print("[%s]\n%s" % (notify.send(tekst, html=True, kanal="ike"), tekst))
+        print("IKE: wysłano (%s)" % notify.send(tekst, html=True, kanal="ike"))   # never the text: public log
     except RuntimeError as e:
-        print("[nie wysłano] %s\n%s" % (e, tekst))
+        print("IKE: nie wysłano (%s)" % e)
         raise SystemExit(1)
 
 
@@ -328,7 +328,7 @@ def dzien(dzis=None):
             wyslij(ranking_etf())
         return
     if not msgs:
-        print("IKE: bez wiadomości, wartość %s" % zl(wart))
+        print("IKE: bez wiadomości")
 
 
 def przed_wplata(c, dzis, ceny):
@@ -810,7 +810,7 @@ def kupione(sym, jednostki):
     if st["jednostki_portfela"]:  # keep the fund-style price unchanged by the correction
         st["jednostki_portfela"] *= wartosc(c, ceny) / stara if stara else 1
     zapisz(c)
-    print("ustawiono %s = %s jedn." % (sym, jednostki))
+    print("ustawiono %s" % sym)
 
 
 if __name__ == "__main__":
