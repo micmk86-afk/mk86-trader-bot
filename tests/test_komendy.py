@@ -77,3 +77,6 @@ prywatne.KAT = tempfile.mkdtemp(); prywatne.META = os.path.join(prywatne.KAT, "m
 out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
 assert komendy.odpowiedz("kopia", ()) and "nie ma czego" in out[-1], out
 print("test_komendy (kopia): OK")
+out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
+assert komendy.odpowiedz("koszty", ()) and "XTB" in out[-1], out
+print("test_komendy (koszty): OK")

@@ -1,0 +1,10498 @@
+{
+"od": "2026-12-21",
+"pobrano": "2026-12-24",
+"stawki": {
+"1COV.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"2B76.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"2B78.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"888.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"A.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"A3M.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AAD.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AAF.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AAL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AAL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AALB.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AAPL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AAVE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"AAXJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AB.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ABB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ABBN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"ABBV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ABC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ABCA.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ABDN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ABF.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ABG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ABI.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ABNB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ABR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ABT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ACA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ACB.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ACC.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ACGL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ACHR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ACKB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ACLS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ACM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ACN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ACP.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"ACS.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ACWD.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ACX1.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AD.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADBE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADEA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ADEN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"ADI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADM.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ADM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ADP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ADSK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ADTN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AED.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AEE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AEM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AEME.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AENA.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AEP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AER.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AFG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AFL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AFRM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AFX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AG1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AGCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AGG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AGIO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AGL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AGN.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AGNC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AGS.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AGX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AHYI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AIG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AIGA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AIR.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AIR.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AIR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AIT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AIXA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AIZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AJG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AKAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AKE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AKER.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"AKERBP.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"AKW.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AKZA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALC.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"ALD.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALE.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"ALFA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ALFEN.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALGM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALGN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALGORAND": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"ALGT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALKB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"ALKS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALLE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALLEI.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ALLFG.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALM.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALNT.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ALNY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALR.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"ALRM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALSN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ALTA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALTR.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALTRA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ALUM.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ALUMINIUM": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"ALV.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ALV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMAT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMBA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMC.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AMCR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMCX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AME.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMED.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AMG.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AMG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMGN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMKR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AML.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AMP.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AMP.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AMP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMRZ.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"AMS.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"AMS.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMUN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AMWL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AMX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AMZN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ANA.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ANE.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ANT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ANTH.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"ANTM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ANTO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AOK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AON.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AOS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APAM.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"APAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APECOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"APH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APLE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APLS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"APO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"APPS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"APTV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AQN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARBITRUM": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"ARCAD.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ARCC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARES.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARGT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARI.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ARKF.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ARKG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARKK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARKQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARKW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARMK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARQQ.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ARQT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARWR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ARYN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"ASAN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ASC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ASH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ASM.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ASML.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ASML.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ASRNL.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ASSAB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ASTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ASX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ASY.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AT1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ATCOA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ATCOB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ATE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ATEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ATHM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ATKR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ATO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ATO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ATR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ATT.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AU200.cash": {
+"dlugie": -0.025657,
+"krotkie": 0.0
+},
+"AUB.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AUDCAD": {
+"dlugie": -2.3e-05,
+"krotkie": -0.010924
+},
+"AUDCHF": {
+"dlugie": 0.007614,
+"krotkie": -0.018614
+},
+"AUDJPY": {
+"dlugie": 0.002681,
+"krotkie": -0.016458
+},
+"AUDNZD": {
+"dlugie": -0.001693,
+"krotkie": -0.011991
+},
+"AUDUSD": {
+"dlugie": -0.004125,
+"krotkie": -0.00688
+},
+"AUTO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AV.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AVALANCHE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"AVAV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AVB.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AVGO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AVT.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AVT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AVTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AVY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AWK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AWR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AXFO.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"AXIA1.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AXP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AYI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AZA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"AZK.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"AZM.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"AZN.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"AZN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"AZN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AZO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"AZTA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"B4B.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAB.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BABA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAER.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"BAKKA.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"BALL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAMI.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BANB.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"BAND.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAR.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BARC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BARN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"BAS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BATRK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BATS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BAVA.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"BAX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BAYN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BB.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BBOX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BBVA.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BBVA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BBWI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BBY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BBY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BC.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BC8.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BCC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BCP.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BDEV.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BDX.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BDX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BEAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BEI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BEKB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BEN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BEPC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BESI.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BETSB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"BEZ.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BFB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BFH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BGNE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BGS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BHC.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BHF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BHP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BHP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BHW.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BIDU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BIG.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BIG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BIIB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BIL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BILI.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BILL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BIM.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BINANCECOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"BIO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BION.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"BIRG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BIRK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BITCOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"BITCOINCASH": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"BIV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BJRI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BKG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BKH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BKNG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BKR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BKT.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BLC.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BLDP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BLK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BLND.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BLNK.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BLT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BMA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BMBL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BME.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BMED.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BMI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BMO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BMRN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BMW.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BMW3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BMY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BND.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BNDX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BNP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BNR.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BNTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BNZL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BOI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BOL.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BOL.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"BON.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BONK": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"BOO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BOOT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BOSS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BOTZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BOY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BPE.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BPOP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BPOST.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BRAComp": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"BRBY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BRE.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BRKB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BRKR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BRO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BROS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BSP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BSS.IT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BSX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BTA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BTI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BTRW.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BUCN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"BUD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BUND10Y": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"BURL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BVB.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BVI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BWA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BWLPG.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"BWO.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BWXT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BWY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"BXMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BXP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BYD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"BYND.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"BZU.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"BZUN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"C.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CABK.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CACC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CACI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CADCHF": {
+"dlugie": 0.003531,
+"krotkie": -0.011801
+},
+"CADJPY": {
+"dlugie": -0.001403,
+"krotkie": -0.009644
+},
+"CADMXN": {
+"dlugie": -0.017403,
+"krotkie": 0.002187
+},
+"CAF.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CAG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CAH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CAKE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CALM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CALX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CALY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CAMX.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"CAP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CAR.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CAR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CARD.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CARDANO": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"CARG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CARLB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"CARR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CASY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CAT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CATTLE": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"CB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CBG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CBK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CBOE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CBRE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CBRL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCC.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CCEP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCH.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CCI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCIV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCL.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CCL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCOI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CCU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CDA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CDLX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CDNL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CDNS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CDR.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"CE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CEC.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CEG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CEIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CELH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CEN.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CENX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CES1.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CEU1.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CEUG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CEVA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CEZ1.CZ": {
+"dlugie": -0.02381,
+"krotkie": -0.00119
+},
+"CF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CFG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CFR.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"CGC.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CGCBV.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CGG.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CGM.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CGNX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CH50cash": {
+"dlugie": -0.02411,
+"krotkie": -0.000889
+},
+"CHAINLINK": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"CHD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CHEMM.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"CHFHUF": {
+"dlugie": -0.030974,
+"krotkie": -0.000975
+},
+"CHFJPY": {
+"dlugie": -0.009104,
+"krotkie": -0.002008
+},
+"CHFNOK": {
+"dlugie": -0.017889,
+"krotkie": 0.006774
+},
+"CHFPLN": {
+"dlugie": -0.017208,
+"krotkie": 0.00345
+},
+"CHFSEK": {
+"dlugie": -0.012062,
+"krotkie": -0.00044
+},
+"CHGG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CHILIZ": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"CHKP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CHN.cash": {
+"dlugie": -0.024101,
+"krotkie": -0.000889
+},
+"CHRD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CHRW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CHTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CHWY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CIB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CIEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CINF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CKN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CLA.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CLARI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CLDX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CLF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CLH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CLNE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CLNX.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CLX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CMBT.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CMBT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMCSA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMCX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CME.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CMPS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CMS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CN1.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CNA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CNC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CNTL.CH": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CNXC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"COCOA": {
+"dlugie": -0.035222,
+"krotkie": -0.012
+},
+"COCOA.EU": {
+"dlugie": -0.034688,
+"krotkie": -0.012535
+},
+"COF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COFA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"COFB.BE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"COFFEE": {
+"dlugie": -0.035222,
+"krotkie": -0.012
+},
+"COFFEE.EU": {
+"dlugie": -0.035222,
+"krotkie": -0.012
+},
+"COHR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COKE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COL.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"COLM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COLOB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"COLR.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"COMPOUND": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"CON.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"COO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COPA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"COPN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"COPPER": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"COPPER.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"COPX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COR1.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CORN": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"CORT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CORZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COSMOS": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"COST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COTTON": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"COUR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"COV.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CPA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CPAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CPB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CPI.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CPR.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CPRI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CPRT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CPS.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"CPS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CPT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRBN.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CRI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CRI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRNC.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CROX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRSP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRSR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRST.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CRTO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CRWV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CSCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSGP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSIQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSTL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CSW.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CSX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CTAS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CTLT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CTRA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CTRE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CTSH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CTT.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CTVA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CU2.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"CURVEDAO": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"CURY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CVCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVNA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"CVS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVSA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CVX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CWEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"CWK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"CWT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"D.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DAI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DAL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DANSKE.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"DAR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DASH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DB1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DBG.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DBK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DBV.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DBX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DBZB.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DCC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DCH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DDD.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DDS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DE40": {
+"dlugie": -0.017897,
+"krotkie": -0.004325
+},
+"DEA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DEC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DEC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DECENTRALAND": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"DECK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DEI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DELL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DEMANT.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"DEME.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DEO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DEQ.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DG.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DGE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DGRO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DGTL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DGX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DHER.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DHL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DHR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DIA.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DIA.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DIA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DIB.IT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DIE.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DIM.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DINO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DIS.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DISCK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DKNG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DKS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DLB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DLG.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DLN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DLR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DLTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DLX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DNB.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"DNO.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DNP.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"DOC1.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DOCS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DOCU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DOGECOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"DOGWIFHAT": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"DOM.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DOM.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DOV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DOW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DOX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DPW.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DPZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DRI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DRW3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DRW8.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"DRX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"DSFIR.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DSV.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"DSY.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DTE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DTE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DUE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DUK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DVA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DWNI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"DX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DXC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DXCM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DXPE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"DYDX": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"EA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EAPI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EAT.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EAT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EBAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EBRO.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EBS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ECH.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ECH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ECL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ECMPA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ECR.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ED.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EDEN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EDIT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EDP.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EDPR.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EEFT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EEM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EEMU.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EFA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EFGN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"EFOR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EFX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EGHT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EGL.PT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EGP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EHTH.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EL.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ELAN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ELE.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELI.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELIOR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELIS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELISA.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ELM.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ELS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ELUXB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ELV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EMB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EMBJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EME.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EMEIS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EMISS": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"EMN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EMR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ENC.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENEL.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENG.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENG.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ENGI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENI.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENO.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENR.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ENS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ENSG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ENT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ENTA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ENVX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ENX.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EOAN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EOG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EOSE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EPAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EPC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EPRT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EPU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EQH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EQIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EQNR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EQR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EQS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EQT.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ERA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ERF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ERICB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ERII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ES.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESGU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESNT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ESNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESPO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ESSITYB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"ESTC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ETH.IT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ETHEREUM": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"ETL.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ETN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ETR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ETSY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EU50": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"EUNK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EUNN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EUR.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EURAUD": {
+"dlugie": -0.011709,
+"krotkie": 0.000696
+},
+"EURCAD": {
+"dlugie": -0.004885,
+"krotkie": -0.003388
+},
+"EURCHF": {
+"dlugie": 0.002755,
+"krotkie": -0.011082
+},
+"EURCNH": {
+"dlugie": -0.00599,
+"krotkie": -0.012056
+},
+"EURCZK": {
+"dlugie": -0.011939,
+"krotkie": -0.003333
+},
+"EURGBP": {
+"dlugie": -0.008274,
+"krotkie": 0.0
+},
+"EURHUF": {
+"dlugie": -0.024039,
+"krotkie": -0.007892
+},
+"EURJPY": {
+"dlugie": -0.00218,
+"krotkie": -0.008925
+},
+"EURMXN": {
+"dlugie": -0.01818,
+"krotkie": 0.002907
+},
+"EURN.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EURNOK": {
+"dlugie": -0.01096,
+"krotkie": -0.000147
+},
+"EURNZD": {
+"dlugie": -0.006555,
+"krotkie": -0.004456
+},
+"EURPLN": {
+"dlugie": -0.01028,
+"krotkie": -0.00347
+},
+"EURRON": {
+"dlugie": -0.016514,
+"krotkie": 0.001241
+},
+"EURSEK": {
+"dlugie": -0.005136,
+"krotkie": -0.007358
+},
+"EURSGD": {
+"dlugie": -0.004049,
+"krotkie": -0.006961
+},
+"EURTRY": {
+"dlugie": -0.175795,
+"krotkie": 0.005016
+},
+"EURUSD": {
+"dlugie": -0.008989,
+"krotkie": 0.000658
+},
+"EURZAR": {
+"dlugie": -0.019926,
+"krotkie": 0.006173
+},
+"EVAE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EVD.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EVK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EVO.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"EVOK.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EVR.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWBC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EWZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXA.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EXC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXE.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"EXEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXH4.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EXO.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EXP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXPD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXPE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXPI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXPN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"EXPO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"EXX7.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"EZJ.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"F.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FAE.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FAF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FANG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FARTCOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"FAS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FAST.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FAST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FATE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FBIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FBK.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FCA.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FCC.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FCNCA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FCT.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FDJ.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FDR.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FDR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FDS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FDX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FER.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FERG.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FERG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FEVR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"FEZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FFIV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FGP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"FGR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FICO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FIE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FII.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FILECOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"FINGB.SE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FISV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FITB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FIVE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FIVN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FIZZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FLO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FLOW.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FLS.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"FLS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FLYW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FME.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FMX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FNAC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FND.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FNF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FNTN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FNV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FORM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FORTUM.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FOX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FOXA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FOXF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FPE3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FRA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FRA40": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"FRE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FRES.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"FRO.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FROG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FRPT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FRT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FRVIA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FSLR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FSLY.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FTNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FTV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FUBO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"FUL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FUR.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"FUTU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FVRR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FWONA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FXA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FXE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FXI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"FXPO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"G.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"G1A.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"G2X.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GAIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GALA": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"GALP.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GAS.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GASOLINE": {
+"dlugie": -0.043556,
+"krotkie": -0.020333
+},
+"GAW.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GBF.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GBLB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GBPAUD": {
+"dlugie": -0.007541,
+"krotkie": -0.00341
+},
+"GBPCAD": {
+"dlugie": -0.000719,
+"krotkie": -0.007493
+},
+"GBPCHF": {
+"dlugie": 0.006918,
+"krotkie": -0.015185
+},
+"GBPJPY": {
+"dlugie": 0.001985,
+"krotkie": -0.013029
+},
+"GBPMXN": {
+"dlugie": -0.01401,
+"krotkie": -0.001201
+},
+"GBPNOK": {
+"dlugie": -0.006793,
+"krotkie": -0.004253
+},
+"GBPNZD": {
+"dlugie": -0.002389,
+"krotkie": -0.008561
+},
+"GBPPLN": {
+"dlugie": -0.006113,
+"krotkie": -0.007575
+},
+"GBPSEK": {
+"dlugie": -0.00097,
+"krotkie": -0.011462
+},
+"GBPSGD": {
+"dlugie": 0.000116,
+"krotkie": -0.011065
+},
+"GBPUSD": {
+"dlugie": -0.004822,
+"krotkie": -0.003449
+},
+"GBPZAR": {
+"dlugie": -0.015756,
+"krotkie": 0.002065
+},
+"GBT.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GDDY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GDRX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GDS.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GDS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GDX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GDXJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GEBN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"GEHC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GEN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GEO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GERN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GET.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GETIB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"GEV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GFC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GFI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GFRD.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GFT.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GGB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GGG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GHC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GIB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GIL.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GILD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GIVN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"GJF.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"GL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLBE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLDV.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GLE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GLEN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GLIBK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLJ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GLO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GLOB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLPG.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GLPI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GLW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GMAB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"GMED.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GMVM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GN.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"GNC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GNFT.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GNTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GOLD": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"GOLD.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"GOLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GOLD1.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GOOGC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GOOGL.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"GOOGL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GPC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GPE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GPK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GPN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GPW.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GRAB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GRAPH": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"GRF.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GRG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GRI.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GRMN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GRPN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GSF.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"GSK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"GTLB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GTLS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GTM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GTN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GTT.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GUI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"GWW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"GXI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"GXO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"H.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HAG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HAIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HALO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HAS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HAS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HASI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HAUTO.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"HAVAS.NL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HBR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HCA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HCC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HCO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HDB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HDV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HEDERA": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"HEI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HEIA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HEIJM.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HEIO.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HELE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HEM.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HEN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HEN3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HER.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HFD.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HGT.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HHC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HHH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HIAB.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HIG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HIK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HIMS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HIMX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HK.cash": {
+"dlugie": -0.024072,
+"krotkie": -0.000888
+},
+"HLAG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HLE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HLF.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HLMA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HLN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HLNE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HLUNB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"HMB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HMS.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HMSO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HNR.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HOC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HOG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HOLMB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HOLN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"HOME.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HON.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HOOD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HOT.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"HP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HPP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HPQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HRB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HRL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HSBA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HSBK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HSIC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HSX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HSY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HTG.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HTO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HTRO.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HUBN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"HUBS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HUM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HUN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HUSQB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"HUYA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HWDN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"HWKN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HXL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HYG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"HYLN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"HYPE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"HYQ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IAG.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IAG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IAU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IBB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IBCA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IBCL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IBCS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IBE1.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IBM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IBN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ICAD.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ICE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ICG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ICLN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ICLR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ICP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IDCC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IDEV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IDL.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IDNA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IDR.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IDXX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IEEM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IEF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IEI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IEV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IEX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IF.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IFF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IFFF.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IFX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IG.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IGG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IGV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IHG1.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"III.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IJH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IJPE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IJR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ILMN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ILPT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"IMB.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IMCD.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IMEU.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IMI.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IMSR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IMVP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IMVT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INCH.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"INCY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INDA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INDUA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"INF.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"INFY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ING.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"INGA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"INGR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INJECTIVE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"INMD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"INPST.NL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"INR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"INSM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INSP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"INTC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INTERCOMP": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"INTRUM.SE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"INTU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INVEB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"INVH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"INW.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IONS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IOS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IOT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IP.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IPAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IPAR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IPGP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IPN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IPS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IQQ4.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQ5.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQB.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQC.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQD.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQH.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQJ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQP.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IQQW.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IRDM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IRM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IRTC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IS05.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ISDW.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ISP.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ISRG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ISS.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"ISWD.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITA40": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"ITB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITOT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ITRI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITRK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ITV.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ITW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ITX.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IUHC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IUS4.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IUS5.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"IUSC.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IUSG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IUSK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IUSL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IUSV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IVE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IVG.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"IVV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IWF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IWG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IWM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IWN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"IWQU.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"IWVL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"J.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JACK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JBHT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JBL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JBLU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JCQ.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"JD.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"JD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JDEP.NL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"JEF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JEN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"JEPI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JETS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JFN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"JKHY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JKS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"JLL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JMAT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"JMIA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"JMT.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"JNJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JNK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JOYY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JP225": {
+"dlugie": -0.015911,
+"krotkie": -0.009089
+},
+"JPM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JSW.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"JUN3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"JUP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"JUPITER": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"JUVE.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"JXN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"JYSK.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"KALU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KBC.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KBH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KBR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KBX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KC.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KCO.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KCR.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KDP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KEMIRA.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KER.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KESKOB.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KEX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KFY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KGF.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"KGH.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"KGX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KHC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KIE.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KIM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KINVB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"KLAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KMAR.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KMB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KMI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KMX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KNEBV.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KNSL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KNX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KOF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KOMB.CZ": {
+"dlugie": -0.02381,
+"krotkie": -0.00119
+},
+"KORI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KPN.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KRN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KRU.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"KRYS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KSA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KSS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KTN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"KTOS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KUSAMA": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"KVUE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"KWEB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"KYNB.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"L.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"L0CK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LAD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LAMR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LAND.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LASR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LATOB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"LB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LCID.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LCII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LDO.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LDOS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LEA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LEANHOGS": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"LECO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LEG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LEG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LEON.CH": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LEVI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LGEN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LGIH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LHA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LIGHT.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LIN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LIN.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LISN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"LITE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LITECOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"LIVN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LKQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LLOY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LLY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LLYVK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LMND.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LMP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LNA.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LNC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LNG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LNTH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LNW.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LOB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LOCK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LOGI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LOPE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LOTB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LOUP.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LOW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LPE.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LPLA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LPP.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"LPX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LQD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LRCX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LRE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LRN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LSEG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"LSG.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"LSGASOIL": {
+"dlugie": -0.043556,
+"krotkie": -0.020333
+},
+"LSS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LSTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LTA.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LTBR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LTC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LULU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LUMI.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"LUNDB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"LUNE.SE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LUV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LVS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LWB.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"LXS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LYB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LYFT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"LYP6.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"LYV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"M.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MAA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MAERSKA.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"MAERSKB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"MAIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MAKER": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"MAN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MANH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MANTA.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MANU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MAP.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MAR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MARA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MARS.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MAS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MASI.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MATV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MATX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MAXN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MB.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MBG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MBK.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"MBLY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MBUU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MBWS.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MCD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MCG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MCHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MCHP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MCK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MDB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MDLZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MDM.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MDT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MDU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MDV.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MDY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MED.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MEDP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MEGP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MEL.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MELI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MERY.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MET.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"META.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"METSB.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"METSO.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"METV.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MEXComp": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"MF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MFE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MFEB.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MGA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MGAM.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MGM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MGNI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MGY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MHK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MICC.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MIL.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"MIPS.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"MKC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MKL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MKS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MKTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ML.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MLCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MLI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MLKN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MLM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MMB.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MMM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MMS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MMS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MMSI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MMT.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MMTX.CH": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MMYT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MNDI.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MNDY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MNG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MNRO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MNST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOGA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOMO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MONC.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MONET.CZ": {
+"dlugie": -0.02381,
+"krotkie": -0.00119
+},
+"MONY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MORN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MOWI.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"MP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MPC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MPT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MPW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MPWR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MRC.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MRK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MRK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MRL.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MRNA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MRO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MRSH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MRVL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MS.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSCI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSFT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSGS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MSTR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MT.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTCH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTLN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"MTN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MTO.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MTS.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MTU.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MTX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MTZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MUV2.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"MVC.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"MWA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"MXL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NACON.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NAE.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NAS.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NATGAS": {
+"dlugie": -0.043556,
+"krotkie": -0.020333
+},
+"NATGAS.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"NATGAS.EU": {
+"dlugie": -0.038731,
+"krotkie": -0.025158
+},
+"NBIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NBIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NCLH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NCNO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NCR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NDA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NDA.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"NDA.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NDA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"NDAQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NDSN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NDX1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NEAR": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"NED25": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"NEE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NEL.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"NEM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NEM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NEO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NESN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"NESTE.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NEX.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NEX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"NEXI.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NFE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NFG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NFLX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"NGG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NHY.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"NI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NICE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NICK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"NICKEL": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"NIO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NJR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NK.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NKE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NKLA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NKT.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"NKTR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NLOK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NLR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NLS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NMIH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NN.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NNN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NNOX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NOC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NOD.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"NOEJ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NOKIA.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NOKSEK": {
+"dlugie": -0.001117,
+"krotkie": -0.014144
+},
+"NOS.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NOV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NOVN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"NOVOB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"NOW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NRG.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NRG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NRO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NSC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NSISB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"NSP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTCT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTES.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTGY.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NTLA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTNX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTRA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NTRS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NUE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NUMG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVAX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"NVCR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVDA.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"NVDA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NVTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NWBI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NWG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"NWL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NXI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"NXPI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NXST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NXT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"NXT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NYT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"NZDCAD": {
+"dlugie": -0.005176,
+"krotkie": -0.005776
+},
+"NZDCHF": {
+"dlugie": 0.002463,
+"krotkie": -0.013469
+},
+"NZDJPY": {
+"dlugie": -0.002472,
+"krotkie": -0.011312
+},
+"NZDSGD": {
+"dlugie": -0.004341,
+"krotkie": -0.009349
+},
+"NZDUSD": {
+"dlugie": -0.009281,
+"krotkie": -0.001731
+},
+"NZYMB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"O.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"O2D.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OBDC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OCDO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ODET.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ODFL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OEF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OERL.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"OGN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OGZD.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OHL.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OIL": {
+"dlugie": -0.043556,
+"krotkie": -0.020333
+},
+"OIL.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"OIL.WTI": {
+"dlugie": -0.043556,
+"krotkie": -0.020333
+},
+"OKE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OKLO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OKTA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OLED.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OLLI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OLN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OLP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OMAB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ON.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ONDO": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"ONTO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OPCH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OPEN.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OPL.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"OPM.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"OR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ORA.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ORA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ORANGE": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"ORCL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ORI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ORK.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"ORLY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ORNBV.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ORP.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ORRON.SE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ORSTED.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"OSB.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"OSG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OSK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OTIS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OTLY.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"OTTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OUT1V.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"OVH.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"OXY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"OZK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"P1.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"P911.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PAAS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PACB.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PAG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PAGE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PAH3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PALL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PALLADIUM": {
+"dlugie": -0.039389,
+"krotkie": -0.016167
+},
+"PANW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PARP.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PARR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PARRO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PATH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PAYC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PAYX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PBR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PBRA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PCAR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PCO.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"PCTY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PDD.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PEAK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PEG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PEGA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PENG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PENN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PEO.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"PEP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PEPE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"PETS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PEUG.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PFC.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PFE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PFG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PFG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PFGC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PFLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PFSI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PGE.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"PGHN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"PGR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PHIA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PHIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PHM.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PHM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PHNX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PHP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PHR.PT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PIG.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PIN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PINS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PIRC.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PKG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PKN.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"PKO.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"PKP.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PKX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLAB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLATINUM": {
+"dlugie": -0.039389,
+"krotkie": -0.016167
+},
+"PLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PLTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLUG.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PLUS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PLUS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PLXS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PMO.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PNC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PNDORA.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"PNE3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PNL.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PNN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PNR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PNW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PODD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"POLKADOT": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"POLYGON": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"POM.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"POPCAT": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"POST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PPG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PPL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PPLT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PRGO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PRGS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PRLB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PRO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PROX.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PRU.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PRU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PRX.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PRY.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PSA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PSG.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PSKY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PSM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PSN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PSNL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PSON.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PSQ.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PST.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PSX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PTEC.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"PTLO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PTON.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PUB.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PUM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"PVH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PWR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PYPL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"PYTH": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"PZC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"PZU.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"QCOM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QDEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QDVD.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"QGEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QIA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"QID.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"QLD.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"QLYS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QQ.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"QQQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QRVO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"QS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"QYLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"R.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RAA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RACE.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RACE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RAND.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RBAG.CZ": {
+"dlugie": -0.02381,
+"krotkie": -0.00119
+},
+"RBLX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RBOT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RBT.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RCI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RCKT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RCL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RCO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RCUS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RDC.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RDDT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RDN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RDNT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RDSA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RDSB.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"REC.IT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"RECSI.NO": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"RED.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"REE.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"REG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"REGN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"REL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"REMX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"RENDER": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"RENE.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"REP1.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"REY.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"REZI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RGA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RGEN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RGLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RGNX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RGR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RHI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RHIM.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RHM.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RHP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RICK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RIGD.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"RIO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RIO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RIPPLE": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"RITM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RIVN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RJF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RKT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RLI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RMBS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RMD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RMS.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RMV.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RNO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RNR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ROBO.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ROCKB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"ROG.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"ROK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ROKU.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ROP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ROR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"ROST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ROVI.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RPG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RPM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RPRX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RRR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RRTL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RS1.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RSG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RSP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RSW.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RTO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"RTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RUI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RUN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RVMD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RVTY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RWAY.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RWE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RWM.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"RXL.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"RY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"RYAAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"S92.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAB.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAFE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SAGA.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SAMPO.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAMS.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SAN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAN1.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SAND.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SANDBOX": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"SAP.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SATS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SAVE.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SAVE.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SAX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SBAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SBER.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SBGI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SBLK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SBMO.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SBRA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SBRY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SBS.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SBSW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SBT.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SBUX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SCAB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SCCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SCHATZ2Y": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"SCHB.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"SCHD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SCHF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SCHP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SCI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SCMN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SCR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SCYR.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SDF.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SDG.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SDIPB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SDR.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SDRY.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SE1.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SEBA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SECUB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SEI.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SEIC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SEM.PT": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SESG.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SF.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SFER.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SFIX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SFM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SG20cash": {
+"dlugie": -0.024105,
+"krotkie": -0.000889
+},
+"SGAS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SGE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SGH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SGI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SGO.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SGRO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SGSN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SH.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SHA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SHA0.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SHAK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SHBA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SHC.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SHEL.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SHEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SHELL.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SHI.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SHIBA": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"SHOP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SHUR.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SHW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SHY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SID.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SIE.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SIGA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SIL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SILJ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SILVER": {
+"dlugie": -0.039389,
+"krotkie": -0.016167
+},
+"SILVER.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"SIMO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SITE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SIX2.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SJM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SJW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SK.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SKAB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SKB.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SKFB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SKHY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SKLZ.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SKYW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SLA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SLB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SLM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SLP.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SLR.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SLV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SLVM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SMCI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SMG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SMH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SMIN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SMR.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SMSN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SMT.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SMWH.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SNA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SNAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SNOW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SNPS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SNR.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SNY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SOI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SOLANA": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"SOLB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SOLV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SON.PT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SON.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SONO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SONY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SOON.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SOP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SOXL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SOXX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SOYBEAN": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"SOYOIL": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"SPA35": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"SPCE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SPCX.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"SPCX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPGI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPHD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPI.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SPIE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SPL.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"SPLG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPLV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPM.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SPMO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPOT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPSC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPSN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SPX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SPXC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPXL.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SPY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPYI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SPYM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SPYW.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SQM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SQN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SRE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SREN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"SRG.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SRP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SRPT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SRRK.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SSABA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SSE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SSNC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SSO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SSPG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SSTK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SSYS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STAA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STAG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STAN.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"STARKNET": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"STB.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"STE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STELLAR": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"STEPN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"STERV.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STF.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STG.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"STJ.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"STLA.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STLA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STLAM.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STM.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STM.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"STM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STMN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"STNE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STORB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"STT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STWD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"STZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SU.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SUAS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SUBC.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"SUGAR": {
+"dlugie": -0.035222,
+"krotkie": -0.012
+},
+"SUGAR.EU": {
+"dlugie": -0.035222,
+"krotkie": -0.012
+},
+"SUI": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"SUI20": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"SUSHI": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"SVS.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SVT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"SVXY.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"SW.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SWBI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SWEDA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"SWK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SWKS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SWP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXMPEX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXOPEX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXR4.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXRS.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXRW.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SXXPIEX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SY1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SYDB.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"SYENS.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SYF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SYK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SYNA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SYY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"SZG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"SZU.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"T.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TABAK.CZ": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TAK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TAP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TATE.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"TBCG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"TBT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TCH.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TCMD.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDOC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TDY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TEAM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TECH.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TECK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TECN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"TEF1.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TEG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TEL.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"TEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TEL2B.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"TELE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TELIA.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"TELIA1.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TEMN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"TEN.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TEP.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TER.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TEVA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TEX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TEZOS": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"TFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TFF.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TFI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TFII.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TFX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TGS.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"TGT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TGYM.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"THC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"THEP.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"THG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"THO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TIE1V.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TIP.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TIP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TIT.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TJX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TKA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TKO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TKR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TLGO.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TLK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TLT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TLW.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TLX.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TMO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TMUS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TMV.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TNA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TNL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TNO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TNOTE": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"TOL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TOM.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"TOM2.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TONCOIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"TOT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TPE.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"TPH.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TPK.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"TPR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TPX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TQQQ.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TRE.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TREE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TREX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TRIP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRMB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRMDA.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"TRN.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TRN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRON": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"TROW.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TROX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRUMP": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"TRV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TRYG.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"TS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TSCO.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"TSCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TSE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TSLA.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"TSLA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TSM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TSN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TTC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TTD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TTE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TTE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TTEK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TTWO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TUB.ES": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TUI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TUR.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TUR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TWLO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TWM.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"TX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TXN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TXRH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TXT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TYL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"TYRES.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"TZA.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"U.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UAA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UAL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UBER.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UBI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UBSG.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"UBSI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UBU9.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UBUJ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UBXN.CH": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"UCB.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UCG.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UCTT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UDOW.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"UDR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UFPI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UGI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UHR.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"UHS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UK100": {
+"dlugie": -0.023576,
+"krotkie": -0.001424
+},
+"UKW.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"UL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ULTA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ULVR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"UMG.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UMI.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UN0.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"UN01.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"UNA.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UNF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UNH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UNI.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UNISWAP": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"UNM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UNP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UPBD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UPM.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UPRO.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"UPS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UPST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"URA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"URBN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"URI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"URNM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"URW.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"URW.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"US100": {
+"dlugie": -0.022722,
+"krotkie": 0.0
+},
+"US2000": {
+"dlugie": -0.022722,
+"krotkie": 0.0
+},
+"US30": {
+"dlugie": -0.022722,
+"krotkie": 0.0
+},
+"US500": {
+"dlugie": -0.022722,
+"krotkie": 0.0
+},
+"USB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"USDBRL": {
+"dlugie": -0.03878,
+"krotkie": 0.013792
+},
+"USDCAD": {
+"dlugie": -6.1e-05,
+"krotkie": -0.008207
+},
+"USDCHF": {
+"dlugie": 0.007576,
+"krotkie": -0.015899
+},
+"USDCLP": {
+"dlugie": -0.013491,
+"krotkie": -0.010101
+},
+"USDCNH": {
+"dlugie": -0.001166,
+"krotkie": -0.016873
+},
+"USDCZK": {
+"dlugie": -0.007113,
+"krotkie": -0.008152
+},
+"USDHUF": {
+"dlugie": -0.019209,
+"krotkie": -0.01271
+},
+"USDIDX": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"USDILS": {
+"dlugie": -0.006172,
+"krotkie": -0.011678
+},
+"USDINR": {
+"dlugie": -0.025661,
+"krotkie": 0.005068
+},
+"USDJPY": {
+"dlugie": 0.002643,
+"krotkie": -0.013742
+},
+"USDMXN": {
+"dlugie": -0.013352,
+"krotkie": -0.001915
+},
+"USDNOK": {
+"dlugie": -0.006135,
+"krotkie": -0.004967
+},
+"USDPLN": {
+"dlugie": -0.005455,
+"krotkie": -0.008289
+},
+"USDRON": {
+"dlugie": -0.011687,
+"krotkie": -0.00358
+},
+"USDSEK": {
+"dlugie": -0.000312,
+"krotkie": -0.012176
+},
+"USDSGD": {
+"dlugie": 0.000774,
+"krotkie": -0.011779
+},
+"USDTHB": {
+"dlugie": -0.010712,
+"krotkie": -0.005771
+},
+"USDTRY": {
+"dlugie": -0.170914,
+"krotkie": 0.000194
+},
+"USDZAR": {
+"dlugie": -0.015098,
+"krotkie": 0.001351
+},
+"USNA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"USRT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UST.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UTDI.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"UTG.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"UTHR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UU.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"UUP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"UVV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"V.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VAC.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VAC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VAL1.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VALMT.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VANQ.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VANTI.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VAR.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"VBK.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VCT.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VCT.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"VDE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VEA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VECHAIN": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"VEEV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VEND.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"VETO.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VGEU.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VGT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VGWD.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VICI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VICR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VID.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VIE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VIET30": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"VIG.CZ": {
+"dlugie": -0.02381,
+"krotkie": -0.00119
+},
+"VIL.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VIPS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VIR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VIRI.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VIS.ES": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VISN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VIST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VIV.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VIX": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"VIXM.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VJPN.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VK.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VLO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VMX.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VNA.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VNET.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VNO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VNQ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VNQI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VOD.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"VOD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VOLCARB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"VOLVB.SE": {
+"dlugie": -0.01827,
+"krotkie": -0.00673
+},
+"VOW1.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VOW3.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VPG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VPK.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VRAP.FR": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VRE.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VRM.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VRSK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VRSN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VRTX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VSAT.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VSCO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VSTOXX": {
+"dlugie": -0.019286,
+"krotkie": -0.005714
+},
+"VSTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VTBR.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VTI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VTRS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VTY.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"VU.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"VUAA.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"VUG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VWO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VWS.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"VXUS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VXX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"VYX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"VZN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+},
+"W.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"W20": {
+"dlugie": -0.022833,
+"krotkie": -0.002167
+},
+"WAB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WAT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WAVE.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WBD.IT": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WBD.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"WCC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WCH.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WCN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WDAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WDC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WDFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WDH.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"WDI.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"WDP.BE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WEC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WEIR.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WELL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WERN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WFC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WFRD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WGO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WHEAT": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"WHR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WIX.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WIX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WIZZ.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WKC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WKHS.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"WKL.NL": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WKP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WLK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WLN.FR": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WLY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WMB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WMG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WMT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WOLF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WOOD.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WPM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WPP.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WPS.UK": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"WRB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WRT1V.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"WSM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WST.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WTB.UK": {
+"dlugie": -0.02357,
+"krotkie": -0.00143
+},
+"WTI.24H7": {
+"dlugie": -0.069444,
+"krotkie": -0.069444
+},
+"WTRG.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WTTR.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WWD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"WYNN.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XHB.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLE.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLF.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLK.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLU.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XLY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XME.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XMJP.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"XOM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XOP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XP.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XPEL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XPEV.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XRAY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XRT.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XRX.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XX2D.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"XYL.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XYLD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XYZ.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"XZMJ.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"YAR.NO": {
+"dlugie": -0.02494,
+"krotkie": -6e-05
+},
+"YIT.FI": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"YNDX.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"YPF.US": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"YUM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"YUMC.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"YY.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"Z.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZAB.PL": {
+"dlugie": -0.0225,
+"krotkie": -0.0025
+},
+"ZAL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ZAP.PL": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ZARJPY": {
+"dlugie": 0.008155,
+"krotkie": -0.024654
+},
+"ZBH.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZBRA.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZCASH": {
+"dlugie": -0.097222,
+"krotkie": -0.027778
+},
+"ZD.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZEAL.DK": {
+"dlugie": -0.01994,
+"krotkie": -0.00506
+},
+"ZI.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZIL2.DE": {
+"dlugie": 0.0,
+"krotkie": 0.0
+},
+"ZIM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZINC": {
+"dlugie": -0.024111,
+"krotkie": -0.000889
+},
+"ZION.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZM.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZPRG.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ZPRL.DE": {
+"dlugie": -0.01929,
+"krotkie": -0.00571
+},
+"ZS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZTO.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZTS.US": {
+"dlugie": -0.02411,
+"krotkie": -0.00089
+},
+"ZURN.CH": {
+"dlugie": -0.0124,
+"krotkie": -0.0126
+}
+}
+}

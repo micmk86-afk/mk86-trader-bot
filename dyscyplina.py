@@ -60,19 +60,32 @@ def przed():
 XTB_NOC = {"akcje USA (CFD)": 0.0002411, "akcje/ETF w euro (CFD)": 0.0001929, "US500": 0.00022722, "DE40": 0.00017897}
 
 
+def _aktualne():
+    """Refresh XTB_NOC from xtb/koszty.json (read weekly from XTB's tables); keep the defaults if it is missing."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("xtb_koszty", os.path.join(HERE, "xtb", "koszty.py"))
+        k = importlib.util.module_from_spec(spec); spec.loader.exec_module(k)
+        for nazwa, sym in (("akcje USA (CFD)", "AAPL.US"), ("US500", "US500"), ("DE40", "DE40")):
+            XTB_NOC[nazwa] = k.stawka(sym, XTB_NOC[nazwa])
+    except Exception:
+        pass
+
+
 def koszt_nocy(dni=30, nominal=1000.0, rodzaj="akcje USA (CFD)"):
     """Financing a long CFD costs per `dni` calendar days on `nominal` (account currency)."""
     return nominal * XTB_NOC[rodzaj] * dni
 
 
 def dzwignia(args):
+    _aktualne()
     try:
         x = liczba(args[0]) if args else 5.0
     except ValueError:
         return "Podaj dźwignię, np. <code>/dzwignia 5</code>"
     return ("⚖️ <b>Dźwignia 1:%s</b>\nRuch kursu o 1%% to %s%% Twojego depozytu. Ruch o %s%% przeciw Tobie zabiera "
             "cały depozyt.\nWedług ostrzeżeń KNF większość klientów detalicznych traci na CFD. Na start: bez dźwigni "
-            "albo z ryzykiem 0,5%% konta na transakcję.\n\n🌙 <b>Koszt trzymania przez noc (tabele XTB od 21.12.2026)</b>: "
+            "albo z ryzykiem 0,5%% konta na transakcję.\n\n🌙 <b>Koszt trzymania przez noc (z aktualnych tabel XTB)</b>: "
             "kupiona akcja USA na CFD kosztuje ok. %s%% wartości pozycji dziennie, czyli ok. %s%% rocznie (liczone "
             "także w weekendy). Przy dźwigni 1:%s to ok. %s%% Twojego depozytu rocznie. Dlatego CFD tylko w ciągu dnia "
             "(nasze ORB zamyka o 15:55), a na lata zwykłe ETF-y w IKE (VWCE: 0,14%% rocznie)." % (
