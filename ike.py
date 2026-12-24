@@ -245,7 +245,7 @@ def dzien(dzis=None):
                 L.append("🎉 <b>Kamień milowy: %s wpłacone!</b> Regularność to Twoja najmocniejsza strona." % zl(k).replace(",00", ""))
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
-              "Jeśli kupisz inaczej, napisz mi, a poprawię stan.</i>"]
+              "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 XEON 200.</i>"]
         msgs.append("\n".join(L))
     wart = wartosc(c, ceny)
     if st["jednostki_portfela"] > 0:
