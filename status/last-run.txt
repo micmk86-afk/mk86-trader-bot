@@ -1,2 +1,2 @@
-2026-12-24 14:51 UTC  job=collect
+2026-12-24 22:14 UTC  job=rotation
 wyslane: nic
