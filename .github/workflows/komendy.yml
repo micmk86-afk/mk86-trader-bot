@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "komendy"
           git config user.email "komendy@users.noreply.github.com"
-          for f in status/telegram-offset.txt status/cisza.json paper/ike.json paper/dyscyplina.json; do [ -f "$f" ] && git add "$f"; done
+          for f in status/telegram-offset.txt status/cisza.json status/urlop.json paper/ike.json paper/dyscyplina.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -qm "komendy: offset"
           for i in 1 2 3; do

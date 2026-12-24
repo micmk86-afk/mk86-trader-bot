@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/xtb VWCE 0,16 … – porównaj stan z kontem XTB\n/etf – ranking tanich ETF-ów na świat\n/przerwa 3 – co kosztuje przerwa we wpłatach\n/emerytura 1986 – IKE do 60. urodzin\n\n<b>Handel i dyscyplina</b>\n/przed – lista przed transakcją\n/transakcja AAPL -1 kliknąłem – dziennik (w R)\n/dyscyplina – ocena tygodnia\n/dzwignia 5 – co robi dźwignia\n/seria – normalna seria strat\n/emocje – ile kosztuje panika\n/status – czy bot działa\n/menu – przyciski\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/xtb VWCE 0,16 … – porównaj stan z kontem XTB\n/etf – ranking tanich ETF-ów na świat\n/przerwa 3 – co kosztuje przerwa we wpłatach\n/emerytura 1986 – IKE do 60. urodzin\n\n<b>Handel i dyscyplina</b>\n/przed – lista przed transakcją\n/transakcja AAPL -1 kliknąłem – dziennik (w R)\n/dyscyplina – ocena tygodnia\n/dzwignia 5 – co robi dźwignia\n/seria – normalna seria strat\n/emocje – ile kosztuje panika\n/status – czy bot działa\n/urlop 14 – tylko ważne wiadomości przez 14 dni\n/menu – przyciski\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -95,6 +95,18 @@ def odpowiedz(cmd, args=()):
         else:
             notify.send(sym2.emerytura_tekst(n, pdz, c["kwota_zl"]) if n > 1900 else
                         "🧓 Podaj rok urodzenia, np. <code>/emerytura 1986</code> (zostaje tylko w tej rozmowie).", html=True)
+        return True
+    if cmd == "urlop":
+        import paper
+        try:
+            dni = int(args[0]) if args else 14
+        except ValueError:
+            dni = 14
+        os.makedirs(os.path.dirname(paper.URLOP), exist_ok=True)
+        do = (dt.date.today() + dt.timedelta(days=dni)).isoformat() if dni > 0 else None
+        json.dump({"do": do}, open(paper.URLOP, "w"))
+        notify.send("🏖 Tryb urlopu do %s: bez sygnałów i porannego skrótu; IKE, alarmy spadków i awarie dalej przychodzą."
+                    % dt.date.fromisoformat(do).strftime("%d.%m") if do else "🏁 Koniec urlopu: wszystko wraca.", html=True)
         return True
     if cmd == "menu":
         notify.send("📱 Przyciski są pod polem wpisywania.", html=True, przyciski=MENU)

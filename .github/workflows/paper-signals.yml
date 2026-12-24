@@ -11,6 +11,7 @@ on:
     - cron: "52 21 * * 5"         # weekly summary on Friday
     - cron: "7 14 * * 1-5"        # news and social mood for the watchlist before the open
     - cron: "47 21 28 * *"        # monthly verdict on the 28th (DECYZJA.md): first one 28 Jan 2027
+    - cron: "31 7 * * 1-5"        # morning brief 8:31 in Poland (winter): events, currencies, results, IKE, rule of the day
     - cron: "41 8 * * 1-5"        # IKE/IKZE plan: reminder on the deposit day, warning at a 5% / 10% drop
     - cron: "23 17 1 * *"         # brokers' Top Picks 2027 vs WIG, monthly (top_picks/REGULA.md); verdict 1 Jan 2028
     - cron: "29 9 2 * *"          # monthly test of the WhatsApp fallback channel
@@ -52,6 +53,7 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "52 21 * * 5" ]; then job=summary
           elif [ "${{ github.event.schedule }}" = "47 21 28 * *" ]; then job=verdict
           elif [ "${{ github.event.schedule }}" = "7 14 * * 1-5" ]; then job=collect
+          elif [ "${{ github.event.schedule }}" = "31 7 * * 1-5" ]; then job=poranek
           elif [ "${{ github.event.schedule }}" = "41 8 * * 1-5" ]; then job=ike
           elif [ "${{ github.event.schedule }}" = "23 17 1 * *" ]; then job=toppicks
           elif [ "${{ github.event.schedule }}" = "29 9 2 * *" ]; then job=zapas
@@ -77,6 +79,9 @@ jobs:
           elif [ "${{ steps.pick.outputs.job }}" = przypomnienie ]; then python3 komendy.py --przypomnienie
           elif [ "${{ steps.pick.outputs.job }}" = collect ]; then python3 paper.py collect; python3 rynki.py || true
           elif [ "${{ steps.pick.outputs.job }}" = rynki ]; then python3 rynki.py
+          elif [ "${{ steps.pick.outputs.job }}" = poranek ]; then
+            if [ "$(date -u +%u)" = 1 ] || [ ! -f status/wyniki.json ]; then python3 poranek.py --wyniki || true; fi
+            python3 poranek.py
           elif [ "${{ steps.pick.outputs.job }}" = dywidendy ]; then python3 dywidendy.py
           elif [ "${{ steps.pick.outputs.job }}" = wykres ]; then pip install -q matplotlib && python3 wykresy.py
           else python3 paper.py ${{ steps.pick.outputs.job }}; fi
@@ -85,7 +90,7 @@ jobs:
         run: |
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
-          for f in paper/ledger.json paper/sentiment.json paper/ike.json status/last-run.txt status/orb_cisza.json; do [ -f "$f" ] && git add "$f"; done
+          for f in paper/ledger.json paper/sentiment.json paper/ike.json status/last-run.txt status/orb_cisza.json status/wyniki.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "paper ledger update"
           for i in 1 2 3; do   # orb-live and dane-5m push to main too: rebase and retry instead of failing

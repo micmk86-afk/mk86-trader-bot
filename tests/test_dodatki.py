@@ -186,3 +186,16 @@ assert "Kurs IKE, lekcja 1" in lekcje.lekcja(dt.date(2027, 1, 8))
 assert "Szkoła inwestora, lekcja 1 z 24" in lekcje.lekcja(dt.date(2027, 3, 5))
 assert "Lekcja tygodnia" in lekcje.lekcja(dt.date(2027, 9, 3))
 print("test_dodatki (lekcje i szkoła): OK")
+
+# results warning near the estimated date, holiday mode
+import poranek, tempfile as _tf
+poranek.WYNIKI = os.path.join(_tf.mkdtemp(), "w.json")
+json.dump({"z_dnia": "2027-01-04", "spolki": {"JPM": {"ostatnie": "2026-10-13", "szacunek": "2027-01-12"}}},
+          open(poranek.WYNIKI, "w"))
+assert "Wyniki spółki" in poranek.wyniki_blisko("JPM", dt.date(2027, 1, 10))
+assert poranek.wyniki_blisko("JPM", dt.date(2027, 1, 25)) is None and poranek.wyniki_blisko("AAPL") is None
+assert poranek.wyniki_tygodnia(dt.date(2027, 1, 8)) == ["JPM"]
+paper.URLOP = os.path.join(_tf.mkdtemp(), "u.json")
+json.dump({"do": "2027-01-20"}, open(paper.URLOP, "w"))
+assert paper.urlop(dt.date(2027, 1, 15)) and paper.urlop(dt.date(2027, 1, 21)) is None
+print("test_dodatki (wyniki, urlop): OK")

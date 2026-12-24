@@ -204,6 +204,21 @@ def wyciszone():
                 return powod
         except Exception:
             pass
+    return urlop()
+
+
+URLOP = os.path.join(HERE, "status", "urlop.json")
+
+
+def urlop(dzis=None):
+    """7.6: /urlop 14 – until that day only what matters (IKE, alarms); signals and the morning brief wait."""
+    dzis = dzis or dt.date.today()
+    try:
+        do = json.load(open(URLOP)).get("do")
+        if do and dzis.isoformat() <= do:
+            return "urlop do %s (/urlop 0 kończy)" % dt.date.fromisoformat(do).strftime("%d.%m")
+    except Exception:
+        pass
     return None
 
 
@@ -428,6 +443,13 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                     save_ledger(led)
                     details.append(("⛔ Dzienny limit straty osiągnięty (dziś %.1fR): na prawdziwym koncie dziś już "
                                     "nie wchodź" % day_r).replace(".", ","))
+                try:   # 3.1: company results close to today (estimate from SEC filings)
+                    import poranek
+                    w = poranek.wyniki_blisko(sym, dt.date.fromisoformat(today))
+                    if w:
+                        details.append(w)
+                except Exception:
+                    pass
                 late = (now - dt.datetime.combine(now.date(), end, NY)).total_seconds() / 60
                 if late > 10:  # a missed run caught up: the price in the message is from the breakout
                     details.append("⚠️ Sygnał spóźniony o %d min, cena teraz może być inna" % late)
@@ -657,6 +679,12 @@ def summary():
     if dt.date.today().weekday() == 4:  # E1: Friday's summary brings the week's lesson and the weekly chart
         import lekcje
         say(lekcje.lekcja(), html=True)
+        try:   # 5.7 and 6.6: the week's discipline score and one question about how the plan feels
+            import dyscyplina
+            say(dyscyplina.zgodnosc() + "\n\n❓ Pytanie tygodnia: czy coś w tym tygodniu Cię zestresowało albo zajęło za "
+                "dużo czasu? Odpisz jednym zdaniem, a dopasujemy plan.", html=True)
+        except Exception as e:
+            print("dyscyplina: %s" % e)
         try:
             import wykresy
             p, a, b, spy = wykresy.rysuj()
