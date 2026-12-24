@@ -9,7 +9,7 @@ Settings come from environment variables, never from the code or the chat:
                          https://api.telegram.org/bot<TOKEN>/getUpdates and read "chat":{"id":...})
 
   WhatsApp, option A: CallMeBot (free, for messages to yourself)
-    WHATSAPP_PHONE       your number with country code, e.g. +48600111222
+    WHATSAPP_PHONE       your number with country code, e.g. +48 000 000 000 (przykład)
     CALLMEBOT_APIKEY     the key CallMeBot sends you after you message it
                          (see https://www.callmebot.com/blog/free-api-whatsapp-messages/)
 
