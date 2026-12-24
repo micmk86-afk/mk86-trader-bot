@@ -33,7 +33,7 @@ DOMYSLNE = {
     "nazwy": {"VWCE.DE": "Vanguard FTSE All-World (akcje całego świata)",
               "ETFBTBSP.WA": "Beta ETF Obligacji Skarbowych (polskie obligacje)",
               "XEON.DE": "Xtrackers EUR Overnight (euro-gotówka)"},
-    "progi_spadku": [0.05, 0.10],
+    "progi_spadku": [0.05, 0.07, 0.10],   # 7%: early warning before the 10% limit
     # roczne limity wpłat (obwieszczenia MRPiPS): IKE, IKZE dla osób bez działalności
     "limity": {"2026": {"IKE": 28260, "IKZE": 11304}, "2027": {"IKE": 30099, "IKZE": 12039.60}},
     "stan": {"jednostki": {}, "wplaty_zl": 0.0, "jednostki_portfela": 0.0, "szczyt_ceny": 0.0,
@@ -221,7 +221,9 @@ def dzien(dzis=None):
                     "Wartość: %s, wpłacone: %s" % (zl(wart), zl(st["wplaty_zl"])),
                     ("To Twój limit. Nie sprzedawaj w panice: przy dalszych wpłatach plan sam kupuje taniej. "
                      "Jeśli taki spadek jest dla Ciebie za duży, zmniejszmy udział akcji (dziś 25%)."
-                     if ost else "To jeszcze nie limit (10%). Kolejne wpłaty idą według planu."),
+                     if ost else ("Wczesne ostrzeżenie: do Twojego limitu 10%% zostały ok. %d punkty. Nic nie sprzedawaj; "
+                                  "warto już teraz sprawdzić /podzial, czy chcesz mniej akcji." % round(100 * (0.10 + spadek))
+                                  if p >= 0.07 else "To jeszcze nie limit (10%). Kolejne wpłaty idą według planu.")),
                     "<i>To informacja, nie porada inwestycyjna.</i>"]))
     if st["wplaty_zl"]:   # daily value history for the weekly chart (one point per day, last 3 years)
         h = [x for x in st.get("historia", []) if x[0] != str(dzis)]

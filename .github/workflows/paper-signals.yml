@@ -85,7 +85,7 @@ jobs:
         run: |
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
-          for f in paper/ledger.json paper/sentiment.json paper/ike.json status/last-run.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in paper/ledger.json paper/sentiment.json paper/ike.json status/last-run.txt status/orb_cisza.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "paper ledger update"
           for i in 1 2 3; do   # orb-live and dane-5m push to main too: rebase and retry instead of failing

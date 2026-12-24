@@ -6,7 +6,7 @@ os.environ["TELEGRAM_CHAT_ID"] = "-100123"; os.environ["TELEGRAM_BOT_TOKEN"] = "
 import komendy
 
 done = []
-komendy.odpowiedz = lambda c: done.append(c) or c in ("stan", "ike", "pomoc")
+komendy.odpowiedz = lambda c, a=(): done.append(c) or c in ("stan", "ike", "pomoc")
 komendy.OFFSET = os.path.join(tempfile.mkdtemp(), "off.txt")
 now = int(time.time())
 msg = lambda uid, chat, text, age=0: {"update_id": uid, "message": {"chat": {"id": chat}, "text": text, "date": now - age}}
@@ -47,3 +47,11 @@ print("test_komendy (jakość, zapas): OK")
 assert komendy.przypomnienie(dt.date(2027, 1, 30)) is False
 assert komendy.przypomnienie(dt.date(2027, 1, 31)) is True and "koniec stycznia" in sent[-1]
 print("test_komendy (przypomnienie): OK")
+
+# /podzial: bad input gets the help text, without downloading anything
+import importlib.util
+spec = importlib.util.spec_from_file_location("sym2", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ike_historia", "symulacja2.py"))
+sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
+assert "Napisz udziały" in sym2.podzial_tekst(["50", "20"]) and "Napisz udziały" in sym2.podzial_tekst(["abc"])
+assert komendy.komenda("/podzial 20 80") == "podzial"
+print("test_komendy (podzial): OK")

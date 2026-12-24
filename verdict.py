@@ -169,6 +169,13 @@ def main():
             led = json.load(f)
     text, verdict = build(led)
     text = "📊 " + text
+    dni = len({t["date"] for t in led["orb"]["closed"] if t.get("exit") is not None})
+    if verdict == "NIE" and dni >= 60:   # ORB end rule (DECYZJA.md 24.12.2026): no more single signals
+        os.makedirs(os.path.join(HERE, "status"), exist_ok=True)
+        json.dump({"wlaczone": True, "od": dt.date.today().isoformat(), "sesji": dni},
+                  open(os.path.join(HERE, "status", "orb_cisza.json"), "w"))
+        text += ("\n\n🛑 Reguła zakończenia: po %d sesjach wynik jest wyraźnie ujemny, więc bot przestaje wysyłać "
+                 "pojedyncze sygnały KUP/SPRZEDAJ. Papier liczy dalej w tle, a asystent IKE działa bez zmian." % dni)
     try:
         print("[%s]\n%s" % (notify.send(text), text))
     except RuntimeError as e:

@@ -191,6 +191,31 @@ FAILED = []  # messages that no channel delivered
 SENT = []    # channels that delivered
 
 
+CISZA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "status", "cisza.json")
+ORB_CISZA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "status", "orb_cisza.json")
+
+
+def wyciszone():
+    """Why single KUP/SPRZEDAJ messages are not sent (the day summary still lists every trade), or None.
+    /cisza turns quiet mode on and off; the ORB end rule (DECYZJA.md 24.12.2026) silences after a NIE verdict."""
+    for plik, powod in ((ORB_CISZA, "bot ORB zakończony regułą z 24.12.2026"), (CISZA, "tryb cichy (/cisza)")):
+        try:
+            if json.load(open(plik)).get("wlaczone"):
+                return powod
+        except Exception:
+            pass
+    return None
+
+
+def say_sygnal(text, html=False):
+    """Buy/sell messages: sent unless silenced; the paper ledger records the trade either way."""
+    w = wyciszone()
+    if w:
+        print("[wyciszone: %s]\n%s\n" % (w, text))
+    else:
+        say(text, html=html)
+
+
 def say(text, html=False):
     text = "📄 PAPIER (bez prawdziwych pieniędzy)\n" + ("\n" if html else "") + text
     try:
@@ -304,7 +329,7 @@ def _close(book, led, sym, pos, exit_px, why, late=False):
     del book["open"][sym]
     save_ledger(led)
     why_txt = ("Sesja %s, zamknięta z opóźnieniem: " % pos["date"] if late else "") + why
-    say(notify.signal_html("SPRZEDAJ", sym, pos.get("name") or full_name(sym), exit_px, details=[
+    say_sygnal(notify.signal_html("SPRZEDAJ", sym, pos.get("name") or full_name(sym), exit_px, details=[
         "Powód: %s" % why_txt,
         ("Wynik: %+.2fR, %+.2f USD na %d akcjach" % (r_mult, usd, pos["shares"])).replace(".", ","),
         ("Po kosztach: %+.2f USD" % (usd - (pos["entry"] + exit_px) * COST_SIDE * pos["shares"])).replace(".", ",")
@@ -406,7 +431,7 @@ def _orb_symbol(sym, bars, book, led, today, now, close, last_entry, flat_by):
                 late = (now - dt.datetime.combine(now.date(), end, NY)).total_seconds() / 60
                 if late > 10:  # a missed run caught up: the price in the message is from the breakout
                     details.append("⚠️ Sygnał spóźniony o %d min, cena teraz może być inna" % late)
-                say(notify.signal_html("KUP", sym, pos["name"], entry, stop, pos["target"], details=details,
+                say_sygnal(notify.signal_html("KUP", sym, pos["name"], entry, stop, pos["target"], details=details,
                     odds=odds(sym), extra=extra), html=True)
                 break
     pos = book["open"].get(sym)

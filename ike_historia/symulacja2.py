@@ -126,5 +126,39 @@ def main():
     print("\n".join(L))
 
 
+def podzial_tekst(liczby, sciezek=600):
+    """/podzial 20 80 → VWCE/EDO; /podzial 25 35 40 → VWCE/TBSP/XEON. Message text in Polish."""
+    global SCIEZEK
+    try:
+        xs = [float(x.replace(",", ".").rstrip("%")) for x in liczby]
+    except ValueError:
+        xs = []
+    if len(xs) not in (2, 3) or any(x < 0 for x in xs) or not 99 <= sum(xs) <= 101:
+        return ("🧮 Napisz udziały w procentach, razem 100:\n• <code>/podzial 20 80</code> – akcje świata (VWCE) / "
+                "obligacje EDO\n• <code>/podzial 25 35 40</code> – VWCE / polskie obligacje (TBSP) / euro-gotówka (XEON)")
+    w = ({"VWCE": xs[0] / 100, "EDO": xs[1] / 100} if len(xs) == 2 else
+         {"VWCE": xs[0] / 100, "TBSP": xs[1] / 100, "XEON": xs[2] / 100})
+    w = {k: v for k, v in w.items() if v > 0}
+    stare, SCIEZEK = SCIEZEK, sciezek
+    try:
+        rows = dane(); s = symuluj(rows, w)
+    finally:
+        SCIEZEK = stare
+    zl = lambda x: ("%.0f zł" % x).replace("-", "−")
+    nazwy = {"VWCE": "akcje świata", "EDO": "EDO", "TBSP": "obligacje PL", "XEON": "euro-gotówka"}
+    L = ["🧮 <b>Podział %s</b> (%s)" % ("/".join("%g" % x for x in xs), ", ".join("%g%% %s" % (100 * v, nazwy[k]) for k, v in w.items())),
+         "", "500 zł miesięcznie przez 5 lat (30 000 zł), %d losowych przebiegów z historii 2008–2025:" % sciezek,
+         "📉 Szansa spadku ponad 10%% od szczytu: <b>%.0f%%</b>" % (100 * s["nad10"]),
+         "💰 Na koniec: typowo <b>%s</b>, gorzej (1 na 10) %s, lepiej (1 na 10) %s" % (zl(s["mediana"]), zl(s["zly"]), zl(s["dobry"])),
+         "", "🌪 Gdybyś miał już 30 000 zł:"]
+    for k, a, b in KRYZYSY:
+        low, end = kryzys(rows, w, a, b)
+        L.append("• %s: najgorzej %s, na koniec okresu %s" % (k, zl(low), zl(end)))
+    if "EDO" in w:
+        L.append("\n🏦 EDO na IKE tylko w PKO BP (IKE-Obligacje); jedno IKE i jedno IKZE na osobę.")
+    L.append("<i>Po kosztach przewalutowania i wcześniejszego wykupu EDO. Historia nie gwarantuje przyszłości.</i>")
+    return "\n".join(L)
+
+
 if __name__ == "__main__":
     main()

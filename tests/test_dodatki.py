@@ -161,3 +161,21 @@ a, b = raport_wiedzy.tekst(dt.date(2027, 1, 5), r), raport_wiedzy.tekst(dt.date(
 assert "💡 Wniosek" in a and a != b and "Rejestr testów" in a
 assert rejestr.podsumowanie(r)["prob"] > 100
 print("test_dodatki (raport wiedzy, rejestr): OK")
+
+# quiet mode and the ORB end rule: silenced buy/sell messages are only printed
+paper.CISZA, paper.ORB_CISZA = os.path.join(tmp, "cisza.json"), os.path.join(tmp, "orb_cisza.json")
+assert paper.wyciszone() is None
+json.dump({"wlaczone": True}, open(paper.CISZA, "w"))
+assert "tryb cichy" in paper.wyciszone()
+wyslane = []
+_stare = paper.say
+paper.say = lambda t, html=False: wyslane.append(t)
+paper.say_sygnal("KUP test", html=True)
+assert wyslane == []
+json.dump({"wlaczone": False}, open(paper.CISZA, "w"))
+paper.say_sygnal("KUP test", html=True)
+assert wyslane == ["KUP test"]
+json.dump({"wlaczone": True}, open(paper.ORB_CISZA, "w"))
+assert "zakończony" in paper.wyciszone()
+paper.say = _stare
+print("test_dodatki (cisza, koniec ORB): OK")

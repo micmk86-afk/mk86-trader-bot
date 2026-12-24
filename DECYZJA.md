@@ -81,3 +81,17 @@ zdecyduje inaczej.
 
 Wpłaty razem 30 000 zł. EDO założone na 5% rocznie (zależy od inflacji; wcześniejszy wykup kosztuje).
 **Podział nie zmieniony** – decyzja należy do właściciela planu.
+
+## 24.12.2026: reguła zakończenia bota ORB (ustalona z góry)
+Jeśli werdykt miesięczny po co najmniej 60 sesjach z transakcjami brzmi **NIE** (cały przedział ufności wyniku po
+kosztach poniżej zera), bot sam przestaje wysyłać pojedyncze sygnały KUP/SPRZEDAJ (status/orb_cisza.json). Papier
+liczy dalej w tle (warianty w cieniu też), podsumowania i asystent IKE działają bez zmian. Włączyć z powrotem można
+tylko nową decyzją zapisaną tutaj. Niezależnie od tego komenda /cisza włącza tryb cichy na życzenie.
+
+## 24.12.2026: koszty i ograniczenia ważne dla wyboru podziału
+- XTB pobiera 0,5% za przewalutowanie przy kupnie i sprzedaży ETF-ów w euro (tabela opłat z 20.10.2026). Przez 5 lat:
+  25/35/40 (VWCE i XEON w euro) ok. 207 zł, 20 VWCE / 80 EDO ok. 64 zł.
+- Obligacji EDO nie kupisz w XTB: na IKE tylko przez IKE-Obligacje w PKO BP. Jedna osoba może mieć **jedno IKE
+  i jedno IKZE**. Wariant z EDO to np. IKE-Obligacje (EDO) + IKZE w XTB (VWCE).
+- Symulacja z prawdziwą inflacją (ike_historia/symulacja2.txt): 25/35/40 – 18% szans na spadek > 10%, mediana
+  33 463 zł; 20/80 EDO – 0%, mediana 34 890 zł; 30/70 EDO – 6%, mediana 35 466 zł.

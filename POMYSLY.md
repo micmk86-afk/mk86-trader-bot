@@ -103,3 +103,17 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | 8 | Ryzyko portfela (2 pozycje na branżę, stop −3R dziennie) | cien/ wariant V5 | ocena po 60 sesjach |
 | 9 | Symulacja planu IKE na 5 lat | ike_historia/symulacja.py, DECYZJA.md | 25/35/40: 16% szans na spadek > 10%; 20/80 EDO: 0% |
 | 10 | Comiesięczny raport wiedzy | raport_wiedzy.py, 1. dzień miesiąca, /wiedza | zrobione |
+
+## Kolejne 10 (24.12.2026): pomoc przy IKE i porządek
+| # | Co | Gdzie | Wynik |
+|---|---|---|---|
+| 1 | /podzial – symulacja dowolnego podziału | komendy.py, ike_historia/symulacja2.py | zrobione |
+| 2 | EDO z prawdziwą inflacją (seria EDO1236: 5,35%, potem inflacja + 2%) | ike_historia/symulacja2.py | 20/80: 0% szans na spadek > 10%, mediana 34 890 zł |
+| 3 | Lista zakupów przy wpłacie | ike.py (było) | już działało: dokupuje brakujące części |
+| 4 | Koszt przewalutowania XTB 0,5% | DECYZJA.md | 25/35/40: ok. 207 zł w 5 lat; 20/80 EDO: ok. 64 zł; ETF akcji świata w zł na GPW: nie znaleziony |
+| 5 | IKE czy IKZE | ike_historia/ike_ikze.py (było) | IKZE lepsze o 300–800 zł, chyba że wypłata wpadnie w próg 32% |
+| 6 | Wczesne ostrzeżenie przy spadku 7% | ike.py | zrobione (było 5% i 10%) |
+| 7 | Kryzysy w złotówkach | ike_historia/symulacja2.txt, /podzial | zrobione |
+| 8 | Reguła zakończenia bota ORB | DECYZJA.md, verdict.py | po 60 sesjach i werdykcie NIE: koniec pojedynczych sygnałów |
+| 9 | Tryb mniej wiadomości | /cisza | zrobione |
+| 10 | Inflacja z nowego zbioru Eurostatu | ike.py, sklepy/pobierz_inflacje.py | prc_hicp_minr, dane do 11.2026 |
