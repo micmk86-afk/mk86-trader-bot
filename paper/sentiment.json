@@ -961,5 +961,326 @@
    "st_bull_pct": 73,
    "mood": "pozytywny"
   }
+ },
+ "2026-12-24": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 19,
+   "news_score": 5,
+   "top_news": [
+    "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+    "Jim Cramer: Lower DRAM Prices \u201cWould Really Help\u201d Apple. Micron Owners Are Rooting for the Opposite",
+    "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here\u2019s What $100,000 in Each Did Over 10 Years"
+   ],
+   "st_bull": 11,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 79,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 6,
+   "top_news": [
+    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
+    "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
+    "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell"
+   ],
+   "st_bull": 7,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 58,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 15,
+   "top_news": [
+    "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+    "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+    "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking"
+   ],
+   "st_bull": 14,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 93,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 12,
+   "top_news": [
+    "What Could Amazon\u2019s AWS Business Be Worth by 2027?",
+    "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
+    "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d"
+   ],
+   "st_bull": 8,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 80,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 19,
+   "news_score": 10,
+   "top_news": [
+    "Rapid Consumer Adoption of Muse AI Assistant Eases Meta Platforms\u2019 (META) Profitability Concerns",
+    "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
+    "Dutch court bans Meta smart glasses sales over privacy and AI data concerns"
+   ],
+   "st_bull": 7,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 64,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 11,
+   "top_news": [
+    "The 10 biggest AI moments of 2026, ranked",
+    "From whither the loonie to whether AI will crash, 5 predictions for 2027",
+    "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money"
+   ],
+   "st_bull": 7,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 70,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 8,
+   "top_news": [
+    "Who is responsible when a car with no steering wheel crashes?",
+    "Wall Street Is Split Down the Middle on Whether Tesla Breaks Its 2023 Record",
+    "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?"
+   ],
+   "st_bull": 7,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 70,
+   "mood": "pozytywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 4,
+   "top_news": [
+    "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
+    "AMD's $26.4 Billion Data Center Business Faces Supply Risks",
+    "Top Robotics Stocks to Add to Your Portfolio for 2027"
+   ],
+   "st_bull": 18,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 95,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 9,
+   "news_score": 5,
+   "top_news": [
+    "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
+    "4 Reasons Netflix Could Be a Big Winner in 2027",
+    "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": 10,
+   "top_news": [
+    "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+    "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
+    "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 14,
+   "news_score": 16,
+   "top_news": [
+    "Former CFTC Chair: Nothing you do with money is private anymore",
+    "Should JPMorgan BetaBuilders U.S. Small Cap Equity ETF (BBSC) Be on Your Investing Radar?",
+    "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million"
+   ],
+   "st_bull": 9,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 90,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 4,
+   "news_score": 0,
+   "top_news": [
+    "4 Integrated Energy Stocks Backed by Favorable Industry Trends",
+    "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
+    "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?"
+   ],
+   "st_bull": 2,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "neutralny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 9,
+   "news_score": 7,
+   "top_news": [
+    "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
+    "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+    "Costco says it\u2019s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?"
+   ],
+   "st_bull": 4,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 80,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 12,
+   "news_score": 2,
+   "top_news": [
+    "What Could Still Lift Eli Lilly Stock?",
+    "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
+    "What Eli Lilly's Worst Falls Did to $500,000"
+   ],
+   "st_bull": 12,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 2,
+   "news_score": 1,
+   "top_news": [
+    "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
+    "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 11,
+   "news_score": 4,
+   "top_news": [
+    "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
+    "Does Ten Year Typhoon Support Deal Change The Bull Case For BAE Systems (LSE:BA.)?",
+    "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall"
+   ],
+   "st_bull": 8,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 89,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 17,
+   "news_score": 29,
+   "top_news": [
+    "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
+    "Disney Is Up 20% in a Year. Needham Sees Another 19%",
+    "What Is The Biggest Threat To DIS Stock?"
+   ],
+   "st_bull": 22,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 15,
+   "news_score": 5,
+   "top_news": [
+    "Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand?",
+    "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
+    "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now."
+   ],
+   "st_bull": 17,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 94,
+   "mood": "pozytywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 12,
+   "news_score": 15,
+   "top_news": [
+    "What Palantir Technologies (PLTR) Doubters Overlooked",
+    "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
+    "Cathie Wood\u2019s ARK Buys Archer Aviation Again, Cuts Palantir Stake"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-24 14:51 UTC",
+   "news_count": 20,
+   "news_score": -6,
+   "top_news": [
+    "Former CFTC Chair: Nothing you do with money is private anymore",
+    "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+    "Coinbase, Circle, Robinhood And Strategy All Sank In 2026 \u2014 Who Lost The Most?"
+   ],
+   "st_bull": 17,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "neutralny"
+  }
  }
 }
