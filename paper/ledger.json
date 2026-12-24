@@ -196,6 +196,34 @@
     },
     "branza": "Communication Services",
     "name": "Netflix, Inc."
+   },
+   "AVGO": {
+    "symbol": "AVGO",
+    "date": "2026-12-24",
+    "time": "12:10",
+    "entry": 401.0299987792969,
+    "stop": 398.73,
+    "target": 405.63,
+    "shares": 0,
+    "bar": 31,
+    "bar_ts": "2026-12-24T12:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 10,
+    "st_bear": 0,
+    "news_score": 12,
+    "macro": [],
+    "cena_sygnal": 400.93,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Technology",
+    "name": "Broadcom Inc."
    }
   },
   "closed": [
@@ -1095,7 +1123,7 @@
    "AMZN": "2026-12-22",
    "GOOGL": "2026-12-22",
    "TSLA": "2026-12-23",
-   "AVGO": "2026-12-23",
+   "AVGO": "2026-12-24",
    "PLTR": "2026-12-24",
    "AMD": "2026-12-24",
    "LLY": "2026-12-24"
