@@ -113,34 +113,6 @@
     "branza": "Communication Services",
     "name": "The Walt Disney Company"
    },
-   "PLTR": {
-    "symbol": "PLTR",
-    "date": "2026-12-24",
-    "time": "09:55",
-    "entry": 209.36000061035156,
-    "stop": 208.14,
-    "target": 211.8,
-    "shares": 0,
-    "bar": 4,
-    "bar_ts": "2026-12-24T09:50:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 12,
-    "st_bear": 0,
-    "news_score": 13,
-    "macro": [],
-    "cena_sygnal": 208.895,
-    "kontekst": {
-     "vix": 15.35,
-     "spx_nad_20": true,
-     "spx_nad_50": true,
-     "spx_nad_200": true,
-     "spx_1d": 0.54,
-     "szerokosc_20": 0.73,
-     "rentownosc_10l": 5.03
-    },
-    "branza": "Technology",
-    "name": "Palantir Technologies Inc."
-   },
    "AAPL": {
     "symbol": "AAPL",
     "date": "2026-12-24",
@@ -224,6 +196,34 @@
     },
     "branza": "Technology",
     "name": "Intel Corporation"
+   },
+   "COIN": {
+    "symbol": "COIN",
+    "date": "2026-12-24",
+    "time": "10:05",
+    "entry": 101.72000122070312,
+    "stop": 100.18,
+    "target": 104.8,
+    "shares": 0,
+    "bar": 6,
+    "bar_ts": "2026-12-24T10:00:00-05:00",
+    "mood": "neutralny",
+    "st_bull": 16,
+    "st_bear": 0,
+    "news_score": -6,
+    "macro": [],
+    "cena_sygnal": 101.81,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Financial Services",
+    "name": "Coinbase Global, Inc."
    }
   },
   "closed": [
@@ -935,12 +935,46 @@
     "R": 0.3401006987443153,
     "usd": 16.749954223632812,
     "usdpln": 4.1487
+   },
+   {
+    "symbol": "PLTR",
+    "date": "2026-12-24",
+    "time": "09:55",
+    "entry": 209.36000061035156,
+    "stop": 208.14,
+    "target": 211.8,
+    "shares": 0,
+    "bar": 4,
+    "bar_ts": "2026-12-24T09:50:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 0,
+    "news_score": 13,
+    "macro": [],
+    "cena_sygnal": 208.895,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Technology",
+    "name": "Palantir Technologies Inc.",
+    "exit": 208.14,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -0.0,
+    "usdpln": 4.1286,
+    "usdpln_nbp": 4.1542
    }
   ],
   "done": {
    "NFLX": "2026-12-23",
    "XOM": "2026-12-23",
-   "COIN": "2026-12-23",
+   "COIN": "2026-12-24",
    "AAPL": "2026-12-24",
    "MSFT": "2026-12-22",
    "META": "2026-12-22",
