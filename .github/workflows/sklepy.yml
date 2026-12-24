@@ -21,7 +21,6 @@ jobs:
           python-version: "3.12"
       - run: python3 sklepy/pobierz_sprzedaz.py
       - run: python3 sklepy/pobierz_inflacje.py || true
-      - run: python3 sklepy/szukaj_hicp.py || true
       - name: Zapisz
         run: |
           git config user.name "sklepy"

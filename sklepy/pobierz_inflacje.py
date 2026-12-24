@@ -14,6 +14,13 @@ def main():
     with urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "mk86-bot",
                                 "Accept": "application/json"}), timeout=60) as r:
         rr = ike.parse_hicp(json.loads(r.read()))
+    try:   # since 2026: the new data set with COICOP 2018 codes
+        with urllib.request.urlopen(urllib.request.Request(URL.replace("prc_hicp_manr", "prc_hicp_minr").replace(
+                "coicop=CP00", "coicop18=TOTAL"), headers={"User-Agent": "mk86-bot", "Accept": "application/json"}),
+                timeout=60) as r:
+            rr.update(ike.parse_hicp(json.loads(r.read())))
+    except Exception as e:
+        print("minr:", e)
     rr = {m: v for m, v in rr.items() if m >= "2000-01"}
     h = ike.hicp_pl()
     out = {"zrodlo": "Eurostat prc_hicp_manr (HICP Polska, zmiana rok do roku, %)", "rr": rr,

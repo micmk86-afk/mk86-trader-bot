@@ -306,6 +306,19 @@ def hicp_pl():
         base = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
         # Eurostat rebased the HICP (2015=100 ended with 2025); take whichever base has the latest month.
         best = {}
+        # Since 2026 Eurostat publishes the HICP in prc_hicp_minr with the COICOP 2018 codes (TOTAL); the old
+        # prc_hicp_midx stopped at 2025-12. Try the new set first (2015=100 keeps continuity with older months).
+        for unit in ("I15", "I25"):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(
+                        base.replace("prc_hicp_midx", "prc_hicp_minr") + "?format=JSON&lang=EN&geo=PL&coicop18=TOTAL"
+                        "&unit=%s" % unit, headers={"User-Agent": "mk86-bot", "Accept": "application/json"}),
+                        timeout=30) as r:
+                    h = parse_hicp(json.loads(r.read()))
+                if h and (not best or max(h) > max(best)):
+                    best = h
+            except Exception as e:
+                HICP_BLAD[:] = ["minr %s %s: %s" % (unit, type(e).__name__, str(e)[:120])]
         for unit in ("I25", "I15"):
             for q in ("?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=%s&lastTimePeriod=48" % unit,
                       "?format=JSON&lang=EN&geo=PL&coicop=CP00&unit=%s" % unit):

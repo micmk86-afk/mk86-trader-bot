@@ -1,0 +1,15 @@
+Historia 2008-03-31 – 2025-12-26, 2000 ścieżek po 5 lat, 500 zł co miesiąc (30 000 zł). Wynik po przewalutowaniu i opłacie za wcześniejszy wykup EDO.
+
+25/35/40 (obecny; TBSP bez waluty, XEON w euro): spadek > 10%: 18%; na koniec mediana 33463 zł, zły 1 na 10 30923 zł, dobry 1 na 10 36643 zł
+20 VWCE / 80 EDO: spadek > 10%: 0%; na koniec mediana 34890 zł, zły 1 na 10 33331 zł, dobry 1 na 10 36528 zł
+25 VWCE / 75 EDO: spadek > 10%: 1%; na koniec mediana 35181 zł, zły 1 na 10 33277 zł, dobry 1 na 10 37200 zł
+30 VWCE / 70 EDO: spadek > 10%: 6%; na koniec mediana 35466 zł, zły 1 na 10 33171 zł, dobry 1 na 10 37904 zł
+
+Kryzysy: konto z 30 000 zł w danym podziale (najgłębszy moment / na koniec okresu):
+25/35/40 (obecny; TBSP bez waluty, XEON w euro): krach 2008–2009 −826 zł / 5006 zł; covid 2020 −1494 zł / −799 zł; rok 2022 (inflacja, stopy) −2349 zł / −2259 zł
+20 VWCE / 80 EDO: krach 2008–2009 −1112 zł / −199 zł; covid 2020 −1702 zł / −1559 zł; rok 2022 (inflacja, stopy) −298 zł / 3176 zł
+25 VWCE / 75 EDO: krach 2008–2009 −1499 zł / −484 zł; covid 2020 −2161 zł / −1992 zł; rok 2022 (inflacja, stopy) −421 zł / 2758 zł
+30 VWCE / 70 EDO: krach 2008–2009 −1886 zł / −769 zł; covid 2020 −2620 zł / −2425 zł; rok 2022 (inflacja, stopy) −585 zł / 2339 zł
+
+EDO kupuje się na IKE tylko przez IKE-Obligacje w PKO BP; jedna osoba może mieć jedno IKE i jedno IKZE.
+Historia nie gwarantuje przyszłości; HICP jest przybliżeniem inflacji GUS.
