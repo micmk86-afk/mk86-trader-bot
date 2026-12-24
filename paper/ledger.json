@@ -112,6 +112,34 @@
     },
     "branza": "Communication Services",
     "name": "The Walt Disney Company"
+   },
+   "PLTR": {
+    "symbol": "PLTR",
+    "date": "2026-12-24",
+    "time": "09:55",
+    "entry": 209.36000061035156,
+    "stop": 208.14,
+    "target": 211.8,
+    "shares": 0,
+    "bar": 4,
+    "bar_ts": "2026-12-24T09:50:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 0,
+    "news_score": 13,
+    "macro": [],
+    "cena_sygnal": 208.895,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Technology",
+    "name": "Palantir Technologies Inc."
    }
   },
   "closed": [
@@ -842,7 +870,7 @@
    "GOOGL": "2026-12-22",
    "TSLA": "2026-12-23",
    "AVGO": "2026-12-23",
-   "PLTR": "2026-12-23",
+   "PLTR": "2026-12-24",
    "AMD": "2026-12-24",
    "LLY": "2026-12-23"
   }
