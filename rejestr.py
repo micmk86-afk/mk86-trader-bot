@@ -22,6 +22,23 @@ def podsumowanie(r=None):
             "w_toku": [x["co"] for x in r if x["wynik"] == "w toku"]}
 
 
+def prog(r=None):
+    """2.9: with this many tries, how strict one result must be to count (Bonferroni on all tries)."""
+    p = podsumowanie(r)
+    return ("Przy %d próbach pojedynczy wynik musiałby mieć p < %s (zamiast 0,05), żeby nie był przypadkiem." % (
+        p["prob"], ("%.5f" % (0.05 / max(1, p["prob"]))).replace(".", ",")))
+
+
+def slepe(r=None, n=40):
+    """2.8: the map of dead ends: what failed and the lesson, newest first."""
+    r = r or wczytaj()
+    L = ["🗺 <b>Ślepe uliczki</b> (żeby do nich nie wracać)"]
+    for x in reversed(r):
+        if x["wynik"].startswith("nie") and "cieni" not in x["wynik"]:
+            L.append("• %s – %s" % (x["co"], x.get("wniosek") or x["wynik"]))
+    return "\n".join(L[:n + 1])
+
+
 def tekst(r=None):
     p = podsumowanie(r)
     return ("📚 <b>Rejestr testów</b>: %d testów, %d prób. Przy tylu próbach ok. %d „sukcesów” wyszłoby czystym "

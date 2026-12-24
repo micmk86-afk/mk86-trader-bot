@@ -68,3 +68,7 @@ for cmd, args in (("przed", ()), ("dzwignia", ("10",)), ("transakcja", ("AAPL", 
 assert komendy.z_pytania("Ile mam w IKE?") == "ike" and komendy.z_pytania("czy kliknąć ten sygnał") == "przed"
 assert komendy.z_pytania("dzień dobry") is None
 print("test_komendy (nowe komendy i pytania): OK")
+import paper; paper.URLOP = os.path.join(tempfile.mkdtemp(), "u.json")
+for cmd, args in (("slepe", ()), ("pomysl", ()), ("urlop", ("0",))):
+    sent.clear(); assert komendy.odpowiedz(cmd, args) and sent, cmd
+print("test_komendy (ślepe, pomysł, urlop): OK")
