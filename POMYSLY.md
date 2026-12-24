@@ -131,3 +131,15 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | 8 | Kurs IKE: 8 lekcji w piątki od 8.01.2027 | lekcje.py | zrobione |
 | 9 | Kopia na Dysk Google | – | odrzucone przez właściciela |
 | 10 | Porównanie ETF-ów akcji świata | ike_historia/ETF_PORÓWNANIE.md | VWCE zostaje (0,14%, 61 mld EUR) |
+
+## Czwarta porcja (24.12.2026)
+| # | Co | Gdzie | Status |
+|---|---|---|---|
+| 1 | Kalendarz wpłat do telefonu | /kalendarz (plik .ics z przypomnieniem) | zrobione |
+| 2 | Potwierdzenie zakupu i poprawka kwot | /kupione | zrobione |
+| 3 | Kamienie milowe i pasek do celu | ike.py | już było |
+| 4 | Plan na kryzys zapisany zawczasu | /kryzys, w każdym alarmie spadku | zrobione |
+| 5 | Porównanie z lokatą (założone 4%, po podatku) | raport miesięczny, /ike | zrobione; stopę można zmienić |
+| 6 | Kontrola kosztów raz w roku (TER VWCE z justETF) | styczniowy przegląd | zrobione |
+| 7 | Plan na 10, 20 i 30 lat | /horyzont | zrobione |
+| 8 | Piątkowa linijka o IKE ze zmianą tygodnia | podsumowanie dnia | zrobione |

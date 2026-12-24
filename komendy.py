@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/kupione – potwierdź zakup (albo podaj kwoty)\n/kryzys – Twój plan na spadki\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -38,6 +38,31 @@ def komenda(text):
 
 
 def odpowiedz(cmd, args=()):
+    if cmd in ("kupione", "kryzys", "kalendarz"):
+        import ike
+        c = ike.wczytaj()
+        if cmd == "kupione":
+            notify.send(ike.potwierdz_zakup(c, list(args)), html=True)
+        elif cmd == "kryzys":
+            notify.send("\n".join(["🧯 <b>Twój plan na kryzys</b> (przypomnę go przy spadku o 5%, 7% i 10%):", ""] +
+                                   ["• " + x for x in c["plan_kryzysowy"]]), html=True)
+        else:
+            rok = max(dt.date.today().year, int(c.get("start", "2027")[:4]))
+            plik = os.path.join(HERE, "status", "wplaty_%d.ics" % rok)
+            os.makedirs(os.path.dirname(plik), exist_ok=True)
+            open(plik, "w", newline="").write(ike.kalendarz_ics(c, rok))
+            notify.telegram_file(plik, "📅 Terminy wpłat IKE na %d. Otwórz plik w telefonie, żeby dodać je do kalendarza "
+                                       "(z przypomnieniem o 9:00)." % rok, kind="document")
+        return True
+    if cmd == "horyzont":
+        import importlib.util, ike
+        spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
+        sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
+        c = ike.wczytaj()
+        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+        notify.send(sym2.horyzont_tekst({mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None,
+                                        kwota=c["kwota_zl"]), html=True)
+        return True
     if cmd in ("podzial", "cel"):
         import importlib.util
         spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
@@ -110,7 +135,7 @@ def obsluz():
         if (dt.datetime.now().timestamp() - m.get("date", 0)) > 6 * 3600:   # stale (bot was off): skip
             continue
         cmd = komenda(m.get("text"))
-        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel") else cmd
+        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel", "kupione") else cmd
         if cmd and klucz not in seen and odpowiedz(cmd, (m.get("text") or "").split()[1:]):   # repeats answer once
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)

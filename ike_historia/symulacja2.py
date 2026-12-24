@@ -165,6 +165,31 @@ def cel_tekst(argumenty, podzial=None, kwota=500.0, sciezek=600):
         "Historia nie gwarantuje przyszłości.</i>" % sciezek])
 
 
+def horyzont_tekst(podzial=None, kwota=500.0, sciezek=400):
+    """/horyzont: the same plan over 5, 10, 20 and 30 years (end value and chance of a fall over 10% and 20%)."""
+    w = podzial or {"VWCE": .25, "TBSP": .35, "XEON": .40}
+    rows = dane(); rnd = random.Random(5)
+    zl = lambda x: "{:,.0f} zł".format(x).replace(",", " ")
+    L = ["🧓 <b>Ten sam plan na dłużej</b> (%s zł miesięcznie, podział %s)" % (
+        "%g" % kwota, "/".join("%g" % (100 * v) for v in w.values())), ""]
+    for lat in (5, 10, 20, 30):
+        konce, nad10, nad20 = [], 0, 0
+        for _ in range(sciezek):
+            path = []
+            while len(path) < 252 * lat:
+                s0 = rnd.randrange(0, len(rows) - BLOK); path += rows[s0:s0 + BLOK]
+            dd, k, _ = przebieg(path[:252 * lat], w)
+            konce.append(k * kwota / WPLATA); nad10 += dd < -0.10; nad20 += dd < -0.20
+        konce.sort()
+        L.append("• %d lat (wpłaty %s): typowo <b>%s</b>, gorzej (1 na 10) %s; spadek > 10%%: %.0f%%, > 20%%: %.0f%%" % (
+            lat, zl(kwota * 12 * lat), zl(konce[len(konce) // 2]), zl(konce[len(konce) // 10]),
+            100 * nad10 / sciezek, 100 * nad20 / sciezek))
+    L += ["", "Im dłużej, tym większa szansa, że kiedyś przyjdzie duży spadek, ale też tym więcej czasu na odrobienie.",
+          "<i>Losowane kawałki historii 2008–2025, bez podatku (IKE po 60. roku życia). Historia nie gwarantuje przyszłości; "
+          "limity wpłat rosną co roku.</i>"]
+    return "\n".join(L)
+
+
 def podzial_tekst(liczby, sciezek=600):
     """/podzial 20 80 → VWCE/EDO; /podzial 25 35 40 → VWCE/TBSP/XEON. Message text in Polish."""
     global SCIEZEK

@@ -61,3 +61,18 @@ assert "przegląd roku 2027" in ike.przeglad_roku(c, 2027)
 c["stan"]["wplaty_rok"] = {"2027": 6000}
 assert ike.przypomnienie_pit(c, dt.date(2028, 2, 14)) and ike.przypomnienie_pit(c, dt.date(2028, 2, 15)) is None
 print("test_ike (waluta, przegląd roku, PIT): OK")
+
+# /kupione corrects units, savings comparison, calendar, crisis plan in alerts
+c = ike.wczytaj()
+c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "XEON.DE": 0.0}
+c["stan"]["ostatni_plan"] = {"miesiac": "2027-01", "kupione": False,
+                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "XEON.DE": [200.0, 400.0]}}
+t = ike.potwierdz_zakup(c, ["VWCE", "250"])
+assert "poprawione" in t and abs(c["stan"]["jednostki"]["VWCE.DE"] - 2.0) < 1e-9, (t, c["stan"]["jednostki"])
+assert "Nie rozumiem" in ike.potwierdz_zakup(c, ["ABC", "10"])
+c["stan"]["wplaty_lista"] = [["2027-01", 500]]
+assert 515 < ike.lokata(c, dt.date(2028, 1, 10)) < 517   # 4% minus 19% tax for a year
+ics = ike.kalendarz_ics(c, 2027)
+assert ics.count("BEGIN:VEVENT") == 12 and "DTSTART;VALUE=DATE:20270111" in ics   # 10.01.2027 is a Sunday
+assert len(c["plan_kryzysowy"]) >= 3
+print("test_ike (kupione, lokata, kalendarz): OK")

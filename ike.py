@@ -41,6 +41,15 @@ DOMYSLNE = {
              "seria": 0, "kamienie": []},
     "cel_zl": 30000,   # 500 zł × 12 miesięcy × 5 lat
     "kamienie_zl": [1000, 5000, 10000, 20000, 30000],
+    # 4: what to do in a fall, written calmly in advance (shown with every drawdown alert and by /kryzys)
+    "plan_kryzysowy": ["Nie sprzedaję w panice: spadki o 10–20% zdarzają się co kilka lat, a plan trwa 5 lat.",
+                       "Wpłacam dalej 500 zł: przy spadku za tę samą kwotę kupuję więcej jednostek.",
+                       "Nie sprawdzam konta codziennie; wystarczy raport miesięczny.",
+                       "Podział zmieniam tylko spokojnie, po co najmniej tygodniu, i tylko jeśli spadek był dla mnie za duży "
+                       "(sprawdzam /podzial).",
+                       "Poduszka finansowa jest poza IKE, więc nie muszę niczego wypłacać."],
+    # 5: comparison with a savings account; an assumption, change it to your bank's real rate
+    "lokata_proc": 4.0,
 }
 
 
@@ -140,8 +149,15 @@ def krotko(dzis=None):
     c = wczytaj()
     if czy_dzien_wplaty(c, dzis):
         return "💰 <b>IKE/IKZE: dziś dzień wpłaty</b> – szczegóły w osobnej wiadomości"
-    return "✅ IKE/IKZE: dziś nic nie musisz robić. Następna wpłata %s\n%s" % (
-        nastepna_wplata(c, dzis).strftime("%d.%m.%Y"), postep(c))
+    tydzien = ""
+    h = c["stan"].get("historia", [])
+    if dzis.weekday() == 4 and len(h) >= 2:
+        tydz = [x for x in h if x[0] <= (dzis - dt.timedelta(days=7)).isoformat()]
+        if tydz:
+            zmiana = (h[-1][1] - h[-1][2]) - (tydz[-1][1] - tydz[-1][2])   # change without the new deposits
+            tydzien = "\n📆 Tydzień: wartość %s, zmiana %s%s" % (zl(h[-1][1]), "+" if zmiana >= 0 else "", zl(zmiana))
+    return "✅ IKE/IKZE: dziś nic nie musisz robić. Następna wpłata %s\n%s%s" % (
+        nastepna_wplata(c, dzis).strftime("%d.%m.%Y"), postep(c), tydzien)
 
 
 def plan_zakupu(c, ceny):
@@ -178,6 +194,8 @@ def dzien(dzis=None):
         plan = plan_zakupu(c, ceny)
         wart0 = wartosc(c, ceny)
         cena_j = wart0 / st["jednostki_portfela"] if st["jednostki_portfela"] else 1.0
+        st["ostatni_plan"] = {"miesiac": dzis.strftime("%Y-%m"), "kupione": False,
+                              "pozycje": {s_: [kw_, ceny[s_]] for s_, kw_ in plan.items()}}
         L = ["💰 <b>IKE/IKZE: dzień wpłaty</b> (%s)" % dzis.strftime("%d.%m.%Y"), "",
              "Wpłać %s i kup:" % zl(c["kwota_zl"])]
         for s, kw in plan.items():
@@ -242,7 +260,8 @@ def dzien(dzis=None):
                      if ost else ("Wczesne ostrzeżenie: do Twojego limitu 10%% zostały ok. %d punkty. Nic nie sprzedawaj; "
                                   "warto już teraz sprawdzić /podzial, czy chcesz mniej akcji." % round(100 * (0.10 + spadek))
                                   if p >= 0.07 else "To jeszcze nie limit (10%). Kolejne wpłaty idą według planu.")),
-                    "<i>To informacja, nie porada inwestycyjna.</i>"]))
+                    "", "🧯 <b>Twój plan na kryzys</b> (zapisany zawczasu):"] + ["• " + x for x in c["plan_kryzysowy"]] +
+                    ["<i>To informacja, nie porada inwestycyjna.</i>"]))
     if st["wplaty_zl"]:   # daily value history for the weekly chart (one point per day, last 3 years)
         h = [x for x in st.get("historia", []) if x[0] != str(dzis)]
         st["historia"] = (h + [[str(dzis), round(wart, 2), st["wplaty_zl"]]])[-800:]
@@ -265,6 +284,75 @@ def dzien(dzis=None):
         print("IKE: bez wiadomości, wartość %s" % zl(wart))
 
 
+def potwierdz_zakup(c, args):
+    """/kupione: confirms this month's purchase; '/kupione VWCE 120 TBSP 180 XEON 200' corrects the amounts (zł)."""
+    op = c["stan"].get("ostatni_plan")
+    if not op:
+        return "✍️ Nie ma jeszcze zakupu do potwierdzenia: pierwszy będzie w dniu wpłaty."
+    kody = {s.split(".")[0].replace("ETFB", ""): s for s in op["pozycje"]}
+    zmiany = {}
+    for k, v in zip(args[::2], args[1::2]):
+        sym = kody.get(k.upper().replace("ETFB", ""))
+        try:
+            kw = float(v.replace(",", ".").rstrip("zł"))
+        except ValueError:
+            sym = None
+        if not sym:
+            return "✍️ Nie rozumiem „%s %s”. Przykład: <code>/kupione VWCE 120 TBSP 180 XEON 200</code>" % (k, v)
+        zmiany[sym] = kw
+    for sym, kw in zmiany.items():   # replace the planned amount with the real one, at that day's price
+        plan_kw, cena = op["pozycje"][sym]
+        c["stan"]["jednostki"][sym] = max(0.0, c["stan"]["jednostki"].get(sym, 0) + (kw - plan_kw) / cena)
+        op["pozycje"][sym][0] = kw
+    op["kupione"] = True
+    zapisz(c)
+    return ("✅ Zapisane: zakup z %s potwierdzony%s." % (op["miesiac"], (", kwoty poprawione: " + ", ".join(
+        "%s %s" % (s.split(".")[0], zl(k)) for s, k in zmiany.items())) if zmiany else " zgodnie z planem"))
+
+
+def lokata(c, dzis=None):
+    """What the same deposits would be worth on a savings account (assumed rate, Belka tax 19% on the interest)."""
+    r = c.get("lokata_proc", 4.0) / 100 * 0.81
+    dzis = dzis or dt.date.today()
+    out = 0.0
+    for miesiac, kw in c["stan"].get("wplaty_lista", []):
+        y, m = map(int, miesiac.split("-"))
+        lat = max(0.0, (dzis - dt.date(y, m, 10)).days / 365.25)
+        out += kw * (1 + r) ** lat
+    return out
+
+
+def kalendarz_ics(c, rok):
+    """iCalendar file with the deposit days of a year (the first working day from the deposit day on)."""
+    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//mk86//IKE//PL", "CALSCALE:GREGORIAN"]
+    for m in range(1, 13):
+        d = dt.date(rok, m, c["dzien_wplaty"])
+        while d.weekday() > 4:
+            d += dt.timedelta(days=1)
+        if d < dt.date.fromisoformat(c.get("start", "2000-01-01")):
+            continue
+        L += ["BEGIN:VEVENT", "UID:ike-%s@mk86" % d.isoformat(), "DTSTAMP:%s" % dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+              "DTSTART;VALUE=DATE:%s" % d.strftime("%Y%m%d"),
+              "DTEND;VALUE=DATE:%s" % (d + dt.timedelta(days=1)).strftime("%Y%m%d"),
+              "SUMMARY:IKE: wpłata %d zł i zakup ETF-ów" % c["kwota_zl"],
+              "DESCRIPTION:Kwoty do kupienia przyśle bot w tym dniu. Po zakupie odpisz /kupione.",
+              "BEGIN:VALARM", "TRIGGER:PT9H", "ACTION:DISPLAY", "DESCRIPTION:IKE: dziś wpłata", "END:VALARM", "END:VEVENT"]
+    return "\r\n".join(L + ["END:VCALENDAR"]) + "\r\n"
+
+
+def koszty_aktualne():
+    """Yearly cost check: TER of VWCE from justETF (stored value 0.14%); None if the page cannot be read."""
+    try:
+        req = urllib.request.Request("https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+        import re
+        m = re.search(r"TER[^0-9]{0,200}?(\d+[.,]\d+)\s*%\s*p\.a\.", html)
+        return float(m.group(1).replace(",", ".")) if m else None
+    except Exception:
+        return None
+
+
 def przeglad_roku(c, rok):
     """January: one report on the past year – result, deposits, conversion cost, inflation, does the split still fit."""
     st = c["stan"]; h = st.get("historia", [])
@@ -284,6 +372,10 @@ def przeglad_roku(c, rok):
     i = inflacja_rr()
     if i:
         L.append("🧺 Inflacja (ostatni miesiąc %s): %s rok do roku" % (i[0], ("%.1f%%" % (100 * i[1])).replace(".", ",")))
+    ter = koszty_aktualne()
+    L.append("🔎 Koszty: opłata VWCE (TER) %s; przewalutowanie XTB było 0,5%% – sprawdź tabelę opłat XTB, czy się nie "
+             "zmieniło." % (("%.2f%%" % ter).replace(".", ",") + (" – <b>zmiana!</b> (było 0,14%)" if abs(ter - 0.14) > 0.005 else
+                                                                   " (bez zmian)") if ter else "nie udało się sprawdzić (było 0,14%)"))
     L += ["", "❓ Czy podział nadal pasuje? Spadek, który zniesiesz, i cel się nie zmieniły? Sprawdź /podzial, np. "
           "<code>/podzial 20 80</code>. Zmiana podziału tylko Twoją decyzją.",
           "<i>To informacja, nie porada inwestycyjna.</i>"]
@@ -322,6 +414,11 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
                   ("%+.1f%%" % (100 * (wart / st["wplaty_zl"] - 1))).replace(".", ",")),
               "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","),
               podatek_ike(wart, st["wplaty_zl"]), postep(c)]
+        lk = lokata(c)
+        if lk:
+            L.append("🏦 Te same wpłaty na lokacie %s%% (po podatku): %s → plan %s o %s" % (
+                ("%g" % c.get("lokata_proc", 4.0)).replace(".", ","), zl(lk), "lepszy" if wart >= lk else "gorszy",
+                zl(abs(wart - lk))))
         zw = z_waluty(c, ceny)
         if zw is not None and abs(zw) >= 1:
             L.append("💶 Z tego sam kurs walut (euro/dolar wobec złotego): %s – to nie zasługa ani wina planu" % (
