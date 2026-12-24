@@ -44,7 +44,11 @@ DOMYSLNE = {
     # 4: what to do in a fall, written calmly in advance (shown with every drawdown alert and by /kryzys)
     "plan_kryzysowy": ["Nie sprzedaję w panice: spadki o 10–20% zdarzają się co kilka lat, a plan trwa 5 lat.",
                        "Wpłacam dalej 500 zł: przy spadku za tę samą kwotę kupuję więcej jednostek.",
-                       "Nie sprawdzam konta codziennie; wystarczy raport miesięczny.",
+                       "Nie sprawdzam konta codziennie; wystarczy raport miesięczny i piątkowa linijka. Częste "
+                       "patrzenie na spadki kusi, żeby coś zrobić, a w tym planie najlepiej nie robić nic.",
+                       "Nie ustawiam stop-lossów na ETF-ach w IKE: przy szerokim koszyku sprzedają na dołku tuż przed "
+                       "odbiciem, a w naszych testach zwykle obniżały wynik. Spadek ogranicza podział (25% akcji), "
+                       "nie automatyczna sprzedaż.",
                        "Podział zmieniam tylko spokojnie, po co najmniej tygodniu, i tylko jeśli spadek był dla mnie za duży "
                        "(sprawdzam /podzial).",
                        "Poduszka finansowa jest poza IKE, więc nie muszę niczego wypłacać."],

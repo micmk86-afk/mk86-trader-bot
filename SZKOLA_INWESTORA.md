@@ -28,6 +28,9 @@ Kolejność ma znaczenie: każdy poziom chroni przed błędami następnego.
 14. **Dywersyfikacja:** wiele spółek, krajów, branż; pojedyncza spółka może zniknąć (22% S&P 500 w 10 lat).
 15. **Regularne wpłaty i przywracanie podziału:** bez zgadywania momentu; wpłaty dokupują to, czego za mało.
 16. **Plan na spadki:** spisany zawczasu, bo w kryzysie emocje decydują gorzej.
+    Dwie popularne rady, które przy szerokim ETF-ie szkodzą: stop-loss (sprzedaje na dołku przed odbiciem; u nas
+    zwykle obniżał wynik) i codzienne „monitorowanie rynku” (kusi do działania). Ryzyko ogranicza podział, a stan
+    wystarczy sprawdzać raz w miesiącu.
 
 ## Poziom 5: analiza spółek (dla tych, którzy chcą wybierać sami)
 17. **Sprawozdania:** przychody, zysk, przepływy pieniężne, zadłużenie; gdzie je czytać (raporty, ESPI, Biznesradar).

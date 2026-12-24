@@ -76,3 +76,5 @@ ics = ike.kalendarz_ics(c, 2027)
 assert ics.count("BEGIN:VEVENT") == 12 and "DTSTART;VALUE=DATE:20270111" in ics   # 10.01.2027 is a Sunday
 assert len(c["plan_kryzysowy"]) >= 3
 print("test_ike (kupione, lokata, kalendarz): OK")
+assert any("stop-loss" in x for x in ike.wczytaj()["plan_kryzysowy"])   # the crisis plan forbids ETF stop-losses
+print("test_ike (plan na kryzys): OK")
