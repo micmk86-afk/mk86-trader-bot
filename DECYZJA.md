@@ -99,3 +99,9 @@ tylko nową decyzją zapisaną tutaj. Niezależnie od tego komenda /cisza włąc
 ## 24.12.2026: DECYZJA WŁAŚCICIELA – zostaje wariant A
 Podział IKE 25% VWCE / 35% ETFBTBSP / 40% XEON, wszystko w XTB (PLAN_11_01.md, wariant A). Pierwsza wpłata 11.01.2027.
 Asystent IKE bez zmian (był już tak ustawiony). Wariant z EDO odłożony.
+
+## 24.12.2026: informacja do wariantu A – euro-gotówka (XEON) a polska inflacja
+XEON przeliczony na złote wobec inflacji w Polsce (HICP, Eurostat): od 2008 r. realnie −1,5% rocznie, od 2016 r.
+−3,2%, od 2021 r. −4,6%. Część 40% chroni przed spadkami, ale co roku traci siłę nabywczą. Dla porównania EDO z
+założenia daje inflację + 2%. Informacja przy okazji analizy artykułu M. Iwucia (punkt 1); podział bez zmian –
+decyzja właściciela.
