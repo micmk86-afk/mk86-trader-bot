@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -38,11 +38,18 @@ def komenda(text):
 
 
 def odpowiedz(cmd, args=()):
-    if cmd == "podzial":
+    if cmd in ("podzial", "cel"):
         import importlib.util
         spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
         sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
-        notify.send(sym2.podzial_tekst(list(args)), html=True)
+        if cmd == "podzial":
+            notify.send(sym2.podzial_tekst(list(args)), html=True)
+        else:
+            import ike
+            c = ike.wczytaj()
+            mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+            w = {mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None
+            notify.send(sym2.cel_tekst(list(args), podzial=w, kwota=c["kwota_zl"]), html=True)
         return True
     if cmd == "cisza":   # quiet mode: no single buy/sell messages, the evening summary still lists them
         import paper
@@ -103,7 +110,7 @@ def obsluz():
         if (dt.datetime.now().timestamp() - m.get("date", 0)) > 6 * 3600:   # stale (bot was off): skip
             continue
         cmd = komenda(m.get("text"))
-        klucz = (m.get("text") or "").strip().lower() if cmd == "podzial" else cmd
+        klucz = (m.get("text") or "").strip().lower() if cmd in ("podzial", "cel") else cmd
         if cmd and klucz not in seen and odpowiedz(cmd, (m.get("text") or "").split()[1:]):   # repeats answer once
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)

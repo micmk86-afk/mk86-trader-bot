@@ -74,6 +74,9 @@ def _meta(sym):
         return json.loads(r.read())["chart"]["result"][0]["meta"]
 
 
+KURS = {}   # symbol -> exchange rate to PLN used for its latest price (1.0 for PLN)
+
+
 def ceny_pln(symbole):
     """Ostatnia cena każdego ETF-u w złotych (EUR przeliczane po bieżącym kursie EUR/PLN)."""
     kursy = {"PLN": 1.0}
@@ -84,7 +87,18 @@ def ceny_pln(symbole):
         if cur not in kursy:
             kursy[cur] = _meta("%sPLN=X" % cur)["regularMarketPrice"]
         out[s] = m["regularMarketPrice"] * kursy[cur]
+        KURS[s] = kursy[cur]
     return out
+
+
+def z_waluty(c, ceny):
+    """Part of the value that comes only from the exchange rate since purchase (zł), or None without data."""
+    kz = c["stan"].get("kurs_zakupu", {})
+    out, jest = 0.0, False
+    for s, j in c["stan"]["jednostki"].items():
+        if s in kz and KURS.get(s) and KURS[s] != 1.0 and j:
+            out += j * ceny[s] * (1 - kz[s] / KURS[s]); jest = True
+    return out if jest else None
 
 
 def zl(x):
@@ -170,6 +184,10 @@ def dzien(dzis=None):
             if kw < 0.01:
                 continue
             j = kw / ceny[s]
+            if KURS.get(s):   # weighted average exchange rate of the purchases (to show the currency effect)
+                stare = st["jednostki"].get(s, 0)
+                kz = st.setdefault("kurs_zakupu", {})
+                kz[s] = (kz.get(s, KURS[s]) * stare + KURS[s] * j) / (stare + j)
             st["jednostki"][s] = st["jednostki"].get(s, 0) + j
             L.append("🔵 <b>%s</b> (%s): %s ≈ %s jedn. po %s" % (
                 notify.esc(c["nazwy"].get(s, s)), notify.esc(s.split(".")[0]), zl(kw),
@@ -228,6 +246,9 @@ def dzien(dzis=None):
     if st["wplaty_zl"]:   # daily value history for the weekly chart (one point per day, last 3 years)
         h = [x for x in st.get("historia", []) if x[0] != str(dzis)]
         st["historia"] = (h + [[str(dzis), round(wart, 2), st["wplaty_zl"]]])[-800:]
+    pit = przypomnienie_pit(c, dzis)
+    if pit:
+        msgs.append(pit)
     zapisz(c)
     for m in msgs:
         wyslij(m)
@@ -237,9 +258,50 @@ def dzien(dzis=None):
         c["stan"]["raport_miesiac"] = miesiac
         zapisz(c)
         stan(tytul="📒 <b>IKE/IKZE: raport miesięczny</b>")
+        if dzis.month == 1:
+            wyslij(przeglad_roku(c, dzis.year - 1))
         return
     if not msgs:
         print("IKE: bez wiadomości, wartość %s" % zl(wart))
+
+
+def przeglad_roku(c, rok):
+    """January: one report on the past year – result, deposits, conversion cost, inflation, does the split still fit."""
+    st = c["stan"]; h = st.get("historia", [])
+    w_roku = [x for x in h if x[0].startswith(str(rok))]
+    L = ["🗓 <b>IKE/IKZE: przegląd roku %d</b>" % rok, ""]
+    if not w_roku:
+        return "\n".join(L + ["Brak danych z tego roku."])
+    przed = [x for x in h if x[0] < "%d-01-01" % rok]
+    p0 = przed[-1] if przed else [None, 0.0, 0.0]
+    k = w_roku[-1]
+    wplaty = k[2] - p0[2]
+    zysk = k[1] - p0[1] - wplaty
+    euro = sum(w for s, w in c["podzial"].items() if not s.endswith(".WA"))
+    L += ["Wpłacone w roku: %s; wartość na koniec: %s; wynik inwestycji w roku: %s" % (zl(wplaty), zl(k[1]),
+          ("+" if zysk >= 0 else "") + zl(zysk)),
+          "💱 Przewalutowanie przy zakupach (0,5%% na ETF-ach w euro): ok. %s" % zl(wplaty * euro * 0.005)]
+    i = inflacja_rr()
+    if i:
+        L.append("🧺 Inflacja (ostatni miesiąc %s): %s rok do roku" % (i[0], ("%.1f%%" % (100 * i[1])).replace(".", ",")))
+    L += ["", "❓ Czy podział nadal pasuje? Spadek, który zniesiesz, i cel się nie zmieniły? Sprawdź /podzial, np. "
+          "<code>/podzial 20 80</code>. Zmiana podziału tylko Twoją decyzją.",
+          "<i>To informacja, nie porada inwestycyjna.</i>"]
+    return "\n".join(L)
+
+
+def przypomnienie_pit(c, dzis):
+    """Once a year in February: IKZE deposits lower the tax; the refund can go into the plan."""
+    st = c["stan"]; rok = str(dzis.year - 1)
+    if dzis.month != 2 or dzis.day < 10 or dzis.weekday() > 4 or st.get("pit_rok") == rok or not st["wplaty_rok"].get(rok):
+        return None
+    st["pit_rok"] = rok
+    w = st["wplaty_rok"][rok]
+    return ("🧾 <b>PIT za %s</b>\n\nJeśli część wpłat (razem w planie: %s) szła na <b>IKZE</b>, odlicz ją w PIT "
+            "(załącznik PIT/O; XTB przysyła zaświadczenie o wpłatach). Na etacie zwrot to 12%% odliczonej kwoty, w progu "
+            "32%% więcej, np. przy 6 000 zł wpłat na IKZE ok. 720 zł. Zwrot możesz dołożyć do planu jako dodatkową wpłatę.\n"
+            "Wpłaty na IKE nie dają ulgi w PIT. Termin rozliczenia: 30 kwietnia.\n<i>To informacja, nie porada podatkowa.</i>"
+            % (rok, zl(w)))
 
 
 def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
@@ -260,6 +322,10 @@ def stan(tytul="📒 <b>IKE/IKZE: stan portfela</b>"):
                   ("%+.1f%%" % (100 * (wart / st["wplaty_zl"] - 1))).replace(".", ",")),
               "Spadek od szczytu: %s (limit 10%%)" % ("%.1f%%" % (100 * (1 - cena_j / st["szczyt_ceny"]))).replace(".", ","),
               podatek_ike(wart, st["wplaty_zl"]), postep(c)]
+        zw = z_waluty(c, ceny)
+        if zw is not None and abs(zw) >= 1:
+            L.append("💶 Z tego sam kurs walut (euro/dolar wobec złotego): %s – to nie zasługa ani wina planu" % (
+                ("+" if zw >= 0 else "") + zl(zw)))
         r = realnie(wart, st.get("wplaty_lista", []), hicp_pl())
         if r:
             L.append("🧺 Po inflacji (ceny do %s): %s" % (r[1], ("+" if r[0] >= 0 else "") + zl(r[0])))

@@ -117,3 +117,17 @@ Spożywcze (Dino, Biedronka, Eurocash, Żabka), odzież (LPP, Pepco, VRG; dla po
 | 8 | Reguła zakończenia bota ORB | DECYZJA.md, verdict.py | po 60 sesjach i werdykcie NIE: koniec pojedynczych sygnałów |
 | 9 | Tryb mniej wiadomości | /cisza | zrobione |
 | 10 | Inflacja z nowego zbioru Eurostatu | ike.py, sklepy/pobierz_inflacje.py | prc_hicp_minr, dane do 11.2026 |
+
+## Trzecia dziesiątka (24.12.2026)
+| # | Co | Gdzie | Status |
+|---|---|---|---|
+| 1 | Plan krok po kroku na 11.01 (oba warianty) | PLAN_11_01.md | zrobione; czeka na wybór wariantu |
+| 2 | Asystent IKE-Obligacje (EDO) | ike.py | po wyborze wariantu B |
+| 3 | Przypomnienie o PIT i zwrocie z IKZE | ike.py, co roku w lutym | zrobione |
+| 4 | /cel – ile wpłacać do celu | komendy.py, symulacja2.py | zrobione |
+| 5 | Coroczny przegląd planu | ike.py, styczniowy raport | zrobione |
+| 6 | Ile wyniku daje sam kurs walut | ike.py, /ike i raport | zrobione (liczone od pierwszej wpłaty) |
+| 7 | Poduszka finansowa | PLAN_11_01.md, krok 0 | zrobione |
+| 8 | Kurs IKE: 8 lekcji w piątki od 8.01.2027 | lekcje.py | zrobione |
+| 9 | Kopia na Dysk Google | – | odrzucone przez właściciela |
+| 10 | Porównanie ETF-ów akcji świata | ike_historia/ETF_PORÓWNANIE.md | VWCE zostaje (0,14%, 61 mld EUR) |

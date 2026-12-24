@@ -126,6 +126,45 @@ def main():
     print("\n".join(L))
 
 
+def symuluj_konce(rows, w, sciezek, dni, seed=3):
+    """Sorted end values for 500 zł a month over `dni` sessions (end value scales with the monthly amount)."""
+    rnd = random.Random(seed); out = []
+    for _ in range(sciezek):
+        path = []
+        while len(path) < dni:
+            s = rnd.randrange(0, len(rows) - BLOK); path += rows[s:s + BLOK]
+        out.append(przebieg(path[:dni], w)[1])
+    return sorted(out)
+
+
+def cel_tekst(argumenty, podzial=None, kwota=500.0, sciezek=600):
+    """/cel 40000 [lat]: monthly deposit needed for the target, and the chance with the current deposit."""
+    try:
+        cel = float(argumenty[0].replace(" ", "").replace(",", ".").lower().rstrip("zł").rstrip("k")) * (
+            1000 if argumenty[0].lower().rstrip("zł").endswith("k") else 1)
+        lat = int(argumenty[1]) if len(argumenty) > 1 else 5
+        assert 1000 <= cel <= 10_000_000 and 1 <= lat <= 15
+    except (IndexError, ValueError, AssertionError):
+        return ("🎯 Napisz cel w złotych i opcjonalnie liczbę lat, np. <code>/cel 40000</code> albo "
+                "<code>/cel 60000 8</code> (domyślnie 5 lat).")
+    w = podzial or {"VWCE": .25, "TBSP": .35, "XEON": .40}
+    konce = symuluj_konce(dane(), w, sciezek, 252 * lat)
+    szansa = sum(k >= cel * WPLATA / kwota for k in konce) / len(konce)
+    potrzeba = lambda q: cel / konce[int(q * len(konce))] * WPLATA   # monthly deposit reaching the target in (1-q) of paths
+    zl = lambda x: ("%.0f zł" % x)
+    nazwy = {"VWCE": "akcje świata", "EDO": "EDO", "TBSP": "obligacje PL", "XEON": "euro-gotówka"}
+    return "\n".join([
+        "🎯 <b>Cel: %s za %d %s</b> (%s)" % (zl(cel), lat, "lata" if lat in (2, 3, 4) else "lat",
+                                             ", ".join("%g%% %s" % (100 * v, nazwy[k]) for k, v in w.items())),
+        "",
+        "Przy %s miesięcznie (razem %s wpłat): szansa na cel <b>%.0f%%</b>" % (zl(kwota), zl(kwota * 12 * lat), 100 * szansa),
+        "Ile wpłacać miesięcznie, żeby się udało:",
+        "• w połowie przypadków: %s" % zl(potrzeba(0.5)),
+        "• w 9 przypadkach na 10: %s" % zl(potrzeba(0.1)),
+        "<i>%d losowych przebiegów z historii 2008–2025, po kosztach. Limit IKE 2027: 30 099 zł rocznie. "
+        "Historia nie gwarantuje przyszłości.</i>" % sciezek])
+
+
 def podzial_tekst(liczby, sciezek=600):
     """/podzial 20 80 → VWCE/EDO; /podzial 25 35 40 → VWCE/TBSP/XEON. Message text in Polish."""
     global SCIEZEK

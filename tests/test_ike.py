@@ -51,3 +51,13 @@ if __name__ == "__main__":
 h = ike.przedluz({"2025-11": 100.0, "2025-12": 101.0}, {"2025-12": 0.9, "2026-01": 1.0, "2026-02": 0.5})
 assert abs(h["2026-01"] - 102.01) < 1e-9 and abs(h["2026-02"] - 102.52005) < 1e-6 and len(h) == 4
 print("test_ike (przedłużenie inflacji): OK")
+
+# currency effect, yearly review and the February PIT reminder
+c = ike.wczytaj(); c["stan"]["jednostki"] = {"VWCE.DE": 2.0}; c["stan"]["kurs_zakupu"] = {"VWCE.DE": 4.0}
+ike.KURS["VWCE.DE"] = 4.4
+assert abs(ike.z_waluty(c, {"VWCE.DE": 440.0}) - 80.0) < 1e-6
+c["stan"]["historia"] = [["2027-01-15", 500, 500], ["2027-12-30", 6300, 6000]]
+assert "przegląd roku 2027" in ike.przeglad_roku(c, 2027)
+c["stan"]["wplaty_rok"] = {"2027": 6000}
+assert ike.przypomnienie_pit(c, dt.date(2028, 2, 14)) and ike.przypomnienie_pit(c, dt.date(2028, 2, 15)) is None
+print("test_ike (waluta, przegląd roku, PIT): OK")
