@@ -32,6 +32,7 @@ jobs:
           python3 top_picks/sledz.py --wig || echo "WIG nie zapisany" >&2   # Yahoo has no WIG history: keep our own
           python3 nastroje/zbieraj.py || echo "nastroje nie zapisane" >&2   # StockTwits mood after each session
           python3 katalizatory/katalizatory.py --reakcje || echo "reakcje nie zapisane" >&2   # market reaction to central banks
+          pip install -q scikit-learn==1.10.0 || true   # V9: the AI filter model (ai_filtr/model.pkl)
           python3 cien/cien.py || echo "warianty w cieniu nie policzone" >&2   # shadow ORB variants (cien/REGULA.md)
           python3 spread/spread.py || echo "spread nie policzony" >&2   # estimated real spread
           python3 cien/indeksy.py || echo "indeksy XTB nie policzone" >&2   # ORB on DE40 and US500 in the shadow

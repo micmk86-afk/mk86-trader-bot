@@ -1,0 +1,5 @@
+Transakcje: 7080 (uczenie 3991 na 30 sesjach, ocena 3089 na 21 sesjach)
+Wszystkie w ocenie: średnio -0.053R
+AI wybrało 606 (20%): średnio +0.050R [95%: -0.270; +0.316]
+Małpa (losowe 606 transakcji): mediana -0.052R; małpa była lepsza od AI w 0% losowań
+→ NIEZALICZONE

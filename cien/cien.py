@@ -20,7 +20,17 @@ PLIK = os.path.join(HERE, "cien", "wynik.json")
 NAZWY = {"V0": "baza", "V1": "filtr rynku (S&P 500 nad średnią 20 dni)", "V2": "tylko wybicia 11:00–11:59",
          "V3": "tylko czwartki", "V4": "gra na spadek", "V5": "limit portfela (2 na branżę, stop −3R dziennie)",
          "V6": "tylko przy 🟢 środowisku", "V7": "połowa na 1R, reszta ze stopem na wejściu",
-         "V8": "tylko przy wysokim obrocie (RVOL ≥ 2)"}
+         "V8": "tylko przy wysokim obrocie (RVOL ≥ 2)", "V9": "AI odrzuca słabe sygnały (model z 24.12)"}
+
+
+def model_ai():
+    """V9: the AI filter trained on the sessions up to 22.12.2026 (ai_filtr/REGULA.md); None if unavailable."""
+    try:
+        import pickle
+        return pickle.load(open(os.path.join(HERE, "ai_filtr", "model.pkl"), "rb"))
+    except Exception as e:
+        print("V9: brak modelu (%s)" % e)
+        return None
 
 
 def polowa(bs, t, cost=CFG["cost"]):
@@ -90,7 +100,14 @@ def poprzedni(tlo, d):
 def transakcje(sesje, tlo, branze):
     """{variant: [trade dicts]} over the sessions since OD; trade dict has date and R."""
     import filtry
+    sys.path.insert(0, os.path.join(HERE, "ai_filtr"))
     out = {v: [] for v in NAZWY}
+    ai = model_ai()
+    vix = filtry.daily_close("^VIX") if ai else {}
+    if ai:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ai_test", os.path.join(HERE, "ai_filtr", "test.py"))
+        ai_test = importlib.util.module_from_spec(spec); spec.loader.exec_module(ai_test)
     dni = sorted({d for s in sesje.values() for d in s if d >= OD})
     for d in dni:
         t_prev = poprzedni(tlo, d)
@@ -118,6 +135,10 @@ def transakcje(sesje, tlo, branze):
                 rv = rvol(sesje[sym], d)
                 if rv is not None and rv >= 2:
                     out["V8"].append(t)
+                if ai and str(d) > ai["do"]:
+                    x = ai_test.cechy_transakcji(sesje[sym], d, t, filtry.prev(vix, d))
+                    if x and ai["model"].predict_proba([x])[0][1] >= ai["prog"]:
+                        out["V9"].append(t)
             s = filtry.short_day(bs, CFG)
             if s:
                 out["V4"].append(dict(s, sym=sym, d=d))
@@ -132,8 +153,8 @@ def transakcje(sesje, tlo, branze):
     return out, dni
 
 
-def przedzial(ts, poziom=0.99375, boots=4000, seed=11):
-    """Mean R and its interval from resampling whole days (99.375% = 95% corrected for eight variants)."""
+def przedzial(ts, poziom=0.99444, boots=4000, seed=11):
+    """Mean R and its interval from resampling whole days (99.444% = 95% corrected for nine variants)."""
     if not ts:
         return None, None, None
     po_dniach = {}

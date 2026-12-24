@@ -29,3 +29,7 @@ i dalszym papierze. Wynik dopisujemy do rejestr.json.
   wejścia do 16:00, zamknięcie 17:25) i US500 (S&P 500, godziny jak V0). Stop w połowie zakresu, cel 2R, koszt
   0,005% na stronę (spread CFD w XTB). Od 28.12.2026, ocena po 60 sesjach na każdym indeksie: zaliczony, gdy
   dolna granica przedziału 99,375% (losowanie dni) jest powyżej zera. Wynik w cien/indeksy.json.
+- **V9 – AI odrzuca słabe sygnały:** model z ai_filtr/ (meta-etykietowanie, wynik testu: ai_filtr/wynik.txt) uczony na
+  wszystkich sesjach do 22.12.2026, bez dalszych zmian; bierze tylko transakcje z przewidywaną szansą zysku w górnych
+  30% (próg z sesji uczenia). Przy dziewięciu wariantach przedział 99,444%. Zaliczony jak pozostałe: dolna granica > 0
+  i średnia wyższa niż V0.

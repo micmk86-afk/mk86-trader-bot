@@ -164,5 +164,20 @@
   "wynik": "nie",
   "plik": "czynniki/WYNIKI.md",
   "wniosek": "Nawet najlepiej udokumentowane zjawiska z badań dały w dużych spółkach USA wynik za mały, by odróżnić go od przypadku."
+ },
+ {
+  "data": "2026-12-24",
+  "co": "AI odrzuca słabe sygnały ORB (meta-etykietowanie, uczenie 30 sesji, ocena 21)",
+  "prob": 1,
+  "wynik": "nie (bije losowy wybór; przedział za szeroki, sprawdzenie w cieniu V9)",
+  "plik": "ai_filtr/WYNIKI.md",
+  "wniosek": "AI odsiało słabe sygnały lepiej niż przypadek, ale 21 sesji to za mało, by mieć pewność; rozstrzygną nowe dane."
+ },
+ {
+  "data": "2027-03",
+  "co": "V9 – AI filtr w cieniu (po 60 sesjach)",
+  "prob": 0,
+  "wynik": "w toku",
+  "plik": "cien/REGULA.md"
  }
 ]
