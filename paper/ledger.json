@@ -224,6 +224,34 @@
     },
     "branza": "Technology",
     "name": "Broadcom Inc."
+   },
+   "COST": {
+    "symbol": "COST",
+    "date": "2026-12-24",
+    "time": "12:25",
+    "entry": 1051.6424560546875,
+    "stop": 1049.86,
+    "target": 1055.21,
+    "shares": 0,
+    "bar": 34,
+    "bar_ts": "2026-12-24T12:20:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 1,
+    "news_score": 8,
+    "macro": [],
+    "cena_sygnal": 1051.55,
+    "kontekst": {
+     "vix": 15.35,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": 0.54,
+     "szerokosc_20": 0.73,
+     "rentownosc_10l": 5.03
+    },
+    "branza": "Consumer Defensive",
+    "name": "Costco Wholesale Corporation"
    }
   },
   "closed": [
@@ -1126,7 +1154,8 @@
    "AVGO": "2026-12-24",
    "PLTR": "2026-12-24",
    "AMD": "2026-12-24",
-   "LLY": "2026-12-24"
+   "LLY": "2026-12-24",
+   "COST": "2026-12-24"
   }
  },
  "rotation": {
