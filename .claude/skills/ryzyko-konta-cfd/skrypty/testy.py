@@ -12,4 +12,8 @@ wiekszy = run(os.path.join(H, "ocena.py"), json.dumps(poz), "3000")
 assert wiekszy["P_wyczerpania_4tyg_%"]["rok_kontrola_codzienna"] <= o["P_wyczerpania_4tyg_%"]["rok_kontrola_codzienna"]
 krotka = run(os.path.join(H, "ocena.py"), json.dumps({"gold": -5000}), "800")
 assert krotka["ekspozycja_PLN"] == 5000 and krotka["udzial_w_ryzyku_%"]["gold"] == 100.0
+d = o["P_wyczerpania_dluzej_%"]
+assert d["13_tyg"]["bez_trendu"] <= d["26_tyg"]["bez_trendu"] <= d["52_tyg"]["bez_trendu"], d   # longer = riskier
+r = run(os.path.join(H, "sciezka_roczna.py"), os.path.join(D, "weekly.csv"), "800", json.dumps(poz))
+assert r["dryf 0"]["13_tyg"]["P(bufor wyczerpany)_%"] <= r["dryf 0"]["52_tyg"]["P(bufor wyczerpany)_%"], r
 print("testy skilla ryzyko-konta-cfd: OK")

@@ -3,7 +3,8 @@
 python3 ocena.py POZYCJE.json BUFOR_PLN [--equity E --margin M]
 POZYCJE.json: {"gold": 5000, "silver": -3000, ...}  wartosc pozycji w PLN; minus = sprzedaz (Sell).
 Instrumenty: gold, silver, btc, gbpjpy (kolumny w dane/weekly.csv i dane/daily_1y.csv).
-Wynik: szansa wyczerpania bufora w 4 tygodnie (historia 10 lat, 2 lata, rok; kontrola tygodniowa i codzienna),
+Wynik: szansa wyczerpania bufora w 4 tygodnie (historia 10 lat, 2 lata, rok; kontrola tygodniowa i codzienna)
+oraz w 13, 26 i 52 tygodnie (z trendem i bez),
 bufor potrzebny na 5% i 1% ryzyka, rozmiar pozycji dla obecnego bufora, koszt nocy z tabel XTB, udzial w ryzyku.
 Nie sklada zlecen. Pozycji nie zapisuje.
 """
@@ -74,6 +75,10 @@ def main():
             "na_1%_ryzyka": round(float(-np.percentile(d1, 1)), 0),
             "najgorsze_okno_10_lat_tyg": round(float(-w10.min()), 0)},
     }
+    lc = lrt - lrt.mean()   # the same windows with the trend of the decade removed (no luck from a rising market)
+    wynik["P_wyczerpania_dluzej_%"] = {"%d_tyg" % h: {"historia": round(100 * p_wyczerpania(okna(lrt, poz, h), bufor), 1),
+                                                    "bez_trendu": round(100 * p_wyczerpania(okna(lc, poz, h), bufor), 1)}
+                                       for h in (13, 26, 52)}
     q5 = -np.percentile(d1, 5)
     wynik["skala_pozycji_dla_5%_przy_obecnym_buforze"] = round(min(1.0, bufor / q5), 2) if q5 > 0 else 1.0
     cov = np.cov(lrt.tail(52).values.T) if len(cols) > 1 else np.array([[lrt.tail(52).values.var()]])
