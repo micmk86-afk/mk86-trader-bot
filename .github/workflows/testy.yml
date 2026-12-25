@@ -26,6 +26,7 @@ jobs:
         run: |
           python3 tests/test_paper.py
           python3 tests/test_ike.py
+          python3 tests/test_wiadomosci.py
           python3 tests/test_top_picks.py
           python3 tests/test_komendy.py
           python3 tests/test_prywatne.py

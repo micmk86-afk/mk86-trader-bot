@@ -299,5 +299,13 @@
   "wynik": "nie",
   "plik": "etf_wszystkie/WYNIKI.md",
   "wniosek": "Najlepszy miesiąc potem gorszy od zwykłego; sprzedaż na wyczucie gorsza od trzymania w 87–92% ETF-ów; szansa zysku 97% po 10 latach."
+ },
+ {
+  "data": "2027-03",
+  "co": "Nastrój nagłówków wiadomości (Yahoo Finance, słownik) a ruch SPY/VT następnego dnia i tygodnia (po 60 sesjach)",
+  "prob": 1,
+  "wynik": "w toku",
+  "plik": "wiadomosci/REGULA.md",
+  "wniosek": "Zbieranie od 26.12.2026; do oceny tylko informacja."
  }
 ]
