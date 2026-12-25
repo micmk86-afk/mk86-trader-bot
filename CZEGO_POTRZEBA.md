@@ -32,8 +32,8 @@ Wykres mówi, jak bardzo się chronić, a nie przewiduje jutra.
 ## Jak sprawdzam (mój proces, poprawiony 25.12.2026)
 1. Reguła w repo przed liczeniem; `python3 narzedzia/sprawdz_rejestr.py` pilnuje, czy tak było (75 z 85 wpisów potwierdzonych w git).
 2. Korekta na wiele prób (Bonferroni) i sprawdzenie po fakcie każdego „zaliczonego”.
-3. Jedna historia to jedna ścieżka: zapas bezpieczeństwa liczę na tysiącach losowo złożonych ścieżek (25% akcji: 2% szans
-   na spadek > 10%, 30%: 6%).
+3. Jedna historia to jedna ścieżka: zapas bezpieczeństwa liczę na tysiącach losowo złożonych ścieżek (25% akcji: ok. 2–4% szans
+   na spadek > 10% zależnie od przybliżenia obligacji; 30%: 6–12%).
 4. **Przybliżenia sprawdzam pod kątem waluty**: test 2002–2026 dał fałszywy alarm, bo obligacje w dolarach (IEF) w zł straciły 39%
    przez kurs, a prawdziwe są w złotych. Zanim uwierzę wynikowi, sprawdzam, skąd się wziął.
 5. Prawdziwe dane zamiast pamięci, gdy tylko się da (stopy NBP, inflacja GUS, KID funduszu: ETFBCASH 0,37% rocznie).
