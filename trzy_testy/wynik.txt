@@ -1,0 +1,10 @@
+1. PRZEŁOM MIESIĄCA
+   ^GSPC  2000–2012: dni przełomu lepsze o +0.069 pkt/dzień (dolna -0.065); CFD tylko w te dni 1.4%/rok (w rynku 19% czasu), trzymanie -0.2%/rok
+   ^GSPC  2013–2025: dni przełomu lepsze o -0.020 pkt/dzień (dolna -0.134); CFD tylko w te dni 0.3%/rok (w rynku 19% czasu), trzymanie 12.8%/rok
+   ACWI   2000–2012: dni przełomu lepsze o +0.158 pkt/dzień (dolna -0.079); CFD tylko w te dni 5.2%/rok (w rynku 19% czasu), trzymanie 0.8%/rok
+   ACWI   2013–2025: dni przełomu lepsze o -0.025 pkt/dzień (dolna -0.142); CFD tylko w te dni -0.3%/rok (w rynku 19% czasu), trzymanie 10.9%/rok
+   → nie
+Plan IKE 2008-03-28 – 2026-12-25, wpłacone 113000 zł, plan: 199181 zł, największy spadek -16.8%
+2. DOKUPOWANIE W SPADKACH: lepszy od planu w 93% z 166 okien 5-letnich (średnio +1788 zł), cały okres +14252 zł, spadek -16.8% → ZALICZONY
+3. REBALANS PROGOWY (5 pkt): lepszy od planu w 0% z 166 okien 5-letnich (średnio +0 zł), cały okres -1982 zł, spadek -16.8% → nie
+   (opis) rebalans raz w roku: lepszy od planu w 36% z 166 okien 5-letnich (średnio -7 zł), cały okres -3480 zł, spadek -16.8%

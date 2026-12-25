@@ -315,5 +315,29 @@
   "wynik": "nie",
   "plik": "laczony/WYNIKI.md",
   "wniosek": "Strategia 4,4%/rok wobec trzymania 8,4%/rok; bije trzymanie w 14% ETF-ów."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Przełom miesiąca (S&P, ACWI) 2000–2012 vs 2013–2025",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "trzy_testy/WYNIKI.md",
+  "wniosek": "Efekt zniknął po 2012."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Dokupowanie w spadkach ≥15% w planie IKE",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "trzy_testy/WYNIKI.md",
+  "wniosek": "Formalnie zaliczone (93% okien), ale losowe dni dają tyle samo: zysk z większego udziału akcji i startu w 2008."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Rebalans progowy 5 pkt w planie IKE",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "trzy_testy/WYNIKI.md",
+  "wniosek": "Gorszy od planu; plan (wpłaty dokupują brakujące) najlepszy."
  }
 ]

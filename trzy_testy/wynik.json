@@ -1,0 +1,81 @@
+{
+ "przelom": {
+  "^GSPC": {
+   "2000–2012": {
+    "roznica_pkt_dzien": 0.069,
+    "dolna": -0.065,
+    "strategia_rocznie": 1.4,
+    "trzymanie_rocznie": -0.2,
+    "czas_w_rynku": 19,
+    "na_dzien_strat": 0.029,
+    "na_dzien_trzym": -0.001
+   },
+   "2013–2025": {
+    "roznica_pkt_dzien": -0.02,
+    "dolna": -0.134,
+    "strategia_rocznie": 0.3,
+    "trzymanie_rocznie": 12.8,
+    "czas_w_rynku": 19,
+    "na_dzien_strat": 0.006,
+    "na_dzien_trzym": 0.048
+   }
+  },
+  "ACWI": {
+   "2000–2012": {
+    "roznica_pkt_dzien": 0.158,
+    "dolna": -0.079,
+    "strategia_rocznie": 5.2,
+    "trzymanie_rocznie": 0.8,
+    "czas_w_rynku": 19,
+    "na_dzien_strat": 0.106,
+    "na_dzien_trzym": 0.003
+   },
+   "2013–2025": {
+    "roznica_pkt_dzien": -0.025,
+    "dolna": -0.142,
+    "strategia_rocznie": -0.3,
+    "trzymanie_rocznie": 10.9,
+    "czas_w_rynku": 19,
+    "na_dzien_strat": -0.005,
+    "na_dzien_trzym": 0.041
+   }
+  }
+ },
+ "przelom_ok": false,
+ "plan": {
+  "dolki": {
+   "okien": 166,
+   "lepsze_proc": 93,
+   "srednio_zl": 1788,
+   "calosc_zl": 14252,
+   "spadek": -16.8,
+   "spadek_plan": -16.8,
+   "wartosc_plan": 199181,
+   "wplacone": 113000
+  },
+  "prog": {
+   "okien": 166,
+   "lepsze_proc": 0,
+   "srednio_zl": 0,
+   "calosc_zl": -1982,
+   "spadek": -16.8,
+   "spadek_plan": -16.8,
+   "wartosc_plan": 199181,
+   "wplacone": 113000
+  },
+  "rok": {
+   "okien": 166,
+   "lepsze_proc": 36,
+   "srednio_zl": -7,
+   "calosc_zl": -3480,
+   "spadek": -16.8,
+   "spadek_plan": -16.8,
+   "wartosc_plan": 199181,
+   "wplacone": 113000
+  }
+ },
+ "plan_ok": {
+  "dolki": true,
+  "prog": false
+ }
+}
