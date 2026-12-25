@@ -1,0 +1,82 @@
+{
+ "podwójne dno": {
+  "kierunek": "Buy",
+  "sygnalow": 1226,
+  "srednio_pkt": -0.46,
+  "dolna": -1.34,
+  "trafien_proc": 48,
+  "2005_2014": -0.34,
+  "2015_2025": -0.57,
+  "zaliczona": false
+ },
+ "podwójny szczyt": {
+  "kierunek": "Sell",
+  "sygnalow": 1045,
+  "srednio_pkt": -0.37,
+  "dolna": -1.87,
+  "trafien_proc": 47,
+  "2005_2014": -0.46,
+  "2015_2025": -0.3,
+  "zaliczona": false
+ },
+ "głowa z ramionami": {
+  "kierunek": "Sell",
+  "sygnalow": 269,
+  "srednio_pkt": -1.1,
+  "dolna": -2.75,
+  "trafien_proc": 44,
+  "2005_2014": -0.51,
+  "2015_2025": -1.52,
+  "zaliczona": false
+ },
+ "odwrócona głowa z ramionami": {
+  "kierunek": "Buy",
+  "sygnalow": 405,
+  "srednio_pkt": -0.1,
+  "dolna": -1.24,
+  "trafien_proc": 49,
+  "2005_2014": -0.53,
+  "2015_2025": 0.27,
+  "zaliczona": false
+ },
+ "gwiazda poranna": {
+  "kierunek": "Buy",
+  "sygnalow": 634,
+  "srednio_pkt": -0.81,
+  "dolna": -1.46,
+  "trafien_proc": 44,
+  "2005_2014": -0.31,
+  "2015_2025": -1.2,
+  "zaliczona": false
+ },
+ "spadająca gwiazda": {
+  "kierunek": "Sell",
+  "sygnalow": 1559,
+  "srednio_pkt": -0.47,
+  "dolna": -0.84,
+  "trafien_proc": 46,
+  "2005_2014": -0.47,
+  "2015_2025": -0.48,
+  "zaliczona": false
+ },
+ "trzech białych żołnierzy": {
+  "kierunek": "Buy",
+  "sygnalow": 658,
+  "srednio_pkt": -0.11,
+  "dolna": -0.49,
+  "trafien_proc": 46,
+  "2005_2014": -0.01,
+  "2015_2025": -0.2,
+  "zaliczona": false
+ },
+ "flaga byka": {
+  "kierunek": "Buy",
+  "sygnalow": 1590,
+  "srednio_pkt": -0.36,
+  "dolna": -0.96,
+  "trafien_proc": 48,
+  "2005_2014": -0.66,
+  "2015_2025": -0.15,
+  "zaliczona": false
+ }
+}

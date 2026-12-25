@@ -499,5 +499,13 @@
   "wynik": "nie",
   "plik": "wykresy_yt/WYNIKI.md",
   "wniosek": "0 z 6; trafienia ok. 50%, po kosztach od −0,37 do +0,23 pkt."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Ściągawka z podkładki (8 formacji i świec Buy/Sell)",
+  "prob": 8,
+  "wynik": "nie",
+  "plik": "formacje/WYNIKI.md",
+  "wniosek": "0 z 8; trafienia 44–49%, wszystkie na minusie po kosztach."
  }
 ]
