@@ -90,6 +90,21 @@ def dzien(bary):
     return trans, otwarte
 
 
+def zamknij_otwarte(bary, otwarte):
+    """Short sessions (e.g. 24 Dec, closing at 13:00): positions still open after the close are closed at their last price."""
+    out = []
+    for s, p in otwarte.items():
+        if not bary.get(s):
+            continue
+        x = bary[s][-1]
+        r = p["kier"] * (x[4] / p["wejscie"] - 1) - 2 * KOSZT
+        out.append({"etf": s, "kierunek": "kup" if p["kier"] == 1 else "short", "wejscie_czas": p["czas"],
+                    "wyjscie_czas": (dt.datetime.fromtimestamp(x[0], NY) + dt.timedelta(minutes=5)).strftime("%H:%M"),
+                    "wejscie": round(p["wejscie"], 4), "wyjscie": round(x[4], 4), "powod": "koniec krótszej sesji",
+                    "wynik_proc": round(100 * r, 3), "wynik_usd": round(NA_TRANS * r, 2)})
+    return out
+
+
 def wczytaj_archiwum():
     sesje = {}
     for f in sorted(glob.glob(os.path.join(HERE, "data-5m", "*.csv.gz"))):
@@ -177,6 +192,8 @@ def live():
     if not bary:
         return
     tr, otw = dzien(bary)
+    if teraz.hour * 60 + teraz.minute >= 16 * 60 + 5 and otw:
+        tr, otw = tr + zamknij_otwarte(bary, otw), {}
     led = json.load(open(LEDGER)) if os.path.exists(LEDGER) else {"dni": {}, "wyslane": []}
     led["dni"][d] = {"transakcje": tr, "otwarte": {s: {"kierunek": "kup" if p["kier"] == 1 else "short", "wejscie": p["wejscie"], "czas": p["czas"]}
                                                     for s, p in otw.items()},

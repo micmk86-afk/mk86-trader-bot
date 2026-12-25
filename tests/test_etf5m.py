@@ -24,3 +24,8 @@ tr3, otw3 = etf5m.dzien(wiele)
 assert len(tr3) <= 20 and not otw3
 assert "bez transakcji" in etf5m.podsumowanie_tekst("2027-01-05", [], {})
 print("test_etf5m: OK")
+# short session: open positions are closed at the last price for the day summary
+_b = {"SPY": [(1798000000 + 300 * i, 100.0, 100.5, 99.5, 100.0 + 0.1 * i, 1000) for i in range(10)]}
+_z = etf5m.zamknij_otwarte(_b, {"SPY": {"kier": 1, "wejscie": 100.0, "czas": "12:00"}})
+assert len(_z) == 1 and _z[0]["powod"] == "koniec krótszej sesji" and _z[0]["wynik_proc"] > 0
+print("test_etf5m (krótsza sesja): OK")
