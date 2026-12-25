@@ -1282,5 +1282,325 @@
    "st_bull_pct": 100,
    "mood": "neutralny"
   }
+ },
+ "2026-12-25": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 20,
+   "news_score": 13,
+   "top_news": [
+    "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+    "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
+    "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks."
+   ],
+   "st_bull": 8,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 89,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 18,
+   "news_score": 1,
+   "top_news": [
+    "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
+    "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+    "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It"
+   ],
+   "st_bull": 9,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 90,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 18,
+   "news_score": 6,
+   "top_news": [
+    "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+    "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+    "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market"
+   ],
+   "st_bull": 4,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 20,
+   "news_score": 19,
+   "top_news": [
+    "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+    "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+    "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio"
+   ],
+   "st_bull": 7,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 18,
+   "news_score": 6,
+   "top_news": [
+    "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+    "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
+    "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?"
+   ],
+   "st_bull": 5,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 20,
+   "news_score": 11,
+   "top_news": [
+    "Bull of the Day: Marvell Technology (MRVL)",
+    "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+    "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In"
+   ],
+   "st_bull": 9,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 20,
+   "news_score": 5,
+   "top_news": [
+    "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
+    "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+    "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell"
+   ],
+   "st_bull": 12,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 15,
+   "news_score": 7,
+   "top_news": [
+    "Advanced Micro Devices (AMD) Positioned to Benefit from Expanding GPU Opportunities",
+    "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+    "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 5,
+   "news_score": 7,
+   "top_news": [
+    "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+    "Is Netflix Stock Cheap Right Now?",
+    "Netflix World Cup deal sparks 'paywall' backlash in Washington"
+   ],
+   "st_bull": 9,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 75,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 19,
+   "news_score": 15,
+   "top_news": [
+    "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+    "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+    "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 3,
+   "news_score": 2,
+   "top_news": [
+    "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+    "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
+    "Capital One\u2019s Discover Deal Is Paying Off, So Why Is the Stock Struggling?"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 1,
+   "news_score": 3,
+   "top_news": [
+    "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?"
+   ],
+   "st_bull": 4,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 4,
+   "news_score": 2,
+   "top_news": [
+    "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
+    "Costco gives members a whole new way to shop",
+    "Most major retailers are closed on Christmas, but not these"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 6,
+   "news_score": 8,
+   "top_news": [
+    "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
+    "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+    "UBS Names 5 Top Pharma and Biotech Stocks for 2027"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 3,
+   "news_score": 5,
+   "top_news": [
+    "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
+    "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+    "UnitedHealthcare and Jefferson Health renew relationship with multi-year agreement that expands access to care across Pennsylvania"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 7,
+   "news_score": 5,
+   "top_news": [
+    "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know",
+    "Boeing, RTX Rake Up Multi-Million-Dollar Contracts \u2014 But Ondas Is The Standout Pick This Week",
+    "Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win"
+   ],
+   "st_bull": 11,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 3,
+   "news_score": 8,
+   "top_news": [
+    "Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll",
+    "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets",
+    "What Can Make Netflix Stock A Buy?"
+   ],
+   "st_bull": 14,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 6,
+   "news_score": 1,
+   "top_news": [
+    "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+    "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+    "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director"
+   ],
+   "st_bull": 12,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 9,
+   "news_score": 7,
+   "top_news": [
+    "Palantir\u2019s Cult Premium vs. Western Digital\u2019s 69.2% Margin\u2014One of These Multiples Is Fiction",
+    "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+    "Palantir Stock Hinges On Contracts, Not Sales Growth"
+   ],
+   "st_bull": 10,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-25 14:47 UTC",
+   "news_count": 15,
+   "news_score": 2,
+   "top_news": [
+    "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
+    "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
+    "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading"
+   ],
+   "st_bull": 9,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 82,
+   "mood": "pozytywny"
+  }
  }
 }
