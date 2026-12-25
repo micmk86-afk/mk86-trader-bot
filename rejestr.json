@@ -475,5 +475,13 @@
   "wynik": "nie",
   "plik": "farmacja/WYNIKI.md",
   "wniosek": "7 sygnałów, bez przewagi; sektor 10,3%/rok wobec S&P 13,1%; chroni częściowo w bessie."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Dryf po wynikach kwartalnych: 10% największych niespodzianek EPS r/r, 63 sesje",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "wyniki_kwartalne/WYNIKI.md",
+  "wniosek": "+1,06 pkt/kw., dolna −0,2, 55% kwartałów; najgorsze też +0,94."
  }
 ]
