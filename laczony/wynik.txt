@@ -1,0 +1,4 @@
+≥1 sygnał(y): 42 ETF-ów, strategia mediana 6.7%/rok, trzymanie mediana 8.4%/rok, przewaga mediana -1.8 pkt, bije trzymanie w 26% ETF-ów, dolna granica -4.3 (opis)
+≥2 sygnał(y): 42 ETF-ów, strategia mediana 4.4%/rok, trzymanie mediana 8.4%/rok, przewaga mediana -2.9 pkt, bije trzymanie w 14% ETF-ów, dolna granica -6.9 → nie
+≥3 sygnał(y): 42 ETF-ów, strategia mediana 1.5%/rok, trzymanie mediana 8.4%/rok, przewaga mediana -6.5 pkt, bije trzymanie w 7% ETF-ów, dolna granica -9.1 (opis)
+Najlepsze 5 przy ≥2: EWM +1.6, TLT +1.4, EWH +0.7, EWU +0.4, EWS +0.4

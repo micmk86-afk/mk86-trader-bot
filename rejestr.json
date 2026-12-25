@@ -307,5 +307,13 @@
   "wynik": "w toku",
   "plik": "wiadomosci/REGULA.md",
   "wniosek": "Zbieranie od 26.12.2026; do oceny tylko informacja."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Łączony test: miesiąc + święta + pora roku, kupuj gdy ≥2 sygnały (42 ETF-y, 2013–2025)",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "laczony/WYNIKI.md",
+  "wniosek": "Strategia 4,4%/rok wobec trzymania 8,4%/rok; bije trzymanie w 14% ETF-ów."
  }
 ]
