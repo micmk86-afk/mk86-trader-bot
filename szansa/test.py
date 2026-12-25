@@ -1,5 +1,5 @@
 """Can a loss on ETFs be predicted? (rule: szansa/REGULA.md). python3 szansa/test.py"""
-import datetime as dt, importlib.util, json, math, os, random, statistics as st, time, urllib.request
+import datetime as dt, importlib.util, json, os, random, statistics as st, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 HOR = [1, 3, 12, 24, 36, 60, 120]
 NAZWY = {"trend": "cena poniżej średniej z 10 miesięcy", "momentum": "spadek w ostatnich 12 miesiącach",
@@ -82,7 +82,7 @@ def plan_miesiecznie():
     spec = importlib.util.spec_from_file_location("zm", os.path.join(ROOT, "zmiennosc", "test.py"))
     zm = importlib.util.module_from_spec(spec); spec.loader.exec_module(zm)
     days, eq, b, cash = zm.nogi()
-    nav, w, prev, out = 1.0, None, None, {}
+    nav, prev, out = 1.0, None, {}
     for d in days:
         if prev is not None:
             nav *= .25 * eq[d] / eq[prev] + .35 * b[d] / b[prev] + .40 * cash[d] / cash[prev]   # rebalanced daily (≈ deposits)
