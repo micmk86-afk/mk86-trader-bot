@@ -1,0 +1,275 @@
+{
+ "lata": {
+  "2011": {
+   "spolek": 366,
+   "top": 0.13074844997103668,
+   "bottom": -0.022461045335217412,
+   "wszystkie": 0.059365472712302136,
+   "top_lista": [
+    "LRCX",
+    "ALGN",
+    "ISRG",
+    "FAST",
+    "BKNG",
+    "MPWR",
+    "CMG",
+    "TER",
+    "CTSH",
+    "GLW"
+   ]
+  },
+  "2012": {
+   "spolek": 370,
+   "top": 0.13452219100760113,
+   "bottom": 0.3064294677638127,
+   "wszystkie": 0.21856196619349985,
+   "top_lista": [
+    "META",
+    "EPAM",
+    "CMG",
+    "ISRG",
+    "GILD",
+    "KLAC",
+    "IPGP",
+    "AKAM",
+    "NVDA",
+    "FAST"
+   ]
+  },
+  "2013": {
+   "spolek": 378,
+   "top": 0.24801955677477677,
+   "bottom": 0.35430125828921394,
+   "wszystkie": 0.2884333630143147,
+   "top_lista": [
+    "ISRG",
+    "IPGP",
+    "FAST",
+    "CMG",
+    "KLAC",
+    "AXON",
+    "CTSH",
+    "EPAM",
+    "AKAM",
+    "UAA"
+   ]
+  },
+  "2014": {
+   "spolek": 384,
+   "top": 0.21408106271306784,
+   "bottom": 0.20172490023601267,
+   "wszystkie": 0.19639129537530164,
+   "top_lista": [
+    "ISRG",
+    "CMG",
+    "FAST",
+    "REGN",
+    "AXON",
+    "EPAM",
+    "META",
+    "AKAM",
+    "IPGP",
+    "KLAC"
+   ]
+  },
+  "2015": {
+   "spolek": 363,
+   "top": -0.03127643509279546,
+   "bottom": -0.056806224448156695,
+   "wszystkie": -0.002013959239067062,
+   "top_lista": [
+    "CMG",
+    "FAST",
+    "IPGP",
+    "ALGN",
+    "GILD",
+    "TROW",
+    "ISRG",
+    "AXON",
+    "EPAM",
+    "LYB"
+   ]
+  },
+  "2016": {
+   "spolek": 385,
+   "top": 0.28895986217172887,
+   "bottom": 0.35192535886552795,
+   "wszystkie": 0.23207503727239093,
+   "top_lista": [
+    "IPGP",
+    "FAST",
+    "CMG",
+    "TROW",
+    "GILD",
+    "ISRG",
+    "GOOGL",
+    "LYB",
+    "REGN",
+    "CPRI"
+   ]
+  },
+  "2017": {
+   "spolek": 424,
+   "top": 0.25135505578712974,
+   "bottom": 0.22993986832458396,
+   "wszystkie": 0.20007586199264174,
+   "top_lista": [
+    "META",
+    "FAST",
+    "CBOE",
+    "TXN",
+    "GOOGL",
+    "IPGP",
+    "MPWR",
+    "NVDA",
+    "ISRG",
+    "MMI"
+   ]
+  },
+  "2018": {
+   "spolek": 446,
+   "top": 0.1290830173698474,
+   "bottom": 0.15603679046930655,
+   "wszystkie": 0.1355965910963755,
+   "top_lista": [
+    "META",
+    "NVDA",
+    "ANET",
+    "FAST",
+    "TXN",
+    "IPGP",
+    "SWKS",
+    "MPWR",
+    "LPX",
+    "VEEV"
+   ]
+  },
+  "2019": {
+   "spolek": 467,
+   "top": -0.09362174787234956,
+   "bottom": -0.08822801986989881,
+   "wszystkie": -0.0913505567687499,
+   "top_lista": [
+    "NKTR",
+    "META",
+    "NVDA",
+    "MU",
+    "FAST",
+    "DECK",
+    "REGN",
+    "TXN",
+    "MMI",
+    "IPGP"
+   ]
+  },
+  "2020": {
+   "spolek": 497,
+   "top": 0.6897718399309629,
+   "bottom": 1.0594740083729106,
+   "wszystkie": 0.8351091098248539,
+   "top_lista": [
+    "NVDA",
+    "ANET",
+    "META",
+    "MPWR",
+    "ODFL",
+    "REGN",
+    "GOOGL",
+    "VEEV",
+    "DECK",
+    "TER"
+   ]
+  },
+  "2021": {
+   "spolek": 500,
+   "top": -0.07793483147688955,
+   "bottom": 0.05168022030194837,
+   "wszystkie": -0.008464253111681693,
+   "top_lista": [
+    "TPL",
+    "META",
+    "DECK",
+    "MPWR",
+    "TER",
+    "CPRT",
+    "ODFL",
+    "ANET",
+    "FAST",
+    "TROW"
+   ]
+  },
+  "2022": {
+   "spolek": 528,
+   "top": 0.024633395234052946,
+   "bottom": -0.00048629436447218156,
+   "wszystkie": 0.01578921790135922,
+   "top_lista": [
+    "TPL",
+    "REGN",
+    "META",
+    "TER",
+    "ODFL",
+    "GOOGL",
+    "NVDA",
+    "MPWR",
+    "CPRT",
+    "LPX"
+   ]
+  },
+  "2023": {
+   "spolek": 531,
+   "top": 0.3058531814710863,
+   "bottom": 0.3969821165684864,
+   "wszystkie": 0.24348059809161235,
+   "top_lista": [
+    "TPL",
+    "BCC",
+    "AMR",
+    "STLD",
+    "LPX",
+    "NUE",
+    "MRNA",
+    "REGN",
+    "ASC",
+    "DECK"
+   ]
+  },
+  "2024": {
+   "spolek": 550,
+   "top": -0.04719595577697857,
+   "bottom": 0.07126024963879803,
+   "wszystkie": 0.06228522124229968,
+   "top_lista": [
+    "TPL",
+    "MPWR",
+    "NVDA",
+    "DECK",
+    "AMR",
+    "ASC",
+    "ODFL",
+    "META",
+    "GOOGL",
+    "FAST"
+   ]
+  },
+  "2025": {
+   "spolek": 577,
+   "top": 0.3416943342863822,
+   "bottom": 0.352161258697168,
+   "wszystkie": 0.3938935621932866,
+   "top_lista": [
+    "MPWR",
+    "ASC",
+    "DBA",
+    "META",
+    "TPL",
+    "GOOGL",
+    "NVR",
+    "EOG",
+    "DECK",
+    "PLTR"
+   ]
+  }
+ },
+ "zaliczony": false
+}

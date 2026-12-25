@@ -387,5 +387,13 @@
   "wynik": "nie",
   "plik": "piec_testow/WYNIKI.md",
   "wniosek": "2016–2020 +1,5 pkt, 2021–2025 −2,5 pkt; mediana −3,0."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Ocena fundamentów w 5 kategoriach (SEC XBRL), najlepsze 20% vs wszystkie, 2011–2025",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "jakosc/WYNIKI.md",
+  "wniosek": "2011–2017 +0,6, 2018–2025 −3,9 pkt/rok."
  }
 ]
