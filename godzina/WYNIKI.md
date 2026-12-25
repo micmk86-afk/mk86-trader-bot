@@ -25,3 +25,7 @@ spółek USA i BTC to setne części procenta). Nie używam go do zmiany kosztó
 **Wniosek: obecne 25% akcji to największy udział z zapasem (szansa przekroczenia limitu poniżej 5%).** 30% dałoby ok. +440 zł mediany
 za trzy razy większą szansę przekroczenia limitu. Podział zostaje (reguła D dopisana przed liczeniem, wysłana razem z wynikiem).
 **E. Prognoza w bocie przeliczona:** 10./50./90. percentyl z 5 000 ścieżek planu z ETFBCASH = 32 326 / 34 353 / 36 434 zł, czyli ok. +3,0% / +5,5% / +8,0% rocznie (wcześniej 3,4 / 5,0 / 6,5%, liczone dla XEON).
+**F. Koszyk raz w miesiącu (trend 12 m + zmienność, 8 ETF-ów, 2007–2026) – ❌.** Cały okres: 5,45% rocznie, spadek −20,8%
+(60/40: 8,12%, −31,4%). 2007–2016: 6,98% / −9,1% wobec 7,03% / −31,4% – prawie ten sam zysk przy trzy razy mniejszym spadku.
+2017–2026: 3,95% / −20,8% wobec 9,23% / −21,0% – dużo mniej zysku, ochrona żadna (2022: akcje i obligacje spadały razem, a powroty
+trendu były szybkie). Wniosek: ochrona trendem działa w powolnych bessach (2008), nie zawsze; kosztuje zysk w dobrych latach.

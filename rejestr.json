@@ -659,5 +659,13 @@
   "wynik": "opis",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "25% akcji: 2% szans na spadek >10%; 30%: 6,2%; obecny podział właściwy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Koszyk raz w miesiącu: trend 12 m + odwrotna zmienność + cel 10%, 8 ETF-ów",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "2007–2016 świetny (−9% spadku), 2017–2026 3,95% wobec 9,23% dla 60/40 przy tym samym spadku."
  }
 ]

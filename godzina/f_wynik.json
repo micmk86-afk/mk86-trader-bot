@@ -1,0 +1,56 @@
+{
+ "okres": "2007-02-09 – 2026-12-22",
+ "polowa_od": "2017-01-12",
+ "caly": {
+  "koszyk": {
+   "cagr_proc": 5.45,
+   "sharpe": 0.65,
+   "najwiekszy_spadek_proc": -20.8
+  },
+  "60_40": {
+   "cagr_proc": 8.12,
+   "sharpe": 0.75,
+   "najwiekszy_spadek_proc": -31.4
+  },
+  "rowne_wagi": {
+   "cagr_proc": 6.37,
+   "sharpe": 0.55,
+   "najwiekszy_spadek_proc": -37.0
+  }
+ },
+ "pierwsza_polowa": {
+  "koszyk": {
+   "cagr_proc": 6.98,
+   "sharpe": 0.87,
+   "najwiekszy_spadek_proc": -9.1
+  },
+  "60_40": {
+   "cagr_proc": 7.03,
+   "sharpe": 0.64,
+   "najwiekszy_spadek_proc": -31.4
+  },
+  "rowne_wagi": {
+   "cagr_proc": 5.15,
+   "sharpe": 0.42,
+   "najwiekszy_spadek_proc": -37.0
+  }
+ },
+ "druga_polowa": {
+  "koszyk": {
+   "cagr_proc": 3.95,
+   "sharpe": 0.47,
+   "najwiekszy_spadek_proc": -20.8
+  },
+  "60_40": {
+   "cagr_proc": 9.23,
+   "sharpe": 0.86,
+   "najwiekszy_spadek_proc": -21.0
+  },
+  "rowne_wagi": {
+   "cagr_proc": 7.61,
+   "sharpe": 0.75,
+   "najwiekszy_spadek_proc": -20.4
+  }
+ },
+ "zaliczony": false
+}
