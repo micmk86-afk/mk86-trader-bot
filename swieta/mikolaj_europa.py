@@ -1,5 +1,5 @@
 """Santa rally on 5 indices 2000-2025 (check of skarbiec.biz / Euronews 24.12.2026). python3 swieta/mikolaj_europa.py"""
-import json, urllib.request, datetime as dt, statistics as st, random, math
+import json, urllib.request, datetime as dt, statistics as st, math
 def h(sym):
     u="https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=946684800&period2=1767225600&interval=1d"%urllib.request.quote(sym)
     d=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read())["chart"]["result"][0]
