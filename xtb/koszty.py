@@ -82,7 +82,15 @@ def stopy_bazowe():
     u = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR,ECBESTRVOLWGTTRMDMNRT"
     req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
     sofr = estr = None
-    for linia in urllib.request.urlopen(req, timeout=30).read().decode().splitlines()[1:]:
+    for proba in range(3):   # FRED is sometimes slow from GitHub
+        try:
+            tekst = urllib.request.urlopen(req, timeout=90).read().decode()
+            break
+        except Exception:
+            if proba == 2:
+                raise
+            import time; time.sleep(20)
+    for linia in tekst.splitlines()[1:]:
         d, a, b = (linia.split(",") + ["", ""])[:3]
         sofr = float(a) if a.strip() not in ("", ".") else sofr
         estr = float(b) if b.strip() not in ("", ".") else estr
