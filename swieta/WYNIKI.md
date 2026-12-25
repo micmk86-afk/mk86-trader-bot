@@ -38,3 +38,13 @@ Szczegóły w `wynik.txt` i `kalendarz_2027.html`.
 **Wniosek:** schemat świąteczny nie zarabia ponad zwykłe trzymanie rynku. Daje więcej pracy, więcej kosztów
 i duże straty w złe lata. Nie wchodzi do bota ani na papier. Kalendarz zostaje jako ciekawostka i jako przypomnienie,
 żeby nie dać się złapać na „pewne” sezonowe triki z internetu.
+
+## Dopisek: czy kalendarz pomaga ograniczyć straty (S&P 500, 2000–2025, poza rynkiem euro-gotówka)
+| Wariant | 1 zł zamienia się w | Rocznie | Największy spadek |
+|---|---|---|---|
+| Trzymaj cały czas | 7,44 zł | 8,0% | −55% |
+| Bez maja–października | 5,37 zł | 6,7% | −35% |
+| Bez października | 5,75 zł | 7,0% | −50% |
+
+Wyjście z rynku według kalendarza zmniejsza spadki, ale zabiera więcej zysku, niż oszczędza. Ograniczanie strat w
+planie robi podział portfela (25% akcji, 75% bezpiecznej części), a nie kalendarz.

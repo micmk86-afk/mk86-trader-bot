@@ -195,5 +195,13 @@
   "wynik": "nie",
   "plik": "swieta/WYNIKI.md",
   "wniosek": "Okna rosną tylko tak jak rynek; po kosztach ok. zero, duże straty w złe lata. Cały schemat +43 zł/rok na 1000 zł, a trzymanie S&P 500 ok. +100 zł."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Wyjście z rynku według kalendarza (bez maja–października, bez października; S&P 500)",
+  "prob": 2,
+  "wynik": "nie",
+  "plik": "swieta/WYNIKI.md",
+  "wniosek": "Mniejsze spadki, ale niższy zysk: 1 zł → 5,37 i 5,75 zł zamiast 7,44 zł."
  }
 ]
