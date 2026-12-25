@@ -1,0 +1,861 @@
+{
+ "z_dnia": "2026-12-25",
+ "spolki": {
+  "AAL": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "AAPL": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "ABBV": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "ABNB": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "ABT": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "ADBE": {
+   "ostatnie": "2026-12-09",
+   "szacunek": "2027-03-10"
+  },
+  "ADI": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "AEP": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "AFRM": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "AI": {
+   "ostatnie": "2026-12-02",
+   "szacunek": "2027-03-03"
+  },
+  "AMAT": {
+   "ostatnie": "2026-11-12",
+   "szacunek": "2027-02-11"
+  },
+  "AMC": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "AMD": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "AMGN": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "AMZN": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "ANET": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "APO": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "APP": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "AVGO": {
+   "ostatnie": "2026-12-09",
+   "szacunek": "2027-03-10"
+  },
+  "AXP": {
+   "ostatnie": "2026-10-23",
+   "szacunek": "2027-01-22"
+  },
+  "BA": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "BAC": {
+   "ostatnie": "2026-10-14",
+   "szacunek": "2027-01-13"
+  },
+  "BB": {
+   "ostatnie": "2026-12-17",
+   "szacunek": "2027-03-18"
+  },
+  "BBAI": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "BBY": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "BIIB": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "BKNG": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "BLK": {
+   "ostatnie": "2026-10-14",
+   "szacunek": "2027-01-13"
+  },
+  "BMY": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "BSX": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "BX": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "C": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "CAT": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "CCL": {
+   "ostatnie": "2026-12-18",
+   "szacunek": "2027-03-19"
+  },
+  "CDNS": {
+   "ostatnie": "2026-10-26",
+   "szacunek": "2027-01-25"
+  },
+  "CHPT": {
+   "ostatnie": "2026-12-03",
+   "szacunek": "2027-03-04"
+  },
+  "CHTR": {
+   "ostatnie": "2026-11-06",
+   "szacunek": "2027-02-05"
+  },
+  "CHWY": {
+   "ostatnie": "2026-12-09",
+   "szacunek": "2027-03-10"
+  },
+  "CI": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "CLSK": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "CMCSA": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "CMG": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "COF": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "COIN": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "COP": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "COST": {
+   "ostatnie": "2026-12-10",
+   "szacunek": "2027-03-11"
+  },
+  "CPNG": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "CRM": {
+   "ostatnie": "2026-12-02",
+   "szacunek": "2027-03-03"
+  },
+  "CRWD": {
+   "ostatnie": "2026-11-23",
+   "szacunek": "2027-02-22"
+  },
+  "CSCO": {
+   "ostatnie": "2026-11-12",
+   "szacunek": "2027-02-11"
+  },
+  "CVNA": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "CVS": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "CVX": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "D": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "DAL": {
+   "ostatnie": "2026-10-09",
+   "szacunek": "2027-01-08"
+  },
+  "DASH": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "DDOG": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "DE": {
+   "ostatnie": "2026-11-25",
+   "szacunek": "2027-02-24"
+  },
+  "DELL": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "DG": {
+   "ostatnie": "2026-12-03",
+   "szacunek": "2027-03-04"
+  },
+  "DHR": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "DIS": {
+   "ostatnie": "2026-11-17",
+   "szacunek": "2027-02-16"
+  },
+  "DLTR": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "DOCU": {
+   "ostatnie": "2026-12-03",
+   "szacunek": "2027-03-04"
+  },
+  "DPZ": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "DUK": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "DUOL": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "DVN": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "DXCM": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "EBAY": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "ELV": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "ENPH": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "EOG": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "ETSY": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "EXPE": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "F": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "FANG": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "FSLR": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "GD": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "GE": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "GILD": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "GM": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "GME": {
+   "ostatnie": "2026-12-08",
+   "szacunek": "2027-03-09"
+  },
+  "GOOGL": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "GS": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "HAL": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "HD": {
+   "ostatnie": "2026-11-17",
+   "szacunek": "2027-02-16"
+  },
+  "HLT": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "HON": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "HOOD": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "HPQ": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "HUM": {
+   "ostatnie": "2026-11-06",
+   "szacunek": "2027-02-05"
+  },
+  "IBM": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "IDXX": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "INTC": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "IONQ": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "ISRG": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "JNJ": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "JPM": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "KKR": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "KLAC": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "KO": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "LCID": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "LLY": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "LMT": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "LOW": {
+   "ostatnie": "2026-11-18",
+   "szacunek": "2027-02-17"
+  },
+  "LRCX": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "LULU": {
+   "ostatnie": "2026-12-08",
+   "szacunek": "2027-03-09"
+  },
+  "LUV": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "LYFT": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "MA": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "MAR": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "MARA": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "MCD": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "MCHP": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "MDB": {
+   "ostatnie": "2026-12-01",
+   "szacunek": "2027-03-02"
+  },
+  "MDT": {
+   "ostatnie": "2026-11-24",
+   "szacunek": "2027-02-23"
+  },
+  "MELI": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "META": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "MMM": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "MPC": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "MRK": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "MRNA": {
+   "ostatnie": "2026-11-06",
+   "szacunek": "2027-02-05"
+  },
+  "MRVL": {
+   "ostatnie": "2026-12-01",
+   "szacunek": "2027-03-02"
+  },
+  "MS": {
+   "ostatnie": "2026-10-14",
+   "szacunek": "2027-01-13"
+  },
+  "MSFT": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "MSTR": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "MU": {
+   "ostatnie": "2026-12-17",
+   "szacunek": "2027-03-18"
+  },
+  "NCLH": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "NEE": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "NET": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "NFLX": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "NKE": {
+   "ostatnie": "2026-12-17",
+   "szacunek": "2027-03-18"
+  },
+  "NOC": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "NVDA": {
+   "ostatnie": "2026-11-17",
+   "szacunek": "2027-02-16"
+  },
+  "NXPI": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "OKTA": {
+   "ostatnie": "2026-12-01",
+   "szacunek": "2027-03-02"
+  },
+  "ON": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "OPEN": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "ORCL": {
+   "ostatnie": "2026-12-14",
+   "szacunek": "2027-03-15"
+  },
+  "OXY": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "PANW": {
+   "ostatnie": "2026-11-18",
+   "szacunek": "2027-02-17"
+  },
+  "PARA": {
+   "ostatnie": "2025-04-15",
+   "szacunek": "2027-01-12"
+  },
+  "PATH": {
+   "ostatnie": "2026-12-03",
+   "szacunek": "2027-03-04"
+  },
+  "PEP": {
+   "ostatnie": "2026-10-08",
+   "szacunek": "2027-01-07"
+  },
+  "PFE": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "PG": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "PINS": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "PLTR": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "PLUG": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "PNC": {
+   "ostatnie": "2026-10-15",
+   "szacunek": "2027-01-14"
+  },
+  "PSX": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "PYPL": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "QBTS": {
+   "ostatnie": "2026-11-10",
+   "szacunek": "2027-02-09"
+  },
+  "QCOM": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "QS": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "RBLX": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "RCL": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "RDDT": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "REGN": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "RGTI": {
+   "ostatnie": "2026-11-10",
+   "szacunek": "2027-02-09"
+  },
+  "RIOT": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "RIVN": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "RKT": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "ROST": {
+   "ostatnie": "2026-11-19",
+   "szacunek": "2027-02-18"
+  },
+  "RTX": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "RUN": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "SBUX": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "SCHW": {
+   "ostatnie": "2026-10-15",
+   "szacunek": "2027-01-14"
+  },
+  "SEDG": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "SHOP": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "SLB": {
+   "ostatnie": "2026-10-23",
+   "szacunek": "2027-01-22"
+  },
+  "SMCI": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "SNAP": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "SNOW": {
+   "ostatnie": "2026-12-02",
+   "szacunek": "2027-03-03"
+  },
+  "SNPS": {
+   "ostatnie": "2026-12-08",
+   "szacunek": "2027-03-09"
+  },
+  "SO": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "SOFI": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "SOUN": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "STX": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "SWKS": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "SYK": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "T": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "TER": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "TGT": {
+   "ostatnie": "2026-11-18",
+   "szacunek": "2027-02-17"
+  },
+  "TJX": {
+   "ostatnie": "2026-11-18",
+   "szacunek": "2027-02-17"
+  },
+  "TMO": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "TMUS": {
+   "ostatnie": "2026-10-28",
+   "szacunek": "2027-01-27"
+  },
+  "TOST": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "TSLA": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "TTD": {
+   "ostatnie": "2026-11-09",
+   "szacunek": "2027-02-08"
+  },
+  "TWLO": {
+   "ostatnie": "2026-10-29",
+   "szacunek": "2027-01-28"
+  },
+  "TXN": {
+   "ostatnie": "2026-10-21",
+   "szacunek": "2027-01-20"
+  },
+  "U": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  },
+  "UAL": {
+   "ostatnie": "2026-10-20",
+   "szacunek": "2027-01-19"
+  },
+  "UBER": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "UNH": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "UPS": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "UPST": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "USB": {
+   "ostatnie": "2026-10-15",
+   "szacunek": "2027-01-14"
+  },
+  "V": {
+   "ostatnie": "2026-10-27",
+   "szacunek": "2027-01-26"
+  },
+  "VLO": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "VRTX": {
+   "ostatnie": "2026-11-02",
+   "szacunek": "2027-02-01"
+  },
+  "VZ": {
+   "ostatnie": "2026-10-26",
+   "szacunek": "2027-01-25"
+  },
+  "W": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "WDC": {
+   "ostatnie": "2026-10-22",
+   "szacunek": "2027-01-21"
+  },
+  "WFC": {
+   "ostatnie": "2026-10-13",
+   "szacunek": "2027-01-12"
+  },
+  "WMT": {
+   "ostatnie": "2026-11-19",
+   "szacunek": "2027-02-18"
+  },
+  "XOM": {
+   "ostatnie": "2026-10-30",
+   "szacunek": "2027-01-29"
+  },
+  "YUM": {
+   "ostatnie": "2026-11-03",
+   "szacunek": "2027-02-02"
+  },
+  "Z": {
+   "ostatnie": "2026-11-04",
+   "szacunek": "2027-02-03"
+  },
+  "ZM": {
+   "ostatnie": "2026-11-23",
+   "szacunek": "2027-02-22"
+  },
+  "ZS": {
+   "ostatnie": "2026-11-23",
+   "szacunek": "2027-02-22"
+  },
+  "ZTS": {
+   "ostatnie": "2026-11-05",
+   "szacunek": "2027-02-04"
+  }
+ }
+}
