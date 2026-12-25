@@ -523,5 +523,13 @@
   "wynik": "nie",
   "plik": "dywidendy_gpw/WYNIKI.md",
   "wniosek": "−3,4 pkt/rok, 11 z 20 lat; mniejsze spadki w złych latach."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Google Trends: nietypowy popyt na spółkę a zwrot w następnym miesiącu (30 spółek USA i GPW)",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "popyt/WYNIKI.md",
+  "wniosek": "+0,51 pkt/mies., dolna −0,18; po 2016 tylko +0,09."
  }
 ]
