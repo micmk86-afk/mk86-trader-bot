@@ -1,0 +1,16 @@
+🔧 <b>Poprawka reguły: mniej transakcji, mniej kosztów</b> ❌ 0 z 6
+
+<b>ETF:</b>
+• obecna (5-min): 15,5 trans./dzień, −0,06% na trans., razem −587 USD
+• świece 1 h: 3,7/dzień, −0,05%, −90 USD
+• 1 h + trend: 3,1/dzień, −0,05%, −90 USD
+• 1 h + trend + max 3: 2,1/dzień, −0,03%, <b>−35 USD</b>
+
+<b>Krypto:</b>
+• obecna (5-min): 20/dzień, −0,19%, −2 194 USD
+• najlepszy wariant: 5,3/dzień, −0,21%, −633 USD
+
+Strata spadła nawet 17×, ale na plus nie wychodzi nic: bez kosztów sygnał z wykresu daje od −0,28% do +0,03%, czyli zero. Zero minus koszty to zawsze minus.
+Najtaniej: kupić szeroki rynek i trzymać (koszt raz), jak w IKE.
+
+Tradery na papierze zostają bez zmian, żeby porównać wynik na żywo z testem. To nie jest porada inwestycyjna.
