@@ -1,0 +1,334 @@
+{
+ "inwestorzy": {
+  "Buffett (Berkshire)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 7.6,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 32
+  },
+  "Gates (Fundacja)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 14.5,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 45
+  },
+  "Dalio (Bridgewater)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 8.6,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 40
+  },
+  "Soros": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 15.9,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 55
+  },
+  "Icahn": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 4.6,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 42
+  },
+  "Ackman (Pershing)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 11.3,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 45
+  },
+  "Burry (Scion)": {
+   "od": "2019-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 24.2,
+   "SPY_rocznie": 15.0,
+   "kwartaly_lepsze": 43
+  },
+  "Druckenmiller (Duquesne)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 21.5,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 58
+  },
+  "Tepper (Appaloosa)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 12.7,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 40
+  },
+  "Klarman (Baupost)": {
+   "od": "2017-02-15",
+   "do": "2026-12-24",
+   "kopia_rocznie": 7.4,
+   "SPY_rocznie": 14.1,
+   "kwartaly_lepsze": 35
+  }
+ },
+ "konsensus": {
+  "od": "2017-02-15",
+  "do": "2026-12-24",
+  "kopia_rocznie": 13.9,
+  "SPY_rocznie": 14.1,
+  "kwartaly_lepsze": 45
+ },
+ "test1": {
+  "2017–2021": {
+   "kwartalow": 20,
+   "przewaga_kw": -0.02,
+   "dolna": -2.1
+  },
+  "2022–2026": {
+   "kwartalow": 20,
+   "przewaga_kw": -0.09,
+   "dolna": -1.41
+  },
+  "całość": {
+   "kwartalow": 40,
+   "przewaga_kw": -0.05,
+   "dolna": -1.29
+  }
+ },
+ "test1_ok": false,
+ "test2": {
+  "2017–2021": {
+   "kwartalow": 20,
+   "przewaga_kw": -0.97,
+   "dolna": -4.69
+  },
+  "2022–2026": {
+   "kwartalow": 20,
+   "przewaga_kw": 1.87,
+   "dolna": -2.79
+  },
+  "całość": {
+   "kwartalow": 40,
+   "przewaga_kw": 0.45,
+   "dolna": -2.54
+  }
+ },
+ "test2_ok": false,
+ "wspolne": [
+  [
+   "GOOGL",
+   8
+  ],
+  [
+   "META",
+   7
+  ],
+  [
+   "AMZN",
+   7
+  ],
+  [
+   "MSFT",
+   6
+  ],
+  [
+   "TSM",
+   5
+  ],
+  [
+   "BABA",
+   5
+  ],
+  [
+   "OXY",
+   4
+  ],
+  [
+   "AIG",
+   4
+  ],
+  [
+   "AAPL",
+   4
+  ],
+  [
+   "WFC",
+   4
+  ],
+  [
+   "MU",
+   4
+  ],
+  [
+   "CRM",
+   4
+  ],
+  [
+   "EEM",
+   4
+  ],
+  [
+   "NVDA",
+   4
+  ],
+  [
+   "JD",
+   4
+  ]
+ ],
+ "teraz_top10": {
+  "Buffett (Berkshire)": [
+   "AAPL",
+   "AIG",
+   "KO",
+   "GOOGL",
+   "BAC",
+   "CVX",
+   "OXY",
+   "MCO",
+   "CB"
+  ],
+  "Gates (Fundacja)": [
+   "BRK-B",
+   "CNI",
+   "CAT",
+   "WM",
+   "DE",
+   "ECL",
+   "WMT",
+   "FDX",
+   "KOF",
+   "WCN"
+  ],
+  "Dalio (Bridgewater)": [
+   "SPY",
+   "IVV",
+   "NVDA",
+   "AVGO",
+   "LRCX",
+   "AMD",
+   "MU",
+   "NEM",
+   "AMZN"
+  ],
+  "Soros": [
+   "INTC",
+   "AMZN",
+   "TSM",
+   "PCG",
+   "GOOGL",
+   "NVDA",
+   "ZS",
+   "BILL",
+   "RIVN",
+   "AAPL"
+  ],
+  "Icahn": [
+   "IEP",
+   "CVI",
+   "UAN",
+   "CTRI",
+   "IFF",
+   "CZR",
+   "MNRO",
+   "SD",
+   "ECHO"
+  ],
+  "Ackman (Pershing)": [
+   "BN",
+   "AMZN",
+   "UBER",
+   "MSFT",
+   "QSR",
+   "META",
+   "HHH",
+   "GOOGL",
+   "HTZ"
+  ],
+  "Burry (Scion)": [
+   "MOH",
+   "LULU",
+   "SLM",
+   "BRKR"
+  ],
+  "Druckenmiller (Duquesne)": [
+   "NTRA",
+   "STX",
+   "AMZN",
+   "FOXA",
+   "YPF",
+   "U",
+   "SE",
+   "EWZ",
+   "INSM",
+   "RVMD"
+  ],
+  "Tepper (Appaloosa)": [
+   "MU",
+   "AMZN",
+   "TSM",
+   "SPCX",
+   "UBER",
+   "NVDA",
+   "META",
+   "GOOGL",
+   "VST"
+  ],
+  "Klarman (Baupost)": [
+   "AMZN",
+   "ELV",
+   "QSR",
+   "GPC",
+   "FERG",
+   "GOOGL",
+   "WCC",
+   "V",
+   "UNP",
+   "AON"
+  ]
+ },
+ "konsensus_teraz": [
+  "GOOGL",
+  "NVDA",
+  "AMZN"
+ ],
+ "najbogatsi_akcje": {
+  "Musk": {
+   "akcja": "TSLA",
+   "rocznie": 39.3
+  },
+  "Bezos": {
+   "akcja": "AMZN",
+   "rocznie": 22.0
+  },
+  "Ellison": {
+   "akcja": "ORCL",
+   "rocznie": 13.7
+  },
+  "Zuckerberg": {
+   "akcja": "META",
+   "rocznie": 20.4
+  },
+  "Page i Brin": {
+   "akcja": "GOOGL",
+   "rocznie": 22.1
+  },
+  "Arnault": {
+   "akcja": "MC.PA",
+   "rocznie": 9.5
+  },
+  "Ballmer": {
+   "akcja": "MSFT",
+   "rocznie": 23.7
+  },
+  "Huang": {
+   "akcja": "NVDA",
+   "rocznie": 49.9
+  },
+  "Buffett": {
+   "akcja": "BRK-B",
+   "rocznie": 13.7
+  }
+ },
+ "SPY_rocznie_od_2017": 14.4
+}

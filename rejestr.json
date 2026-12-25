@@ -339,5 +339,45 @@
   "wynik": "nie",
   "plik": "trzy_testy/WYNIKI.md",
   "wniosek": "Gorszy od planu; plan (wpłaty dokupują brakujące) najlepszy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Kopia portfeli 13F 10 miliarderów-inwestorów i konsensus (2017–2026)",
+  "prob": 2,
+  "wynik": "nie",
+  "plik": "miliarderzy/WYNIKI.md",
+  "wniosek": "Średnia z kopii = rynek (−0,05 pkt/kw.); konsensus nieistotny; zwycięzców widać dopiero po fakcie."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Struktura strachu VIX>VIX3M, S&P 20 sesji",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "piec_testow/WYNIKI.md",
+  "wniosek": "Działało po 2016, nie w 2006–2015; strategia 5,5% vs 13,1%/rok."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Dzień przed świętem giełdowym (S&P, ACWI)",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "piec_testow/WYNIKI.md",
+  "wniosek": "+0,08 pkt stale, ale nieistotne i mniejsze niż koszt CFD."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Wycena: cena S&P do średniej 10 lat a zwrot 5/10 lat (opis)",
+  "prob": 0,
+  "wynik": "opis",
+  "plik": "piec_testow/WYNIKI.md",
+  "wniosek": "Drogo → 10 lat ok. 4,6%/rok; dziś 1,72 (drogo)."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Akcje ≥40% pod szczytem z roku, 3 miesiące",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "piec_testow/WYNIKI.md",
+  "wniosek": "2000–2012 +3,2 pkt, 2013–2025 −0,2 pkt."
  }
 ]
