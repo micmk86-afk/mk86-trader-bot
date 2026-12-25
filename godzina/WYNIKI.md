@@ -7,7 +7,7 @@
 | 35% | 0% | **−9,8%** (bez zapasu) | 34 993 zł | +10,5% |
 | 40% | 37,8% | −11,6% | 35 386 zł | +11,8% |
 Z celem zmienności 15% na akcjach mieści się 40% (spadek −9,0%), ale mediana 34 413 zł – mniej niż zwykłe 30%.
-Wniosek: rozsądny górny pułap to ok. 30% akcji (+ok. 470 zł mediany wobec 25%); 35% to już granica bez zapasu, a historia to jedna ścieżka.
+Wniosek wstępny: 30% mieści się w tej jednej historii – ale patrz D: na wielu ścieżkach zapas jest tylko przy 25%.
 **B. Cel zmienności na 7 nowych rynkach – ✅ 7 z 7.** Największy spadek zawsze mniejszy (EFA −37% wobec −61%, EEM −41% wobec −66%,
 VNQ −34% wobec −73%, TLT −39% wobec −48%), Sharpe równy albo lepszy; zysk roczny zwykle ok. 0,3–1,6 pkt niższy (VNQ wyższy).
 Sprawdzenie po fakcie: cel = mediana zmienności z całego okresu (poziom znany z góry, ale nie tworzy mniejszych spadków); gotówka liczona
@@ -15,3 +15,12 @@ na 0% (w praktyce coś zarabia, więc wynik raczej zaniżony); koszt zmian 0,02%
 **C. Koszt z wykresu (Corwin-Schultz):** krypto 0,96%, akcje USA 0,50%, ETF USA 0,18%, ETF Europa 0,17%, GPW 0,67% (cały spread).
 Ten estymator na świecach dziennych łapie zwykłe wahania, nie tylko koszt: dla płynnych rynków wyraźnie zawyża (prawdziwy spread dużych
 spółek USA i BTC to setne części procenta). Nie używam go do zmiany kosztów w lab.py; prawdziwy koszt da tylko zapis cen z realnych zleceń.
+**D. Zapas bezpieczeństwa (5 000 ścieżek 5-letnich z losowych kawałków historii):**
+| akcje | szansa spadku > 10% | spadek „1 na 20” | mediana | zły wynik 1 na 20 |
+|---|---|---|---|---|
+| 20% | 0,6% | −7,6% | 33 941 zł | 31 551 zł |
+| **25% (obecnie)** | **2,0%** | **−8,9%** | 34 353 zł | 31 717 zł |
+| 30% | 6,2% | −10,4% | 34 792 zł | 31 759 zł |
+| 35% | 16,4% | −12,1% | 35 182 zł | 31 768 zł |
+**Wniosek: obecne 25% akcji to największy udział z zapasem (szansa przekroczenia limitu poniżej 5%).** 30% dałoby ok. +440 zł mediany
+za trzy razy większą szansę przekroczenia limitu. Podział zostaje (reguła D dopisana przed liczeniem, wysłana razem z wynikiem).

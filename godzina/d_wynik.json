@@ -1,0 +1,27 @@
+{
+ "20": {
+  "szansa_spadku_ponad_10proc": 0.56,
+  "spadek_1_na_20_proc": -7.6,
+  "mediana_zl": 33941,
+  "zly_1_na_20_zl": 31551
+ },
+ "25": {
+  "szansa_spadku_ponad_10proc": 2.02,
+  "spadek_1_na_20_proc": -8.9,
+  "mediana_zl": 34353,
+  "zly_1_na_20_zl": 31717
+ },
+ "30": {
+  "szansa_spadku_ponad_10proc": 6.22,
+  "spadek_1_na_20_proc": -10.4,
+  "mediana_zl": 34792,
+  "zly_1_na_20_zl": 31759
+ },
+ "35": {
+  "szansa_spadku_ponad_10proc": 16.38,
+  "spadek_1_na_20_proc": -12.1,
+  "mediana_zl": 35182,
+  "zly_1_na_20_zl": 31768
+ },
+ "pulap_z_zapasem_proc": 25
+}

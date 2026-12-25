@@ -8,3 +8,6 @@ Cel zmienności = mediana zmienności danego rynku (żeby nie zmieniać średnie
 Zaliczony na rynku, gdy największy spadek mniejszy i Sharpe nie gorszy o więcej niż 0,05. Wynik ogólny: zaliczony na co najmniej 5 z 7.
 **C. Prawdziwy koszt (spread) z wykresu:** estymator Corwina-Schultza z dziennych max/min dla instrumentów laboratorium (ostatni rok),
 porównany z kosztem przyjętym w lab.py. Opis, bez werdyktu.
+**D. Zapas bezpieczeństwa (zapisane przed liczeniem):** 5 000 ścieżek 5-letnich składanych z losowych kawałków historii 2008–2026
+po 3 miesiące (prawdziwe stopy NBP dla gotówki w zł), 500 zł co miesiąc, wyrównanie co miesiąc. Dla 20/25/30/35% akcji: szansa
+spadku > 10%, spadek „1 na 20” (5. percentyl), mediana. Pułap z zapasem = największy udział z szansą spadku > 10% poniżej 5%.

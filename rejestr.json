@@ -651,5 +651,13 @@
   "wynik": "częściowo",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "Cel zmienności 7/7 (mniejsze spadki, Sharpe nie gorszy); plan z ETFBCASH mieści ok. 30% akcji z zapasem; estymator spreadu zawyża."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Zapas bezpieczeństwa: 5000 ścieżek bootstrap dla 20–35% akcji",
+  "prob": 4,
+  "wynik": "opis",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "25% akcji: 2% szans na spadek >10%; 30%: 6,2%; obecny podział właściwy."
  }
 ]
