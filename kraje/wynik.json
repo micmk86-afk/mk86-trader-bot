@@ -1,0 +1,35 @@
+{
+ "A": {
+  "wybrane": [
+   "EWC maj",
+   "EWW mar",
+   "EWS lip",
+   "EWD kwi",
+   "EWH lip",
+   "EWM lip",
+   "EWM paź",
+   "EWO mar",
+   "EWO gru",
+   "EWD lut"
+  ],
+  "pewniakow": 20,
+  "sr": -1.23,
+  "dolna": -2.34,
+  "trafnosc": 15,
+  "zaliczony": false
+ },
+ "B": {
+  "2000–2012": {
+   "momentum": 11.5,
+   "rowny": 11.6,
+   "acwi": 10.8
+  },
+  "2013–2025": {
+   "momentum": 3.1,
+   "rowny": 7.7,
+   "acwi": 11.9
+  },
+  "zaliczone": false
+ },
+ "krajow": 45
+}

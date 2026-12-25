@@ -283,5 +283,13 @@
   "wynik": "w toku",
   "plik": "zloto/WYNIKI.md",
   "wniosek": "Bez prawdziwych pieniędzy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "ETF-y krajowe (45 krajów): kraj × miesiąc (540 par, wybór 2000–2012, sprawdzian 2013–2025) i momentum 5 krajów",
+  "prob": 2,
+  "wynik": "nie",
+  "plik": "kraje/WYNIKI.md",
+  "wniosek": "Najlepsze pary potem −1,2%/mies.; momentum 3,1%/rok wobec ACWI 11,9%/rok w 2013–2025."
  }
 ]
