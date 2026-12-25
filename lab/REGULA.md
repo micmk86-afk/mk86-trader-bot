@@ -17,3 +17,18 @@ zamknięcie 29.01.2027 21:00 UTC.
 **Werdykt pomysłu (osobno dla kupna, CFD, opcji):** pomógł, gdy średnio po kosztach > 0 i t > 2; zaszkodził, gdy < 0 i t < −2;
 inaczej bez znaczenia. Najpierw ta sama reguła na danych z ok. 2 lat (lab/HISTORIA.md), potem na żywo od startu (lab/STATYSTYKI.md,
 odświeżane co 15 minut), na koniec lab/PODSUMOWANIE.md 29.01.2027. Pomysł „pomógł” w historii i na żywo idzie do listy przydatnych.
+
+## Dodatki (reguły zapisane 25.12.2026, przed liczeniem)
+- **Stan rynku przy wejściu** (ze świec dziennych instrumentu): *panika*, gdy zmienność z 20 dni > 1,5× mediany zmienności z roku;
+  inaczej *trend wzrostowy* (cena > SMA50 i SMA20 > SMA50), *trend spadkowy* (cena < SMA50 i SMA20 < SMA50), w pozostałych *boczny*.
+  Tabela wyników według stanu rynku i pomysłu.
+- **Losowy bliźniak:** do każdej transakcji ten sam instrument, kierunek, stop, cel i limit świec, ale wejście w losowej świecy
+  z tego samego okresu (ziarno stałe). Pomysł **bije losowanie**, gdy średnia różnica (pomysł − bliźniak) > 0 i t > 2.
+  Pomysł, który nie bije losowania, nie trafia na listę przydatnych, nawet gdy „pomógł”.
+- **Przyczyna straty:** *koszty* (cena poszła w dobrą stronę, ale koszty zrobiły stratę), *stop*, *czas*, *sygnał*.
+- **Wyniki spółek (SEC, 8-K z pozycją 2.02):** akcje USA oznaczone „tydzień wyników”, gdy wejście wypada od 3 dni przed do 3 dni po
+  publikacji; tabela: tydzień wyników a reszta.
+- **IKE na papierze:** od 11.01.2027 co miesiąc 500 zł po zamknięciu dnia wpłaty: 25% VWCE (w zł po kursie EUR/PLN), 35% ETFBTBSP,
+  40% ETFBCASH, przewalutowanie 0,5%; wynik, największy spadek, porównanie z prawdziwym kontem w bocie (lab/IKE_PAPIER.md).
+- **Nastroje (lab/NASTROJE.md):** transakcje ORB na papierze (paper/ledger.json) z nastrojem „pozytywny” a pozostałe; wynik w R.
+  Ocena dopiero przy co najmniej 100 transakcjach w każdej grupie: nastrój pomaga, gdy różnica > 0 i t > 2.
