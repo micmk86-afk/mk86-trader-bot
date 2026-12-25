@@ -1,0 +1,349 @@
+{
+ "opis": {
+  "Duże firmy": {
+   "Eli Lilly": {
+    "od": "2015",
+    "rocznie": 30.2,
+    "maks_spadek": -34,
+    "rok": 26.1,
+    "pod_szczytem": -6,
+    "kryzysy": {
+     "2008": -49,
+     "2020": -15,
+     "2022": 21
+    }
+   },
+   "Novo Nordisk": {
+    "od": "2015",
+    "rocznie": 7.8,
+    "maks_spadek": -75,
+    "rok": -20.9,
+    "pod_szczytem": -71,
+    "kryzysy": {
+     "2008": -27,
+     "2020": -21,
+     "2022": -3
+    }
+   },
+   "Johnson & Johnson": {
+    "od": "2015",
+    "rocznie": 10.8,
+    "maks_spadek": -27,
+    "rok": 26.7,
+    "pod_szczytem": -9,
+    "kryzysy": {
+     "2008": -27,
+     "2020": -25,
+     "2022": -3
+    }
+   },
+   "Pfizer": {
+    "od": "2015",
+    "rocznie": 3.6,
+    "maks_spadek": -59,
+    "rok": 13.9,
+    "pod_szczytem": -43,
+    "kryzysy": {
+     "2008": -45,
+     "2020": -21,
+     "2022": -24
+    }
+   },
+   "Merck": {
+    "od": "2015",
+    "rocznie": 11.5,
+    "maks_spadek": -43,
+    "rok": 34.0,
+    "pod_szczytem": -10,
+    "kryzysy": {
+     "2008": -58,
+     "2020": -18,
+     "2022": 21
+    }
+   },
+   "AbbVie": {
+    "od": "2015",
+    "rocznie": 17.9,
+    "maks_spadek": -45,
+    "rok": 31.1,
+    "pod_szczytem": -3,
+    "kryzysy": {
+     "2020": -31,
+     "2022": 6
+    }
+   },
+   "AstraZeneca": {
+    "od": "2015",
+    "rocznie": 11.4,
+    "maks_spadek": -28,
+    "rok": -2.5,
+    "pod_szczytem": -14,
+    "kryzysy": {
+     "2008": -37,
+     "2020": -20,
+     "2022": -3
+    }
+   },
+   "Novartis": {
+    "od": "2015",
+    "rocznie": 9.1,
+    "maks_spadek": -34,
+    "rok": 13.2,
+    "pod_szczytem": -8,
+    "kryzysy": {
+     "2008": -31,
+     "2020": -25,
+     "2022": -11
+    }
+   },
+   "Roche": null,
+   "Sanofi": {
+    "od": "2015",
+    "rocznie": 5.7,
+    "maks_spadek": -34,
+    "rok": 18.3,
+    "pod_szczytem": -1,
+    "kryzysy": {
+     "2008": -42,
+     "2020": -24,
+     "2022": -20
+    }
+   },
+   "GSK": {
+    "od": "2015",
+    "rocznie": 6.3,
+    "maks_spadek": -38,
+    "rok": 4.5,
+    "pod_szczytem": -16,
+    "kryzysy": {
+     "2008": -45,
+     "2020": -26,
+     "2022": -28
+    }
+   },
+   "Bristol-Myers": {
+    "od": "2015",
+    "rocznie": 2.9,
+    "maks_spadek": -48,
+    "rok": 7.9,
+    "pod_szczytem": -17,
+    "kryzysy": {
+     "2008": -32,
+     "2020": -29,
+     "2022": 15
+    }
+   },
+   "Amgen": {
+    "od": "2015",
+    "rocznie": 12.7,
+    "maks_spadek": -25,
+    "rok": 46.4,
+    "pod_szczytem": -2,
+    "kryzysy": {
+     "2008": -19,
+     "2020": -17,
+     "2022": 11
+    }
+   },
+   "Gilead": {
+    "od": "2015",
+    "rocznie": 8.1,
+    "maks_spadek": -46,
+    "rok": 33.0,
+    "pod_szczytem": -8,
+    "kryzysy": {
+     "2008": 4,
+     "2020": 9,
+     "2022": -7
+    }
+   },
+   "Regeneron": {
+    "od": "2015",
+    "rocznie": 8.3,
+    "maks_spadek": -60,
+    "rok": 34.6,
+    "pod_szczytem": -12,
+    "kryzysy": {
+     "2008": -29,
+     "2020": 14,
+     "2022": 16
+    }
+   },
+   "Vertex": {
+    "od": "2015",
+    "rocznie": 12.9,
+    "maks_spadek": -49,
+    "rok": 13.5,
+    "pod_szczytem": -7,
+    "kryzysy": {
+     "2008": -24,
+     "2020": -18,
+     "2022": 30
+    }
+   }
+  },
+  "ETF-y": {
+   "ETF opieka zdrowotna (XLV)": {
+    "od": "2015",
+    "rocznie": 10.3,
+    "maks_spadek": -28,
+    "rok": 18.4,
+    "pod_szczytem": -4,
+    "kryzysy": {
+     "2008": -38,
+     "2020": -28,
+     "2022": -12
+    }
+   },
+   "ETF biotechnologia (IBB)": {
+    "od": "2015",
+    "rocznie": 6.9,
+    "maks_spadek": -40,
+    "rok": 28.4,
+    "pod_szczytem": -3,
+    "kryzysy": {
+     "2008": -31,
+     "2020": -21,
+     "2022": -22
+    }
+   },
+   "ETF małe biotechnologie (XBI)": {
+    "od": "2015",
+    "rocznie": 8.2,
+    "maks_spadek": -64,
+    "rok": 24.5,
+    "pod_szczytem": -9,
+    "kryzysy": {
+     "2008": -26,
+     "2020": -30,
+     "2022": -32
+    }
+   },
+   "S&P 500 (porównanie)": {
+    "od": "2015",
+    "rocznie": 13.1,
+    "maks_spadek": -34,
+    "rok": 8.4,
+    "pod_szczytem": -5,
+    "kryzysy": {
+     "2008": -55,
+     "2020": -34,
+     "2022": -24
+    }
+   }
+  },
+  "Polska": {
+   "Celon Pharma": {
+    "od": "2017",
+    "rocznie": -7.5,
+    "maks_spadek": -77,
+    "rok": -24.5,
+    "pod_szczytem": -73,
+    "kryzysy": {
+     "2020": -32,
+     "2022": -62
+    }
+   },
+   "Mabion": {
+    "od": "2015",
+    "rocznie": -12.4,
+    "maks_spadek": -95,
+    "rok": 15.8,
+    "pod_szczytem": -94,
+    "kryzysy": {
+     "2020": -56,
+     "2022": -67
+    }
+   },
+   "Selvita": {
+    "od": "2019",
+    "rocznie": -0.3,
+    "maks_spadek": -83,
+    "rok": -49.1,
+    "pod_szczytem": -77,
+    "kryzysy": {
+     "2020": -11,
+     "2022": 2
+    }
+   },
+   "Ryvu": {
+    "od": "2015",
+    "rocznie": 4.5,
+    "maks_spadek": -82,
+    "rok": -33.8,
+    "pod_szczytem": -78,
+    "kryzysy": {
+     "2020": -25,
+     "2022": -40
+    }
+   },
+   "Bioton": {
+    "od": "2015",
+    "rocznie": -1.2,
+    "maks_spadek": -87,
+    "rok": -8.4,
+    "pod_szczytem": -78,
+    "kryzysy": {
+     "2008": -84,
+     "2020": -19,
+     "2022": -14
+    }
+   },
+   "Pelion": null,
+   "Neuca": {
+    "od": "2015",
+    "rocznie": 13.4,
+    "maks_spadek": -44,
+    "rok": -1.1,
+    "pod_szczytem": -13,
+    "kryzysy": {
+     "2008": -60,
+     "2020": 4,
+     "2022": -25
+    }
+   },
+   "Synektik": {
+    "od": "2015",
+    "rocznie": 28.1,
+    "maks_spadek": -62,
+    "rok": 27.1,
+    "pod_szczytem": -14,
+    "kryzysy": {
+     "2020": -33,
+     "2022": 4
+    }
+   }
+  }
+ },
+ "sygnaly": [
+  [
+   "2001-09-28",
+   30.1
+  ],
+  [
+   "2002-09-30",
+   -11.4
+  ],
+  [
+   "2008-06-30",
+   15.9
+  ],
+  [
+   "2008-12-31",
+   -4.1
+  ],
+  [
+   "2009-07-31",
+   -7.8
+  ],
+  [
+   "2020-03-31",
+   -20.0
+  ],
+  [
+   "2025-07-31",
+   6.5
+  ]
+ ],
+ "zaliczony": false
+}

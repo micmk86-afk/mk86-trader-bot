@@ -467,5 +467,13 @@
   "wynik": "nie",
   "plik": "filmy/WYNIKI.md",
   "wniosek": "Średnio +0,1, mediana −1,1, na plusie 31%; po premierze częściej spadki."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Farmacja: kup XLV po spadku sektora ≥15%, rok wobec S&P 500; opis spółek i kryzysów",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "farmacja/WYNIKI.md",
+  "wniosek": "7 sygnałów, bez przewagi; sektor 10,3%/rok wobec S&P 13,1%; chroni częściowo w bessie."
  }
 ]
