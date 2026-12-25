@@ -1,0 +1,12 @@
+Okres 2008-03-28 – 2026-12-25, wpłata 500 zł co miesiąc
+Twój plan IKE (wpłaty dokupują brakujące)        wpłacone 113000  wartość  199181  zysk  +86181  największy spadek -16.8%
+Plan + sprzedaż i wyrównanie raz w roku          wpłacone 113000  wartość  195701  zysk  +82701  największy spadek -16.8%
+Plan, ale panika: sprzedaj przy −20% na giełdzie wpłacone 113000  wartość  187975  zysk  +74975  największy spadek -18.0%
+Same akcje świata                                wpłacone 113000  wartość  421782  zysk +308782  największy spadek -33.0%
+Sama euro-gotówka (XEON)                         wpłacone 113000  wartość  127178  zysk  +14178  największy spadek -21.9%
+5 lat, Twój plan IKE (wpłaty dokupują brakujące śr. +14.0%  najgorzej  +4.7% (start 2013-03-01)  strata w 0% okien  spadek >10% w 79%
+5 lat, Plan + sprzedaż i wyrównanie raz w roku  śr. +14.0%  najgorzej  +4.6% (start 2013-03-01)  strata w 0% okien  spadek >10% w 79%
+5 lat, Plan, ale panika: sprzedaj przy −20% na  śr. +12.8%  najgorzej  +4.7% (start 2013-03-01)  strata w 0% okien  spadek >10% w 79%
+5 lat, Same akcje świata                        śr. +34.9%  najgorzej  +7.0% (start 2015-04-01)  strata w 0% okien  spadek >10% w 100%
+5 lat, Sama euro-gotówka (XEON)                 śr.  +1.4%  najgorzej  -3.3% (start 2013-02-01)  strata w 32% okien  spadek >10% w 55%
+Plan wobec inflacji: wartość 199180 zł, wpłaty w dzisiejszych złotych 166812 zł → realnie +32368 zł

@@ -37,6 +37,12 @@ jobs:
           python3 spread/spread.py || echo "spread nie policzony" >&2   # estimated real spread
           python3 cien/indeksy.py || echo "indeksy XTB nie policzone" >&2   # ORB on DE40 and US500 in the shadow
           if [ "$(date -u +%u)" = 5 ]; then python3 gpw_archiwum.py || echo "archiwum GPW nie zapisane" >&2; fi   # weekly
+      - name: Test planu IKE na historii (pierwszy piątek miesiąca)
+        if: always()
+        run: |
+          if [ "$(date -u +%u)" = 5 ] && [ "$(date -u +%d)" -le 7 ]; then
+            python3 plan_test/test.py >/dev/null && python3 plan_test/raport.py || echo "test planu nie odświeżony" >&2
+          fi
       - name: Koszty XTB z tabel (w piątki)
         if: always()
         env:
@@ -65,7 +71,7 @@ jobs:
           git config user.email "dane-5m@users.noreply.github.com"
           git add data-5m paper/odds.json top_picks/wig.json nastroje/dane katalizatory/reakcje.json cien/wynik.json cien/indeksy.json spread/wynik.json
           [ -d data-gpw ] && git add data-gpw
-          git add xtb/koszty.json
+          git add xtb/koszty.json plan_test/wynik.json plan_test/wynik.txt plan_test/raport.html
           for f in status/wyslane-*.txt status/wieczor.txt; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet && exit 0
           git commit -qm "dane 5m: nowa sesja, statystyki spółek"

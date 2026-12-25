@@ -211,5 +211,13 @@
   "wynik": "nie",
   "plik": "zmiennosc/WYNIKI.md",
   "wniosek": "Większy, nie mniejszy spadek (−17,6% wobec −16,9%); reaguje za późno na krachy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Cały plan IKE na historii 2008–2026 (wpłaty 500 zł, dokupywanie brakujących, koszty XTB), porównanie z 4 innymi sposobami i wszystkimi 5-letnimi okresami",
+  "prob": 0,
+  "wynik": "opis: plan bez straty w żadnym 5-letnim okresie",
+  "plik": "plan_test/WYNIKI.md",
+  "wniosek": "Plan +86 tys. zł na 113 tys. wpłat, najgorzej +4,7% w 5 lat; panika −11 tys. zł; spadek >10% chwilowo w 79% okresów (kurs euro)."
  }
 ]

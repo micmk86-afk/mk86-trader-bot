@@ -83,6 +83,8 @@ print("test_komendy (koszty): OK")
 out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
 assert komendy.odpowiedz("pierwsza", ()) and "Pierwsza wpłata" in out[-1] and "/kupione" in out[-1], out
 print("test_komendy (pierwsza): OK")
+assert komendy.odpowiedz("test", ()) and "Test planu IKE" in out[-1] and "na minusie" in out[-1], out
+print("test_komendy (test planu): OK")
 import paper
 paper.SPOKOJNIE = os.path.join(tempfile.mkdtemp(), "s.json")
 assert paper.spokojnie() and paper.wyciszone()   # calm mode is on by default
