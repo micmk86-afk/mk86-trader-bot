@@ -459,5 +459,13 @@
   "wynik": "w toku",
   "plik": "gpw/WYNIKI.md",
   "wniosek": "Bez prawdziwych pieniędzy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Premiery filmów (26): kup 20 sesji przed, sprzedaj 5 po",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "filmy/WYNIKI.md",
+  "wniosek": "Średnio +0,1, mediana −1,1, na plusie 31%; po premierze częściej spadki."
  }
 ]

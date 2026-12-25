@@ -1,0 +1,283 @@
+{
+ "zdarzenia": [
+  {
+   "spolka": "DIS",
+   "data": "2015-12-18",
+   "co": "Gwiezdne wojny: Przebudzenie Mocy",
+   "strategia": -8.9,
+   "przed": -5.0,
+   "po_weekendzie": -4.9,
+   "po20_od_dnia0": -7.8
+  },
+  {
+   "spolka": "DIS",
+   "data": "2017-12-15",
+   "co": "Gwiezdne wojny: Ostatni Jedi",
+   "strategia": 1.0,
+   "przed": 4.8,
+   "po_weekendzie": -1.5,
+   "po20_od_dnia0": -5.1
+  },
+  {
+   "spolka": "DIS",
+   "data": "2018-02-16",
+   "co": "Czarna Pantera",
+   "strategia": -0.6,
+   "przed": -0.9,
+   "po_weekendzie": -0.2,
+   "po20_od_dnia0": -5.0
+  },
+  {
+   "spolka": "DIS",
+   "data": "2018-04-27",
+   "co": "Avengers: Wojna bez granic",
+   "strategia": -1.1,
+   "przed": -2.3,
+   "po_weekendzie": 1.7,
+   "po20_od_dnia0": 0.1
+  },
+  {
+   "spolka": "DIS",
+   "data": "2019-03-08",
+   "co": "Kapitan Marvel",
+   "strategia": -1.7,
+   "przed": 1.2,
+   "po_weekendzie": -2.2,
+   "po20_od_dnia0": -5.4
+  },
+  {
+   "spolka": "DIS",
+   "data": "2019-04-26",
+   "co": "Avengers: Koniec gry",
+   "strategia": 15.7,
+   "przed": 22.0,
+   "po_weekendzie": -2.0,
+   "po20_od_dnia0": -2.2
+  },
+  {
+   "spolka": "DIS",
+   "data": "2019-07-19",
+   "co": "Król Lew",
+   "strategia": -0.9,
+   "przed": -1.7,
+   "po_weekendzie": -0.4,
+   "po20_od_dnia0": -1.4
+  },
+  {
+   "spolka": "DIS",
+   "data": "2019-11-22",
+   "co": "Kraina lodu II",
+   "strategia": 11.0,
+   "przed": 10.4,
+   "po_weekendzie": 0.8,
+   "po20_od_dnia0": -6.5
+  },
+  {
+   "spolka": "DIS",
+   "data": "2019-12-20",
+   "co": "Gwiezdne wojny: Skywalker. Odrodzenie",
+   "strategia": -6.3,
+   "przed": -3.2,
+   "po_weekendzie": -1.4,
+   "po20_od_dnia0": -6.1
+  },
+  {
+   "spolka": "DIS",
+   "data": "2022-12-16",
+   "co": "Avatar: Istota wody",
+   "strategia": -2.2,
+   "przed": 0.9,
+   "po_weekendzie": -4.2,
+   "po20_od_dnia0": 7.0
+  },
+  {
+   "spolka": "DIS",
+   "data": "2024-06-14",
+   "co": "W głowie się nie mieści 2",
+   "strategia": -5.2,
+   "przed": -5.8,
+   "po_weekendzie": 1.1,
+   "po20_od_dnia0": -6.4
+  },
+  {
+   "spolka": "DIS",
+   "data": "2024-07-26",
+   "co": "Deadpool i Wolverine",
+   "strategia": -10.4,
+   "przed": -11.1,
+   "po_weekendzie": 3.0,
+   "po20_od_dnia0": -3.5
+  },
+  {
+   "spolka": "DIS",
+   "data": "2024-11-27",
+   "co": "Vaiana 2",
+   "strategia": 17.0,
+   "przed": 20.5,
+   "po_weekendzie": -1.8,
+   "po20_od_dnia0": -5.3
+  },
+  {
+   "spolka": "DIS",
+   "data": "2025-12-19",
+   "co": "Avatar: Ogień i popiół",
+   "strategia": 5.3,
+   "przed": 4.5,
+   "po_weekendzie": 1.5,
+   "po20_od_dnia0": 0.2
+  },
+  {
+   "spolka": "CMCSA",
+   "data": "2022-06-10",
+   "co": "Jurassic World: Dominion",
+   "strategia": -1.0,
+   "przed": 1.3,
+   "po_weekendzie": -0.8,
+   "po20_od_dnia0": -2.8
+  },
+  {
+   "spolka": "CMCSA",
+   "data": "2023-04-05",
+   "co": "Super Mario Bros. Film",
+   "strategia": 1.9,
+   "przed": 4.0,
+   "po_weekendzie": 0.8,
+   "po20_od_dnia0": 5.8
+  },
+  {
+   "spolka": "CMCSA",
+   "data": "2023-07-21",
+   "co": "Oppenheimer",
+   "strategia": 6.7,
+   "przed": 2.9,
+   "po_weekendzie": -0.6,
+   "po20_od_dnia0": 9.4
+  },
+  {
+   "spolka": "CMCSA",
+   "data": "2024-11-22",
+   "co": "Wicked",
+   "strategia": -1.2,
+   "przed": 1.6,
+   "po_weekendzie": -2.6,
+   "po20_od_dnia0": -13.7
+  },
+  {
+   "spolka": "PARA",
+   "data": "2022-05-27",
+   "co": "Top Gun: Maverick",
+   "strategia": -0.8,
+   "przed": -0.7,
+   "po_weekendzie": -0.5,
+   "po20_od_dnia0": 7.4
+  },
+  {
+   "spolka": "SONY",
+   "data": "2021-12-17",
+   "co": "Spider-Man: Bez drogi do domu",
+   "strategia": -1.2,
+   "przed": -1.4,
+   "po_weekendzie": -0.0,
+   "po20_od_dnia0": -4.4
+  },
+  {
+   "spolka": "SONY",
+   "data": "2023-06-02",
+   "co": "Spider-Man: Poprzez multiwersum",
+   "strategia": -0.6,
+   "przed": 0.3,
+   "po_weekendzie": 0.0,
+   "po20_od_dnia0": -11.6
+  },
+  {
+   "spolka": "LION",
+   "data": "2023-03-24",
+   "co": "John Wick 4",
+   "strategia": -3.8,
+   "przed": 0.5,
+   "po_weekendzie": -1.2,
+   "po20_od_dnia0": -4.8
+  },
+  {
+   "spolka": "LION",
+   "data": "2023-11-17",
+   "co": "Igrzyska śmierci: Ballada ptaków i węży",
+   "strategia": -8.1,
+   "przed": -6.2,
+   "po_weekendzie": -0.5,
+   "po20_od_dnia0": -5.6
+  },
+  {
+   "spolka": "NFLX",
+   "data": "2022-11-23",
+   "co": "Glass Onion (kino, potem Netflix)",
+   "strategia": -1.3,
+   "przed": -7.5,
+   "po_weekendzie": -1.9,
+   "po20_od_dnia0": 6.2
+  },
+  {
+   "spolka": "AMC",
+   "data": "2023-07-21",
+   "co": "Barbenheimer (sieć kin)",
+   "strategia": 5.7,
+   "przed": 2.0,
+   "po_weekendzie": 14.6,
+   "po20_od_dnia0": -4.4
+  },
+  {
+   "spolka": "AMC",
+   "data": "2019-04-26",
+   "co": "Avengers: Koniec gry (sieć kin)",
+   "strategia": -6.8,
+   "przed": -0.2,
+   "po_weekendzie": -3.9,
+   "po20_od_dnia0": -14.7
+  }
+ ],
+ "wyniki": {
+  "strategia": {
+   "n": 26,
+   "srednio": 0.08,
+   "mediana": -1.05,
+   "dolna": -2.41,
+   "na_plus": 31
+  },
+  "przed": {
+   "n": 26,
+   "srednio": 1.19,
+   "mediana": 0.4,
+   "dolna": -1.42,
+   "na_plus": 54
+  },
+  "po_weekendzie": {
+   "n": 26,
+   "srednio": -0.27,
+   "mediana": -0.55,
+   "dolna": -1.41,
+   "na_plus": 27
+  },
+  "po20_od_dnia0": {
+   "n": 26,
+   "srednio": -3.1,
+   "mediana": -4.6,
+   "dolna": -5.43,
+   "na_plus": 27
+  },
+  "disney_strategia": {
+   "n": 14,
+   "srednio": 0.91,
+   "mediana": -1.0,
+   "dolna": -3.21,
+   "na_plus": 36
+  },
+  "disney_po_weekendzie": {
+   "n": 14,
+   "srednio": -0.75,
+   "mediana": -0.9,
+   "dolna": -1.91,
+   "na_plus": 36
+  }
+ },
+ "zaliczona": false
+}
