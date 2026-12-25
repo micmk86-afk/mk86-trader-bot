@@ -30,3 +30,16 @@ bez prawdziwych pieniędzy; ocena po sezonie 2027 (rejestr: w toku).
 ## Wniosek
 Kupowanie „świątecznych” spółek lub ETF-ów miesiąc–dwa przed świętami nie zarabia ponad rynek. Najczęściej wypada
 gorzej, bo wszyscy o tej sezonowości wiedzą i jest już w cenie (to samo pisze IndependentTrader w „lekcji 2”).
+
+## Dopisek (opis, poza regułą): ETF-y na żywność, słodycze i surowce rolne
+| Fundusz | Od | Rocznie | Najgorszy spadek | 1 mies. przed świętami wobec S&P (lata lepsze) |
+|---|---|---|---|---|
+| XLP (dobra podstawowe USA) | 2000 | +7,4% | −36% | −0,1% (42%) |
+| Xtrackers MSCI World Consumer Staples | 2016 | +5,1% | −23% | −0,9% (30%) |
+| DBA (rolnictwo) | 2007 | +1,1% | −68% | −0,4% (42%) |
+| WisdomTree Cocoa (COCO) | 2009 | +5,7% | −58% | −0,1% (35%) |
+| Cukier – kontrakt / ETF CANE | 2000 / 2011 | +4,3% / **−6,4%** | −74% / −81% | −0,8% / −3,5% |
+| Pszenica WEAT | 2011 | **−11,9%** | −84% | −2,0% (33%) |
+| Akcje świata ACWI (porównanie) | 2008 | +8,1% | −56% | – |
+Żaden nie bije rynku przed świętami. ETF-y na surowce rolne tracą przez koszt przechodzenia na kolejne kontrakty
+(cukier: cena +4,3% rocznie, fundusz −6,4% rocznie). Spółki spożywcze (XLP) są spokojniejsze, ale zarabiały mniej niż cały świat.
