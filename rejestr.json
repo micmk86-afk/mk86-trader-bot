@@ -395,5 +395,13 @@
   "wynik": "nie",
   "plik": "jakosc/WYNIKI.md",
   "wniosek": "2011–2017 +0,6, 2018–2025 −3,9 pkt/rok."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Łańcuch dostaw AI: ok. 55 spółek i ETF-ów w 10 segmentach, przed i po ChatGPT, bańka 2000 (opis)",
+  "prob": 0,
+  "wynik": "opis",
+  "plik": "ai_lancuch/WYNIKI.md",
+  "wniosek": "Po ChatGPT najwięcej pamięci i dyski (mediana 89%/rok), oprogramowanie najmniej (17%); spadki 45–85% normalne."
  }
 ]

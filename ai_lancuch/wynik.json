@@ -1,0 +1,633 @@
+{
+ "segmenty": {
+  "Projektanci procesorów i chipów AI": {
+   "NVDA": {
+    "nazwa": "Nvidia",
+    "od": "2018-01",
+    "przed_chatgpt": 24.2,
+    "po_chatgpt": 68.9,
+    "razem_po_chatgpt_x": 8.42,
+    "spadek_max": -66,
+    "ostatni_rok": -24.5,
+    "pod_szczytem": -41
+   },
+   "AMD": {
+    "nazwa": "AMD",
+    "od": "2018-01",
+    "przed_chatgpt": 45.4,
+    "po_chatgpt": 56.6,
+    "razem_po_chatgpt_x": 6.2,
+    "spadek_max": -65,
+    "ostatni_rok": 123.7,
+    "pod_szczytem": -26
+   },
+   "AVGO": {
+    "nazwa": "Broadcom",
+    "od": "2018-01",
+    "przed_chatgpt": 23.0,
+    "po_chatgpt": 65.1,
+    "razem_po_chatgpt_x": 7.68,
+    "spadek_max": -48,
+    "ostatni_rok": 14.6,
+    "pod_szczytem": -17
+   },
+   "QCOM": {
+    "nazwa": "Qualcomm",
+    "od": "2018-01",
+    "przed_chatgpt": 21.9,
+    "po_chatgpt": 9.1,
+    "razem_po_chatgpt_x": 1.42,
+    "spadek_max": -44,
+    "ostatni_rok": -3.7,
+    "pod_szczytem": -33
+   },
+   "MRVL": {
+    "nazwa": "Marvell",
+    "od": "2018-01",
+    "przed_chatgpt": 18.8,
+    "po_chatgpt": 36.1,
+    "razem_po_chatgpt_x": 3.5,
+    "spadek_max": -62,
+    "ostatni_rok": 86.0,
+    "pod_szczytem": -49
+   },
+   "INTC": {
+    "nazwa": "Intel",
+    "od": "2018-01",
+    "przed_chatgpt": -10.8,
+    "po_chatgpt": 18.1,
+    "razem_po_chatgpt_x": 1.97,
+    "spadek_max": -71,
+    "ostatni_rok": 57.8,
+    "pod_szczytem": -60
+   },
+   "ARM": {
+    "nazwa": "Arm",
+    "od": "2023-09",
+    "przed_chatgpt": null,
+    "po_chatgpt": 38.5,
+    "razem_po_chatgpt_x": 2.91,
+    "spadek_max": -65,
+    "ostatni_rok": 65.7,
+    "pod_szczytem": -58
+   }
+  },
+  "Produkcja chipów (fabryki)": {
+   "TSM": {
+    "nazwa": "TSMC",
+    "od": "2018-01",
+    "przed_chatgpt": 21.9,
+    "po_chatgpt": 44.5,
+    "razem_po_chatgpt_x": 4.47,
+    "spadek_max": -56,
+    "ostatni_rok": 17.8,
+    "pod_szczytem": -28
+   },
+   "005930.KS": {
+    "nazwa": "Samsung",
+    "od": "2018-01",
+    "przed_chatgpt": 7.5,
+    "po_chatgpt": 33.4,
+    "razem_po_chatgpt_x": 3.23,
+    "spadek_max": -52,
+    "ostatni_rok": 69.6,
+    "pod_szczytem": -48
+   },
+   "GFS": {
+    "nazwa": "GlobalFoundries",
+    "od": "2021-10",
+    "przed_chatgpt": 35.0,
+    "po_chatgpt": -12.2,
+    "razem_po_chatgpt_x": 0.59,
+    "spadek_max": -62,
+    "ostatni_rok": 6.1,
+    "pod_szczytem": -58
+   }
+  },
+  "Maszyny do produkcji chipów": {
+   "ASML": {
+    "nazwa": "ASML",
+    "od": "2018-01",
+    "przed_chatgpt": 29.0,
+    "po_chatgpt": 22.6,
+    "razem_po_chatgpt_x": 2.29,
+    "spadek_max": -57,
+    "ostatni_rok": 27.0,
+    "pod_szczytem": -32
+   },
+   "AMAT": {
+    "nazwa": "Applied Materials",
+    "od": "2018-01",
+    "przed_chatgpt": 19.4,
+    "po_chatgpt": 28.9,
+    "razem_po_chatgpt_x": 2.8,
+    "spadek_max": -60,
+    "ostatni_rok": 14.7,
+    "pod_szczytem": -59
+   },
+   "LRCX": {
+    "nazwa": "Lam Research",
+    "od": "2018-01",
+    "przed_chatgpt": 22.8,
+    "po_chatgpt": 40.1,
+    "razem_po_chatgpt_x": 3.94,
+    "spadek_max": -60,
+    "ostatni_rok": 1.4,
+    "pod_szczytem": -59
+   },
+   "KLAC": {
+    "nazwa": "KLA",
+    "od": "2018-01",
+    "przed_chatgpt": 33.6,
+    "po_chatgpt": 37.5,
+    "razem_po_chatgpt_x": 3.65,
+    "spadek_max": -58,
+    "ostatni_rok": 9.1,
+    "pod_szczytem": -54
+   },
+   "TER": {
+    "nazwa": "Teradyne",
+    "od": "2018-01",
+    "przed_chatgpt": 21.9,
+    "po_chatgpt": 23.9,
+    "razem_po_chatgpt_x": 2.39,
+    "spadek_max": -59,
+    "ostatni_rok": 11.2,
+    "pod_szczytem": -54
+   }
+  },
+  "Pamięci RAM i dyski": {
+   "MU": {
+    "nazwa": "Micron (RAM)",
+    "od": "2018-01",
+    "przed_chatgpt": -0.2,
+    "po_chatgpt": 89.4,
+    "razem_po_chatgpt_x": 13.42,
+    "spadek_max": -58,
+    "ostatni_rok": 165.5,
+    "pod_szczytem": -37
+   },
+   "000660.KS": {
+    "nazwa": "SK Hynix (RAM)",
+    "od": "2018-01",
+    "przed_chatgpt": -0.1,
+    "po_chatgpt": 93.3,
+    "razem_po_chatgpt_x": 14.59,
+    "spadek_max": -65,
+    "ostatni_rok": 104.7,
+    "pod_szczytem": -59
+   },
+   "WDC": {
+    "nazwa": "Western Digital (dyski)",
+    "od": "2018-01",
+    "przed_chatgpt": -15.7,
+    "po_chatgpt": 88.0,
+    "razem_po_chatgpt_x": 13.02,
+    "spadek_max": -70,
+    "ostatni_rok": 100.7,
+    "pod_szczytem": -52
+   },
+   "STX": {
+    "nazwa": "Seagate (dyski)",
+    "od": "2018-01",
+    "przed_chatgpt": 2.6,
+    "po_chatgpt": 86.6,
+    "razem_po_chatgpt_x": 12.64,
+    "spadek_max": -58,
+    "ostatni_rok": 111.6,
+    "pod_szczytem": -45
+   }
+  },
+  "Serwery, sieci i elektronika": {
+   "SMCI": {
+    "nazwa": "Super Micro",
+    "od": "2018-01",
+    "przed_chatgpt": 33.7,
+    "po_chatgpt": 31.7,
+    "razem_po_chatgpt_x": 3.07,
+    "spadek_max": -85,
+    "ostatni_rok": -9.4,
+    "pod_szczytem": -77
+   },
+   "DELL": {
+    "nazwa": "Dell",
+    "od": "2018-01",
+    "przed_chatgpt": 15.7,
+    "po_chatgpt": 71.1,
+    "razem_po_chatgpt_x": 8.88,
+    "spadek_max": -60,
+    "ostatni_rok": 191.0,
+    "pod_szczytem": -37
+   },
+   "HPE": {
+    "nazwa": "HP Enterprise",
+    "od": "2018-01",
+    "przed_chatgpt": 5.2,
+    "po_chatgpt": 34.9,
+    "razem_po_chatgpt_x": 3.38,
+    "spadek_max": -57,
+    "ostatni_rok": 111.6,
+    "pod_szczytem": -30
+   },
+   "ANET": {
+    "nazwa": "Arista",
+    "od": "2018-01",
+    "przed_chatgpt": 18.3,
+    "po_chatgpt": 59.9,
+    "razem_po_chatgpt_x": 6.73,
+    "spadek_max": -52,
+    "ostatni_rok": 79.4,
+    "pod_szczytem": 0
+   },
+   "CSCO": {
+    "nazwa": "Cisco",
+    "od": "2018-01",
+    "przed_chatgpt": 6.1,
+    "po_chatgpt": 30.8,
+    "razem_po_chatgpt_x": 2.98,
+    "spadek_max": -42,
+    "ostatni_rok": 73.9,
+    "pod_szczytem": 0
+   },
+   "CIEN": {
+    "nazwa": "Ciena",
+    "od": "2018-01",
+    "przed_chatgpt": 15.6,
+    "po_chatgpt": 55.0,
+    "razem_po_chatgpt_x": 5.95,
+    "spadek_max": -63,
+    "ostatni_rok": 11.3,
+    "pod_szczytem": -57
+   },
+   "LITE": {
+    "nazwa": "Lumentum",
+    "od": "2018-01",
+    "przed_chatgpt": -2.4,
+    "po_chatgpt": 82.4,
+    "razem_po_chatgpt_x": 11.51,
+    "spadek_max": -67,
+    "ostatni_rok": 59.7,
+    "pod_szczytem": -44
+   },
+   "FLEX": {
+    "nazwa": "Flex",
+    "od": "2018-01",
+    "przed_chatgpt": 10.6,
+    "po_chatgpt": 49.7,
+    "razem_po_chatgpt_x": 5.15,
+    "spadek_max": -70,
+    "ostatni_rok": 34.2,
+    "pod_szczytem": -47
+   },
+   "JBL": {
+    "nazwa": "Jabil",
+    "od": "2018-01",
+    "przed_chatgpt": 23.8,
+    "po_chatgpt": 42.4,
+    "razem_po_chatgpt_x": 4.21,
+    "spadek_max": -57,
+    "ostatni_rok": 28.5,
+    "pod_szczytem": -22
+   },
+   "2317.TW": {
+    "nazwa": "Foxconn",
+    "od": "2018-01",
+    "przed_chatgpt": 3.1,
+    "po_chatgpt": 26.1,
+    "razem_po_chatgpt_x": 2.57,
+    "spadek_max": -50,
+    "ostatni_rok": 3.4,
+    "pod_szczytem": -25
+   }
+  },
+  "Prąd i chłodzenie centrów danych": {
+   "VRT": {
+    "nazwa": "Vertiv",
+    "od": "2018-08",
+    "przed_chatgpt": 7.9,
+    "po_chatgpt": 89.5,
+    "razem_po_chatgpt_x": 13.46,
+    "spadek_max": -71,
+    "ostatni_rok": 11.3,
+    "pod_szczytem": -51
+   },
+   "ETN": {
+    "nazwa": "Eaton",
+    "od": "2018-01",
+    "przed_chatgpt": 20.9,
+    "po_chatgpt": 20.9,
+    "razem_po_chatgpt_x": 2.17,
+    "spadek_max": -45,
+    "ostatni_rok": 4.8,
+    "pod_szczytem": -27
+   },
+   "GEV": {
+    "nazwa": "GE Vernova",
+    "od": "2024-03",
+    "przed_chatgpt": null,
+    "po_chatgpt": 94.8,
+    "razem_po_chatgpt_x": 6.23,
+    "spadek_max": -42,
+    "ostatni_rok": 22.2,
+    "pod_szczytem": -31
+   },
+   "VST": {
+    "nazwa": "Vistra",
+    "od": "2018-01",
+    "przed_chatgpt": 2.3,
+    "po_chatgpt": 58.3,
+    "razem_po_chatgpt_x": 6.47,
+    "spadek_max": -53,
+    "ostatni_rok": -7.6,
+    "pod_szczytem": -31
+   },
+   "CEG": {
+    "nazwa": "Constellation",
+    "od": "2022-01",
+    "przed_chatgpt": 163.9,
+    "po_chatgpt": 31.1,
+    "razem_po_chatgpt_x": 3.01,
+    "spadek_max": -51,
+    "ostatni_rok": -22.4,
+    "pod_szczytem": -30
+   },
+   "NRG": {
+    "nazwa": "NRG",
+    "od": "2018-01",
+    "przed_chatgpt": 7.7,
+    "po_chatgpt": 29.1,
+    "razem_po_chatgpt_x": 2.83,
+    "spadek_max": -56,
+    "ostatni_rok": -30.8,
+    "pod_szczytem": -40
+   }
+  },
+  "Centra danych (nieruchomości)": {
+   "EQIX": {
+    "nazwa": "Equinix",
+    "od": "2018-01",
+    "przed_chatgpt": 15.0,
+    "po_chatgpt": 13.7,
+    "razem_po_chatgpt_x": 1.69,
+    "spadek_max": -42,
+    "ostatni_rok": 44.3,
+    "pod_szczytem": -3
+   },
+   "DLR": {
+    "nazwa": "Digital Realty",
+    "od": "2018-01",
+    "przed_chatgpt": 4.3,
+    "po_chatgpt": 15.4,
+    "razem_po_chatgpt_x": 1.79,
+    "spadek_max": -49,
+    "ostatni_rok": 15.7,
+    "pod_szczytem": -13
+   }
+  },
+  "Chmura i oprogramowanie AI": {
+   "MSFT": {
+    "nazwa": "Microsoft",
+    "od": "2018-01",
+    "przed_chatgpt": 24.3,
+    "po_chatgpt": 16.9,
+    "razem_po_chatgpt_x": 1.89,
+    "spadek_max": -37,
+    "ostatni_rok": -3.6,
+    "pod_szczytem": -16
+   },
+   "GOOGL": {
+    "nazwa": "Alphabet",
+    "od": "2018-01",
+    "przed_chatgpt": 13.7,
+    "po_chatgpt": 30.3,
+    "razem_po_chatgpt_x": 2.93,
+    "spadek_max": -44,
+    "ostatni_rok": -6.5,
+    "pod_szczytem": -27
+   },
+   "AMZN": {
+    "nazwa": "Amazon",
+    "od": "2018-01",
+    "przed_chatgpt": 3.7,
+    "po_chatgpt": 29.3,
+    "razem_po_chatgpt_x": 2.84,
+    "spadek_max": -56,
+    "ostatni_rok": 18.0,
+    "pod_szczytem": -3
+   },
+   "META": {
+    "nazwa": "Meta",
+    "od": "2018-01",
+    "przed_chatgpt": -10.4,
+    "po_chatgpt": 57.3,
+    "razem_po_chatgpt_x": 6.3,
+    "spadek_max": -77,
+    "ostatni_rok": 10.8,
+    "pod_szczytem": -6
+   },
+   "ORCL": {
+    "nazwa": "Oracle",
+    "od": "2018-01",
+    "przed_chatgpt": 15.2,
+    "po_chatgpt": 10.9,
+    "razem_po_chatgpt_x": 1.52,
+    "spadek_max": -71,
+    "ostatni_rok": -38.4,
+    "pod_szczytem": -63
+   },
+   "PLTR": {
+    "nazwa": "Palantir",
+    "od": "2020-09",
+    "przed_chatgpt": -10.3,
+    "po_chatgpt": 126.5,
+    "razem_po_chatgpt_x": 27.75,
+    "spadek_max": -85,
+    "ostatni_rok": 7.2,
+    "pod_szczytem": 0
+   },
+   "CRM": {
+    "nazwa": "Salesforce",
+    "od": "2018-01",
+    "przed_chatgpt": 4.7,
+    "po_chatgpt": -0.0,
+    "razem_po_chatgpt_x": 1.0,
+    "spadek_max": -59,
+    "ostatni_rok": -40.4,
+    "pod_szczytem": -57
+   },
+   "NOW": {
+    "nazwa": "ServiceNow",
+    "od": "2018-01",
+    "przed_chatgpt": 20.3,
+    "po_chatgpt": -0.9,
+    "razem_po_chatgpt_x": 0.96,
+    "spadek_max": -68,
+    "ostatni_rok": -47.4,
+    "pod_szczytem": -66
+   },
+   "ADBE": {
+    "nazwa": "Adobe",
+    "od": "2018-01",
+    "przed_chatgpt": 7.3,
+    "po_chatgpt": -11.6,
+    "razem_po_chatgpt_x": 0.61,
+    "spadek_max": -72,
+    "ostatni_rok": -40.7,
+    "pod_szczytem": -70
+   }
+  },
+  "Europa": {
+   "ASML.AS": {
+    "nazwa": "ASML (Amsterdam)",
+    "od": "2018-01",
+    "przed_chatgpt": 31.3,
+    "po_chatgpt": 23.3,
+    "razem_po_chatgpt_x": 2.34,
+    "spadek_max": -48,
+    "ostatni_rok": 42.3,
+    "pod_szczytem": -26
+   },
+   "IFX.DE": {
+    "nazwa": "Infineon",
+    "od": "2018-01",
+    "przed_chatgpt": 7.6,
+    "po_chatgpt": 12.6,
+    "razem_po_chatgpt_x": 1.62,
+    "spadek_max": -57,
+    "ostatni_rok": 35.1,
+    "pod_szczytem": -44
+   },
+   "STM": {
+    "nazwa": "STMicro",
+    "od": "2018-01",
+    "przed_chatgpt": 12.6,
+    "po_chatgpt": 4.5,
+    "razem_po_chatgpt_x": 1.2,
+    "spadek_max": -67,
+    "ostatni_rok": 73.0,
+    "pod_szczytem": -44
+   }
+  },
+  "ETF-y (fundusze)": {
+   "SMH": {
+    "nazwa": "ETF półprzewodniki SMH",
+    "od": "2018-01",
+    "przed_chatgpt": 18.9,
+    "po_chatgpt": 41.1,
+    "razem_po_chatgpt_x": 4.05,
+    "spadek_max": -45,
+    "ostatni_rok": 23.5,
+    "pod_szczytem": -33
+   },
+   "SOXX": {
+    "nazwa": "ETF półprzewodniki SOXX",
+    "od": "2018-01",
+    "przed_chatgpt": 18.3,
+    "po_chatgpt": 35.0,
+    "razem_po_chatgpt_x": 3.38,
+    "spadek_max": -46,
+    "ostatni_rok": 39.4,
+    "pod_szczytem": -35
+   },
+   "AIQ": {
+    "nazwa": "ETF AI i big data",
+    "od": "2018-05",
+    "przed_chatgpt": 8.7,
+    "po_chatgpt": 28.5,
+    "razem_po_chatgpt_x": 2.77,
+    "spadek_max": -45,
+    "ostatni_rok": 16.4,
+    "pod_szczytem": -15
+   },
+   "BOTZ": {
+    "nazwa": "ETF robotyka i AI",
+    "od": "2018-01",
+    "przed_chatgpt": -1.3,
+    "po_chatgpt": 10.6,
+    "razem_po_chatgpt_x": 1.5,
+    "spadek_max": -56,
+    "ostatni_rok": -12.6,
+    "pod_szczytem": -23
+   },
+   "ROBO": {
+    "nazwa": "ETF robotyka",
+    "od": "2018-01",
+    "przed_chatgpt": 3.8,
+    "po_chatgpt": 10.7,
+    "razem_po_chatgpt_x": 1.51,
+    "spadek_max": -44,
+    "ostatni_rok": 4.8,
+    "pod_szczytem": -19
+   },
+   "XLK": {
+    "nazwa": "ETF technologia USA",
+    "od": "2018-01",
+    "przed_chatgpt": 16.8,
+    "po_chatgpt": 25.8,
+    "razem_po_chatgpt_x": 2.54,
+    "spadek_max": -34,
+    "ostatni_rok": 15.1,
+    "pod_szczytem": -17
+   },
+   "ACWI": {
+    "nazwa": "akcje świata (porównanie)",
+    "od": "2018-01",
+    "przed_chatgpt": 6.7,
+    "po_chatgpt": 15.9,
+    "razem_po_chatgpt_x": 1.83,
+    "spadek_max": -34,
+    "ostatni_rok": 7.9,
+    "pod_szczytem": -6
+   },
+   "SPY": {
+    "nazwa": "S&P 500 (porównanie)",
+    "od": "2018-01",
+    "przed_chatgpt": 11.2,
+    "po_chatgpt": 17.4,
+    "razem_po_chatgpt_x": 1.92,
+    "spadek_max": -34,
+    "ostatni_rok": 8.4,
+    "pod_szczytem": -5
+   }
+  }
+ },
+ "banka_2000": {
+  "Cisco": {
+   "szczyt": "2000-03-27",
+   "spadek": -89,
+   "powrot_do_szczytu": "2021",
+   "dzis_wobec_szczytu_2000": 161
+  },
+  "Intel": {
+   "szczyt": "2000-08-31",
+   "spadek": -82,
+   "powrot_do_szczytu": "2018",
+   "dzis_wobec_szczytu_2000": 34
+  },
+  "Qualcomm": {
+   "szczyt": "2000-01-03",
+   "spadek": -87,
+   "powrot_do_szczytu": "2014",
+   "dzis_wobec_szczytu_2000": 203
+  },
+  "Oracle": {
+   "szczyt": "2000-09-01",
+   "spadek": -84,
+   "powrot_do_szczytu": "2014",
+   "dzis_wobec_szczytu_2000": 228
+  },
+  "Microsoft": {
+   "szczyt": "2000-01-03",
+   "spadek": -69,
+   "powrot_do_szczytu": "2014",
+   "dzis_wobec_szczytu_2000": 1222
+  },
+  "Nasdaq": {
+   "szczyt": "2000-03-10",
+   "spadek": -78,
+   "powrot_do_szczytu": "2015",
+   "dzis_wobec_szczytu_2000": 399
+  }
+ },
+ "chatgpt": "2022-11-30"
+}
