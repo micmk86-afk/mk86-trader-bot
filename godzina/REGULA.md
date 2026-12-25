@@ -11,3 +11,8 @@ porównany z kosztem przyjętym w lab.py. Opis, bez werdyktu.
 **D. Zapas bezpieczeństwa (zapisane przed liczeniem):** 5 000 ścieżek 5-letnich składanych z losowych kawałków historii 2008–2026
 po 3 miesiące (prawdziwe stopy NBP dla gotówki w zł), 500 zł co miesiąc, wyrównanie co miesiąc. Dla 20/25/30/35% akcji: szansa
 spadku > 10%, spadek „1 na 20” (5. percentyl), mediana. Pułap z zapasem = największy udział z szansą spadku > 10% poniżej 5%.
+**F. Koszyk raz w miesiącu: trend 12 m + zmienność (zapisane przed liczeniem, 1 test).** ETF-y: SPY EFA EEM TLT IEF GLD VNQ DBC
+(Yahoo, ceny skorygowane, od wspólnego startu). Koniec miesiąca: biorę tylko te z dodatnim zwrotem z 12 miesięcy, wagi odwrotnie do
+zmienności z 63 dni, cały koszyk skalowany do 10% zmienności rocznej (suma wag maks. 1, reszta gotówka 0%), koszt 0,1% od obrotu.
+Porównanie: 60/40 (SPY/IEF) i równe wagi wszystkich 8, oba wyrównywane co miesiąc z tym samym kosztem.
+Zaliczony, gdy w obu połowach okresu (podział w połowie) zysk roczny ≥ 60/40 i największy spadek mniejszy niż 60/40.
