@@ -50,6 +50,27 @@
    "sredni_R": null,
    "od": null,
    "do": null
+  },
+  "V7": {
+   "nazwa": "połowa na 1R, reszta ze stopem na wejściu",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V8": {
+   "nazwa": "tylko przy wysokim obrocie (RVOL ≥ 2)",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
+  },
+  "V9": {
+   "nazwa": "AI odrzuca słabe sygnały (model z 24.12)",
+   "n": 0,
+   "sredni_R": null,
+   "od": null,
+   "do": null
   }
  }
 }
