@@ -1,0 +1,20 @@
+Kup 1 lipca, sprzedaj 1 grudnia (po kosztach prawdziwego ETF 1%; CFD ok. 3,8%):
+  UNG      gaz ziemny (ETF)                   19 lat:  -10.9% (CFD  -13.7%), wobec S&P  -15.1, na plusie  31%, połowy -23.8/+0.7, najgorzej -58% → nie
+  NG=F     gaz ziemny (kontrakt, odniesienie) 25 lat:  +14.5% (CFD  +11.7%), wobec S&P  +10.7, na plusie  72%, połowy +11.2/+17.5, najgorzej -52% → nie
+  USO      ropa WTI (ETF)                     20 lat:   -7.4% (CFD  -10.1%), wobec S&P  -11.8, na plusie  40%, połowy -10.5/-4.2, najgorzej -66% → nie
+  BNO      ropa Brent (ETF)                   16 lat:   -2.5% (CFD   -5.3%), wobec S&P   -8.7, na plusie  43%, połowy +0.4/-5.4, najgorzej -38% → nie
+  XLE      spółki energetyczne USA            26 lat:   +0.9% (CFD   -1.8%), wobec S&P   -2.3, na plusie  65%, połowy +0.6/+1.3, najgorzej -50% → nie
+  XOP      wydobycie ropy i gazu              20 lat:   -1.8% (CFD   -4.5%), wobec S&P   -6.2, na plusie  60%, połowy -5.3/+1.8, najgorzej -62% → nie
+  VDE      energia (Vanguard)                 21 lat:   +1.5% (CFD   -1.3%), wobec S&P   -3.0, na plusie  66%, połowy +0.4/+2.4, najgorzej -52% → nie
+  XLU      prąd i media USA                   26 lat:   +2.3% (CFD   -0.5%), wobec S&P   -1.0, na plusie  69%, połowy +0.3/+4.2, najgorzej -32% → nie
+  VPU      media (Vanguard)                   22 lat:   +3.2% (CFD   +0.4%), wobec S&P   -1.4, na plusie  72%, połowy +2.0/+4.3, najgorzej -31% → nie
+  KOL      brak danych
+  ICLN     czysta energia                     18 lat:   -3.5% (CFD   -6.3%), wobec S&P   -8.1, na plusie  44%, połowy -16.7/+9.7, najgorzej -67% → nie
+  EXH1.DE  ropa i gaz Europa                  18 lat:   +0.4% (CFD   -2.4%), wobec S&P   -4.2, na plusie  55%, połowy -3.6/+4.4, najgorzej -35% → nie
+  EXH9.DE  media Europa                       18 lat:   -0.9% (CFD   -3.6%), wobec S&P   -5.5, na plusie  66%, połowy -5.4/+3.7, najgorzej -33% → nie
+Średni zwrot w miesiącu (lata na plusie):
+  UNG   sty -3.1(33%)  lut -3.2(33%)  mar -1.6(44%)  kwi +2.2(67%)  maj -0.1(42%)  cze +0.8(37%)  lip -2.7(21%)  sie -0.7(42%)  wrz +0.3(42%)  paź -3.4(37%)  lis -2.8(42%)  gru -8.0(32%)
+  NG=F  sty -6.1(36%)  lut -0.8(44%)  mar +1.5(52%)  kwi +4.1(72%)  maj +1.9(52%)  cze +0.2(44%)  lip -0.5(32%)  sie +0.2(56%)  wrz +8.8(65%)  paź +7.4(65%)  lis +2.4(54%)  gru -5.0(38%)
+  XLE   sty +0.9(48%)  lut +1.4(62%)  mar +1.4(69%)  kwi +3.0(58%)  maj +0.8(50%)  cze -0.0(50%)  lip +0.0(58%)  sie -0.4(50%)  wrz -0.6(54%)  paź +1.1(54%)  lis +1.9(62%)  gru +1.0(62%)
+  XLU   sty -0.1(48%)  lut -1.4(54%)  mar +2.8(81%)  kwi +2.0(81%)  maj +0.9(62%)  cze -0.2(50%)  lip +1.1(65%)  sie +0.5(65%)  wrz -0.0(62%)  paź +1.2(73%)  lis +1.0(62%)  gru +1.1(65%)
+  USO   sty -0.9(37%)  lut +1.8(63%)  mar -0.4(63%)  kwi +0.5(58%)  maj +0.6(40%)  cze +3.3(65%)  lip -0.3(50%)  sie -2.0(35%)  wrz -1.2(40%)  paź -1.3(45%)  lis -3.0(40%)  gru -0.4(55%)

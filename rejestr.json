@@ -259,5 +259,13 @@
   "wynik": "w toku",
   "plik": "swieta_skan/WYNIKI.md",
   "wniosek": "Ocena po sezonie 2027, bez prawdziwych pieniędzy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Energia sezonowo: kup 1 lipca, sprzedaj 1 grudnia (gaz, ropa, spółki energetyczne, prąd, czysta energia; 12 instrumentów)",
+  "prob": 12,
+  "wynik": "nie",
+  "plik": "energia/WYNIKI.md",
+  "wniosek": "Cena gazu rośnie (+14,5%), ale fundusz UNG traci −10,9% przez droższe kontrakty zimowe; spółki i prąd słabiej niż rynek."
  }
 ]
