@@ -29,3 +29,4 @@ Te same 3 okna (10 sesji, 1 miesiąc, 2 miesiące przed 25.12), nadwyżka nad ry
 Wielka Brytania: EWU, GPW: średnia 36 spółek z data-gpw), lata 2000–2025, koszty jak wyżej.
 Koszyk spółek z danego artykułu zaliczony, gdy średnia nadwyżka po kosztach > 0, dolna granica 98,3% przedziału > 0
 i bije rynek w ≥ 60% lat. Dla listy StockWatch liczą się tylko lata 2013–2025, czyli po publikacji.
+Trzecia lista, „ETF-y świąteczne” z wyszukiwarki (Zacks, 25.12.2026): XRT, RTH, ONLN, IBUY, XLY. Te same zasady.
