@@ -247,6 +247,15 @@ def daty_wynikow(sym):
     """Earnings release days from SEC 8-K filings with item 2.02 (generic User-Agent)."""
     if sym in WYNIKI_SEC:
         return WYNIKI_SEC[sym]
+    plik = os.path.join(KAT, "sec_wyniki.json")      # cached for a day: the dates change a few times a year
+    try:
+        zapis = json.load(open(plik))
+    except Exception:
+        zapis = {}
+    dzis = dt.datetime.now(UTC).date().isoformat()
+    if zapis.get("dzien") == dzis and sym in zapis.get("daty", {}):
+        WYNIKI_SEC[sym] = zapis["daty"][sym]
+        return WYNIKI_SEC[sym]
     out = []
     try:
         if not WYNIKI_SEC.get("_cik"):
@@ -261,6 +270,11 @@ def daty_wynikow(sym):
     except Exception as e:
         print("SEC", sym, type(e).__name__)
     WYNIKI_SEC[sym] = out
+    if out:
+        zapis = zapis if zapis.get("dzien") == dzis else {"dzien": dzis, "daty": {}}
+        zapis["daty"][sym] = out
+        os.makedirs(KAT, exist_ok=True)
+        json.dump(zapis, open(plik, "w"))
     return out
 
 
