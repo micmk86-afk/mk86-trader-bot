@@ -31,5 +31,10 @@
 - Losowy bliźniak (24 porównania; po korekcie Bonferroniego trzeba t > 3,1): przechodzą tylko H2 i H5 w opcjach (t 3,4 i 3,3),
   ale obie i tak tracą pieniądze – są tylko mniej złe niż losowe wejście. D2 trend bije losowanie (t ok. 2,4), ale nie po korekcie:
   zostaje „niepewny”, decyduje wynik na żywo do 29.01.2027.
+## Godzina pracy 25.12.2026 (godzina/WYNIKI.md)
+- Cel zmienności: 7 z 7 nowych rynków – mniejsze spadki, Sharpe nie gorszy, zysk zwykle niższy o 0,3–1,6 pkt rocznie.
+- Plan IKE: 25% akcji to największy udział z zapasem (5 000 ścieżek: 2% szans na spadek > 10%); prognoza w bocie 3,0/5,5/8,0% rocznie.
+- Koszyk trend + zmienność raz w miesiącu: ❌ (dobry 2007–2016, słaby 2017–2026).
+- Spread z wykresu dziennego (Corwin-Schultz) zawyża koszty płynnych rynków – nieprzydatny.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.

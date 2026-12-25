@@ -3,7 +3,7 @@
 ## Co w wykresach naprawdę coś znaczyło (z danych, nie z teorii)
 | sygnał z wykresu | wynik w testach |
 |---|---|
-| **zmienność** (rynek mocno się waha → mniej akcji) | jedyny pewny wynik: spadki ok. 1/3 mniejsze, zysk prawie ten sam (duże spółki) |
+| **zmienność** (rynek mocno się waha → mniej akcji) | jedyny pewny wynik: spadki ok. 1/3 mniejsze, zysk nieco niższy; potwierdzone na 7 z 7 nowych rynków (godzina/WYNIKI.md) |
 | **trend długi** (cena nad średnią z 10–12 miesięcy) | chroni w powolnych bessach, w szybkich krachach mniej; zysku zwykle nie dodaje |
 | trend dzienny (SMA20/50) | może coś dawać, niepewne – rozstrzygnie 29.01.2027 |
 | przecięcia średnich, RSI, wybicia, świece 5 min i 1 h | po kosztach brak przewagi; przed kosztami tyle co losowanie |
@@ -28,3 +28,12 @@ Wykres mówi, jak bardzo się chronić, a nie przewiduje jutra.
 3. **Wielkości pozycji ze zmienności:** sygnał na papierze powinien mówić też „ile”, nie tylko „kup”.
 4. **Wyniku na żywo jako jedynej miary:** laboratorium, etf5m i krypto24 zbierają go od 26–28.12; ocena 29.01.2027.
 5. **Prawdziwych danych zamiast przybliżeń:** stopy NBP i inflacja GUS są już w dane/ (sprawdzone: wynik IKE bez zmian).
+
+## Jak sprawdzam (mój proces, poprawiony 25.12.2026)
+1. Reguła w repo przed liczeniem; `python3 narzedzia/sprawdz_rejestr.py` pilnuje, czy tak było (75 z 85 wpisów potwierdzonych w git).
+2. Korekta na wiele prób (Bonferroni) i sprawdzenie po fakcie każdego „zaliczonego”.
+3. Jedna historia to jedna ścieżka: zapas bezpieczeństwa liczę na tysiącach losowo złożonych ścieżek (25% akcji: 2% szans
+   na spadek > 10%, 30%: 6%).
+4. **Przybliżenia sprawdzam pod kątem waluty**: test 2002–2026 dał fałszywy alarm, bo obligacje w dolarach (IEF) w zł straciły 39%
+   przez kurs, a prawdziwe są w złotych. Zanim uwierzę wynikowi, sprawdzam, skąd się wziął.
+5. Prawdziwe dane zamiast pamięci, gdy tylko się da (stopy NBP, inflacja GUS, KID funduszu: ETFBCASH 0,37% rocznie).
