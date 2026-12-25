@@ -49,7 +49,7 @@ jobs:
             git diff --cached --quiet && return 0
             git commit -qm "paper ledger update"
             for i in 1 2 3; do
-              if git pull -q --rebase origin main; then git push -q origin HEAD:main && return 0; else git rebase --abort 2>/dev/null || true; fi
+              if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && return 0; else git rebase --abort 2>/dev/null || true; fi
               sleep 5
             done
             echo "push failed" >&2

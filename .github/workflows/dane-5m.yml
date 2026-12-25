@@ -69,7 +69,14 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "dane 5m: nowa sesja, statystyki spółek"
           for i in 1 2 3; do
-            if git pull -q --rebase origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
             sleep 5
           done
           echo "push failed" >&2; exit 1
+      - name: Alert when the job fails
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 -c "import notify; notify.send('⚠️ Bot – zadanie ${{ github.workflow }} nie powiodło się (${{ github.run_id }}). Sprawdzę i naprawię; Twoje IKE nic nie traci.')" || true
