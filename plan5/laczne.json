@@ -1,0 +1,142 @@
+{
+ "1_okna_5_lat": {
+  "obecny_plan_wyrownywanie": {
+   "okien": 172,
+   "mediana_zl": 33386,
+   "najgorszy_zl": 29838,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -10.9
+  },
+  "obecny_plan_wplaty_do_brakujacej": {
+   "mediana_zl": 33331,
+   "najgorszy_zl": 29762,
+   "okien_ze_spadkiem_ponad_10proc": 23.3,
+   "najwiekszy_spadek_proc": -12.5
+  },
+  "nowy_gotowka_zl": {
+   "mediana_zl": 33951,
+   "najgorszy_zl": 30737,
+   "okien_ze_spadkiem_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -8.5
+  },
+  "nowy_stopy_minus_1pkt": {
+   "mediana_zl": 33581,
+   "najgorszy_zl": 30422,
+   "okien_ze_spadkiem_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -8.9
+  },
+  "nowy_stopy_plus_1pkt": {
+   "mediana_zl": 34257,
+   "najgorszy_zl": 31035,
+   "okien_ze_spadkiem_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -8.3
+  }
+ },
+ "2_lata_kryzysu": {
+  "2008": {
+   "obecny": {
+    "koniec_zl": 32576,
+    "najwiekszy_spadek_proc": -7.4
+   },
+   "nowy": {
+    "koniec_zl": 30694,
+    "najwiekszy_spadek_proc": -7.0
+   }
+  },
+  "2011": {
+   "obecny": {
+    "koniec_zl": 33634,
+    "najwiekszy_spadek_proc": -3.0
+   },
+   "nowy": {
+    "koniec_zl": 32628,
+    "najwiekszy_spadek_proc": -2.2
+   }
+  },
+  "2015": {
+   "obecny": {
+    "koniec_zl": 30813,
+    "najwiekszy_spadek_proc": -3.5
+   },
+   "nowy": {
+    "koniec_zl": 31041,
+    "najwiekszy_spadek_proc": -4.1
+   }
+  },
+  "2018": {
+   "obecny": {
+    "koniec_zl": 30247,
+    "najwiekszy_spadek_proc": -3.7
+   },
+   "nowy": {
+    "koniec_zl": 30116,
+    "najwiekszy_spadek_proc": -3.2
+   }
+  },
+  "2020": {
+   "obecny": {
+    "koniec_zl": 33138,
+    "najwiekszy_spadek_proc": -5.8
+   },
+   "nowy": {
+    "koniec_zl": 32235,
+    "najwiekszy_spadek_proc": -6.9
+   }
+  },
+  "2022": {
+   "obecny": {
+    "koniec_zl": 27773,
+    "najwiekszy_spadek_proc": -9.4
+   },
+   "nowy": {
+    "koniec_zl": 28129,
+    "najwiekszy_spadek_proc": -7.4
+   }
+  }
+ },
+ "3_trzydziesci_lat_gotowka_zl": {
+  "stale_25_akcji": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 433724,
+   "zly_1_na_10_zl": 369053,
+   "dobry_1_na_10_zl": 516607,
+   "najwiekszy_spadek_mediana_proc": -7.9
+  },
+  "stale_60_akcji": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 787888,
+   "zly_1_na_10_zl": 544233,
+   "dobry_1_na_10_zl": 1108752,
+   "najwiekszy_spadek_mediana_proc": -19.7
+  },
+  "malejaco_80_do_20": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 584221,
+   "zly_1_na_10_zl": 455314,
+   "dobry_1_na_10_zl": 774773,
+   "najwiekszy_spadek_mediana_proc": -20.2
+  }
+ },
+ "4_IKE_IKZE_6000_rocznie_30_lat": {
+  "zwrot_4.4_stawka_12": {
+   "calosc_IKE": 375737,
+   "polowa_IKZE": 378184,
+   "calosc_IKZE": 380631
+  },
+  "zwrot_4.4_stawka_32": {
+   "calosc_IKE": 375737,
+   "polowa_IKZE": 413574,
+   "calosc_IKZE": 451412
+  },
+  "zwrot_7.0_stawka_12": {
+   "calosc_IKE": 606438,
+   "polowa_IKZE": 609762,
+   "calosc_IKZE": 613086
+  },
+  "zwrot_7.0_stawka_32": {
+   "calosc_IKE": 606438,
+   "polowa_IKZE": 665839,
+   "calosc_IKZE": 725239
+  }
+ }
+}

@@ -611,5 +611,13 @@
   "wynik": "opis",
   "plik": "plan5/WYNIKI.md",
   "wniosek": "Przekroczenia limitu 10% wynikały z kursu euro w XEON: gotówka w zł daje 0% okien >10% (przybliżone stopy NBP); IKZE przy 32% wyraźnie lepsze."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Obliczenia łączne: plan z gotówką w zł (ETFBCASH), wrażliwość stóp, lata kryzysu, 30 lat, IKE/IKZE 6000 zł rocznie",
+  "prob": 0,
+  "wynik": "opis",
+  "plik": "plan5/WYNIKI_LACZNE.md",
+  "wniosek": "Gotówka w zł: 0% okien >10% spadku przy medianie 33 951 zł (także przy stopach −1 pkt); IKZE przy PIT 32% +20% po 30 latach, przy 12% ok. +1%."
  }
 ]
