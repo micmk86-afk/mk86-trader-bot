@@ -16,3 +16,7 @@ spadku > 10%, spadek „1 na 20” (5. percentyl), mediana. Pułap z zapasem = n
 zmienności z 63 dni, cały koszyk skalowany do 10% zmienności rocznej (suma wag maks. 1, reszta gotówka 0%), koszt 0,1% od obrotu.
 Porównanie: 60/40 (SPY/IEF) i równe wagi wszystkich 8, oba wyrównywane co miesiąc z tym samym kosztem.
 Zaliczony, gdy w obu połowach okresu (podział w połowie) zysk roczny ≥ 60/40 i największy spadek mniejszy niż 60/40.
+**G. Dłuższa historia 2002–2026 (zapisane przed liczeniem).** Akcje: SPY (USA jako przybliżenie świata, ceny skorygowane) w zł po kursie
+USD/PLN NBP; obligacje: IEF w zł (to samo przybliżenie co w ike_historia/symulacja2.py); gotówka w zł: stopa NBP − 0,3%.
+Okna 5-letnie co miesiąc, 500 zł, wyrównanie co miesiąc, 20/25/30% akcji. Miara: okna ze spadkiem > 10%, największy spadek, mediana.
+Uwaga z góry: SPY to nie świat, a IEF w zł to nie polskie obligacje – to test warunków skrajnych, nie dokładna symulacja.
