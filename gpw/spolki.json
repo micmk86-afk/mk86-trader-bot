@@ -1,0 +1,1338 @@
+{
+"zrodlo": "bankier.pl/gielda/notowania/akcje (25.12.2026) + Yahoo search",
+"spolki": {
+"4MASS": {
+"ticker": "4MS.WA",
+"nazwa": "4MASS Spólka Akcyjna"
+},
+"ADATEX": {
+"ticker": "ADX.WA",
+"nazwa": "Adatex S.A."
+},
+"ADIUVO": {
+"ticker": "ADV.WA",
+"nazwa": "Adiuvo Investments S.A."
+},
+"AGORA": {
+"ticker": "AGO.WA",
+"nazwa": "Agora S.A."
+},
+"AGROTON": {
+"ticker": "AGT.WA",
+"nazwa": "Agroton Public Limited"
+},
+"AILLERON": {
+"ticker": "ALL.WA",
+"nazwa": "Ailleron S.A."
+},
+"ALIOR": {
+"ticker": "ALR.WA",
+"nazwa": "Alior Bank S.A."
+},
+"ALLEGRO": {
+"ticker": "ALE.WA",
+"nazwa": "Allegro.eu S.A."
+},
+"ALTUS": {
+"ticker": "ALI.WA",
+"nazwa": "Altus S.A."
+},
+"AMBRA": {
+"ticker": "AMB.WA",
+"nazwa": "Ambra S.A."
+},
+"AMICA": {
+"ticker": "AMC.WA",
+"nazwa": "Amica S.A."
+},
+"AMREST": {
+"ticker": "EAT.WA",
+"nazwa": "AmRest Holdings SE"
+},
+"ANSWEAR": {
+"ticker": "ANR.WA",
+"nazwa": "Answear.com S.A."
+},
+"APATOR": {
+"ticker": "APT.WA",
+"nazwa": "Apator S.A."
+},
+"APLISENS": {
+"ticker": "APN.WA",
+"nazwa": "Aplisens S.A."
+},
+"ARCHICOM": {
+"ticker": "ARH.WA",
+"nazwa": "Archicom S.A."
+},
+"ARLEN": {
+"ticker": "ARL.WA",
+"nazwa": "Arlen S.A."
+},
+"ARTIFEX": {
+"ticker": "ART.WA",
+"nazwa": "Artifex Mundi S.A."
+},
+"ASBIS": {
+"ticker": "ASB.WA",
+"nazwa": "ASBISc Enterprises Plc"
+},
+"ASTARTA": {
+"ticker": "AST.WA",
+"nazwa": "Astarta Holding PLC"
+},
+"ATAL": {
+"ticker": "1AT.WA",
+"nazwa": "Atal S.A."
+},
+"ATENDE": {
+"ticker": "ATD.WA",
+"nazwa": "Atende S.A."
+},
+"ATLANTIS": {
+"ticker": "ATS.WA",
+"nazwa": "Atlantis SE"
+},
+"ATREM": {
+"ticker": "ATR.WA",
+"nazwa": "Atrem S.A."
+},
+"BENEFIT": {
+"ticker": "BFT.WA",
+"nazwa": "Benefit Systems S.A."
+},
+"BETACOM": {
+"ticker": "BCM.WA",
+"nazwa": "Betacom S.A."
+},
+"BIOCELTIX": {
+"ticker": "BCX.WA",
+"nazwa": "Bioceltix S.A."
+},
+"BIOMAXIMA": {
+"ticker": "BMX.WA",
+"nazwa": "BioMaxima S.A."
+},
+"BIOTON": {
+"ticker": "BIO.WA",
+"nazwa": "BIOTON S.A."
+},
+"BLOOBER": {
+"ticker": "BLO.WA",
+"nazwa": "Bloober Team SA"
+},
+"BOGDANKA": {
+"ticker": "LWB.WA",
+"nazwa": "Lubelski Wegiel Bogdanka S.A."
+},
+"BOOMBIT": {
+"ticker": "BBT.WA",
+"nazwa": "BoomBit S.A."
+},
+"BORYSZEW": {
+"ticker": "BRS.WA",
+"nazwa": "Boryszew S.A."
+},
+"BOWIM": {
+"ticker": "BOW.WA",
+"nazwa": "Bowim S.A."
+},
+"BUDIMEX": {
+"ticker": "BDX.WA",
+"nazwa": "Budimex SA"
+},
+"BUMECH": {
+"ticker": "BMC.WA",
+"nazwa": "Bumech S.A."
+},
+"CAPITEA": {
+"ticker": "CAP.WA",
+"nazwa": "Capitea S.A."
+},
+"CASPAR": {
+"ticker": "CSR.WA",
+"nazwa": "Caspar Asset Management S.A."
+},
+"CAVATINA": {
+"ticker": "CAV.WA",
+"nazwa": "Cavatina Holding Spólka Akcyjna"
+},
+"CDRL": {
+"ticker": "CDL.WA",
+"nazwa": "CDRL S.A."
+},
+"CEZ": {
+"ticker": "CEZ.WA",
+"nazwa": "CEZ, a. s."
+},
+"COGNOR": {
+"ticker": "COG.WA",
+"nazwa": "Cognor Holding S.A."
+},
+"COMPERIA": {
+"ticker": "CPL.WA",
+"nazwa": "Comperia.pl S.A."
+},
+"COMPREMUM": {
+"ticker": "CPR.WA",
+"nazwa": "Compremum S.A."
+},
+"CORMAY": {
+"ticker": "CRM.WA",
+"nazwa": "PZ Cormay S.A."
+},
+"CREOTECH": {
+"ticker": "CRI.WA",
+"nazwa": "Creotech Instruments S.A."
+},
+"DADELO": {
+"ticker": "DAD.WA",
+"nazwa": "Dadelo S.A."
+},
+"DATAWALK": {
+"ticker": "DAT.WA",
+"nazwa": "DataWalk S.A."
+},
+"DEBICA": {
+"ticker": "DBC.WA",
+"nazwa": "Tire Company Debica S.A."
+},
+"DEKPOL": {
+"ticker": "DEK.WA",
+"nazwa": "Dekpol S.A."
+},
+"DELKO": {
+"ticker": "DEL.WA",
+"nazwa": "Delko S.A."
+},
+"DEVELIA": {
+"ticker": "DVL.WA",
+"nazwa": "Develia S.A."
+},
+"DIGITREE": {
+"ticker": "DTR.WA",
+"nazwa": "Digitree Group S.A."
+},
+"EFEKT": {
+"ticker": "EFK.WA",
+"nazwa": "Korporacja Gospodarcza efekt S.A."
+},
+"ELEKTROTI": {
+"ticker": "ELT.WA",
+"nazwa": "Elektrotim S.A."
+},
+"ELKOP": {
+"ticker": "EKP.WA",
+"nazwa": "Elkop Estonia SE"
+},
+"ENEA": {
+"ticker": "ENA.WA",
+"nazwa": "ENEA S.A."
+},
+"ENERGOINS": {
+"ticker": "ENI.WA",
+"nazwa": "Energoinstal S.A."
+},
+"EQUNICO": {
+"ticker": "EQU.WA",
+"nazwa": "Equnico SE"
+},
+"ERBUD": {
+"ticker": "ERB.WA",
+"nazwa": "Erbud S.A."
+},
+"ESOTIQ": {
+"ticker": "EAH.WA",
+"nazwa": "ESOTIQ & Henderson S.A."
+},
+"EUROCASH": {
+"ticker": "EUR.WA",
+"nazwa": "Eurocash S.A."
+},
+"EUROHOLD": {
+"ticker": "EHG.WA",
+"nazwa": "Eurohold Bulgaria AD"
+},
+"EUROTEL": {
+"ticker": "ETL.WA",
+"nazwa": "Eurotel S.A."
+},
+"FABRITY": {
+"ticker": "FAB.WA",
+"nazwa": "Fabrity S.A."
+},
+"FASING": {
+"ticker": "FSG.WA",
+"nazwa": "Fabryki Sprzetu i Narzedzi Górniczych Grupa Kapitalowa FASING S.A."
+},
+"FEERUM": {
+"ticker": "FEE.WA",
+"nazwa": "Feerum S.A."
+},
+"FERRO": {
+"ticker": "FRO.WA",
+"nazwa": "FERRO S.A."
+},
+"FOODHUB": {
+"ticker": "FHB.WA",
+"nazwa": "FoodHub Spolka Akcyjna"
+},
+"GENOMTEC": {
+"ticker": "GMT.WA",
+"nazwa": "Genomtec S.A."
+},
+"GOBARTO": {
+"ticker": "GOB.WA",
+"nazwa": "Gobarto S.A."
+},
+"GPW": {
+"ticker": "GPW.WA",
+"nazwa": "Gielda Papierów Wartosciowych w Warszawie S.A."
+},
+"GREENX": {
+"ticker": "GRX.WA",
+"nazwa": "GreenX Metals Limited"
+},
+"GRODNO": {
+"ticker": "GRN.WA",
+"nazwa": "Grodno Spólka Akcyjna"
+},
+"HANDLOWY": {
+"ticker": "BHW.WA",
+"nazwa": "Bank Handlowy w Warszawie S.A."
+},
+"HARPER": {
+"ticker": "HRP.WA",
+"nazwa": "Harper Hygienics S.A."
+},
+"HERKULES": {
+"ticker": "HRS.WA",
+"nazwa": "Herkules S.A."
+},
+"HUUUGE": {
+"ticker": "HUG.WA",
+"nazwa": "Huuuge, Inc."
+},
+"HYDROTOR": {
+"ticker": "HDR.WA",
+"nazwa": "Przedsiebiorstwo Hydrauliki Silowej HYDROTOR S.A."
+},
+"IFIRMA": {
+"ticker": "IFI.WA",
+"nazwa": "Ifirma SA"
+},
+"IMMOBILE": {
+"ticker": "GKI.WA",
+"nazwa": "Grupa Kapitalowa IMMOBILE S.A."
+},
+"IMPERIO": {
+"ticker": "IMP.WA",
+"nazwa": "Imperio Alternatywna Spolka Inwestycyjna S.A."
+},
+"INPRO": {
+"ticker": "INP.WA",
+"nazwa": "Inpro S.A."
+},
+"INTERBUD": {
+"ticker": "ITB.WA",
+"nazwa": "Interbud-Lublin S.A."
+},
+"INTROL": {
+"ticker": "INL.WA",
+"nazwa": "Introl S.A."
+},
+"IPOPEMA": {
+"ticker": "IPE.WA",
+"nazwa": "IPOPEMA Securities S.A."
+},
+"IZOLACJA": {
+"ticker": "IZO.WA",
+"nazwa": "Izolacja Jarocin Spolka Akcyjna"
+},
+"IZOSTAL": {
+"ticker": "IZS.WA",
+"nazwa": "Izostal S.A."
+},
+"JRH": {
+"ticker": "JRH.WA",
+"nazwa": "JR Holding ASI S.A."
+},
+"KCI": {
+"ticker": "KCI.WA",
+"nazwa": "KCI Spolka Akcyjna"
+},
+"KETY": {
+"ticker": "KTY.WA",
+"nazwa": "Grupa Kety S.A."
+},
+"KGHM": {
+"ticker": "KGH.WA",
+"nazwa": "KGHM Polska Miedz S.A."
+},
+"KOGENERA": {
+"ticker": "KGN.WA",
+"nazwa": "Zespól Elektrocieplowni Wroclawskich KOGENERACJA S.A."
+},
+"KOMPAP": {
+"ticker": "KMP.WA",
+"nazwa": "Przedsiebiorstwo Produkcyjno - Handlowe KOMPAP S.A."
+},
+"KOMPUTRON": {
+"ticker": "KOM.WA",
+"nazwa": "Komputronik S.A."
+},
+"KRAKCHEM": {
+"ticker": "KCH.WA",
+"nazwa": "Krakchemia S.A."
+},
+"KRKA": {
+"ticker": "KRK.WA",
+"nazwa": "Krka, d. d."
+},
+"KRUK": {
+"ticker": "KRU.WA",
+"nazwa": "KRUK Spólka Akcyjna"
+},
+"LARQ": {
+"ticker": "LRQ.WA",
+"nazwa": "Larq S.A."
+},
+"LENA": {
+"ticker": "LEN.WA",
+"nazwa": "Lena Lighting S.A."
+},
+"LENTEX": {
+"ticker": "LTX.WA",
+"nazwa": "Lentex S.A."
+},
+"LIBET": {
+"ticker": "LBT.WA",
+"nazwa": "Libet S.A."
+},
+"LOKUM": {
+"ticker": "LKD.WA",
+"nazwa": "Lokum Deweloper S.A."
+},
+"LPP": {
+"ticker": "LPP.WA",
+"nazwa": "LPP SA"
+},
+"LUBAWA": {
+"ticker": "LBW.WA",
+"nazwa": "Lubawa S.A."
+},
+"MABION": {
+"ticker": "MAB.WA",
+"nazwa": "Mabion S.A."
+},
+"MANGATA": {
+"ticker": "MGT.WA",
+"nazwa": "Mangata Holding S.A."
+},
+"MARVIPOL": {
+"ticker": "MVP.WA",
+"nazwa": "Marvipol Development S.A."
+},
+"MAXCOM": {
+"ticker": "MXC.WA",
+"nazwa": "Maxcom S.A."
+},
+"MBANK": {
+"ticker": "MBK.WA",
+"nazwa": "mBank S.A."
+},
+"MCR": {
+"ticker": "MCR.WA",
+"nazwa": "mcr Spolka Akcyjna"
+},
+"MEDICALG": {
+"ticker": "MDG.WA",
+"nazwa": "Medicalgorithmics S.A."
+},
+"MEDINICE": {
+"ticker": "ICE.WA",
+"nazwa": "Medinice S.A."
+},
+"MEGARON": {
+"ticker": "MEG.WA",
+"nazwa": "Megaron S.A."
+},
+"MENNICA": {
+"ticker": "MNC.WA",
+"nazwa": "Mennica Polska S.A."
+},
+"MERCATOR": {
+"ticker": "MRC.WA",
+"nazwa": "Mercator Medical S.A."
+},
+"MFO": {
+"ticker": "MFO.WA",
+"nazwa": "MFO S.A."
+},
+"MILLENNIUM": {
+"ticker": "MIL.WA",
+"nazwa": "Bank Millennium S.A."
+},
+"MIRACULUM": {
+"ticker": "MIR.WA",
+"nazwa": "Miraculum S.A."
+},
+"MIRBUD": {
+"ticker": "MRB.WA",
+"nazwa": "Mirbud S.A."
+},
+"MODIVO": {
+"ticker": "MDV.WA",
+"nazwa": "Modivo S.A."
+},
+"MOLECURE": {
+"ticker": "MOC.WA",
+"nazwa": "Molecure S.A."
+},
+"MONNARI": {
+"ticker": "MON.WA",
+"nazwa": "Monnari Trade S.A."
+},
+"MULTIQURE": {
+"ticker": "MQR.WA",
+"nazwa": "MultiQure S.A."
+},
+"MURAPOL": {
+"ticker": "MUR.WA",
+"nazwa": "Murapol S.A."
+},
+"MUZA": {
+"ticker": "MZA.WA",
+"nazwa": "Muza S.A."
+},
+"NANOGROUP": {
+"ticker": "NNG.WA",
+"nazwa": "NanoGroup S.A."
+},
+"NEUCA": {
+"ticker": "NEU.WA",
+"nazwa": "NEUCA S.A."
+},
+"NEWAG": {
+"ticker": "NWG.WA",
+"nazwa": "Newag S.A."
+},
+"NEXITY": {
+"ticker": "NXG.WA",
+"nazwa": "Nexity Global S.A."
+},
+"NOCTILUCA": {
+"ticker": "NCL.WA",
+"nazwa": "NOCTILUCA SPÓLKA AKCYJNA"
+},
+"NOVATURAS": {
+"ticker": "NTU.WA",
+"nazwa": "Novaturas AB"
+},
+"NOVITA": {
+"ticker": "NVT.WA",
+"nazwa": "Novita S.A."
+},
+"NWAI": {
+"ticker": "NWA.WA",
+"nazwa": "NWAI Dom Maklerski S.A."
+},
+"ODLEWNIE": {
+"ticker": "ODL.WA",
+"nazwa": "Odlewnie Polskie S.A."
+},
+"ONDE": {
+"ticker": "OND.WA",
+"nazwa": "Onde S.A."
+},
+"ONESANO": {
+"ticker": "ONO.WA",
+"nazwa": "onesano S.A."
+},
+"OPONEO.PL": {
+"ticker": "OPN.WA",
+"nazwa": "Oponeo.pl S.A."
+},
+"OPTEAM": {
+"ticker": "OPM.WA",
+"nazwa": "OPTeam Spólka Akcyjna"
+},
+"PASSUS": {
+"ticker": "PAS.WA",
+"nazwa": "Passus S.A."
+},
+"PATENTUS": {
+"ticker": "PAT.WA",
+"nazwa": "Patentus S.A."
+},
+"PEKABEX": {
+"ticker": "PBX.WA",
+"nazwa": "Pekabex S.A."
+},
+"PEPCO": {
+"ticker": "PCO.WA",
+"nazwa": "Pepco Group N.V."
+},
+"PEPEES": {
+"ticker": "PPS.WA",
+"nazwa": "Pepees S.A."
+},
+"PHARMENA": {
+"ticker": "PHR.WA",
+"nazwa": "Pharmena S.A."
+},
+"PHN": {
+"ticker": "PHN.WA",
+"nazwa": "Polski Holding Nieruchomosci S.A."
+},
+"PLAYWAY": {
+"ticker": "PLW.WA",
+"nazwa": "PlayWay S.A."
+},
+"PMPG": {
+"ticker": "PGM.WA",
+"nazwa": "PMPG Polskie Media SA"
+},
+"POLICE": {
+"ticker": "PCE.WA",
+"nazwa": "Grupa Azoty Zaklady Chemiczne Police S.A."
+},
+"POLTREG": {
+"ticker": "PTG.WA",
+"nazwa": "Poltreg S.A."
+},
+"POLWAX": {
+"ticker": "PWX.WA",
+"nazwa": "Polwax S.A."
+},
+"PROCHEM": {
+"ticker": "PRM.WA",
+"nazwa": "Prochem S.A."
+},
+"PROTEKTOR": {
+"ticker": "PRT.WA",
+"nazwa": "Protektor S.A."
+},
+"PULAWY": {
+"ticker": "ZAP.WA",
+"nazwa": "Zaklady Azotowe Pulawy S.A."
+},
+"PZU": {
+"ticker": "PZU.WA",
+"nazwa": "Powszechny Zaklad Ubezpieczen SA"
+},
+"QUERCUS": {
+"ticker": "QRS.WA",
+"nazwa": "Quercus TFI S.A."
+},
+"RAFAMET": {
+"ticker": "RAF.WA",
+"nazwa": "Fabryka Obrabiarek RAFAMET S.A."
+},
+"RAWLPLUG": {
+"ticker": "RWL.WA",
+"nazwa": "Rawlplug S.A."
+},
+"REINHOLD": {
+"ticker": "RHD.WA",
+"nazwa": "Reinhold Europe AB (publ)"
+},
+"REINO": {
+"ticker": "RNC.WA",
+"nazwa": "REINO Capital S.A."
+},
+"RELPOL": {
+"ticker": "RLP.WA",
+"nazwa": "Relpol S.A."
+},
+"REMAK": {
+"ticker": "RMK.WA",
+"nazwa": "Remak-Energomontaz S.A."
+},
+"RENDER": {
+"ticker": "RND.WA",
+"nazwa": "Render Cube S.A."
+},
+"ROBYG": {
+"ticker": "ROB.WA",
+"nazwa": "Robyg S.A."
+},
+"ROPCZYCE": {
+"ticker": "RPC.WA",
+"nazwa": "Zaklady Magnezytowe ROPCZYCE S.A."
+},
+"RYVU": {
+"ticker": "RVU.WA",
+"nazwa": "Ryvu Therapeutics S.A."
+},
+"SANOK": {
+"ticker": "SNK.WA",
+"nazwa": "Sanok Rubber Company Spólka Akcyjna"
+},
+"SANWIL": {
+"ticker": "SNW.WA",
+"nazwa": "Sanwil Holding Spólka Akcyjna"
+},
+"SATIS": {
+"ticker": "STS.WA",
+"nazwa": "Satis Group S.A."
+},
+"SCANWAY": {
+"ticker": "SCW.WA",
+"nazwa": "Scanway S.A."
+},
+"SEKO": {
+"ticker": "SEK.WA",
+"nazwa": "Seko S.A."
+},
+"SELVITA": {
+"ticker": "SLV.WA",
+"nazwa": "Selvita S.A."
+},
+"SFINKS": {
+"ticker": "SFS.WA",
+"nazwa": "Sfinks Polska S.A."
+},
+"SILVANO": {
+"ticker": "SFG.WA",
+"nazwa": "AS Silvano Fashion Group"
+},
+"SIMFABRIC": {
+"ticker": "SIM.WA",
+"nazwa": "SimFabric S.A."
+},
+"SKARBIEC": {
+"ticker": "SKH.WA",
+"nazwa": "Skarbiec Holding S.A."
+},
+"SNIEZKA": {
+"ticker": "SKA.WA",
+"nazwa": "Fabryka Farb i Lakierów Sniezka SA"
+},
+"SONEL": {
+"ticker": "SON.WA",
+"nazwa": "Sonel S.A."
+},
+"SOPHARMA": {
+"ticker": "SPH.WA",
+"nazwa": "Sopharma AD"
+},
+"SPYROSOFT": {
+"ticker": "SPR.WA",
+"nazwa": "Spyrosoft Spólka Akcyjna"
+},
+"STALEXP": {
+"ticker": "STX.WA",
+"nazwa": "Stalexport Autostrady S.A."
+},
+"STALPROD": {
+"ticker": "STP.WA",
+"nazwa": "Stalprodukt S.A."
+},
+"STALPROFI": {
+"ticker": "STF.WA",
+"nazwa": "Stalprofil S.A."
+},
+"STARHEDGE": {
+"ticker": "SHG.WA",
+"nazwa": "Starhedge S.A."
+},
+"SUNEX": {
+"ticker": "SNX.WA",
+"nazwa": "Sunex S.A."
+},
+"SYGNITY": {
+"ticker": "SGN.WA",
+"nazwa": "Sygnity S.A."
+},
+"SYN2BIO": {
+"ticker": "S2B.WA",
+"nazwa": "Syn2bio S.A."
+},
+"SYNEKTIK": {
+"ticker": "SNT.WA",
+"nazwa": "Synektik Spólka Akcyjna"
+},
+"TALEX": {
+"ticker": "TLX.WA",
+"nazwa": "Talex S.A."
+},
+"TARCZYNSKI": {
+"ticker": "TAR.WA",
+"nazwa": "Tarczynski S.A."
+},
+"TATRY": {
+"ticker": "TMR.WA",
+"nazwa": "Tatry mountain resorts, a.s."
+},
+"TENDERHUT": {
+"ticker": "THG.WA",
+"nazwa": "TenderHut S.A."
+},
+"TESGAS": {
+"ticker": "TSG.WA",
+"nazwa": "Tesgas S.A."
+},
+"TORPOL": {
+"ticker": "TOR.WA",
+"nazwa": "Torpol S.A."
+},
+"TOYA": {
+"ticker": "TOA.WA",
+"nazwa": "TOYA S.A."
+},
+"TRAKCJA": {
+"ticker": "TRK.WA",
+"nazwa": "Trakcja S.A."
+},
+"ULMA": {
+"ticker": "ULM.WA",
+"nazwa": "ULMA Construccion Polska S.A."
+},
+"UNFOLD": {
+"ticker": "UNF.WA",
+"nazwa": "Unfold.vc ASI S.A."
+},
+"UNIBEP": {
+"ticker": "UNI.WA",
+"nazwa": "UNIBEP S.A."
+},
+"UNIMOT": {
+"ticker": "UNT.WA",
+"nazwa": "Unimot S.A."
+},
+"URTESTE": {
+"ticker": "URT.WA",
+"nazwa": "Urteste S.A."
+},
+"VERCOM": {
+"ticker": "VRC.WA",
+"nazwa": "Vercom S.A."
+},
+"VINDEXUS": {
+"ticker": "VIN.WA",
+"nazwa": "Gielda Praw Majatkowych Vindexus Spolka Akcyjna"
+},
+"VIVID": {
+"ticker": "VVD.WA",
+"nazwa": "Vivid Games S.A."
+},
+"VOTUM": {
+"ticker": "VOT.WA",
+"nazwa": "Votum S.A."
+},
+"VOXEL": {
+"ticker": "VOX.WA",
+"nazwa": "Voxel S.A."
+},
+"VRG": {
+"ticker": "VRG.WA",
+"nazwa": "VRG S.A."
+},
+"WARIMPEX": {
+"ticker": "WXF.WA",
+"nazwa": "Warimpex Finanz- und Beteiligungs AG"
+},
+"WASKO": {
+"ticker": "WAS.WA",
+"nazwa": "Wasko S.A."
+},
+"WAWEL": {
+"ticker": "WWL.WA",
+"nazwa": "Wawel S.A."
+},
+"WIELTON": {
+"ticker": "WLT.WA",
+"nazwa": "Wielton S.A."
+},
+"WIKANA": {
+"ticker": "WIK.WA",
+"nazwa": "Wikana S.A."
+},
+"WIRTUALNA": {
+"ticker": "WPL.WA",
+"nazwa": "Wirtualna Polska Holding S.A."
+},
+"WITTCHEN": {
+"ticker": "WTN.WA",
+"nazwa": "Wittchen S.A."
+},
+"XPLUS": {
+"ticker": "XPL.WA",
+"nazwa": "Xplus S.A."
+},
+"XTB": {
+"ticker": "XTB.WA",
+"nazwa": "XTB S.A."
+},
+"XTPL": {
+"ticker": "XTP.WA",
+"nazwa": "XTPL S.A."
+},
+"YANOSIK": {
+"ticker": "YAN.WA",
+"nazwa": "Yanosik S.A."
+},
+"YARRL": {
+"ticker": "YRL.WA",
+"nazwa": "yarrl S.A."
+},
+"ZABKA": {
+"ticker": "ZAB.WA",
+"nazwa": "Zabka Group S.A."
+},
+"ZAMET": {
+"ticker": "ZMT.WA",
+"nazwa": "Zamet S.A."
+},
+"ZREMB": {
+"ticker": "ZRE.WA",
+"nazwa": "Zaklad Budowy Maszyn ZREMB - Chojnice S.A."
+},
+"ZUE": {
+"ticker": "ZUE.WA",
+"nazwa": "ZUE S.A."
+},
+"11BIT": {
+"ticker": "11B.WA",
+"nazwa": "11BIT (ręcznie)"
+},
+"ACTION": {
+"ticker": "ACT.WA",
+"nazwa": "ACTION (ręcznie)"
+},
+"ARCTIC": {
+"ticker": "ATC.WA",
+"nazwa": "ARCTIC (ręcznie)"
+},
+"ASSECOBS": {
+"ticker": "ABS.WA",
+"nazwa": "ASSECOBS (ręcznie)"
+},
+"ASSECOPOL": {
+"ticker": "ACP.WA",
+"nazwa": "ASSECOPOL (ręcznie)"
+},
+"ASSECOSEE": {
+"ticker": "ASE.WA",
+"nazwa": "ASSECOSEE (ręcznie)"
+},
+"ATMGRUPA": {
+"ticker": "ATG.WA",
+"nazwa": "ATMGRUPA (ręcznie)"
+},
+"AUTOPARTN": {
+"ticker": "APR.WA",
+"nazwa": "AUTOPARTN (ręcznie)"
+},
+"BEST": {
+"ticker": "BST.WA",
+"nazwa": "BEST (ręcznie)"
+},
+"BNPPPL": {
+"ticker": "BNP.WA",
+"nazwa": "BNPPPL (ręcznie)"
+},
+"BOS": {
+"ticker": "BOS.WA",
+"nazwa": "BOS (ręcznie)"
+},
+"CDPROJEKT": {
+"ticker": "CDR.WA",
+"nazwa": "CDPROJEKT (ręcznie)"
+},
+"CIGAMES": {
+"ticker": "CIG.WA",
+"nazwa": "CIGAMES (ręcznie)"
+},
+"CLNPHARMA": {
+"ticker": "CLN.WA",
+"nazwa": "CLNPHARMA (ręcznie)"
+},
+"COMP": {
+"ticker": "CMP.WA",
+"nazwa": "COMP (ręcznie)"
+},
+"CYFRPLSAT": {
+"ticker": "CPS.WA",
+"nazwa": "CYFRPLSAT (ręcznie)"
+},
+"DECORA": {
+"ticker": "DEC.WA",
+"nazwa": "DECORA (ręcznie)"
+},
+"DINOPL": {
+"ticker": "DNP.WA",
+"nazwa": "DINOPL (ręcznie)"
+},
+"DOMDEV": {
+"ticker": "DOM.WA",
+"nazwa": "DOMDEV (ręcznie)"
+},
+"ECHO": {
+"ticker": "ECH.WA",
+"nazwa": "ECHO (ręcznie)"
+},
+"ENERGA": {
+"ticker": "ENG.WA",
+"nazwa": "ENERGA (ręcznie)"
+},
+"ENTER": {
+"ticker": "ENT.WA",
+"nazwa": "ENTER (ręcznie)"
+},
+"ERG": {
+"ticker": "ERG.WA",
+"nazwa": "ERG (ręcznie)"
+},
+"FORTE": {
+"ticker": "FTE.WA",
+"nazwa": "FORTE (ręcznie)"
+},
+"GRUPAAZOTY": {
+"ticker": "ATT.WA",
+"nazwa": "GRUPAAZOTY (ręcznie)"
+},
+"GRUPRACUJ": {
+"ticker": "GPP.WA",
+"nazwa": "GRUPRACUJ (ręcznie)"
+},
+"GTC": {
+"ticker": "GTC.WA",
+"nazwa": "GTC (ręcznie)"
+},
+"INGBSK": {
+"ticker": "ING.WA",
+"nazwa": "INGBSK (ręcznie)"
+},
+"INSTALKRK": {
+"ticker": "INK.WA",
+"nazwa": "INSTALKRK (ręcznie)"
+},
+"INTERCARS": {
+"ticker": "CAR.WA",
+"nazwa": "INTERCARS (ręcznie)"
+},
+"JSW": {
+"ticker": "JSW.WA",
+"nazwa": "JSW (ręcznie)"
+},
+"KERNEL": {
+"ticker": "KER.WA",
+"nazwa": "KERNEL (ręcznie)"
+},
+"KGL": {
+"ticker": "KGL.WA",
+"nazwa": "KGL (ręcznie)"
+},
+"LSISOFT": {
+"ticker": "LSI.WA",
+"nazwa": "LSISOFT (ręcznie)"
+},
+"MAKARONPL": {
+"ticker": "MAK.WA",
+"nazwa": "MAKARONPL (ręcznie)"
+},
+"MBWS": {
+"ticker": "MBW.WA",
+"nazwa": "MBWS (ręcznie)"
+},
+"MCI": {
+"ticker": "MCI.WA",
+"nazwa": "MCI (ręcznie)"
+},
+"MLPGROUP": {
+"ticker": "MLG.WA",
+"nazwa": "MLPGROUP (ręcznie)"
+},
+"MLSYSTEM": {
+"ticker": "MLS.WA",
+"nazwa": "MLSYSTEM (ręcznie)"
+},
+"MOBRUK": {
+"ticker": "MBR.WA",
+"nazwa": "MOBRUK (ręcznie)"
+},
+"MOSTALWAR": {
+"ticker": "MSW.WA",
+"nazwa": "MOSTALWAR (ręcznie)"
+},
+"MOSTALZAB": {
+"ticker": "MSZ.WA",
+"nazwa": "MOSTALZAB (ręcznie)"
+},
+"MOVIEGAMES": {
+"ticker": "MOV.WA",
+"nazwa": "MOVIEGAMES (ręcznie)"
+},
+"NTTSYSTEM": {
+"ticker": "NTT.WA",
+"nazwa": "NTTSYSTEM (ręcznie)"
+},
+"ORANGEPL": {
+"ticker": "OPL.WA",
+"nazwa": "ORANGEPL (ręcznie)"
+},
+"OTLOG": {
+"ticker": "OTS.WA",
+"nazwa": "OTLOG (ręcznie)"
+},
+"PCCEXOL": {
+"ticker": "PCX.WA",
+"nazwa": "PCCEXOL (ręcznie)"
+},
+"PCCROKITA": {
+"ticker": "PCR.WA",
+"nazwa": "PCCROKITA (ręcznie)"
+},
+"PEKAO": {
+"ticker": "PEO.WA",
+"nazwa": "PEKAO (ręcznie)"
+},
+"PEP": {
+"ticker": "PEP.WA",
+"nazwa": "PEP (ręcznie)"
+},
+"PGE": {
+"ticker": "PGE.WA",
+"nazwa": "PGE (ręcznie)"
+},
+"PKNORLEN": {
+"ticker": "PKN.WA",
+"nazwa": "PKNORLEN (ręcznie)"
+},
+"PKOBP": {
+"ticker": "PKO.WA",
+"nazwa": "PKOBP (ręcznie)"
+},
+"PKPCARGO": {
+"ticker": "PKP.WA",
+"nazwa": "PKPCARGO (ręcznie)"
+},
+"POLIMEXMS": {
+"ticker": "PXM.WA",
+"nazwa": "POLIMEXMS (ręcznie)"
+},
+"QUANTUM": {
+"ticker": "QNT.WA",
+"nazwa": "QUANTUM (ręcznie)"
+},
+"RAINBOW": {
+"ticker": "RBW.WA",
+"nazwa": "RAINBOW (ręcznie)"
+},
+"SANTANDER": {
+"ticker": "SPL.WA",
+"nazwa": "SANTANDER (ręcznie)"
+},
+"SELENAFM": {
+"ticker": "SEL.WA",
+"nazwa": "SELENAFM (ręcznie)"
+},
+"TAURONPE": {
+"ticker": "TPE.WA",
+"nazwa": "TAURONPE (ręcznie)"
+},
+"TEXT": {
+"ticker": "TXT.WA",
+"nazwa": "TEXT (ręcznie)"
+},
+"VIGOPHOTN": {
+"ticker": "VGO.WA",
+"nazwa": "VIGOPHOTN (ręcznie)"
+},
+"ZEPAK": {
+"ticker": "ZEP.WA",
+"nazwa": "ZEPAK (ręcznie)"
+},
+"CREEPYJAR": {
+"ticker": "CRJ.WA",
+"nazwa": "CREEPYJAR (ręcznie)"
+},
+"EUCO": {
+"ticker": "EUC.WA",
+"nazwa": "EUCO (ręcznie)"
+},
+"GETIN": {
+"ticker": "GTN.WA",
+"nazwa": "GETIN (ręcznie)"
+},
+"HELIO": {
+"ticker": "HEL.WA",
+"nazwa": "HELIO (ręcznie)"
+},
+"IMCOMPANY": {
+"ticker": "IMC.WA",
+"nazwa": "IMCOMPANY (ręcznie)"
+},
+"OTMUCHOW": {
+"ticker": "OTM.WA",
+"nazwa": "OTMUCHOW (ręcznie)"
+},
+"PCFGROUP": {
+"ticker": "PCF.WA",
+"nazwa": "PCFGROUP (ręcznie)"
+},
+"PJPMAKRUM": {
+"ticker": "PJP.WA",
+"nazwa": "PJPMAKRUM (ręcznie)"
+},
+"REDAN": {
+"ticker": "RDN.WA",
+"nazwa": "REDAN (ręcznie)"
+},
+"SECOGROUP": {
+"ticker": "SWG.WA",
+"nazwa": "SECOGROUP (ręcznie)"
+},
+"SOHODEV": {
+"ticker": "SHD.WA",
+"nazwa": "SOHODEV (ręcznie)"
+},
+"TOWERINVT": {
+"ticker": "TOW.WA",
+"nazwa": "TOWERINVT (ręcznie)"
+},
+"TRITON": {
+"ticker": "TRI.WA",
+"nazwa": "TRITON (ręcznie)"
+},
+"ULTGAMES": {
+"ticker": "ULG.WA",
+"nazwa": "ULTGAMES (ręcznie)"
+},
+"ATLANTAPL": {
+"ticker": "ATP.WA",
+"nazwa": "ATLANTAPL (ręcznie)"
+},
+"DGA": {
+"ticker": "DGA.WA",
+"nazwa": "DGA (ręcznie)"
+},
+"KPPD": {
+"ticker": "KPD.WA",
+"nazwa": "KPPD (ręcznie)"
+},
+"MEXPOLSKA": {
+"ticker": "MEX.WA",
+"nazwa": "MEXPOLSKA (ręcznie)"
+},
+"MOSTALPLC": {
+"ticker": "MSP.WA",
+"nazwa": "MOSTALPLC (ręcznie)"
+},
+"MWTRADE": {
+"ticker": "MWT.WA",
+"nazwa": "MWTRADE (ręcznie)"
+},
+"ORZBIALY": {
+"ticker": "OBL.WA",
+"nazwa": "ORZBIALY (ręcznie)"
+},
+"PTWP": {
+"ticker": "PTW.WA",
+"nazwa": "PTWP (ręcznie)"
+},
+"STAPORKOW": {
+"ticker": "STF.WA",
+"nazwa": "STAPORKOW (ręcznie)"
+},
+"TRANSPOL": {
+"ticker": "TRN.WA",
+"nazwa": "TRANSPOL (ręcznie)"
+}
+},
+"bez_tickera": [
+"06MAGNA",
+"08OCTAVA",
+"3RGAMES",
+"ABPL",
+"ACAUTOGAZ",
+"AIGAMES",
+"AIRWAY",
+"ALTA",
+"AMPLI",
+"APSENERGY",
+"ASMGROUP",
+"BBIDEV",
+"BIGCHEESE",
+"BIOPLANET",
+"BUMECHDEF",
+"CAPTORTX",
+"CCENERGY",
+"CELTIC",
+"CFI",
+"CITYSERV",
+"CLOUD",
+"COALENERG",
+"COLUMBUS",
+"CPIEUROPE",
+"CRQUANTUM",
+"CYBERFLKS",
+"CZTOREBKA",
+"DBENERGY",
+"DIAG",
+"DIGITANET",
+"DMGROUP",
+"DRAGOENT",
+"ECBSA",
+"EDGSA",
+"EDINVEST",
+"EKOEXPORT",
+"ENAP",
+"ENELMED",
+"ERSTEPL",
+"ESTAR",
+"FASTFIN",
+"FON",
+"GAMEOPS",
+"GAMFACTOR",
+"IDMSA",
+"IFCAPITAL",
+"IFSA",
+"IMS",
+"INC",
+"INDYGO",
+"INTERAOLT",
+"INTERSPPL",
+"JWWINVEST",
+"KDMSHIPNG",
+"KINOPOL",
+"KRVITAMIN",
+"KSGAGRO",
+"LMCU",
+"LUNAGLBAL",
+"MANYDEV",
+"MDIENERGIA",
+"MILKILAND",
+"MOL",
+"NIEWIADOW",
+"NOVAVISGR",
+"NTCAPITAL",
+"ONEMORE",
+"ORCOGROUP",
+"PANOVA",
+"PBG",
+"PBSFINANSE",
+"PHOTON",
+"PLAZACNTR",
+"PRAGMAINK",
+"PRIMAMODA",
+"QNATECHNO",
+"RANKPROGR",
+"REGNON",
+"REX",
+"SCPFL",
+"SILVAIR-REGS",
+"SKYLINE",
+"SNTVERSE",
+"TBULL",
+"TERMOREX",
+"TSGAMES",
+"UNICREDIT",
+"VIRTUS",
+"WISEENERG",
+"WISEFIN",
+"WOODPCKR"
+]
+}
