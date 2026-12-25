@@ -1,0 +1,157 @@
+{
+ "podsumowanie": {
+  "lat": 20,
+  "przewaga_srednio_pkt": -3.4,
+  "dolna": -13.7,
+  "lata_lepsze": "11 z 20",
+  "2006_2015": -6.8,
+  "2016_2025": -0.1,
+  "dywidendowe_rocznie": 11.6,
+  "wszystkie_rocznie": 12.5,
+  "najgorszy_rok_dyw": -38.0,
+  "najgorszy_rok_wsz": -45.4,
+  "zaliczony": false
+ },
+ "lata": {
+  "2006": {
+   "spolek": 87,
+   "top": 17,
+   "dywidendowe": 79.6,
+   "wszystkie": 162.9,
+   "przewaga": -83.3
+  },
+  "2007": {
+   "spolek": 108,
+   "top": 21,
+   "dywidendowe": -38.0,
+   "wszystkie": -45.4,
+   "przewaga": 7.5
+  },
+  "2008": {
+   "spolek": 139,
+   "top": 27,
+   "dywidendowe": -22.4,
+   "wszystkie": -22.1,
+   "przewaga": -0.4
+  },
+  "2009": {
+   "spolek": 144,
+   "top": 28,
+   "dywidendowe": 20.9,
+   "wszystkie": 33.9,
+   "przewaga": -13.0
+  },
+  "2010": {
+   "spolek": 171,
+   "top": 34,
+   "dywidendowe": 12.1,
+   "wszystkie": 19.1,
+   "przewaga": -7.0
+  },
+  "2011": {
+   "spolek": 197,
+   "top": 39,
+   "dywidendowe": -10.1,
+   "wszystkie": -20.5,
+   "przewaga": 10.4
+  },
+  "2012": {
+   "spolek": 215,
+   "top": 43,
+   "dywidendowe": 28.4,
+   "wszystkie": 15.5,
+   "przewaga": 12.9
+  },
+  "2013": {
+   "spolek": 216,
+   "top": 43,
+   "dywidendowe": 23.8,
+   "wszystkie": 20.1,
+   "przewaga": 3.6
+  },
+  "2014": {
+   "spolek": 236,
+   "top": 47,
+   "dywidendowe": 12.5,
+   "wszystkie": 12.7,
+   "przewaga": -0.2
+  },
+  "2015": {
+   "spolek": 240,
+   "top": 48,
+   "dywidendowe": 8.3,
+   "wszystkie": 6.4,
+   "przewaga": 1.9
+  },
+  "2016": {
+   "spolek": 241,
+   "top": 48,
+   "dywidendowe": 21.4,
+   "wszystkie": 30.2,
+   "przewaga": -8.9
+  },
+  "2017": {
+   "spolek": 260,
+   "top": 52,
+   "dywidendowe": -1.7,
+   "wszystkie": -9.3,
+   "przewaga": 7.5
+  },
+  "2018": {
+   "spolek": 268,
+   "top": 53,
+   "dywidendowe": -0.3,
+   "wszystkie": -2.6,
+   "przewaga": 2.2
+  },
+  "2019": {
+   "spolek": 276,
+   "top": 55,
+   "dywidendowe": 9.5,
+   "wszystkie": 37.4,
+   "przewaga": -28.0
+  },
+  "2020": {
+   "spolek": 276,
+   "top": 55,
+   "dywidendowe": 80.0,
+   "wszystkie": 62.5,
+   "przewaga": 17.5
+  },
+  "2021": {
+   "spolek": 290,
+   "top": 58,
+   "dywidendowe": -6.0,
+   "wszystkie": -9.1,
+   "przewaga": 3.1
+  },
+  "2022": {
+   "spolek": 301,
+   "top": 60,
+   "dywidendowe": 32.7,
+   "wszystkie": 33.7,
+   "przewaga": -1.0
+  },
+  "2023": {
+   "spolek": 299,
+   "top": 59,
+   "dywidendowe": 18.4,
+   "wszystkie": 15.7,
+   "przewaga": 2.7
+  },
+  "2024": {
+   "spolek": 300,
+   "top": 60,
+   "dywidendowe": 3.5,
+   "wszystkie": 8.7,
+   "przewaga": -5.3
+  },
+  "2025": {
+   "spolek": 304,
+   "top": 60,
+   "dywidendowe": 22.4,
+   "wszystkie": 13.6,
+   "przewaga": 8.8
+  }
+ }
+}

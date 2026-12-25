@@ -507,5 +507,21 @@
   "wynik": "nie",
   "plik": "formacje/WYNIKI.md",
   "wniosek": "0 z 8; trafienia 44–49%, wszystkie na minusie po kosztach."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Formacje z podkładki na wykresach tygodniowych i miesięcznych",
+  "prob": 16,
+  "wynik": "nie",
+  "plik": "formacje_dlugie/WYNIKI.md",
+  "wniosek": "0 z 16; dłuższy interwał nie pomaga."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "GPW: 20% spółek z najwyższą dywidendą wobec wszystkich, 2006–2025",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "dywidendy_gpw/WYNIKI.md",
+  "wniosek": "−3,4 pkt/rok, 11 z 20 lat; mniejsze spadki w złych latach."
  }
 ]

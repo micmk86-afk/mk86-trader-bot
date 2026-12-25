@@ -1,0 +1,126 @@
+{
+ "podwójne dno, tydzień": {
+  "sygnalow": 229,
+  "srednio_pkt": -1.42,
+  "dolna": -3.23,
+  "trafien_proc": 42,
+  "2005_2014": -1.83,
+  "2015_2025": -1.09,
+  "zaliczona": false
+ },
+ "podwójny szczyt, tydzień": {
+  "sygnalow": 209,
+  "srednio_pkt": -1.08,
+  "dolna": -3.37,
+  "trafien_proc": 45,
+  "2005_2014": -0.7,
+  "2015_2025": -1.34,
+  "zaliczona": false
+ },
+ "głowa z ramionami, tydzień": {
+  "sygnalow": 69,
+  "srednio_pkt": -1.04,
+  "dolna": -4.53,
+  "trafien_proc": 45,
+  "2005_2014": -0.65,
+  "2015_2025": -1.24,
+  "zaliczona": false
+ },
+ "odwrócona głowa z ramionami, tydzień": {
+  "sygnalow": 92,
+  "srednio_pkt": 0.86,
+  "dolna": -1.28,
+  "trafien_proc": 51,
+  "2005_2014": 0.33,
+  "2015_2025": 1.25,
+  "zaliczona": false
+ },
+ "gwiazda poranna, tydzień": {
+  "sygnalow": 164,
+  "srednio_pkt": 0.65,
+  "dolna": -2.25,
+  "trafien_proc": 54,
+  "2005_2014": -0.0,
+  "2015_2025": 1.1,
+  "zaliczona": false
+ },
+ "spadająca gwiazda, tydzień": {
+  "sygnalow": 628,
+  "srednio_pkt": 0.0,
+  "dolna": -1.14,
+  "trafien_proc": 48,
+  "2005_2014": -0.75,
+  "2015_2025": 0.63,
+  "zaliczona": false
+ },
+ "trzech białych żołnierzy, tydzień": {
+  "sygnalow": 287,
+  "srednio_pkt": -0.55,
+  "dolna": -1.92,
+  "trafien_proc": 49,
+  "2005_2014": -1.42,
+  "2015_2025": 0.34,
+  "zaliczona": false
+ },
+ "flaga byka, tydzień": {
+  "sygnalow": 756,
+  "srednio_pkt": -0.23,
+  "dolna": -1.69,
+  "trafien_proc": 48,
+  "2005_2014": -0.16,
+  "2015_2025": -0.28,
+  "zaliczona": false
+ },
+ "podwójne dno, miesiąc": {
+  "sygnalow": 21,
+  "zaliczona": false,
+  "uwaga": "za mało sygnałów"
+ },
+ "podwójny szczyt, miesiąc": {
+  "sygnalow": 15,
+  "zaliczona": false,
+  "uwaga": "za mało sygnałów"
+ },
+ "głowa z ramionami, miesiąc": {
+  "sygnalow": 8,
+  "zaliczona": false,
+  "uwaga": "za mało sygnałów"
+ },
+ "odwrócona głowa z ramionami, miesiąc": {
+  "sygnalow": 11,
+  "zaliczona": false,
+  "uwaga": "za mało sygnałów"
+ },
+ "gwiazda poranna, miesiąc": {
+  "sygnalow": 21,
+  "zaliczona": false,
+  "uwaga": "za mało sygnałów"
+ },
+ "spadająca gwiazda, miesiąc": {
+  "sygnalow": 209,
+  "srednio_pkt": -0.71,
+  "dolna": -4.42,
+  "trafien_proc": 50,
+  "2005_2014": -0.05,
+  "2015_2025": -1.3,
+  "zaliczona": false
+ },
+ "trzech białych żołnierzy, miesiąc": {
+  "sygnalow": 53,
+  "srednio_pkt": 0.98,
+  "dolna": -5.47,
+  "trafien_proc": 47,
+  "2005_2014": -2.56,
+  "2015_2025": 3.3,
+  "zaliczona": false
+ },
+ "flaga byka, miesiąc": {
+  "sygnalow": 150,
+  "srednio_pkt": -2.83,
+  "dolna": -7.11,
+  "trafien_proc": 43,
+  "2005_2014": -2.96,
+  "2015_2025": -2.71,
+  "zaliczona": false
+ }
+}
