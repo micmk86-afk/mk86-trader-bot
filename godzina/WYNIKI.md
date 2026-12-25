@@ -36,3 +36,7 @@ Prawdziwy ETFBTBSP jest w złotych i takiego ryzyka nie ma.
 Diagnostyka po fakcie (obligacje jako gotówka w zł + 1 pkt, bez kursu): 25% akcji – 0% okien ponad 10%, najgorszy spadek **−9,5%**
 (cały krach 2007–2009 od szczytu, akcje w zł). Mieści się, ale blisko granicy; ta wersja zaniża wahania obligacji (2022: ETFBTBSP −14,5%).
 Lekcja, która się powtarza: **największe ryzyko w części „bezpiecznej” to obca waluta** – kolejny argument za ETFBCASH i ETFBTBSP w złotych.
+**H. Akcje z zabezpieczeniem walutowym zamiast VWCE (opis):** zabezpieczone – 33,1% okien ponad 10%, największy spadek −12,3%,
+mediana 33 545 zł; VWCE z kursem – 0%, −8,0%, 33 976 zł. W panice złoty słabnie, więc akcje w obcej walucie amortyzują spadek.
+**Wniosek (spójny z ETFBCASH): obca waluta pomaga w części akcyjnej, szkodzi w części bezpiecznej.** Obecny układ – VWCE bez
+zabezpieczenia + ETFBTBSP i ETFBCASH w złotych – jest właściwy w obu miejscach.

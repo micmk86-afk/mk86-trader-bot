@@ -1,0 +1,22 @@
+{
+ "VWCE_z_kursem": {
+  "okien": 172,
+  "mediana_zl": 33976,
+  "najgorszy_zl": 30792,
+  "okien_ze_spadkiem_ponad_10proc": 0.0,
+  "najwiekszy_spadek_proc": -8.0,
+  "realnie_mediana_proc": 7.7,
+  "realnie_najgorszy_proc": -18.0,
+  "okien_realnie_na_minusie_proc": 29.7
+ },
+ "akcje_zabezpieczone": {
+  "okien": 172,
+  "mediana_zl": 33545,
+  "najgorszy_zl": 29842,
+  "okien_ze_spadkiem_ponad_10proc": 33.1,
+  "najwiekszy_spadek_proc": -12.3,
+  "realnie_mediana_proc": 7.3,
+  "realnie_najgorszy_proc": -18.0,
+  "okien_realnie_na_minusie_proc": 26.2
+ }
+}

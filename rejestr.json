@@ -675,5 +675,13 @@
   "wynik": "nieważny (złe przybliżenie obligacji)",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "IEF w zł stracił 39% przez kurs dolara; z obligacjami w zł 25% akcji: 0% okien >10%, najgorszy −9,5%."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Akcje świata zabezpieczone walutowo zamiast VWCE w planie",
+  "prob": 1,
+  "wynik": "opis",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "Zabezpieczenie: 33% okien >10% i −12,3% wobec 0% i −8,0%; obca waluta amortyzuje w akcjach."
  }
 ]
