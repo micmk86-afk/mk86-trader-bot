@@ -21,3 +21,8 @@ zamiast grać na spadek. Nasz test krotka/ (3 warianty) wyszedł na minusie.
 ## Ostrzeżenie
 „Forex Scalping: 100% zysku miesięcznie przy 2 zagraniach dziennie” to obietnica bez dowodu; nie testuję jej jako
 wiedzy, a takie hasła traktuję jako sygnał ostrzegawczy.
+
+## Wyszukiwarka: „pokaż mi jak się uczyć z wykresów” (link od użytkownika)
+Wyniki: mBank (encyklopedia formacji), XTB, SII, TMS, StockWatch, edukacjagieldowa.pl. Te same podstawy co wyżej,
+plus klasyczne formacje: głowa z ramionami, podwójny szczyt/dno, trójkąty i kliny (przy wybiciu obrót powinien rosnąć),
+oraz skala logarytmiczna na długich wykresach. TMS: „wykres nie daje pewności co do przyszłych notowań”.

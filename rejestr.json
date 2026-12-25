@@ -491,5 +491,13 @@
   "wynik": "nie",
   "plik": "krotka/WYNIKI.md",
   "wniosek": "Wszystkie 3 tracą lub przestały działać po 2013 (−46%, −21%, −12%)."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Reguły z 25 filmów YouTube o wykresach (młotek, objęcie, doji, wybicie z wolumenem, wsparcie, trend)",
+  "prob": 6,
+  "wynik": "nie",
+  "plik": "wykresy_yt/WYNIKI.md",
+  "wniosek": "0 z 6; trafienia ok. 50%, po kosztach od −0,37 do +0,23 pkt."
  }
 ]

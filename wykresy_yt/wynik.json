@@ -1,0 +1,56 @@
+{
+ "młotek po spadku": {
+  "sygnalow": 1726,
+  "srednio_pkt": -0.37,
+  "dolna": -1.02,
+  "trafien_proc": 48,
+  "2005_2014": -0.31,
+  "2015_2025": -0.42,
+  "zaliczona": false
+ },
+ "objęcie wzrostowe po spadku": {
+  "sygnalow": 620,
+  "srednio_pkt": 0.0,
+  "dolna": -0.74,
+  "trafien_proc": 50,
+  "2005_2014": -0.27,
+  "2015_2025": 0.18,
+  "zaliczona": false
+ },
+ "doji tygodniowe po spadku": {
+  "sygnalow": 776,
+  "srednio_pkt": 0.23,
+  "dolna": -1.48,
+  "trafien_proc": 51,
+  "2005_2014": 0.05,
+  "2015_2025": 0.37,
+  "zaliczona": false
+ },
+ "wybicie z wolumenem": {
+  "sygnalow": 1936,
+  "srednio_pkt": -0.25,
+  "dolna": -0.78,
+  "trafien_proc": 46,
+  "2005_2014": -0.24,
+  "2015_2025": -0.26,
+  "zaliczona": false
+ },
+ "odbicie od wsparcia (3. dotknięcie)": {
+  "sygnalow": 8852,
+  "srednio_pkt": -0.31,
+  "dolna": -0.83,
+  "trafien_proc": 49,
+  "2005_2014": -0.23,
+  "2015_2025": -0.38,
+  "zaliczona": false
+ },
+ "trend: rosnące szczyty i dołki": {
+  "sygnalow": 5021,
+  "srednio_pkt": -0.3,
+  "dolna": -0.85,
+  "trafien_proc": 49,
+  "2005_2014": -0.29,
+  "2015_2025": -0.31,
+  "zaliczona": false
+ }
+}

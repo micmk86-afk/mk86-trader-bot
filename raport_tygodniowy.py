@@ -57,7 +57,7 @@ def nastroj(dni=7, katalog=None):
     return (st.fmean(v), len(v)) if v else (None, 0)
 
 
-def tekst(zm=None, sec=None, nas=None):
+def tekst(zm=None, sec=None, nas=None, yt=None):
     zm = zm if zm is not None else {s: zmiana(s) for s in list(FUNDUSZE) + SPOLKI}
     sec = sec if sec is not None else raporty_sec(SPOLKI)
     nas = nas if nas is not None else nastroj()
@@ -74,6 +74,14 @@ def tekst(zm=None, sec=None, nas=None):
     if m is not None:
         opis = "raczej dobry" if m > 0.2 else "raczej zły" if m < -0.2 else "mieszany"
         L += ["", "<b>Nastrój wiadomości</b> (dni z danymi: %d): %s (%+.2f). Ocena, czy to coś przewiduje: marzec 2027." % (n, opis, m)]
+    if yt is None:
+        try:
+            import yt_kanaly
+            yt = yt_kanaly.tekst(yt_kanaly.nowe())
+        except Exception:
+            yt = ""
+    if yt:
+        L += ["", yt]
     L += ["", "Plan bez zmian: 500 zł co miesiąc, 25/35/40. Żaden z ponad 200 testów w projekcie nie dał pewnej przewagi nad spokojnym trzymaniem."]
     return "\n".join(L)
 
