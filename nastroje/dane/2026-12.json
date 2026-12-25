@@ -124,39 +124,39 @@
 "2026-12-25": {
 "AAPL": {
 "pelne": true,
-"spadek": 1,
-"wpisy": 27,
-"wzrost": 7
+"spadek": 2,
+"wpisy": 47,
+"wzrost": 12
 },
 "AMD": {
 "pelne": true,
-"spadek": 2,
-"wpisy": 41,
-"wzrost": 7
+"spadek": 4,
+"wpisy": 75,
+"wzrost": 15
 },
 "AMZN": {
 "pelne": true,
-"spadek": 0,
-"wpisy": 9,
-"wzrost": 1
+"spadek": 1,
+"wpisy": 27,
+"wzrost": 3
 },
 "AVGO": {
 "pelne": true,
-"spadek": 0,
-"wpisy": 21,
-"wzrost": 4
+"spadek": 1,
+"wpisy": 34,
+"wzrost": 7
 },
 "BA": {
 "pelne": true,
 "spadek": 0,
-"wpisy": 3,
-"wzrost": 1
+"wpisy": 11,
+"wzrost": 3
 },
 "COIN": {
 "pelne": true,
-"spadek": 1,
-"wpisy": 17,
-"wzrost": 7
+"spadek": 6,
+"wpisy": 46,
+"wzrost": 11
 },
 "COST": {
 "pelne": true,
@@ -167,80 +167,80 @@
 "DIS": {
 "pelne": true,
 "spadek": 1,
-"wpisy": 3,
-"wzrost": 0
+"wpisy": 6,
+"wzrost": 1
 },
 "GOOGL": {
 "pelne": true,
 "spadek": 0,
-"wpisy": 16,
-"wzrost": 6
+"wpisy": 30,
+"wzrost": 9
 },
 "INTC": {
 "pelne": true,
-"spadek": 1,
-"wpisy": 23,
-"wzrost": 6
+"spadek": 2,
+"wpisy": 55,
+"wzrost": 16
 },
 "JPM": {
 "pelne": true,
 "spadek": 1,
-"wpisy": 2,
+"wpisy": 5,
 "wzrost": 1
 },
 "LLY": {
 "pelne": true,
 "spadek": 0,
-"wpisy": 7,
-"wzrost": 2
+"wpisy": 10,
+"wzrost": 4
 },
 "META": {
 "pelne": true,
 "spadek": 2,
-"wpisy": 13,
-"wzrost": 1
+"wpisy": 35,
+"wzrost": 2
 },
 "MSFT": {
 "pelne": true,
 "spadek": 0,
-"wpisy": 14,
-"wzrost": 3
+"wpisy": 30,
+"wzrost": 9
 },
 "NFLX": {
 "pelne": true,
-"spadek": 0,
-"wpisy": 6,
-"wzrost": 2
+"spadek": 1,
+"wpisy": 23,
+"wzrost": 6
 },
 "NVDA": {
 "pelne": false,
-"spadek": 27,
-"wpisy": 180,
-"wzrost": 52
+"spadek": 10,
+"wpisy": 178,
+"wzrost": 70
 },
 "PLTR": {
 "pelne": true,
-"spadek": 2,
-"wpisy": 33,
-"wzrost": 15
+"spadek": 3,
+"wpisy": 56,
+"wzrost": 19
 },
 "TSLA": {
 "pelne": true,
-"spadek": 8,
-"wpisy": 63,
-"wzrost": 20
+"spadek": 17,
+"wpisy": 135,
+"wzrost": 42
 },
 "UNH": {
 "pelne": true,
 "spadek": 0,
-"wpisy": 1,
-"wzrost": 0
+"wpisy": 3,
+"wzrost": 1
 },
 "XOM": {
 "pelne": true,
-"spadek": 1,
-"wpisy": 3,
-"wzrost": 1
+"spadek": 2,
+"wpisy": 7,
+"wzrost": 2
 }
 }
 }

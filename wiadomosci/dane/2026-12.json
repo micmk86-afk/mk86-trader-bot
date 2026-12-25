@@ -1,9 +1,9 @@
 {
 "2026-12-25": {
-"artykulow": 20,
-"poz": 16,
+"artykulow": 19,
+"poz": 18,
 "neg": 6,
-"nastroj": 0.455,
+"nastroj": 0.5,
 "naglowki": [
 {
 "tytul": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
@@ -24,16 +24,10 @@
 "neg": 0
 },
 {
-"tytul": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
-"data": "Thu, 24 Dec 2026 13:26:45 +0000",
-"poz": 0,
+"tytul": "5 Stocks That Historically Rally After Christmas",
+"data": "Fri, 25 Dec 2026 16:32:57 +0000",
+"poz": 2,
 "neg": 0
-},
-{
-"tytul": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-"data": "Thu, 24 Dec 2026 10:05:01 +0000",
-"poz": 1,
-"neg": 1
 },
 {
 "tytul": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
@@ -44,6 +38,12 @@
 {
 "tytul": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
 "data": "Thu, 24 Dec 2026 14:18:06 +0000",
+"poz": 1,
+"neg": 1
+},
+{
+"tytul": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+"data": "Fri, 25 Dec 2026 18:32:33 +0000",
 "poz": 1,
 "neg": 1
 },
@@ -108,20 +108,14 @@
 "neg": 1
 },
 {
-"tytul": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
-"data": "Thu, 24 Dec 2026 12:13:47 +0000",
+"tytul": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+"data": "Fri, 25 Dec 2026 20:59:03 +0000",
 "poz": 0,
 "neg": 0
 },
 {
-"tytul": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
-"data": "Wed, 23 Dec 2026 20:50:04 +0000",
-"poz": 0,
-"neg": 0
-},
-{
-"tytul": "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
-"data": "Wed, 23 Dec 2026 19:17:54 +0000",
+"tytul": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+"data": "Fri, 25 Dec 2026 16:48:04 +0000",
 "poz": 0,
 "neg": 0
 }
