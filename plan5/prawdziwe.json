@@ -1,0 +1,32 @@
+{
+ "XEON_euro": {
+  "okien": 172,
+  "mediana_zl": 33386,
+  "najgorszy_zl": 29838,
+  "okien_ze_spadkiem_ponad_10proc": 22.7,
+  "najwiekszy_spadek_proc": -10.9,
+  "realnie_mediana_proc": 5.9,
+  "realnie_najgorszy_proc": -20.5,
+  "okien_realnie_na_minusie_proc": 32.6
+ },
+ "gotowka_zl_prawdziwe_stopy": {
+  "okien": 172,
+  "mediana_zl": 33976,
+  "najgorszy_zl": 30792,
+  "okien_ze_spadkiem_ponad_10proc": 0.0,
+  "najwiekszy_spadek_proc": -8.0,
+  "realnie_mediana_proc": 7.7,
+  "realnie_najgorszy_proc": -18.0,
+  "okien_realnie_na_minusie_proc": 29.7
+ },
+ "gotowka_zl_przyblizone_stopy": {
+  "okien": 172,
+  "mediana_zl": 33963,
+  "najgorszy_zl": 30765,
+  "okien_ze_spadkiem_ponad_10proc": 0.0,
+  "najwiekszy_spadek_proc": -7.8,
+  "realnie_mediana_proc": 7.7,
+  "realnie_najgorszy_proc": -18.1,
+  "okien_realnie_na_minusie_proc": 29.7
+ }
+}

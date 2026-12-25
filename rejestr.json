@@ -627,5 +627,13 @@
   "wynik": "nie",
   "plik": "lab/HISTORIA.md",
   "wniosek": "Straty w każdym stanie rynku; po Bonferronim losowanie biją tylko H2/H5 opcje, które i tak tracą; D2 niepewny; tydzień wyników t 0,9."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Powtórka gotówki w zł na prawdziwych stopach NBP i inflacji GUS",
+  "prob": 0,
+  "wynik": "opis",
+  "plik": "plan5/WYNIKI_PRAWDZIWE.md",
+  "wniosek": "Wynik jak przy przybliżeniach: 0% okien >10% spadku; realnie mediana +7,7%, ok. 30% okien poniżej inflacji."
  }
 ]
