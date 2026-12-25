@@ -187,5 +187,13 @@
   "wynik": "nie",
   "plik": "swapy/WYNIKI.md",
   "wniosek": "Średnio ok. +1,7% rocznie przy najgorszym roku do −27%; XEON daje więcej prawie bez ryzyka."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Schemat świąteczny i wydarzeniowy (31 par: sezon prezentów, Black Friday, rajd Mikołaja, Walentynki, Wielkanoc, Halloween, 11.11, zima)",
+  "prob": 33,
+  "wynik": "nie",
+  "plik": "swieta/WYNIKI.md",
+  "wniosek": "Okna rosną tylko tak jak rynek; po kosztach ok. zero, duże straty w złe lata. Cały schemat +43 zł/rok na 1000 zł, a trzymanie S&P 500 ok. +100 zł."
  }
 ]
