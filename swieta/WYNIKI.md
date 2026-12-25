@@ -48,3 +48,17 @@ i duże straty w złe lata. Nie wchodzi do bota ani na papier. Kalendarz zostaje
 
 Wyjście z rynku według kalendarza zmniejsza spadki, ale zabiera więcej zysku, niż oszczędza. Ograniczanie strat w
 planie robi podział portfela (25% akcji, 75% bezpiecznej części), a nie kalendarz.
+
+## Dopisek: rajd św. Mikołaja w Europie (sprawdzenie artykułu Skarbiec.biz / Euronews z 24.12.2026)
+Definicja klasyczna: 5 ostatnich sesji grudnia i 2 pierwsze stycznia, lata 2000–2025, porównanie ze zwykłymi 7 sesjami.
+| Indeks | Rajd średnio | Zwykłe 7 sesji | Na plusie | Różnica (1. / 2. połowa lat) | p | Wynik |
+|---|---|---|---|---|---|---|
+| S&P 500 | +0,84% | +0,20% | 76% | +0,63 (+1,38 / −0,06) | 0,27 | ❌ |
+| DAX | +1,25% | +0,18% | 68% | +1,07 (+2,26 / −0,03) | 0,14 | ❌ |
+| CAC 40 | +1,17% | +0,08% | 72% | +1,09 (+2,17 / +0,09) | 0,11 | ❌ |
+| Euro Stoxx 50 (od 2007) | +1,48% | +0,09% | 72% | +1,39 (+1,54 / +1,25) | 0,08 | ❌ |
+| FTSE MIB | +1,30% | +0,05% | 64% | +1,25 (+1,54 / +0,97) | 0,10 | ❌ |
+
+Średnio rajd jest dodatni, jak pisze artykuł, ale przy 25 latach i dużym rozrzucie żaden wynik nie jest istotny
+(potrzebne p < 0,01 po korekcie na 5 indeksów). W S&P 500, DAX i CAC 40 przewaga była w latach 2000–2012
+i zniknęła w latach 2013–2025. Na prawdziwych ETF-ach przewalutowanie (1% w obie strony) zjadłoby cały zysk.

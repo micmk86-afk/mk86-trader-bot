@@ -227,5 +227,13 @@
   "wynik": "nie",
   "plik": "szansa/WYNIKI.md",
   "wniosek": "Żaden sygnał nie przeszedł; szansa zysku rośnie z czasem trzymania: plan IKE 100% po 3 latach (od 2008)."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Rajd św. Mikołaja w Europie i USA (S&P 500, DAX, CAC 40, Euro Stoxx 50, FTSE MIB, 2000–2025; sprawdzenie artykułu Skarbiec.biz/Euronews)",
+  "prob": 5,
+  "wynik": "nie",
+  "plik": "swieta/WYNIKI.md",
+  "wniosek": "Średnio +0,8–1,5% wobec +0,1–0,2% zwykle, ale p 0,08–0,27; w USA, Niemczech i Francji przewaga zniknęła po 2012 r."
  }
 ]
