@@ -254,6 +254,44 @@ def odpowiedz(cmd, args=()):
     return True
 
 
+def jutro_tekst(dzis):
+    """One line about tomorrow for the quiet-day note."""
+    import ike
+    j = dzis + dt.timedelta(days=1)
+    c = ike.wczytaj()
+    L = []
+    if ike.czy_dzien_wplaty(c, j):
+        L.append("💰 dzień wpłaty IKE (plan zakupu rano)")
+    elif not ike.roboczy(j):
+        L.append("giełdy zamknięte")
+    if j.weekday() == 0:
+        L.append("poranny skrót tygodnia")
+    if j.weekday() == 4:
+        L.append("piątkowe podsumowanie tygodnia")
+    return ", ".join(L) or "zwykły dzień, wiadomość tylko jeśli coś ważnego"
+
+
+WIECZOR = os.path.join(HERE, "status", "wieczor.txt")
+
+
+def wieczor(teraz=None):
+    """After 20:00 (Warsaw): if no workflow sent anything today, say so: quiet day, the bot works, what is tomorrow."""
+    from zoneinfo import ZoneInfo
+    import glob
+    teraz = teraz or dt.datetime.now(ZoneInfo("Europe/Warsaw"))
+    dzis = teraz.date().isoformat()
+    if teraz.hour < 20 or (os.path.exists(WIECZOR) and open(WIECZOR).read().strip() == dzis):
+        return False
+    byly = any(open(f).read().strip() == dzis for f in glob.glob(os.path.join(HERE, "status", "wyslane-*.txt")))
+    os.makedirs(os.path.dirname(WIECZOR), exist_ok=True)
+    open(WIECZOR, "w").write(dzis)
+    if byly:
+        return False
+    notify.send("🌙 <b>Dziś cisza</b>: nic ważnego się nie działo, bot działa ✅\nJutro: %s." % jutro_tekst(teraz.date()),
+                html=True)
+    return True
+
+
 def obsluz():
     chat = os.environ["TELEGRAM_CHAT_ID"].strip()
     off = int(open(OFFSET).read().strip() or 0) if os.path.exists(OFFSET) else 0
@@ -282,6 +320,10 @@ def obsluz():
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)
     open(OFFSET, "w").write(str(off))
+    try:
+        wieczor()
+    except Exception as e:
+        print("wieczór: %s" % type(e).__name__)
     try:
         import prywatne; prywatne.kopia_tygodniowa()
     except Exception as e:

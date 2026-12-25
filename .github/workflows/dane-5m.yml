@@ -66,6 +66,7 @@ jobs:
           git add data-5m paper/odds.json top_picks/wig.json nastroje/dane katalizatory/reakcje.json cien/wynik.json cien/indeksy.json spread/wynik.json
           [ -d data-gpw ] && git add data-gpw
           git add xtb/koszty.json
+          for f in status/wyslane-*.txt status/wieczor.txt; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet && exit 0
           git commit -qm "dane 5m: nowa sesja, statystyki spółek"
           for i in 1 2 3; do

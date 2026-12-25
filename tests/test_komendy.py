@@ -92,3 +92,17 @@ for cmd, a in (("ikze", ()), ("poduszka", ("3000", "9000")), ("spokojnie", ())):
 assert not paper.spokojnie() and "wyłączony" in out[-1]
 assert "3 mies." in out[-2] and "65" in out[-3]
 print("test_komendy (ikze, poduszka, spokojnie): OK")
+import datetime as _dt
+from zoneinfo import ZoneInfo as _Z
+komendy.WIECZOR = os.path.join(tempfile.mkdtemp(), "w.txt")
+_stary_here = komendy.HERE; komendy.HERE = tempfile.mkdtemp()
+out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
+assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 18, 0, tzinfo=_Z("Europe/Warsaw")))   # before 20:00: nothing
+assert komendy.wieczor(_dt.datetime(2027, 1, 7, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and "Dziś cisza" in out[-1]
+assert "piątkowe" in out[-1]   # 8.01.2027 is a Friday
+assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 21, 0, tzinfo=_Z("Europe/Warsaw")))   # once a day
+os.makedirs(os.path.join(komendy.HERE, "status"))
+open(os.path.join(komendy.HERE, "status", "wyslane-x.txt"), "w").write("2027-01-08")
+out.clear(); assert not komendy.wieczor(_dt.datetime(2027, 1, 8, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and not out   # a message went out: silent
+komendy.HERE = _stary_here
+print("test_komendy (wieczór): OK")

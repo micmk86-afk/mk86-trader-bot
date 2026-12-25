@@ -45,7 +45,7 @@ jobs:
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
           save() {
-            for f in paper/ledger.json status/orb-live.txt; do [ -f "$f" ] && git add "$f"; done
+            for f in paper/ledger.json status/orb-live.txt status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
             git diff --cached --quiet && return 0
             git commit -qm "paper ledger update"
             for i in 1 2 3; do

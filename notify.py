@@ -171,6 +171,19 @@ def plain(text):
     return _html.unescape(re.sub(r"</?[a-z]+>", "", text))
 
 
+def _zapisz_wyslanie():
+    """Mark that this workflow sent something today (status/wyslane-<workflow>.txt), for the evening 'quiet day' note."""
+    try:
+        import datetime as dt
+        from zoneinfo import ZoneInfo
+        nazwa = re.sub(r"[^a-z0-9-]", "", (os.environ.get("GITHUB_WORKFLOW") or "lokalnie").lower()) or "inne"
+        kat = os.path.join(os.path.dirname(os.path.abspath(__file__)), "status")
+        os.makedirs(kat, exist_ok=True)
+        open(os.path.join(kat, "wyslane-%s.txt" % nazwa), "w").write(dt.datetime.now(ZoneInfo("Europe/Warsaw")).date().isoformat())
+    except Exception:
+        pass
+
+
 def send(text, html=False, kanal=None, przyciski=None):
     """Try each channel in order; return the name of the one that worked, or raise.
     html=True: text uses Telegram's HTML tags (<b>, <i>); other channels get it without them."""
@@ -181,6 +194,7 @@ def send(text, html=False, kanal=None, przyciski=None):
                 fn(text, html=html, kanal=kanal, przyciski=przyciski)
             else:
                 fn(plain(text) if html else text)
+            _zapisz_wyslanie()
             return name
         except Exception as e:  # missing settings or a refused request: try the next channel
             errors.append("%s: %s" % (name, e))
