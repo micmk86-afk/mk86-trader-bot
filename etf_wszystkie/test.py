@@ -7,7 +7,7 @@ WLASNE = {"VWCE.DE": "Vanguard FTSE All-World", "IUSQ.DE": "iShares MSCI ACWI", 
           "EIMI.L": "iShares Core MSCI EM IMI", "SXR8.DE": "iShares Core S&P 500", "VOO": "Vanguard S&P 500 (USA)",
           "EQQQ.DE": "Invesco Nasdaq-100", "EXSA.DE": "iShares STOXX Europe 600", "ETFBW20TR.WA": "Beta ETF WIG20TR",
           "SGLN.L": "iShares Physical Gold", "ETFBTBSP.WA": "Beta ETF obligacje (Twój)", "XEON.DE": "Xtrackers euro-gotówka (Twój)",
-          "SPY": "S&P 500 (USA, od 1993)", "ACWI": "akcje świata (USA)"}
+          "SPY": "S&P 500 (USA)", "ACWI": "akcje świata (USA)"}
 KRAJE = ("EWJ EWG EWQ EWI EWP EWU EWC EWA EWZ EWW EWY EWT EWH EWS INDA FXI MCHI EPOL TUR EZA ECH EWD EWN EWL EWK EWO EWM "
          "EIS ENZL EIDO EPHE THD VNM GREK EIRL ARGT EPU NORW EDEN EFNL KSA QAT UAE EWX EZU").split()
 MIES = ["sty", "lut", "mar", "kwi", "maj", "cze", "lip", "sie", "wrz", "paź", "lis", "gru"]
