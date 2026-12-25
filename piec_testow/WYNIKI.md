@@ -1,5 +1,11 @@
 # Testy A, B, C, D, G (25.12.2026, reguła: REGULA.md)
 
+## A. Zakupy insiderów (≥3 osoby z zarządu kupują w 30 dni, ≥100 tys. USD) ❌
+7 258 zdarzeń w latach 2016–2025 (3 470 spółek); 2 727 bez cen (spółki zniknęły z giełdy, co zawyża resztę).
+Nadwyżka nad S&P 500 po 3 miesiącach, po koszcie 1%: 2016–2020 +1,5 pkt, **2021–2025 −2,5 pkt** (lepsze od SPY w 41%),
+mediana −3,0. Po 6 miesiącach: całość −3,2 pkt. Typowa spółka z zakupami insiderów to mała firma, a małe spółki przegrywały
+z dużymi po 2020 r.; sam sygnał tego nie odwrócił.
+
 ## B. Struktura strachu VIX > VIX3M ❌
 | | Dni sygnału | S&P 20 sesji po sygnale | zwykle | Dolna granica |
 |---|---|---|---|---|

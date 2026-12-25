@@ -379,5 +379,13 @@
   "wynik": "nie",
   "plik": "piec_testow/WYNIKI.md",
   "wniosek": "2000–2012 +3,2 pkt, 2013–2025 −0,2 pkt."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Grupowe zakupy insiderów (SEC Form 4), 3 miesiące wobec SPY, 2016–2025",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "piec_testow/WYNIKI.md",
+  "wniosek": "2016–2020 +1,5 pkt, 2021–2025 −2,5 pkt; mediana −3,0."
  }
 ]

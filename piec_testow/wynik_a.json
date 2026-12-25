@@ -1,0 +1,55 @@
+{
+ "zdarzen": 7258,
+ "bez_cen": 2727,
+ "wyniki": {
+  "63 sesji, 2016–2020": {
+   "zdarzen": 2057,
+   "nadwyzka_srednio": 1.52,
+   "mediana": -1.95,
+   "dolna": -1.58,
+   "lepsze_od_SPY": 45,
+   "miesiecy": 60
+  },
+  "63 sesji, 2021–2025": {
+   "zdarzen": 2470,
+   "nadwyzka_srednio": -2.51,
+   "mediana": -4.14,
+   "dolna": -4.88,
+   "lepsze_od_SPY": 41,
+   "miesiecy": 60
+  },
+  "63 sesji, całość": {
+   "zdarzen": 4527,
+   "nadwyzka_srednio": -0.68,
+   "mediana": -3.04,
+   "dolna": -2.65,
+   "lepsze_od_SPY": 43,
+   "miesiecy": 120
+  },
+  "126 sesji, 2016–2020": {
+   "zdarzen": 2055,
+   "nadwyzka_srednio": 0.63,
+   "mediana": -4.41,
+   "dolna": -2.42,
+   "lepsze_od_SPY": 43,
+   "miesiecy": 60
+  },
+  "126 sesji, 2021–2025": {
+   "zdarzen": 2468,
+   "nadwyzka_srednio": -6.34,
+   "mediana": -9.17,
+   "dolna": -9.18,
+   "lepsze_od_SPY": 37,
+   "miesiecy": 60
+  },
+  "126 sesji, całość": {
+   "zdarzen": 4523,
+   "nadwyzka_srednio": -3.17,
+   "mediana": -6.7,
+   "dolna": -5.42,
+   "lepsze_od_SPY": 39,
+   "miesiecy": 120
+  }
+ },
+ "zaliczony": false
+}
