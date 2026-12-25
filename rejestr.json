@@ -587,5 +587,13 @@
   "wynik": "częściowo",
   "plik": "lab/HISTORIA.md",
   "wniosek": "18 z 24 zaszkodziło, 2 pomogły (trend SMA20/50 na wzrost, kupno i opcja), po fakcie niepewne: hossa, tylko krypto i ETF USA."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "7 testów tradera: trend 20 lat, trend 12m na klasach aktywów, wielkość pozycji, stopy, Monte Carlo, filtr SMA200, liczba transakcji",
+  "prob": 7,
+  "wynik": "częściowo",
+  "plik": "trader7/WYNIKI.md",
+  "wniosek": "Trend SMA20/50 +0,66%/trans. ale przegrywa z trzymaniem (−5,4 pkt rocznie); trend 12m tnie spadki (−11% wobec −33%), nie zarabia więcej; filtr SMA200 nic."
  }
 ]

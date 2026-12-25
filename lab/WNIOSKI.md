@@ -10,5 +10,9 @@
   (kupno +3,0% → +0,7%); przy 24 kombinacjach i progu t > 2 jedna lub dwie mogą wyjść przypadkiem; lata 2025–2026 to hossa.
   Status: **obiecujący, niepewny** – sprawdzany na żywo do 29.01.2027.
 - **Opcje teoretyczne** wzmacniają wszystko: dobre pomysły bardziej zarabiają, złe szybciej tracą (koszt 4% premii).
+## 7 testów tradera (trader7/WYNIKI.md)
+- Trend SMA20/50 na 20 latach: +0,66% na transakcję, ale przegrywa z kupnem i trzymaniem (3 z 48 instrumentów lepsze); w 2008 −4,5%.
+- Trend 12-miesięczny na klasach aktywów: nie zarabia więcej, ale największy spadek −11% zamiast −33% (2008: +5,5% zamiast −18%).
+- Wielkość pozycji decyduje o spadku; stopy ucinają katastrofy kosztem średniej; 13–18 strat z rzędu to norma; potrzeba setek transakcji.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.

@@ -1,0 +1,219 @@
+{
+ "T1": {
+  "wszystkie": {
+   "transakcji": 2368,
+   "srednio_proc": 0.662,
+   "t": 4.83,
+   "trafnosc": 42,
+   "najgorsza_proc": -24.09
+  },
+  "2005_2014": {
+   "transakcji": 1101,
+   "srednio_proc": 0.471,
+   "t": 2.35,
+   "trafnosc": 41,
+   "najgorsza_proc": -24.09
+  },
+  "2015_2025": {
+   "transakcji": 1267,
+   "srednio_proc": 0.828,
+   "t": 4.42,
+   "trafnosc": 42,
+   "najgorsza_proc": -13.08
+  },
+  "USA": {
+   "transakcji": 1703,
+   "srednio_proc": 0.756,
+   "t": 5.19,
+   "trafnosc": 42,
+   "najgorsza_proc": -14.13
+  },
+  "GPW": {
+   "transakcji": 665,
+   "srednio_proc": 0.42,
+   "t": 1.34,
+   "trafnosc": 40,
+   "najgorsza_proc": -24.09
+  },
+  "rok_2008": {
+   "transakcji": 91,
+   "srednio_proc": -4.548,
+   "t": -6.15,
+   "trafnosc": 20,
+   "najgorsza_proc": -24.09
+  },
+  "rok_2022": {
+   "transakcji": 126,
+   "srednio_proc": -0.155,
+   "t": -0.21,
+   "trafnosc": 34,
+   "najgorsza_proc": -12.33
+  },
+  "mediana_przewagi_nad_trzymaniem_pkt_rocznie": -5.42,
+  "instrumentow_lepszych_od_trzymania": 3,
+  "zaliczony": true
+ },
+ "T2": {
+  "okres": "2006-02 – 2025-12",
+  "caly": {
+   "trend_12m": {
+    "cagr_proc": 5.87,
+    "sharpe": 0.9,
+    "najwiekszy_spadek_proc": -10.8
+   },
+   "trzymanie_po_rowno": {
+    "cagr_proc": 7.0,
+    "sharpe": 0.68,
+    "najwiekszy_spadek_proc": -32.7
+   }
+  },
+  "do_2014": {
+   "trend_12m": {
+    "cagr_proc": 7.92,
+    "sharpe": 1.12,
+    "najwiekszy_spadek_proc": -7.1
+   },
+   "trzymanie_po_rowno": {
+    "cagr_proc": 7.35,
+    "sharpe": 0.66,
+    "najwiekszy_spadek_proc": -32.7
+   }
+  },
+  "od_2015": {
+   "trend_12m": {
+    "cagr_proc": 4.24,
+    "sharpe": 0.7,
+    "najwiekszy_spadek_proc": -10.8
+   },
+   "trzymanie_po_rowno": {
+    "cagr_proc": 6.72,
+    "sharpe": 0.7,
+    "najwiekszy_spadek_proc": -23.4
+   }
+  },
+  "rok_2008": {
+   "trend_12m_proc": 5.5,
+   "trzymanie_proc": -18.3
+  },
+  "rok_2022": {
+   "trend_12m_proc": -10.0,
+   "trzymanie_proc": -18.0
+  },
+  "zaliczony": false
+ },
+ "T3": {
+  "stala_10proc": {
+   "wynik_koncowy_proc": 354.7,
+   "najwiekszy_spadek_proc": -42.6,
+   "srednia_waga_proc": 10.0,
+   "wynik_do_spadku": 8.32
+  },
+  "ryzyko_1proc": {
+   "wynik_koncowy_proc": 1813.0,
+   "najwiekszy_spadek_proc": -51.1,
+   "srednia_waga_proc": 26.4,
+   "wynik_do_spadku": 35.49
+  },
+  "odwrotnie_do_zmiennosci": {
+   "wynik_koncowy_proc": 108757.5,
+   "najwiekszy_spadek_proc": -85.5,
+   "srednia_waga_proc": 70.1,
+   "wynik_do_spadku": 1271.53
+  }
+ },
+ "T4": {
+  "stop_2ATR_baza": {
+   "transakcji": 2368,
+   "srednio_proc": 0.662,
+   "t": 4.83,
+   "trafnosc": 42,
+   "najgorsza_proc": -24.09
+  },
+  "bez_stopu": {
+   "transakcji": 2367,
+   "srednio_proc": 0.932,
+   "t": 5.52,
+   "trafnosc": 53,
+   "najgorsza_proc": -60.02
+  },
+  "ciasny_stop_1ATR": {
+   "transakcji": 2370,
+   "srednio_proc": 0.451,
+   "t": 4.21,
+   "trafnosc": 29,
+   "najgorsza_proc": -12.25
+  },
+  "tylko_czas_20_dni": {
+   "transakcji": 2192,
+   "srednio_proc": 0.988,
+   "t": 5.7,
+   "trafnosc": 56,
+   "najgorsza_proc": -61.13
+  }
+ },
+ "T5": {
+  "najdluzsza_seria_strat_mediana": 13,
+  "najdluzsza_seria_strat_95proc": 18,
+  "najwiekszy_spadek_mediana_proc": -12.3,
+  "najwiekszy_spadek_5proc_najgorszych": -18.1
+ },
+ "T6": {
+  "wszystkie": {
+   "transakcji": 2368,
+   "srednio_proc": 0.662,
+   "t": 4.83,
+   "trafnosc": 42,
+   "najgorsza_proc": -24.09
+  },
+  "nad_SMA200": {
+   "transakcji": 1643,
+   "srednio_proc": 0.651,
+   "t": 4.39,
+   "trafnosc": 42,
+   "najgorsza_proc": -22.49
+  },
+  "roznica_proc": -0.011,
+  "t_roznicy": -0.06,
+  "zaliczony": false
+ },
+ "T7": {
+  "trend_SMA20_50": 405,
+  "D1 trzy dni w jedną stronę | kupno | ETF Europa": 1737,
+  "D1 trzy dni w jedną stronę | kupno | ETF USA": 301,
+  "D1 trzy dni w jedną stronę | kupno | GPW": 21163,
+  "D1 trzy dni w jedną stronę | kupno | akcje USA": 993,
+  "D1 trzy dni w jedną stronę | kupno | krypto": 347,
+  "D2 trend SMA20/50 | kupno | GPW": 672,
+  "D2 trend SMA20/50 | kupno | akcje USA": 94,
+  "D3 RSI(2) skrajny | kupno | ETF Europa": 3511,
+  "D3 RSI(2) skrajny | kupno | ETF USA": 90,
+  "D3 RSI(2) skrajny | kupno | GPW": 363,
+  "D3 RSI(2) skrajny | kupno | akcje USA": 771,
+  "D3 RSI(2) skrajny | kupno | krypto": 1086,
+  "H1 przecięcie średnich | kupno | ETF Europa": 83,
+  "H1 przecięcie średnich | kupno | ETF USA": 2227,
+  "H1 przecięcie średnich | kupno | GPW": 74,
+  "H1 przecięcie średnich | kupno | akcje USA": 3089,
+  "H1 przecięcie średnich | kupno | krypto": 306,
+  "H2 RSI odbicie | kupno | ETF Europa": 2086,
+  "H2 RSI odbicie | kupno | ETF USA": 551,
+  "H2 RSI odbicie | kupno | GPW": 26250,
+  "H2 RSI odbicie | kupno | akcje USA": 9963,
+  "H2 RSI odbicie | kupno | krypto": 287,
+  "H3 wybicie 20 świec | kupno | ETF Europa": 17,
+  "H3 wybicie 20 świec | kupno | ETF USA": 546,
+  "H3 wybicie 20 świec | kupno | GPW": 53,
+  "H3 wybicie 20 świec | kupno | akcje USA": 649,
+  "H3 wybicie 20 świec | kupno | krypto": 691,
+  "H4 kup i sprzedaj naraz | kupno | ETF Europa": 168,
+  "H4 kup i sprzedaj naraz | kupno | ETF USA": 1747,
+  "H4 kup i sprzedaj naraz | kupno | GPW": 174,
+  "H4 kup i sprzedaj naraz | kupno | akcje USA": 6853,
+  "H4 kup i sprzedaj naraz | kupno | krypto": 256,
+  "H5 powrót do średniej | kupno | ETF Europa": 605,
+  "H5 powrót do średniej | kupno | ETF USA": 16125,
+  "H5 powrót do średniej | kupno | GPW": 397,
+  "H5 powrót do średniej | kupno | akcje USA": 5720000,
+  "H5 powrót do średniej | kupno | krypto": 294
+ }
+}
