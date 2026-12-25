@@ -203,5 +203,13 @@
   "wynik": "nie",
   "plik": "swieta/WYNIKI.md",
   "wniosek": "Mniejsze spadki, ale niższy zysk: 1 zł → 5,37 i 5,75 zł zamiast 7,44 zł."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Sterowanie udziałem akcji w IKE według zmienności (Moreira–Muir), 2008–2026",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "zmiennosc/WYNIKI.md",
+  "wniosek": "Większy, nie mniejszy spadek (−17,6% wobec −16,9%); reaguje za późno na krachy."
  }
 ]
