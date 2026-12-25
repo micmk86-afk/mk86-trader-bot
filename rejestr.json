@@ -635,5 +635,13 @@
   "wynik": "opis",
   "plik": "plan5/WYNIKI_PRAWDZIWE.md",
   "wniosek": "Wynik jak przy przybliżeniach: 0% okien >10% spadku; realnie mediana +7,7%, ok. 30% okien poniżej inflacji."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Sezonowość miesięczna kursów EUR/PLN i USD/PLN (NBP 2002–2026) + handel po kosztach",
+  "prob": 26,
+  "wynik": "nie",
+  "plik": "waluty_miesiace/WYNIKI.md",
+  "wniosek": "Żaden miesiąc nie przechodzi Bonferroniego; handel po kosztach −0,8% (EUR) i −0,66% (USD) na transakcję."
  }
 ]

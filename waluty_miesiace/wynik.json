@@ -1,0 +1,266 @@
+{
+ "EUR/PLN": {
+  "miesiace": {
+   "1": {
+    "lat": 24,
+    "srednio_proc": 0.36,
+    "t": 0.78,
+    "rosl_lat": 10,
+    "2002_2013_proc": 0.79,
+    "2014_2026_proc": -0.01,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "2": {
+    "lat": 25,
+    "srednio_proc": -0.18,
+    "t": -0.48,
+    "rosl_lat": 11,
+    "2002_2013_proc": -0.12,
+    "2014_2026_proc": -0.23,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "3": {
+    "lat": 25,
+    "srednio_proc": 0.48,
+    "t": 1.04,
+    "rosl_lat": 14,
+    "2002_2013_proc": 0.72,
+    "2014_2026_proc": 0.25,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "4": {
+    "lat": 25,
+    "srednio_proc": -0.41,
+    "t": -0.93,
+    "rosl_lat": 10,
+    "2002_2013_proc": -0.91,
+    "2014_2026_proc": 0.05,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "5": {
+    "lat": 25,
+    "srednio_proc": 0.37,
+    "t": 0.72,
+    "rosl_lat": 12,
+    "2002_2013_proc": 1.4,
+    "2014_2026_proc": -0.58,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "6": {
+    "lat": 25,
+    "srednio_proc": 0.5,
+    "t": 1.35,
+    "rosl_lat": 17,
+    "2002_2013_proc": 0.36,
+    "2014_2026_proc": 0.64,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "7": {
+    "lat": 25,
+    "srednio_proc": -1.05,
+    "t": -2.43,
+    "rosl_lat": 11,
+    "2002_2013_proc": -2.03,
+    "2014_2026_proc": -0.14,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "8": {
+    "lat": 25,
+    "srednio_proc": 0.62,
+    "t": 2.28,
+    "rosl_lat": 15,
+    "2002_2013_proc": 0.82,
+    "2014_2026_proc": 0.43,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "9": {
+    "lat": 25,
+    "srednio_proc": 0.84,
+    "t": 1.75,
+    "rosl_lat": 13,
+    "2002_2013_proc": 0.82,
+    "2014_2026_proc": 0.87,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "10": {
+    "lat": 25,
+    "srednio_proc": -0.25,
+    "t": -0.56,
+    "rosl_lat": 13,
+    "2002_2013_proc": -0.16,
+    "2014_2026_proc": -0.34,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "11": {
+    "lat": 25,
+    "srednio_proc": -0.06,
+    "t": -0.15,
+    "rosl_lat": 10,
+    "2002_2013_proc": 0.13,
+    "2014_2026_proc": -0.23,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "12": {
+    "lat": 25,
+    "srednio_proc": -0.08,
+    "t": -0.14,
+    "rosl_lat": 8,
+    "2002_2013_proc": -0.11,
+    "2014_2026_proc": -0.05,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   }
+  },
+  "handel": {
+   "transakcji": 146,
+   "srednio_po_kosztach_proc": -0.8,
+   "srednio_przed_kosztami_proc": 0.2,
+   "t_po_kosztach": -5.11,
+   "trafien_po_kosztach": 39,
+   "zaliczony": false
+  }
+ },
+ "USD/PLN": {
+  "miesiace": {
+   "1": {
+    "lat": 24,
+    "srednio_proc": 1.06,
+    "t": 1.14,
+    "rosl_lat": 12,
+    "2002_2013_proc": 1.62,
+    "2014_2026_proc": 0.59,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "2": {
+    "lat": 25,
+    "srednio_proc": 0.03,
+    "t": 0.05,
+    "rosl_lat": 14,
+    "2002_2013_proc": -0.14,
+    "2014_2026_proc": 0.19,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "3": {
+    "lat": 25,
+    "srednio_proc": 0.24,
+    "t": 0.34,
+    "rosl_lat": 12,
+    "2002_2013_proc": 0.07,
+    "2014_2026_proc": 0.39,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "4": {
+    "lat": 25,
+    "srednio_proc": -1.23,
+    "t": -1.71,
+    "rosl_lat": 10,
+    "2002_2013_proc": -1.9,
+    "2014_2026_proc": -0.6,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "5": {
+    "lat": 25,
+    "srednio_proc": 0.86,
+    "t": 0.93,
+    "rosl_lat": 12,
+    "2002_2013_proc": 1.86,
+    "2014_2026_proc": -0.06,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "6": {
+    "lat": 25,
+    "srednio_proc": 0.3,
+    "t": 0.56,
+    "rosl_lat": 14,
+    "2002_2013_proc": 0.21,
+    "2014_2026_proc": 0.38,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "7": {
+    "lat": 25,
+    "srednio_proc": -1.22,
+    "t": -1.84,
+    "rosl_lat": 9,
+    "2002_2013_proc": -2.22,
+    "2014_2026_proc": -0.31,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "8": {
+    "lat": 25,
+    "srednio_proc": 0.79,
+    "t": 1.45,
+    "rosl_lat": 12,
+    "2002_2013_proc": 1.33,
+    "2014_2026_proc": 0.3,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "9": {
+    "lat": 25,
+    "srednio_proc": 0.84,
+    "t": 0.98,
+    "rosl_lat": 13,
+    "2002_2013_proc": -0.34,
+    "2014_2026_proc": 1.93,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "10": {
+    "lat": 25,
+    "srednio_proc": 0.19,
+    "t": 0.19,
+    "rosl_lat": 13,
+    "2002_2013_proc": -0.16,
+    "2014_2026_proc": 0.52,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": false
+   },
+   "11": {
+    "lat": 25,
+    "srednio_proc": 0.22,
+    "t": 0.25,
+    "rosl_lat": 12,
+    "2002_2013_proc": 0.11,
+    "2014_2026_proc": 0.32,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   },
+   "12": {
+    "lat": 25,
+    "srednio_proc": -1.22,
+    "t": -2.4,
+    "rosl_lat": 8,
+    "2002_2013_proc": -1.82,
+    "2014_2026_proc": -0.66,
+    "istotny_po_Bonferronim": false,
+    "ten_sam_znak": true
+   }
+  },
+  "handel": {
+   "transakcji": 128,
+   "srednio_po_kosztach_proc": -0.66,
+   "srednio_przed_kosztami_proc": 0.34,
+   "t_po_kosztach": -2.08,
+   "trafien_po_kosztach": 47,
+   "zaliczony": false
+  }
+ }
+}
