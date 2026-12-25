@@ -29,6 +29,7 @@ jobs:
           python3 tests/test_wiadomosci.py
           python3 tests/test_raport_tygodniowy.py
           python3 tests/test_yt_kanaly.py
+          python3 tests/test_obserwacje.py
           python3 tests/test_top_picks.py
           python3 tests/test_komendy.py
           python3 tests/test_prywatne.py

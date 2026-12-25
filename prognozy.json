@@ -1,0 +1,9 @@
+[
+ {"zapisano": "2026-12-25", "co": "S&P 500 wyżej na koniec 2027 niż na koniec 2026", "typ": "wzrost", "sym": ["SPY"], "od": "2026-12-31", "do": "2027-12-31", "szansa": 0.76, "skad": "historia ^GSPC od 2000: rok na plusie w 76% okien"},
+ {"zapisano": "2026-12-25", "co": "Akcje świata (VWCE) wyżej na koniec 2027 niż na koniec 2026", "typ": "wzrost", "sym": ["VWCE.DE"], "od": "2026-12-31", "do": "2027-12-31", "szansa": 0.75, "skad": "ACWI od 2008: rok na plusie w 78% okien, minus trochę za drogą wycenę"},
+ {"zapisano": "2026-12-25", "co": "Małe spółki GPW (sWIG80TR) lepsze od WIG20TR w styczniu–maju 2027", "typ": "lepszy", "sym": ["ETFBS80TR.WA"], "wzgl": ["ETFBW20TR.WA"], "od": "2027-01-04", "do": "2027-06-01", "szansa": 0.65, "skad": "gpw/WYNIKI.md: efekt sty–maj w małych spółkach, brak w WIG20"},
+ {"zapisano": "2026-12-25", "co": "Budimex, Dom Development, Mirbud lepsze od koszyka PKN/PKO/PZU/KGHM/Pekao 4.01–1.06.2027", "typ": "lepszy", "sym": ["BDX.WA", "DOM.WA", "MRB.WA"], "wzgl": ["PKN.WA", "PKO.WA", "PZU.WA", "KGH.WA", "PEO.WA"], "od": "2027-01-04", "do": "2027-06-01", "szansa": 0.62, "skad": "budowy/ i gpw/: na plusie w 64–77% lat"},
+ {"zapisano": "2026-12-25", "co": "Złoto (GLD) wyżej 1.02.2028 niż 1.07.2027", "typ": "wzrost", "sym": ["GLD"], "od": "2027-07-01", "do": "2028-02-01", "szansa": 0.62, "skad": "zloto/: okno lip→lut dodatnie częściej niż nie, ale bez istotnej przewagi"},
+ {"zapisano": "2026-12-25", "co": "LPP lepsze od koszyka PL 25.10–24.12.2027", "typ": "lepszy", "sym": ["LPP.WA"], "wzgl": ["PKN.WA", "PKO.WA", "PZU.WA", "KGH.WA", "PEO.WA"], "od": "2027-10-25", "do": "2027-12-24", "szansa": 0.55, "skad": "swieta_skan/: słaby trop"},
+ {"zapisano": "2026-12-25", "co": "Młotek, objęcie i inne formacje dalej trafiają ok. 50% (sprawdzenie ręczne w 2027)", "typ": "reczna", "do": "2027-12-31", "szansa": 0.9, "skad": "wykresy_yt/, formacje/: 0 z 14"}
+]
