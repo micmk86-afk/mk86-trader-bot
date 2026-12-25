@@ -531,5 +531,13 @@
   "wynik": "nie",
   "plik": "popyt/WYNIKI.md",
   "wniosek": "+0,51 pkt/mies., dolna −0,18; po 2016 tylko +0,09."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Pętla ucząca z filmu (4 095 setupów): wybór na 2005–2014, sprawdzian 2015–2025",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "petla/WYNIKI.md",
+  "wniosek": "Top 12: +15,2 pkt i 68% trafności w próbie, potem −7,0 pkt i 2 z 12 lepsze od trzymania."
  }
 ]

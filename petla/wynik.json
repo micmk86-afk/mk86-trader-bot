@@ -1,0 +1,102 @@
+{
+ "podsumowanie": {
+  "setupow": 4095,
+  "przeszlo_2005_2014": 211,
+  "proc_przeszlo": 5.2,
+  "top12_przewaga_2005_2014_pkt": 15.2,
+  "top12_trafnosc_2005_2014": 68,
+  "top12_przewaga_2015_2025_pkt": -7.0,
+  "top12_dodatnich_2015_2025": 2,
+  "top12_trafnosc_2015_2025": 56,
+  "wszyscy_przeszli_2015_2025_pkt": -4.4,
+  "wszyscy_przeszli_dodatnich_proc": 32,
+  "wszystkie_setupy_dodatnich_2015_2025_proc": 13,
+  "zaliczona": false
+ },
+ "top12": [
+  {
+   "setup": "BAC spadek10%/5d,5d",
+   "przewaga_2005_2014": 25.8,
+   "trafnosc_2005_2014": 69,
+   "przewaga_2015_2025": -10.2,
+   "trafnosc_2015_2025": 50
+  },
+  {
+   "setup": "BAC spadek10%/3d,5d",
+   "przewaga_2005_2014": 18.0,
+   "trafnosc_2005_2014": 61,
+   "przewaga_2015_2025": -10.7,
+   "trafnosc_2015_2025": 54
+  },
+  {
+   "setup": "BAC RSI<35,3d",
+   "przewaga_2005_2014": 15.4,
+   "trafnosc_2005_2014": 69,
+   "przewaga_2015_2025": -9.5,
+   "trafnosc_2015_2025": 69
+  },
+  {
+   "setup": "PEO.WA spadek5%/5d,5d",
+   "przewaga_2005_2014": 15.2,
+   "trafnosc_2005_2014": 68,
+   "przewaga_2015_2025": -5.9,
+   "trafnosc_2015_2025": 52
+  },
+  {
+   "setup": "BAC spadek8%/5d,5d",
+   "przewaga_2005_2014": 14.9,
+   "trafnosc_2005_2014": 67,
+   "przewaga_2015_2025": -9.5,
+   "trafnosc_2015_2025": 58
+  },
+  {
+   "setup": "OPL.WA spadek8%/10d,5d",
+   "przewaga_2005_2014": 14.6,
+   "trafnosc_2005_2014": 74,
+   "przewaga_2015_2025": 1.2,
+   "trafnosc_2015_2025": 55
+  },
+  {
+   "setup": "BAC RSI<30,3d",
+   "przewaga_2005_2014": 14.0,
+   "trafnosc_2005_2014": 62,
+   "przewaga_2015_2025": -11.1,
+   "trafnosc_2015_2025": 59
+  },
+  {
+   "setup": "BAC RSI<35,5d",
+   "przewaga_2005_2014": 13.5,
+   "trafnosc_2005_2014": 67,
+   "przewaga_2015_2025": -11.1,
+   "trafnosc_2015_2025": 59
+  },
+  {
+   "setup": "OPL.WA spadek8%/10d,10d",
+   "przewaga_2005_2014": 13.2,
+   "trafnosc_2005_2014": 76,
+   "przewaga_2015_2025": 0.7,
+   "trafnosc_2015_2025": 62
+  },
+  {
+   "setup": "PEO.WA spadek5%/3d,20d",
+   "przewaga_2005_2014": 12.9,
+   "trafnosc_2005_2014": 73,
+   "przewaga_2015_2025": -4.8,
+   "trafnosc_2015_2025": 53
+  },
+  {
+   "setup": "BAC spadek5%/3d,20d",
+   "przewaga_2005_2014": 12.6,
+   "trafnosc_2005_2014": 66,
+   "przewaga_2015_2025": -11.3,
+   "trafnosc_2015_2025": 51
+  },
+  {
+   "setup": "OPL.WA spadek5%/5d,20d",
+   "przewaga_2005_2014": 12.5,
+   "trafnosc_2005_2014": 63,
+   "przewaga_2015_2025": -2.0,
+   "trafnosc_2015_2025": 46
+  }
+ ]
+}
