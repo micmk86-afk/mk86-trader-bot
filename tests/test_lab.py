@@ -23,4 +23,11 @@ assert {x["waluta"] for x in dl} == {"PLN"} and len(dl) == 3
 w, _ = lab.ocena_pomyslow(rek)
 assert set(w.values()) <= {"pomógł", "zaszkodził", "bez znaczenia"}
 assert "Transakcji zamkniętych" in lab.raport(rek, dl, "test")
+# additions: market state, random twin, loss causes, IKE paper before the start
+tss, stany = lab.stany_rynku(bary([100 + 0.5 * i for i in range(120)], 86400))
+assert stany[-1] == "trend wzrostowy" and len(tss) == 120
+assert all(r["stan_rynku"] for r in rek) and all((r["przyczyna_straty"] is None) == (r["wynik_proc"] > 0) for r in rek)
+lw = lab.losowanie([dict(pomysl="X", typ="CFD", wynik_proc=1.0 + 0.01 * i, losowy_proc=0.0) for i in range(10)])
+assert lw["X | CFD"]["bije_losowanie"] and lab.tydzien_wynikow([1000.0], 1000.0 + 86400)
+assert "Start 11.01.2027" in lab.ike_papier(dt.datetime(2027, 1, 1, tzinfo=lab.UTC))
 print("test_lab: OK")

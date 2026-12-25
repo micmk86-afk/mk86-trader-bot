@@ -23,5 +23,13 @@
 - Spadki ponad 10% w historii planu brały się z kursu euro w XEON; gotówka w zł: 0% okien ze spadkiem > 10% przy podobnym wyniku.
 - IKZE: przy uldze 32% wyraźnie lepsze od IKE, przy 12% tylko trochę. Koszt walut ok. 206 zł na 5 lat.
 - Na 30 lat więcej akcji dawało dużo więcej (60%: 745 tys. wobec 404 tys. przy 25%), ale spadki ok. −20%.
+## Dodatki laboratorium, historia 2 lat (193 360 transakcji, 25.12.2026)
+- Stan rynku: straty we wszystkich stanach; najgorzej w panice (−1,85% na transakcję wobec −1,18% w rynku bocznym). Nie ma stanu,
+  w którym te pomysły zarabiają.
+- Przyczyny strat: najwięcej przez stop (82 tys.), potem czas (21 tys.); koszty zrobiły stratę z dobrego ruchu w 9 880 transakcjach.
+- Tydzień wyników spółek (SEC 8-K): +0,85% wobec −1,6% poza wynikami, ale t 0,9, czyli bez dowodu.
+- Losowy bliźniak (24 porównania; po korekcie Bonferroniego trzeba t > 3,1): przechodzą tylko H2 i H5 w opcjach (t 3,4 i 3,3),
+  ale obie i tak tracą pieniądze – są tylko mniej złe niż losowe wejście. D2 trend bije losowanie (t ok. 2,4), ale nie po korekcie:
+  zostaje „niepewny”, decyduje wynik na żywo do 29.01.2027.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.

@@ -619,5 +619,13 @@
   "wynik": "opis",
   "plik": "plan5/WYNIKI_LACZNE.md",
   "wniosek": "Gotówka w zł: 0% okien >10% spadku przy medianie 33 951 zł (także przy stopach −1 pkt); IKZE przy PIT 32% +20% po 30 latach, przy 12% ok. +1%."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Laboratorium: stan rynku, losowy bliźniak, przyczyny strat, tydzień wyników SEC (historia 2 lat)",
+  "prob": 29,
+  "wynik": "nie",
+  "plik": "lab/HISTORIA.md",
+  "wniosek": "Straty w każdym stanie rynku; po Bonferronim losowanie biją tylko H2/H5 opcje, które i tak tracą; D2 niepewny; tydzień wyników t 0,9."
  }
 ]

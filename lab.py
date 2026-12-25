@@ -6,10 +6,12 @@ Rule: lab/REGULA.md. It never sends messages and never places orders.
                             from 29.01.2027 21:00 UTC also lab/PODSUMOWANIE.md (long positions closed there)
 Money stays in its own currency (USD, EUR, PLN), nothing is converted; every trade is 1000 units of its currency.
 """
+import bisect
 import datetime as dt
 import json
 import math
 import os
+import random
 import statistics as st
 import sys
 import urllib.request
@@ -144,10 +146,10 @@ def pomysly_dzienne(b):
     return wej
 
 
-def przebieg(b, wejscia, mnoznik_atr, od_ts, do_ts):
+def przebieg(b, wejscia, mnoznik_atr, od_ts, do_ts, a=None):
     """Plays each entry forward bar by bar: ATR stop first, then ATR target, the idea's own exit, the bar limit.
     One open position per idea and direction. Returns trades with the worst point on the way (mae)."""
-    a = atr(b)
+    a = a or atr(b)
     zajete = {}
     out = []
     for nazwa, i, k, wyjscie, maks in sorted(wejscia, key=lambda x: x[1]):
@@ -170,7 +172,7 @@ def przebieg(b, wejscia, mnoznik_atr, od_ts, do_ts):
             continue
         zajete[(nazwa, k)] = j
         out.append({"pomysl": nazwa, "k": k, "od": b[i][0], "do": b[j][0], "wejscie": e, "wyjscie": cena,
-                    "ruch": k * (cena / e - 1), "mae": mae, "powod": powod})
+                    "ruch": k * (cena / e - 1), "mae": mae, "powod": powod, "maks": maks})
     return out
 
 
@@ -206,15 +208,84 @@ def instrumenty(t, rynek, dzienne, horyzont):
     return wyn
 
 
+def stany_rynku(d):
+    """(timestamps, states) for the daily bars: panic (20-day volatility > 1.5x its 1-year median), else trend up / down / sideways."""
+    c = [x[4] for x in d]
+    s20, s50 = sma(c, 20), sma(c, 50)
+    zm = [None] * len(c)
+    for i in range(21, len(c)):
+        r = [math.log(c[j] / c[j - 1]) for j in range(i - 19, i + 1)]
+        zm[i] = st.pstdev(r)
+    out = []
+    for i in range(len(c)):
+        hist = [z for z in zm[max(0, i - 250):i] if z]
+        if zm[i] and len(hist) > 60 and zm[i] > 1.5 * st.median(hist):
+            stan = "panika"
+        elif s50[i] is None or s20[i] is None:
+            stan = "brak danych"
+        elif c[i] > s50[i] and s20[i] > s50[i]:
+            stan = "trend wzrostowy"
+        elif c[i] < s50[i] and s20[i] < s50[i]:
+            stan = "trend spadkowy"
+        else:
+            stan = "boczny"
+        out.append(stan)
+    return [x[0] for x in d], out
+
+
+def stan_w(stany, ts):
+    if not stany:
+        return "brak danych"
+    i = bisect.bisect_right(stany[0], ts) - 1
+    return stany[1][i - 1] if i >= 1 else "brak danych"      # the previous day's close: known at entry
+
+
+WYNIKI_SEC = {}
+
+
+def daty_wynikow(sym):
+    """Earnings release days from SEC 8-K filings with item 2.02 (generic User-Agent)."""
+    if sym in WYNIKI_SEC:
+        return WYNIKI_SEC[sym]
+    out = []
+    try:
+        if not WYNIKI_SEC.get("_cik"):
+            req = urllib.request.Request("https://www.sec.gov/files/company_tickers.json", headers={"User-Agent": "research-bot contact@example.com"})
+            WYNIKI_SEC["_cik"] = {v["ticker"]: v["cik_str"] for v in json.loads(urllib.request.urlopen(req, timeout=30).read()).values()}
+        cik = WYNIKI_SEC["_cik"].get(sym)
+        if cik:
+            req = urllib.request.Request("https://data.sec.gov/submissions/CIK%010d.json" % cik, headers={"User-Agent": "research-bot contact@example.com"})
+            r = json.loads(urllib.request.urlopen(req, timeout=30).read())["filings"]["recent"]
+            out = sorted(dt.datetime.fromisoformat(d).replace(tzinfo=UTC).timestamp() for f, d, it in zip(r["form"], r["filingDate"], r["items"])
+                         if f == "8-K" and "2.02" in (it or ""))
+    except Exception as e:
+        print("SEC", sym, type(e).__name__)
+    WYNIKI_SEC[sym] = out
+    return out
+
+
+def tydzien_wynikow(daty, ts):
+    return any(-3 * 86400 <= ts - d <= 4 * 86400 for d in daty)
+
+
 def symuluj(dane, od, do):
     """dane: {sym: (rynek, godzinowe, dzienne)} -> list of trade records."""
     rek = []
     for sym, (rynek, g, d) in dane.items():
         od_ts = (START.get(rynek, START_INNE) if od == "start" else od).timestamp()
         do_ts = do.timestamp()
+        stany = stany_rynku(d) if d else []
+        wyn_daty = daty_wynikow(sym) if rynek == "akcje USA" else []
         for horyzont, b, wej, m in (("godzinowe", g, pomysly_godzinowe(g, rynek) if g else [], 1.5),
                                     ("dniowe", d, pomysly_dzienne(d) if d else [], 2.0)):
-            for t in przebieg(b, wej, m, od_ts, do_ts):
+            if not b:
+                continue
+            a = atr(b)
+            okno = [i for i in range(len(b)) if od_ts <= b[i][0] < do_ts and a[i]]
+            for t in przebieg(b, wej, m, od_ts, do_ts, a):
+                los = random.Random("%s|%s|%s|%s" % (sym, horyzont, t["pomysl"], t["od"]))
+                blizniak = przebieg(b, [("losowy", los.choice(okno), t["k"], None, t["maks"])], m, od_ts, do_ts, a) if okno else []
+                twin = instrumenty(blizniak[0], rynek, d, horyzont) if blizniak else {}
                 for typ, r in instrumenty(t, rynek, d, horyzont).items():
                     if r is None:
                         continue
@@ -223,7 +294,11 @@ def symuluj(dane, od, do):
                                 "od": dt.datetime.fromtimestamp(t["od"], UTC).strftime("%Y-%m-%d %H:%M"),
                                 "do": dt.datetime.fromtimestamp(t["do"], UTC).strftime("%Y-%m-%d %H:%M"),
                                 "wynik_proc": round(100 * r, 3), "wynik": round(NOMINAL * r, 2), "mae_proc": round(100 * t["mae"], 3),
-                                "strata_w_zysk": t["mae"] < 0 and r > 0, "powod": t["powod"]})
+                                "strata_w_zysk": t["mae"] < 0 and r > 0, "powod": t["powod"],
+                                "stan_rynku": stan_w(stany, t["od"]),
+                                "losowy_proc": round(100 * twin[typ], 3) if twin.get(typ) is not None else None,
+                                "przyczyna_straty": None if r > 0 else ("koszty" if t["ruch"] > 0 else t["powod"]),
+                                "tydzien_wynikow": tydzien_wynikow(wyn_daty, t["od"]) if rynek == "akcje USA" else None})
     return rek
 
 
@@ -273,6 +348,19 @@ def ocena_pomyslow(rek):
     return werdykt, gdzie
 
 
+def losowanie(rek):
+    """Idea vs its random twin: mean difference and its t, per idea and instrument type."""
+    g = {}
+    for r in rek:
+        if r.get("losowy_proc") is not None:
+            g.setdefault("%s | %s" % (r["pomysl"], r["typ"]), []).append(r["wynik_proc"] - r["losowy_proc"])
+    out = {}
+    for k, d in sorted(g.items()):
+        t = st.fmean(d) / (st.stdev(d) / math.sqrt(len(d))) if len(d) > 2 and st.stdev(d) > 0 else 0
+        out[k] = {"par": len(d), "roznica_proc": round(st.fmean(d), 3), "t": round(t, 2), "bije_losowanie": st.fmean(d) > 0 and t > 2}
+    return out
+
+
 def tabela(tytul, g, nazwa_klucza):
     lin = ["### " + tytul, "| %s | transakcji | zysk / strata | średnio | t | strata→zysk | suma |" % nazwa_klucza, "|---|---|---|---|---|---|---|"]
     for k, v in g.items():
@@ -296,8 +384,17 @@ def raport(rek, dl, tytul):
                 tabela("Rynek", grupuj(rek, lambda r: r["rynek"]), "rynek"), "",
                 tabela("Kierunek", grupuj(rek, lambda r: (r["typ"], r["kierunek"])), "typ · kierunek"), "",
                 tabela("Pomysł na każdym rynku (czy gdzie indziej pomógł)", grupuj(rek, lambda r: (r["pomysl"], r["rynek"])), "pomysł · rynek"), "",
-                "### Werdykt: pomógł / zaszkodził / bez znaczenia (średnio po kosztach, t > 2 lub t < −2)"]
-        lin += ["- %s: **%s**" % (k, v) for k, v in werdykt.items()]
+                tabela("Stan rynku przy wejściu", grupuj(rek, lambda r: r.get("stan_rynku") or "brak danych"), "stan rynku"), "",
+                tabela("Pomysł w każdym stanie rynku", grupuj(rek, lambda r: (r["pomysl"], r.get("stan_rynku") or "brak danych")), "pomysł · stan"), "",
+                tabela("Przyczyna straty (tylko straty)", grupuj([r for r in rek if r.get("przyczyna_straty")], lambda r: r["przyczyna_straty"]), "przyczyna"), ""]
+        akc = [r for r in rek if r.get("tydzien_wynikow") is not None]
+        if akc:
+            lin += [tabela("Akcje USA: tydzień wyników spółki a reszta", grupuj(akc, lambda r: "tydzień wyników" if r["tydzien_wynikow"] else "poza wynikami"), "okres"), ""]
+        lw = losowanie(rek)
+        lin += ["### Pomysł a losowy bliźniak (ta sama transakcja, losowe wejście)", "| pomysł · typ | par | różnica | t | bije losowanie |", "|---|---|---|---|---|"]
+        lin += ["| %s | %d | %+.3f pkt %% | %s | %s |" % (k, v["par"], v["roznica_proc"], v["t"], "tak" if v["bije_losowanie"] else "nie") for k, v in lw.items()]
+        lin += ["", "### Werdykt: pomógł / zaszkodził / bez znaczenia (średnio po kosztach, t > 2 lub t < −2); przydatny tylko, gdy też bije losowanie"]
+        lin += ["- %s: **%s**%s" % (k, v, "" if v != "pomógł" else (" (bije losowanie)" if lw.get(k, {}).get("bije_losowanie") else " (ale nie bije losowania)")) for k, v in werdykt.items()]
     if dl:
         lin += ["", "### Pozycje długie (otwarte na starcie, zamykane 29.01.2027)",
                 "| instrument | typ | kierunek | otwarcie | teraz | wynik |", "|---|---|---|---|---|---|"]
@@ -330,10 +427,69 @@ def historia():
     werdykt, gdzie = ocena_pomyslow(rek)
     os.makedirs(KAT, exist_ok=True)
     json.dump({"od": od.date().isoformat(), "do": do.date().isoformat(), "transakcji": len(rek), "werdykt": werdykt,
+               "losowanie": losowanie(rek),
+               "stan_rynku": {k: v for k, v in grupuj(rek, lambda r: r.get("stan_rynku") or "brak danych").items()},
                "pomysl_typ_rynek": {" | ".join(k): v for k, v in gdzie.items()}},
               open(os.path.join(KAT, "historia.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(KAT, "HISTORIA.md"), "w").write(raport(rek, [], "Laboratorium: te same pomysły na danych z ok. 2 lat (%s – %s)" % (od.date(), do.date())))
     print(len(rek), "transakcji;", sum(v == "pomógł" for v in werdykt.values()), "pomogło,", sum(v == "zaszkodził" for v in werdykt.values()), "zaszkodziło")
+
+
+IKE_START = dt.date(2027, 1, 11)
+IKE_PODZIAL = {"VWCE.DE": 0.25, "ETFBTBSP.WA": 0.35, "ETFBCASH.WA": 0.40}
+
+
+def ike_papier(teraz):
+    """The IKE plan on paper: 500 zł on the first session from the 11th of each month, at the close; EUR funds converted at EUR/PLN + 0.5%."""
+    if teraz.date() < IKE_START:
+        return "# IKE na papierze\n\nStart 11.01.2027 (pierwsza wpłata). Do tego dnia nic się nie liczy.\n"
+    try:
+        dane = {s: {dt.datetime.fromtimestamp(x[0], UTC).date(): x[4] for x in pobierz(s, "2y", "1d")} for s in list(IKE_PODZIAL) + ["EURPLN=X"]}
+    except Exception as e:
+        return "# IKE na papierze\n\nBrak danych (%s).\n" % type(e).__name__
+    dni = sorted(d for d in dane["ETFBTBSP.WA"] if d >= IKE_START)
+    eur = lambda d: dane["EURPLN=X"][max(x for x in dane["EURPLN=X"] if x <= d)]
+    cena = lambda s, d: dane[s][max(x for x in dane[s] if x <= d)] * (eur(d) if s.endswith(".DE") else 1.0)
+    jedn, wplaty, koszt, kupione, szczyt, spadek = {s: 0.0 for s in IKE_PODZIAL}, 0.0, 0.0, set(), 0.0, 0.0
+    wart = 0.0
+    for d in dni:
+        if d.day >= 11 and (d.year, d.month) not in kupione:
+            kupione.add((d.year, d.month)); wplaty += 500
+            for s, w in IKE_PODZIAL.items():
+                kw = 500 * w
+                if s.endswith(".DE"):
+                    koszt += kw * 0.005; kw *= 0.995
+                jedn[s] += kw / cena(s, d)
+        wart = sum(jedn[s] * cena(s, d) for s in IKE_PODZIAL)
+        szczyt = max(szczyt, wart / wplaty if wplaty else 0)
+        if wplaty and szczyt:
+            spadek = min(spadek, (wart / wplaty) / szczyt - 1)
+    lin = ["# IKE na papierze (plan 25% VWCE / 35% ETFBTBSP / 40% ETFBCASH, 500 zł co miesiąc od 11.01.2027)", "",
+           "Stan na %s: wpłacone %.0f zł, wartość %.0f zł (%+.2f%%), koszt przewalutowania %.2f zł, największy spadek (na jednostkę planu) %.1f%%."
+           % (teraz.strftime("%Y-%m-%d"), wplaty, wart, 100 * (wart / wplaty - 1) if wplaty else 0, koszt, 100 * spadek), "",
+           "Wpłat: %d. Porównanie z kontem w bocie robi się na prywatnym stanie, nie w tym pliku." % len(kupione),
+           "\nTo nie jest porada inwestycyjna."]
+    return "\n".join(lin)
+
+
+def nastroje():
+    """ORB paper trades (paper/ledger.json): positive mood vs the rest, in R; judged only from 100 trades per group."""
+    try:
+        c = json.load(open(os.path.join(HERE, "paper", "ledger.json")))["orb"]["closed"]
+    except Exception:
+        c = []
+    a = [x["R"] for x in c if x.get("mood") == "pozytywny"]
+    b = [x["R"] for x in c if x.get("mood") != "pozytywny"]
+    lin = ["# Nastroje a wynik transakcji ORB (papier)", "", "| grupa | transakcji | średnio R | na plus |", "|---|---|---|---|"]
+    for n, xs in (("nastrój pozytywny", a), ("pozostałe", b)):
+        lin.append("| %s | %d | %s | %d |" % (n, len(xs), ("%+.3f" % st.fmean(xs)) if xs else "–", sum(x > 0 for x in xs)))
+    if len(a) >= 100 and len(b) >= 100:
+        d = st.fmean(a) - st.fmean(b)
+        t = d / math.sqrt(st.variance(a) / len(a) + st.variance(b) / len(b))
+        lin += ["", "Różnica %+.3f R, t %.2f: nastrój %s." % (d, t, "pomaga" if d > 0 and t > 2 else "nie pomaga (na razie)")]
+    else:
+        lin += ["", "Za mało transakcji na ocenę (potrzeba co najmniej 100 w każdej grupie)."]
+    return "\n".join(lin + ["", "To nie jest porada inwestycyjna."])
 
 
 def live():
@@ -346,6 +502,8 @@ def live():
     json.dump({"aktualizacja": teraz.strftime("%Y-%m-%d %H:%M UTC"), "transakcje": rek, "dlugie": dl},
               open(os.path.join(KAT, "stan.json"), "w"), ensure_ascii=False, indent=0)
     open(os.path.join(KAT, "STATYSTYKI.md"), "w").write(raport(rek, dl, "Laboratorium na papierze: stan na %s" % teraz.strftime("%Y-%m-%d %H:%M UTC")))
+    open(os.path.join(KAT, "IKE_PAPIER.md"), "w").write(ike_papier(teraz))
+    open(os.path.join(KAT, "NASTROJE.md"), "w").write(nastroje())
     if teraz >= KONIEC and not os.path.exists(os.path.join(KAT, "PODSUMOWANIE.md")):
         open(os.path.join(KAT, "PODSUMOWANIE.md"), "w").write(raport(rek, dl, "Laboratorium: podsumowanie 26.12.2026 – 29.01.2027"))
 

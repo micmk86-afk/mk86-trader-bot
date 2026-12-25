@@ -1,7 +1,7 @@
 {
  "od": "2025-01-24",
  "do": "2026-12-25",
- "transakcji": 193434,
+ "transakcji": 193360,
  "werdykt": {
   "D1 trzy dni w jedną stronę | CFD": "zaszkodził",
   "D1 trzy dni w jedną stronę | kupno": "bez znaczenia",
@@ -27,6 +27,206 @@
   "H5 powrót do średniej | CFD": "zaszkodził",
   "H5 powrót do średniej | kupno": "zaszkodził",
   "H5 powrót do średniej | opcja": "zaszkodził"
+ },
+ "losowanie": {
+  "D1 trzy dni w jedną stronę | CFD": {
+   "par": 1918,
+   "roznica_proc": 0.081,
+   "t": 0.53,
+   "bije_losowanie": false
+  },
+  "D1 trzy dni w jedną stronę | kupno": {
+   "par": 894,
+   "roznica_proc": 0.172,
+   "t": 0.72,
+   "bije_losowanie": false
+  },
+  "D1 trzy dni w jedną stronę | opcja": {
+   "par": 1918,
+   "roznica_proc": -1.968,
+   "t": -0.96,
+   "bije_losowanie": false
+  },
+  "D2 trend SMA20/50 | CFD": {
+   "par": 279,
+   "roznica_proc": 1.743,
+   "t": 2.48,
+   "bije_losowanie": true
+  },
+  "D2 trend SMA20/50 | kupno": {
+   "par": 137,
+   "roznica_proc": 2.45,
+   "t": 2.46,
+   "bije_losowanie": true
+  },
+  "D2 trend SMA20/50 | opcja": {
+   "par": 279,
+   "roznica_proc": 24.546,
+   "t": 2.26,
+   "bije_losowanie": true
+  },
+  "D3 RSI(2) skrajny | CFD": {
+   "par": 2088,
+   "roznica_proc": 0.243,
+   "t": 1.88,
+   "bije_losowanie": false
+  },
+  "D3 RSI(2) skrajny | kupno": {
+   "par": 966,
+   "roznica_proc": 0.533,
+   "t": 2.59,
+   "bije_losowanie": true
+  },
+  "D3 RSI(2) skrajny | opcja": {
+   "par": 2088,
+   "roznica_proc": 4.124,
+   "t": 2.45,
+   "bije_losowanie": true
+  },
+  "H1 przecięcie średnich | CFD": {
+   "par": 9711,
+   "roznica_proc": 0.026,
+   "t": 1.11,
+   "bije_losowanie": false
+  },
+  "H1 przecięcie średnich | kupno": {
+   "par": 4845,
+   "roznica_proc": 0.032,
+   "t": 0.94,
+   "bije_losowanie": false
+  },
+  "H1 przecięcie średnich | opcja": {
+   "par": 9711,
+   "roznica_proc": 0.49,
+   "t": 0.7,
+   "bije_losowanie": false
+  },
+  "H2 RSI odbicie | CFD": {
+   "par": 4761,
+   "roznica_proc": 0.02,
+   "t": 0.59,
+   "bije_losowanie": false
+  },
+  "H2 RSI odbicie | kupno": {
+   "par": 2311,
+   "roznica_proc": -0.039,
+   "t": -0.75,
+   "bije_losowanie": false
+  },
+  "H2 RSI odbicie | opcja": {
+   "par": 4761,
+   "roznica_proc": 3.351,
+   "t": 3.44,
+   "bije_losowanie": true
+  },
+  "H3 wybicie 20 świec | CFD": {
+   "par": 17231,
+   "roznica_proc": 0.009,
+   "t": 0.62,
+   "bije_losowanie": false
+  },
+  "H3 wybicie 20 świec | kupno": {
+   "par": 9047,
+   "roznica_proc": 0.009,
+   "t": 0.47,
+   "bije_losowanie": false
+  },
+  "H3 wybicie 20 świec | opcja": {
+   "par": 17231,
+   "roznica_proc": 0.018,
+   "t": 0.05,
+   "bije_losowanie": false
+  },
+  "H4 kup i sprzedaj naraz | CFD": {
+   "par": 31997,
+   "roznica_proc": -0.011,
+   "t": -0.91,
+   "bije_losowanie": false
+  },
+  "H4 kup i sprzedaj naraz | kupno": {
+   "par": 16017,
+   "roznica_proc": 0.007,
+   "t": 0.42,
+   "bije_losowanie": false
+  },
+  "H4 kup i sprzedaj naraz | opcja": {
+   "par": 31997,
+   "roznica_proc": 0.832,
+   "t": 2.45,
+   "bije_losowanie": true
+  },
+  "H5 powrót do średniej | CFD": {
+   "par": 9119,
+   "roznica_proc": 0.02,
+   "t": 0.86,
+   "bije_losowanie": false
+  },
+  "H5 powrót do średniej | kupno": {
+   "par": 4598,
+   "roznica_proc": 0.017,
+   "t": 0.52,
+   "bije_losowanie": false
+  },
+  "H5 powrót do średniej | opcja": {
+   "par": 9119,
+   "roznica_proc": 2.136,
+   "t": 3.33,
+   "bije_losowanie": true
+  }
+ },
+ "stan_rynku": {
+  "boczny": {
+   "transakcji": 29593,
+   "zysk": 11181,
+   "strata": 18412,
+   "srednio_proc": -1.181,
+   "t": -6.96,
+   "strata_w_zysk": 10294,
+   "suma": {
+    "USD": -324299.27,
+    "EUR": 28649.4,
+    "PLN": -53838.32
+   }
+  },
+  "panika": {
+   "transakcji": 25843,
+   "zysk": 10001,
+   "strata": 15842,
+   "srednio_proc": -1.847,
+   "t": -12.03,
+   "strata_w_zysk": 9210,
+   "suma": {
+    "USD": -346193.47,
+    "EUR": -16515.47,
+    "PLN": -114718.4
+   }
+  },
+  "trend spadkowy": {
+   "transakcji": 60534,
+   "zysk": 22932,
+   "strata": 37602,
+   "srednio_proc": -1.384,
+   "t": -13.5,
+   "strata_w_zysk": 20955,
+   "suma": {
+    "USD": -706795.33,
+    "EUR": 510.22,
+    "PLN": -131729.46
+   }
+  },
+  "trend wzrostowy": {
+   "transakcji": 77390,
+   "zysk": 29405,
+   "strata": 47985,
+   "srednio_proc": -1.495,
+   "t": -13.87,
+   "strata_w_zysk": 27129,
+   "suma": {
+    "USD": -803863.13,
+    "EUR": -113902.91,
+    "PLN": -239079.54
+   }
+  }
  },
  "pomysl_typ_rynek": {
   "D1 trzy dni w jedną stronę | CFD | ETF Europa": {
@@ -536,47 +736,47 @@
    }
   },
   "H1 przecięcie średnich | CFD | ETF USA": {
-   "transakcji": 907,
-   "zysk": 308,
-   "strata": 599,
+   "transakcji": 912,
+   "zysk": 310,
+   "strata": 602,
    "srednio_proc": -0.075,
-   "t": -1.93,
-   "strata_w_zysk": 295,
+   "t": -1.96,
+   "strata_w_zysk": 297,
    "suma": {
-    "USD": -678.7
+    "USD": -688.38
    }
   },
   "H1 przecięcie średnich | CFD | GPW": {
    "transakcji": 1883,
-   "zysk": 564,
-   "strata": 1319,
+   "zysk": 565,
+   "strata": 1318,
    "srednio_proc": -0.273,
-   "t": -7.27,
-   "strata_w_zysk": 512,
+   "t": -7.26,
+   "strata_w_zysk": 513,
    "suma": {
-    "PLN": -5142.49
+    "PLN": -5138.88
    }
   },
   "H1 przecięcie średnich | CFD | akcje USA": {
    "transakcji": 1198,
-   "zysk": 419,
-   "strata": 779,
-   "srednio_proc": -0.011,
-   "t": -0.18,
-   "strata_w_zysk": 396,
+   "zysk": 420,
+   "strata": 778,
+   "srednio_proc": -0.009,
+   "t": -0.14,
+   "strata_w_zysk": 397,
    "suma": {
-    "USD": -132.82
+    "USD": -103.08
    }
   },
   "H1 przecięcie średnich | CFD | krypto": {
-   "transakcji": 5118,
-   "zysk": 1659,
-   "strata": 3459,
+   "transakcji": 5114,
+   "zysk": 1657,
+   "strata": 3457,
    "srednio_proc": -0.239,
-   "t": -10.91,
-   "strata_w_zysk": 1523,
+   "t": -10.95,
+   "strata_w_zysk": 1518,
    "suma": {
-    "USD": -12210.54
+    "USD": -12239.23
    }
   },
   "H1 przecięcie średnich | kupno | ETF Europa": {
@@ -591,47 +791,47 @@
    }
   },
   "H1 przecięcie średnich | kupno | ETF USA": {
-   "transakcji": 451,
-   "zysk": 158,
-   "strata": 293,
-   "srednio_proc": -0.052,
-   "t": -0.9,
-   "strata_w_zysk": 152,
+   "transakcji": 453,
+   "zysk": 159,
+   "strata": 294,
+   "srednio_proc": -0.055,
+   "t": -0.95,
+   "strata_w_zysk": 153,
    "suma": {
-    "USD": -232.92
+    "USD": -247.47
    }
   },
   "H1 przecięcie średnich | kupno | GPW": {
-   "transakcji": 941,
-   "zysk": 297,
-   "strata": 644,
-   "srednio_proc": -0.383,
-   "t": -7.11,
-   "strata_w_zysk": 271,
+   "transakcji": 940,
+   "zysk": 298,
+   "strata": 642,
+   "srednio_proc": -0.381,
+   "t": -7.05,
+   "strata_w_zysk": 272,
    "suma": {
-    "PLN": -3606.43
+    "PLN": -3580.45
    }
   },
   "H1 przecięcie średnich | kupno | akcje USA": {
    "transakcji": 598,
    "zysk": 226,
    "strata": 372,
-   "srednio_proc": 0.077,
-   "t": 0.88,
+   "srednio_proc": 0.076,
+   "t": 0.87,
    "strata_w_zysk": 208,
    "suma": {
-    "USD": 460.1
+    "USD": 455.01
    }
   },
   "H1 przecięcie średnich | kupno | krypto": {
-   "transakcji": 2567,
-   "zysk": 830,
-   "strata": 1737,
+   "transakcji": 2565,
+   "zysk": 829,
+   "strata": 1736,
    "srednio_proc": -0.177,
-   "t": -5.79,
-   "strata_w_zysk": 757,
+   "t": -5.81,
+   "strata_w_zysk": 754,
    "suma": {
-    "USD": -4538.56
+    "USD": -4550.71
    }
   },
   "H1 przecięcie średnich | opcja | ETF Europa": {
@@ -646,47 +846,47 @@
    }
   },
   "H1 przecięcie średnich | opcja | ETF USA": {
-   "transakcji": 907,
-   "zysk": 291,
-   "strata": 616,
-   "srednio_proc": -6.578,
-   "t": -3.14,
-   "strata_w_zysk": 278,
+   "transakcji": 912,
+   "zysk": 292,
+   "strata": 620,
+   "srednio_proc": -6.53,
+   "t": -3.12,
+   "strata_w_zysk": 279,
    "suma": {
-    "USD": -59666.39
+    "USD": -59556.2
    }
   },
   "H1 przecięcie średnich | opcja | GPW": {
    "transakcji": 1883,
-   "zysk": 527,
-   "strata": 1356,
-   "srednio_proc": -7.635,
-   "t": -5.44,
-   "strata_w_zysk": 476,
+   "zysk": 528,
+   "strata": 1355,
+   "srednio_proc": -7.563,
+   "t": -5.38,
+   "strata_w_zysk": 477,
    "suma": {
-    "PLN": -143766.48
+    "PLN": -142417.64
    }
   },
   "H1 przecięcie średnich | opcja | akcje USA": {
    "transakcji": 1198,
-   "zysk": 384,
-   "strata": 814,
-   "srednio_proc": -4.225,
-   "t": -2.2,
-   "strata_w_zysk": 361,
+   "zysk": 385,
+   "strata": 813,
+   "srednio_proc": -4.134,
+   "t": -2.15,
+   "strata_w_zysk": 362,
    "suma": {
-    "USD": -50611.15
+    "USD": -49531.0
    }
   },
   "H1 przecięcie średnich | opcja | krypto": {
-   "transakcji": 5118,
-   "zysk": 1595,
-   "strata": 3523,
-   "srednio_proc": -4.001,
-   "t": -11.59,
-   "strata_w_zysk": 1461,
+   "transakcji": 5114,
+   "zysk": 1593,
+   "strata": 3521,
+   "srednio_proc": -4.014,
+   "t": -11.62,
+   "strata_w_zysk": 1456,
    "suma": {
-    "USD": -204788.52
+    "USD": -205272.22
    }
   },
   "H2 RSI odbicie | CFD | ETF Europa": {
@@ -702,46 +902,46 @@
   },
   "H2 RSI odbicie | CFD | ETF USA": {
    "transakcji": 576,
-   "zysk": 242,
-   "strata": 334,
-   "srednio_proc": 0.013,
-   "t": 0.29,
-   "strata_w_zysk": 235,
+   "zysk": 241,
+   "strata": 335,
+   "srednio_proc": 0.01,
+   "t": 0.22,
+   "strata_w_zysk": 234,
    "suma": {
-    "USD": 74.4
+    "USD": 55.16
    }
   },
   "H2 RSI odbicie | CFD | GPW": {
-   "transakcji": 917,
-   "zysk": 356,
+   "transakcji": 918,
+   "zysk": 357,
    "strata": 561,
-   "srednio_proc": -0.179,
-   "t": -3.19,
-   "strata_w_zysk": 315,
+   "srednio_proc": -0.178,
+   "t": -3.17,
+   "strata_w_zysk": 316,
    "suma": {
-    "PLN": -1637.83
+    "PLN": -1629.76
    }
   },
   "H2 RSI odbicie | CFD | akcje USA": {
    "transakcji": 724,
-   "zysk": 285,
-   "strata": 439,
-   "srednio_proc": -0.113,
-   "t": -1.43,
-   "strata_w_zysk": 276,
+   "zysk": 283,
+   "strata": 441,
+   "srednio_proc": -0.119,
+   "t": -1.5,
+   "strata_w_zysk": 274,
    "suma": {
-    "USD": -821.18
+    "USD": -865.13
    }
   },
   "H2 RSI odbicie | CFD | krypto": {
-   "transakcji": 2243,
-   "zysk": 867,
-   "strata": 1376,
-   "srednio_proc": -0.28,
-   "t": -7.25,
-   "strata_w_zysk": 783,
+   "transakcji": 2238,
+   "zysk": 869,
+   "strata": 1369,
+   "srednio_proc": -0.273,
+   "t": -7.1,
+   "strata_w_zysk": 784,
    "suma": {
-    "USD": -6270.28
+    "USD": -6114.49
    }
   },
   "H2 RSI odbicie | kupno | ETF Europa": {
@@ -757,13 +957,13 @@
   },
   "H2 RSI odbicie | kupno | ETF USA": {
    "transakcji": 270,
-   "zysk": 125,
-   "strata": 145,
-   "srednio_proc": 0.108,
-   "t": 1.4,
-   "strata_w_zysk": 120,
+   "zysk": 124,
+   "strata": 146,
+   "srednio_proc": 0.1,
+   "t": 1.3,
+   "strata_w_zysk": 119,
    "suma": {
-    "USD": 291.21
+    "USD": 270.98
    }
   },
   "H2 RSI odbicie | kupno | GPW": {
@@ -774,29 +974,29 @@
    "t": -0.24,
    "strata_w_zysk": 157,
    "suma": {
-    "PLN": -90.85
+    "PLN": -90.93
    }
   },
   "H2 RSI odbicie | kupno | akcje USA": {
    "transakcji": 341,
-   "zysk": 135,
-   "strata": 206,
-   "srednio_proc": -0.05,
-   "t": -0.37,
-   "strata_w_zysk": 132,
+   "zysk": 134,
+   "strata": 207,
+   "srednio_proc": -0.057,
+   "t": -0.42,
+   "strata_w_zysk": 131,
    "suma": {
-    "USD": -169.81
+    "USD": -192.67
    }
   },
   "H2 RSI odbicie | kupno | krypto": {
-   "transakcji": 1187,
-   "zysk": 467,
-   "strata": 720,
-   "srednio_proc": -0.235,
-   "t": -4.07,
-   "strata_w_zysk": 420,
+   "transakcji": 1182,
+   "zysk": 465,
+   "strata": 717,
+   "srednio_proc": -0.234,
+   "t": -4.05,
+   "strata_w_zysk": 417,
    "suma": {
-    "USD": -2794.92
+    "USD": -2769.07
    }
   },
   "H2 RSI odbicie | opcja | ETF Europa": {
@@ -812,46 +1012,46 @@
   },
   "H2 RSI odbicie | opcja | ETF USA": {
    "transakcji": 576,
-   "zysk": 217,
-   "strata": 359,
-   "srednio_proc": 0.685,
-   "t": 0.27,
-   "strata_w_zysk": 208,
+   "zysk": 216,
+   "strata": 360,
+   "srednio_proc": 0.534,
+   "t": 0.21,
+   "strata_w_zysk": 207,
    "suma": {
-    "USD": 3943.06
+    "USD": 3077.69
    }
   },
   "H2 RSI odbicie | opcja | GPW": {
-   "transakcji": 917,
-   "zysk": 317,
+   "transakcji": 918,
+   "zysk": 318,
    "strata": 600,
-   "srednio_proc": -1.333,
-   "t": -0.67,
-   "strata_w_zysk": 276,
+   "srednio_proc": -1.257,
+   "t": -0.63,
+   "strata_w_zysk": 277,
    "suma": {
-    "PLN": -12225.19
+    "PLN": -11543.27
    }
   },
   "H2 RSI odbicie | opcja | akcje USA": {
    "transakcji": 724,
    "zysk": 253,
    "strata": 471,
-   "srednio_proc": -2.697,
-   "t": -1.1,
+   "srednio_proc": -2.839,
+   "t": -1.16,
    "strata_w_zysk": 244,
    "suma": {
-    "USD": -19525.59
+    "USD": -20557.15
    }
   },
   "H2 RSI odbicie | opcja | krypto": {
-   "transakcji": 2243,
-   "zysk": 819,
-   "strata": 1424,
-   "srednio_proc": -3.416,
-   "t": -5.76,
-   "strata_w_zysk": 736,
+   "transakcji": 2238,
+   "zysk": 821,
+   "strata": 1417,
+   "srednio_proc": -3.36,
+   "t": -5.68,
+   "strata_w_zysk": 737,
    "suma": {
-    "USD": -76627.62
+    "USD": -75207.37
    }
   },
   "H3 wybicie 20 świec | CFD | ETF Europa": {
@@ -866,47 +1066,47 @@
    }
   },
   "H3 wybicie 20 świec | CFD | ETF USA": {
-   "transakcji": 1802,
-   "zysk": 794,
-   "strata": 1008,
-   "srednio_proc": -0.075,
-   "t": -4.01,
-   "strata_w_zysk": 745,
+   "transakcji": 1803,
+   "zysk": 793,
+   "strata": 1010,
+   "srednio_proc": -0.077,
+   "t": -4.1,
+   "strata_w_zysk": 744,
    "suma": {
-    "USD": -1355.89
+    "USD": -1383.99
    }
   },
   "H3 wybicie 20 świec | CFD | GPW": {
-   "transakcji": 3345,
-   "zysk": 1342,
-   "strata": 2003,
-   "srednio_proc": -0.206,
-   "t": -9.2,
-   "strata_w_zysk": 1210,
+   "transakcji": 3346,
+   "zysk": 1341,
+   "strata": 2005,
+   "srednio_proc": -0.207,
+   "t": -9.24,
+   "strata_w_zysk": 1209,
    "suma": {
-    "PLN": -6894.67
+    "PLN": -6925.09
    }
   },
   "H3 wybicie 20 świec | CFD | akcje USA": {
-   "transakcji": 2359,
-   "zysk": 1015,
-   "strata": 1344,
-   "srednio_proc": -0.126,
-   "t": -4.21,
-   "strata_w_zysk": 966,
+   "transakcji": 2361,
+   "zysk": 1016,
+   "strata": 1345,
+   "srednio_proc": -0.127,
+   "t": -4.26,
+   "strata_w_zysk": 967,
    "suma": {
-    "USD": -2971.83
+    "USD": -3005.68
    }
   },
   "H3 wybicie 20 świec | CFD | krypto": {
-   "transakcji": 8556,
-   "zysk": 3121,
-   "strata": 5435,
-   "srednio_proc": -0.223,
-   "t": -14.4,
-   "strata_w_zysk": 2803,
+   "transakcji": 8544,
+   "zysk": 3118,
+   "strata": 5426,
+   "srednio_proc": -0.224,
+   "t": -14.41,
+   "strata_w_zysk": 2799,
    "suma": {
-    "USD": -19112.4
+    "USD": -19138.44
    }
   },
   "H3 wybicie 20 świec | kupno | ETF Europa": {
@@ -921,14 +1121,14 @@
    }
   },
   "H3 wybicie 20 świec | kupno | ETF USA": {
-   "transakcji": 988,
-   "zysk": 448,
+   "transakcji": 989,
+   "zysk": 449,
    "strata": 540,
-   "srednio_proc": -0.058,
-   "t": -2.69,
-   "strata_w_zysk": 416,
+   "srednio_proc": -0.06,
+   "t": -2.75,
+   "strata_w_zysk": 417,
    "suma": {
-    "USD": -577.59
+    "USD": -590.65
    }
   },
   "H3 wybicie 20 świec | kupno | GPW": {
@@ -936,10 +1136,10 @@
    "zysk": 684,
    "strata": 1196,
    "srednio_proc": -0.346,
-   "t": -11.94,
+   "t": -11.95,
    "strata_w_zysk": 605,
    "suma": {
-    "PLN": -6506.73
+    "PLN": -6503.82
    }
   },
   "H3 wybicie 20 świec | kupno | akcje USA": {
@@ -947,21 +1147,21 @@
    "zysk": 550,
    "strata": 712,
    "srednio_proc": -0.106,
-   "t": -2.79,
+   "t": -2.77,
    "strata_w_zysk": 524,
    "suma": {
-    "USD": -1343.59
+    "USD": -1335.08
    }
   },
   "H3 wybicie 20 świec | kupno | krypto": {
-   "transakcji": 4213,
-   "zysk": 1657,
-   "strata": 2556,
-   "srednio_proc": -0.102,
-   "t": -4.94,
-   "strata_w_zysk": 1484,
+   "transakcji": 4209,
+   "zysk": 1656,
+   "strata": 2553,
+   "srednio_proc": -0.103,
+   "t": -4.97,
+   "strata_w_zysk": 1483,
    "suma": {
-    "USD": -4310.45
+    "USD": -4327.11
    }
   },
   "H3 wybicie 20 świec | opcja | ETF Europa": {
@@ -976,47 +1176,47 @@
    }
   },
   "H3 wybicie 20 świec | opcja | ETF USA": {
-   "transakcji": 1802,
+   "transakcji": 1803,
    "zysk": 717,
-   "strata": 1085,
-   "srednio_proc": -4.603,
-   "t": -4.71,
+   "strata": 1086,
+   "srednio_proc": -4.664,
+   "t": -4.78,
    "strata_w_zysk": 669,
    "suma": {
-    "USD": -82951.79
+    "USD": -84088.67
    }
   },
   "H3 wybicie 20 świec | opcja | GPW": {
-   "transakcji": 3345,
-   "zysk": 1308,
-   "strata": 2037,
-   "srednio_proc": -3.598,
-   "t": -4.34,
-   "strata_w_zysk": 1177,
+   "transakcji": 3346,
+   "zysk": 1307,
+   "strata": 2039,
+   "srednio_proc": -3.623,
+   "t": -4.38,
+   "strata_w_zysk": 1176,
    "suma": {
-    "PLN": -120341.17
+    "PLN": -121236.41
    }
   },
   "H3 wybicie 20 świec | opcja | akcje USA": {
-   "transakcji": 2359,
-   "zysk": 908,
-   "strata": 1451,
-   "srednio_proc": -5.032,
-   "t": -5.64,
-   "strata_w_zysk": 861,
+   "transakcji": 2361,
+   "zysk": 909,
+   "strata": 1452,
+   "srednio_proc": -5.051,
+   "t": -5.66,
+   "strata_w_zysk": 862,
    "suma": {
-    "USD": -118700.62
+    "USD": -119257.31
    }
   },
   "H3 wybicie 20 świec | opcja | krypto": {
-   "transakcji": 8556,
-   "zysk": 3028,
-   "strata": 5528,
-   "srednio_proc": -3.101,
-   "t": -12.98,
-   "strata_w_zysk": 2712,
+   "transakcji": 8544,
+   "zysk": 3024,
+   "strata": 5520,
+   "srednio_proc": -3.111,
+   "t": -13.0,
+   "strata_w_zysk": 2707,
    "suma": {
-    "USD": -265282.6
+    "USD": -265828.35
    }
   },
   "H4 kup i sprzedaj naraz | CFD | ETF Europa": {
@@ -1031,47 +1231,47 @@
    }
   },
   "H4 kup i sprzedaj naraz | CFD | ETF USA": {
-   "transakcji": 3244,
-   "zysk": 1284,
-   "strata": 1960,
-   "srednio_proc": -0.064,
-   "t": -3.53,
-   "strata_w_zysk": 1268,
+   "transakcji": 3248,
+   "zysk": 1287,
+   "strata": 1961,
+   "srednio_proc": -0.063,
+   "t": -3.45,
+   "strata_w_zysk": 1271,
    "suma": {
-    "USD": -2077.71
+    "USD": -2032.54
    }
   },
   "H4 kup i sprzedaj naraz | CFD | GPW": {
    "transakcji": 5324,
-   "zysk": 2055,
-   "strata": 3269,
-   "srednio_proc": -0.197,
-   "t": -8.94,
-   "strata_w_zysk": 1902,
+   "zysk": 2056,
+   "strata": 3268,
+   "srednio_proc": -0.196,
+   "t": -8.88,
+   "strata_w_zysk": 1905,
    "suma": {
-    "PLN": -10507.24
+    "PLN": -10435.14
    }
   },
   "H4 kup i sprzedaj naraz | CFD | akcje USA": {
-   "transakcji": 4278,
-   "zysk": 1752,
-   "strata": 2526,
-   "srednio_proc": -0.1,
-   "t": -3.37,
-   "strata_w_zysk": 1736,
+   "transakcji": 4279,
+   "zysk": 1754,
+   "strata": 2525,
+   "srednio_proc": -0.099,
+   "t": -3.33,
+   "strata_w_zysk": 1737,
    "suma": {
-    "USD": -4293.32
+    "USD": -4243.55
    }
   },
   "H4 kup i sprzedaj naraz | CFD | krypto": {
-   "transakcji": 17384,
-   "zysk": 6411,
-   "strata": 10973,
+   "transakcji": 17365,
+   "zysk": 6396,
+   "strata": 10969,
    "srednio_proc": -0.269,
-   "t": -22.05,
-   "strata_w_zysk": 5921,
+   "t": -22.04,
+   "strata_w_zysk": 5903,
    "suma": {
-    "USD": -46764.15
+    "USD": -46745.64
    }
   },
   "H4 kup i sprzedaj naraz | kupno | ETF Europa": {
@@ -1086,47 +1286,47 @@
    }
   },
   "H4 kup i sprzedaj naraz | kupno | ETF USA": {
-   "transakcji": 1627,
+   "transakcji": 1630,
    "zysk": 658,
-   "strata": 969,
-   "srednio_proc": -0.051,
-   "t": -1.93,
+   "strata": 972,
+   "srednio_proc": -0.053,
+   "t": -1.99,
    "strata_w_zysk": 648,
    "suma": {
-    "USD": -831.62
+    "USD": -859.42
    }
   },
   "H4 kup i sprzedaj naraz | kupno | GPW": {
    "transakcji": 2663,
-   "zysk": 1044,
-   "strata": 1619,
-   "srednio_proc": -0.252,
-   "t": -7.82,
-   "strata_w_zysk": 966,
+   "zysk": 1045,
+   "strata": 1618,
+   "srednio_proc": -0.25,
+   "t": -7.74,
+   "strata_w_zysk": 969,
    "suma": {
-    "PLN": -6712.39
+    "PLN": -6656.65
    }
   },
   "H4 kup i sprzedaj naraz | kupno | akcje USA": {
    "transakcji": 2149,
-   "zysk": 899,
-   "strata": 1250,
-   "srednio_proc": -0.048,
-   "t": -1.12,
-   "strata_w_zysk": 892,
+   "zysk": 900,
+   "strata": 1249,
+   "srednio_proc": -0.045,
+   "t": -1.07,
+   "strata_w_zysk": 893,
    "suma": {
-    "USD": -1021.33
+    "USD": -975.37
    }
   },
   "H4 kup i sprzedaj naraz | kupno | krypto": {
-   "transakcji": 8703,
-   "zysk": 3328,
-   "strata": 5375,
+   "transakcji": 8693,
+   "zysk": 3322,
+   "strata": 5371,
    "srednio_proc": -0.199,
-   "t": -11.66,
-   "strata_w_zysk": 3083,
+   "t": -11.7,
+   "strata_w_zysk": 3076,
    "suma": {
-    "USD": -17282.89
+    "USD": -17319.97
    }
   },
   "H4 kup i sprzedaj naraz | opcja | ETF Europa": {
@@ -1141,47 +1341,47 @@
    }
   },
   "H4 kup i sprzedaj naraz | opcja | ETF USA": {
-   "transakcji": 3244,
-   "zysk": 1137,
+   "transakcji": 3248,
+   "zysk": 1141,
    "strata": 2107,
-   "srednio_proc": -4.215,
-   "t": -4.32,
-   "strata_w_zysk": 1120,
+   "srednio_proc": -4.092,
+   "t": -4.19,
+   "strata_w_zysk": 1124,
    "suma": {
-    "USD": -136743.67
+    "USD": -132907.67
    }
   },
   "H4 kup i sprzedaj naraz | opcja | GPW": {
    "transakcji": 5324,
-   "zysk": 1865,
-   "strata": 3459,
-   "srednio_proc": -2.52,
-   "t": -3.15,
-   "strata_w_zysk": 1712,
+   "zysk": 1866,
+   "strata": 3458,
+   "srednio_proc": -2.468,
+   "t": -3.08,
+   "strata_w_zysk": 1715,
    "suma": {
-    "PLN": -134190.78
+    "PLN": -131406.76
    }
   },
   "H4 kup i sprzedaj naraz | opcja | akcje USA": {
-   "transakcji": 4278,
-   "zysk": 1501,
-   "strata": 2777,
-   "srednio_proc": -3.656,
-   "t": -4.02,
-   "strata_w_zysk": 1484,
+   "transakcji": 4279,
+   "zysk": 1503,
+   "strata": 2776,
+   "srednio_proc": -3.611,
+   "t": -3.97,
+   "strata_w_zysk": 1485,
    "suma": {
-    "USD": -156423.26
+    "USD": -154505.7
    }
   },
   "H4 kup i sprzedaj naraz | opcja | krypto": {
-   "transakcji": 17384,
-   "zysk": 6040,
-   "strata": 11344,
-   "srednio_proc": -3.82,
-   "t": -19.97,
-   "strata_w_zysk": 5560,
+   "transakcji": 17365,
+   "zysk": 6029,
+   "strata": 11336,
+   "srednio_proc": -3.833,
+   "t": -20.03,
+   "strata_w_zysk": 5546,
    "suma": {
-    "USD": -664109.43
+    "USD": -665529.24
    }
   },
   "H5 powrót do średniej | CFD | ETF Europa": {
@@ -1196,47 +1396,47 @@
    }
   },
   "H5 powrót do średniej | CFD | ETF USA": {
-   "transakcji": 862,
-   "zysk": 363,
+   "transakcji": 860,
+   "zysk": 361,
    "strata": 499,
-   "srednio_proc": -0.027,
-   "t": -0.74,
-   "strata_w_zysk": 350,
+   "srednio_proc": -0.03,
+   "t": -0.81,
+   "strata_w_zysk": 349,
    "suma": {
-    "USD": -230.59
+    "USD": -253.92
    }
   },
   "H5 powrót do średniej | CFD | GPW": {
-   "transakcji": 1770,
-   "zysk": 799,
+   "transakcji": 1773,
+   "zysk": 802,
    "strata": 971,
-   "srednio_proc": -0.089,
-   "t": -2.36,
-   "strata_w_zysk": 730,
+   "srednio_proc": -0.087,
+   "t": -2.29,
+   "strata_w_zysk": 734,
    "suma": {
-    "PLN": -1576.56
+    "PLN": -1535.94
    }
   },
   "H5 powrót do średniej | CFD | akcje USA": {
-   "transakcji": 1186,
+   "transakcji": 1187,
    "zysk": 520,
-   "strata": 666,
-   "srednio_proc": -0.065,
-   "t": -1.15,
+   "strata": 667,
+   "srednio_proc": -0.068,
+   "t": -1.21,
    "strata_w_zysk": 504,
    "suma": {
-    "USD": -766.84
+    "USD": -802.17
    }
   },
   "H5 powrót do średniej | CFD | krypto": {
-   "transakcji": 4720,
-   "zysk": 1883,
-   "strata": 2837,
-   "srednio_proc": -0.315,
-   "t": -14.0,
-   "strata_w_zysk": 1698,
+   "transakcji": 4717,
+   "zysk": 1886,
+   "strata": 2831,
+   "srednio_proc": -0.311,
+   "t": -13.81,
+   "strata_w_zysk": 1702,
    "suma": {
-    "USD": -14876.73
+    "USD": -14673.23
    }
   },
   "H5 powrót do średniej | kupno | ETF Europa": {
@@ -1251,47 +1451,47 @@
    }
   },
   "H5 powrót do średniej | kupno | ETF USA": {
-   "transakcji": 439,
-   "zysk": 199,
+   "transakcji": 437,
+   "zysk": 197,
    "strata": 240,
-   "srednio_proc": 0.018,
-   "t": 0.33,
-   "strata_w_zysk": 187,
+   "srednio_proc": 0.013,
+   "t": 0.23,
+   "strata_w_zysk": 186,
    "suma": {
-    "USD": 78.56
+    "USD": 54.83
    }
   },
   "H5 powrót do średniej | kupno | GPW": {
    "transakcji": 840,
-   "zysk": 392,
-   "strata": 448,
-   "srednio_proc": -0.171,
-   "t": -2.91,
-   "strata_w_zysk": 361,
+   "zysk": 393,
+   "strata": 447,
+   "srednio_proc": -0.169,
+   "t": -2.87,
+   "strata_w_zysk": 362,
    "suma": {
-    "PLN": -1435.76
+    "PLN": -1416.9
    }
   },
   "H5 powrót do średniej | kupno | akcje USA": {
-   "transakcji": 572,
+   "transakcji": 573,
    "zysk": 256,
-   "strata": 316,
-   "srednio_proc": -0.002,
-   "t": -0.02,
+   "strata": 317,
+   "srednio_proc": -0.005,
+   "t": -0.06,
    "strata_w_zysk": 246,
    "suma": {
-    "USD": -10.03
+    "USD": -30.74
    }
   },
   "H5 powrót do średniej | kupno | krypto": {
-   "transakcji": 2474,
+   "transakcji": 2469,
    "zysk": 1057,
-   "strata": 1417,
-   "srednio_proc": -0.19,
-   "t": -5.8,
-   "strata_w_zysk": 939,
+   "strata": 1412,
+   "srednio_proc": -0.186,
+   "t": -5.67,
+   "strata_w_zysk": 941,
    "suma": {
-    "USD": -4707.43
+    "USD": -4589.49
    }
   },
   "H5 powrót do średniej | opcja | ETF Europa": {
@@ -1306,47 +1506,47 @@
    }
   },
   "H5 powrót do średniej | opcja | ETF USA": {
-   "transakcji": 862,
-   "zysk": 328,
+   "transakcji": 860,
+   "zysk": 326,
    "strata": 534,
-   "srednio_proc": -1.13,
-   "t": -0.56,
-   "strata_w_zysk": 314,
+   "srednio_proc": -1.309,
+   "t": -0.65,
+   "strata_w_zysk": 313,
    "suma": {
-    "USD": -9737.04
+    "USD": -11261.67
    }
   },
   "H5 powrót do średniej | opcja | GPW": {
-   "transakcji": 1770,
-   "zysk": 751,
-   "strata": 1019,
-   "srednio_proc": 0.604,
-   "t": 0.46,
-   "strata_w_zysk": 682,
+   "transakcji": 1773,
+   "zysk": 753,
+   "strata": 1020,
+   "srednio_proc": 0.694,
+   "t": 0.53,
+   "strata_w_zysk": 685,
    "suma": {
-    "PLN": 10689.33
+    "PLN": 12296.01
    }
   },
   "H5 powrót do średniej | opcja | akcje USA": {
-   "transakcji": 1186,
-   "zysk": 471,
+   "transakcji": 1187,
+   "zysk": 472,
    "strata": 715,
-   "srednio_proc": -1.783,
+   "srednio_proc": -1.786,
    "t": -1.03,
-   "strata_w_zysk": 455,
+   "strata_w_zysk": 456,
    "suma": {
-    "USD": -21146.7
+    "USD": -21198.13
    }
   },
   "H5 powrót do średniej | opcja | krypto": {
-   "transakcji": 4720,
-   "zysk": 1826,
-   "strata": 2894,
-   "srednio_proc": -4.339,
-   "t": -12.56,
-   "strata_w_zysk": 1642,
+   "transakcji": 4717,
+   "zysk": 1829,
+   "strata": 2888,
+   "srednio_proc": -4.289,
+   "t": -12.42,
+   "strata_w_zysk": 1646,
    "suma": {
-    "USD": -204792.82
+    "USD": -202299.67
    }
   }
  }
