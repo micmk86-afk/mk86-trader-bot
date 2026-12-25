@@ -1,0 +1,44 @@
+{
+ "podsumowanie": {
+  "regul": 182,
+  "przeszlo": 0,
+  "w_tym_na_spadek": 0,
+  "top12_mediana_2005_2014_pkt": null,
+  "top12_mediana_2015_2025_pkt": null,
+  "top12_dodatnich": 0,
+  "zaliczona": false
+ },
+ "top12": [],
+ "najlepsze_na_spadek": [
+  {
+   "regula": "S: wzrost10%/5d,5d",
+   "mediana_2005_2014": -5.55,
+   "mediana_2015_2025": -11.22,
+   "trafnosc_out": 44
+  },
+  {
+   "regula": "S: wzrost5%/5d,5d",
+   "mediana_2005_2014": -5.92,
+   "mediana_2015_2025": -13.75,
+   "trafnosc_out": 45
+  },
+  {
+   "regula": "S: wzrost8%/5d,5d",
+   "mediana_2005_2014": -6.23,
+   "mediana_2015_2025": -11.49,
+   "trafnosc_out": 44
+  },
+  {
+   "regula": "S: RSI>75,3d",
+   "mediana_2005_2014": -6.47,
+   "mediana_2015_2025": -9.22,
+   "trafnosc_out": 55
+  },
+  {
+   "regula": "S: RSI>80,3d",
+   "mediana_2005_2014": -6.48,
+   "mediana_2015_2025": -7.77,
+   "trafnosc_out": 56
+  }
+ ]
+}

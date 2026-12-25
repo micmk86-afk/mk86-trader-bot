@@ -539,5 +539,13 @@
   "wynik": "nie",
   "plik": "petla/WYNIKI.md",
   "wniosek": "Top 12: +15,2 pkt i 68% trafności w próbie, potem −7,0 pkt i 2 z 12 lepsze od trzymania."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Pętla v2: 182 reguły (wzrost i spadek/CFD) oceniane na 48 instrumentach naraz",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "petla/WYNIKI.md",
+  "wniosek": "0 z 182 z dodatnią medianą przewagi; na spadek najlepiej −5,6/−11,2 pkt rocznie."
  }
 ]
