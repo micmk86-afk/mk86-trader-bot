@@ -297,7 +297,9 @@ def wieczor(teraz=None):
     dzis = teraz.date().isoformat()
     if teraz.hour < 20 or (os.path.exists(WIECZOR) and open(WIECZOR).read().strip() == dzis):
         return False
-    byly = any(open(f).read().strip() == dzis for f in glob.glob(os.path.join(HERE, "status", "wyslane-*.txt")))
+    # replies to the user's own commands (wyslane-komendy) do not make the day "not quiet"
+    byly = any(open(f).read().strip() == dzis for f in glob.glob(os.path.join(HERE, "status", "wyslane-*.txt"))
+               if not f.endswith("wyslane-komendy.txt"))
     os.makedirs(os.path.dirname(WIECZOR), exist_ok=True)
     open(WIECZOR, "w").write(dzis)
     if byly:

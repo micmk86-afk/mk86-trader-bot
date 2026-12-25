@@ -111,6 +111,8 @@ assert "piątkowe" in out[-1]   # 8.01.2027 is a Friday
 assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 21, 0, tzinfo=_Z("Europe/Warsaw")))   # once a day
 os.makedirs(os.path.join(komendy.HERE, "status"))
 open(os.path.join(komendy.HERE, "status", "wyslane-x.txt"), "w").write("2027-01-08")
+open(os.path.join(komendy.HERE, "status", "wyslane-komendy.txt"), "w").write("2027-01-09")
+out.clear(); assert komendy.wieczor(_dt.datetime(2027, 1, 9, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and out   # only replies to commands: still sent
 out.clear(); assert not komendy.wieczor(_dt.datetime(2027, 1, 8, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and not out   # a message went out: silent
 komendy.HERE = _stary_here
 print("test_komendy (wieczór): OK")
