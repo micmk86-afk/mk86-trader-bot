@@ -1,0 +1,5 @@
+ETF-ów z danymi: 101 z 103
+1. Najlepszy miesiąc z 2000–2012 w latach 2013–2025 (po koszcie 1%), 42 ETF-ów: średnio -0.80 pkt wobec zwykłego miesiąca, dolna granica -1.25, lepszy w 19% ETF-ów → nie
+3. Sprzedaż „po +20% zysku”: 2000–2012: lepsza od trzymania w 23% z 64 ETF-ów, mediana -5.4%; 2013–2025: lepsza od trzymania w 13% z 83 ETF-ów, mediana -10.6% → nie
+3. Sprzedaż „po −10% od szczytu”: 2000–2012: lepsza od trzymania w 53% z 64 ETF-ów, mediana +1.5%; 2013–2025: lepsza od trzymania w 8% z 83 ETF-ów, mediana -30.3% → nie
+2. Szansa zysku (mediana ETF-ów): 1 mies.: 58%, 1 rok: 65%, 3 lata: 78%, 5 lat: 85%, 10 lat: 97%

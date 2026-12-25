@@ -291,5 +291,13 @@
   "wynik": "nie",
   "plik": "kraje/WYNIKI.md",
   "wniosek": "Najlepsze pary potem −1,2%/mies.; momentum 3,1%/rok wobec ACWI 11,9%/rok w 2013–2025."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "101 ETF-ów: najlepszy miesiąc kupna (wybór 2000–2012, sprawdzian 2013–2025), sprzedaż po +20% i po −10%",
+  "prob": 3,
+  "wynik": "nie",
+  "plik": "etf_wszystkie/WYNIKI.md",
+  "wniosek": "Najlepszy miesiąc potem gorszy od zwykłego; sprzedaż na wyczucie gorsza od trzymania w 87–92% ETF-ów; szansa zysku 97% po 10 latach."
  }
 ]
