@@ -26,3 +26,6 @@ Część akcyjna: (1) VWCE jak dotąd (akcje świata w zł, z kursem); (2) akcje
 **J. Polskie obligacje zamiast IEF (zapisane przed liczeniem).** Miesięczna rentowność polskich obligacji 10-letnich (Trading Economics
 przez Firecrawl Alexandria). Zwrot miesięczny ≈ y/12 − 5 × Δy (czas trwania ok. 5 jak ETFBTBSP), rozłożony równo na dni miesiąca.
 Te same 172 okna, plan 25/35/40 z ETFBCASH (prawdziwe stopy NBP). Miara: okna > 10%, największy spadek, mediana; porównanie z IEF.
+**L. Podział części bezpiecznej (zapisane przed liczeniem).** Akcje 25% stałe; ETFBTBSP 15/25/35/45/55/65% (reszta ETFBCASH).
+Polskie obligacje z rentowności (J), ETFBCASH na stopie NBP, 5 000 ścieżek jak w D + 172 okna historii, wpłaty jak bot (K).
+Wybór: największa mediana przy szansie spadku > 10% poniżej 5% i 0% okien historii ponad 10%. Opis; decyzja właściciela.
