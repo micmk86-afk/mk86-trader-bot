@@ -363,6 +363,9 @@ def ikze_tekst(c, args=()):
         "• Wypłata wcześniej: całość doliczana do dochodu i opodatkowana, ulga przepada.",
         "• IKE możesz wypłacić wcześniej (tracisz tylko zwolnienie z podatku od zysku).",
         "",
+        "📈 Na długo (6 000 zł rocznie przez 30 lat, 4,4%% rocznie, zwrot z PIT dokładany do IKE): samo IKE ok. 376 tys. zł, "
+        "IKZE ok. %s (%s)." % ("381 tys. zł" if prog < 20 else "451 tys. zł", "+1%, przy 12% mało" if prog < 20 else "+20%"),
+        "",
         "<b>Dla Twojego planu (ok. 5 lat):</b> zostaw te 500 zł na IKE, bo IKZE zamroziłoby je do 65. roku życia. "
         "IKZE ma sens tylko dla <i>dodatkowych</i> pieniędzy, których na pewno nie ruszysz do emerytury; wtedy zwrot "
         "z PIT warto wpłacać z powrotem na IKZE. Wpłata liczy się do ulgi za rok, w którym dotarła (do 31.12).",
