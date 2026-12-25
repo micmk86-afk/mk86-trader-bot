@@ -267,5 +267,21 @@
   "wynik": "nie",
   "plik": "energia/WYNIKI.md",
   "wniosek": "Cena gazu rośnie (+14,5%), ale fundusz UNG traci −10,9% przez droższe kontrakty zimowe; spółki i prąd słabiej niż rynek."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Złoto i srebro sezonowo: kup 1 lipca, sprzedaj 1 lutego (GLD, SLV, w złotych)",
+  "prob": 2,
+  "wynik": "częściowo",
+  "plik": "zloto/WYNIKI.md",
+  "wniosek": "Złoto formalnie zaliczone (+9,5% po kosztach), ale przewaga na miesiąc w granicach przypadku i mniej niż trzymanie cały rok."
+ },
+ {
+  "data": "2028-02",
+  "co": "Złoto lipiec 2027 → luty 2028, obserwacja na papierze",
+  "prob": 0,
+  "wynik": "w toku",
+  "plik": "zloto/WYNIKI.md",
+  "wniosek": "Bez prawdziwych pieniędzy."
  }
 ]
