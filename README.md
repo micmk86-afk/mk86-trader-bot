@@ -71,3 +71,12 @@ Piątek: wykres tygodnia. Co tydzień kopia stanu (Actions > kopia > Artifacts).
 ## Sklepy w Polsce a giełda (24.12.2026)
 `sklepy/`: reguły (REGULA.md), dane o sprzedaży z Eurostatu (workflow sklepy, co miesiąc), analiza i WYNIKI.md.
 Żaden wzór kupna ani sprzedaży nie przeszedł testu.
+
+## Laboratorium, plan i wnioski (25.12.2026)
+- `lab.py` + `lab/`: ciche laboratorium na papierze (krypto, akcje, ETF-y, CFD, opcje teoretyczne) ze stanem rynku, losowym
+  „bliźniakiem”, przyczynami strat, tygodniami wyników spółek (SEC), pewnością zysku, IKE na papierze i nastrojami. Bez wiadomości.
+- `CZEGO_POTRZEBA.md`: co w wykresach naprawdę coś znaczyło, czego potrzebuje trader i bot, jak sprawdzam pomysły.
+- `godzina/`, `plan5/`, `plan6/`, `waluty_miesiace/`: obliczenia planu (ETFBCASH, IKZE, udział akcji, zabezpieczenie walutowe,
+  dłuższa historia) i test sezonowości kursów.
+- `dane/`: prawdziwe stopy NBP (static.nbp.pl) i inflacja GUS (bdl.stat.gov.pl).
+- `narzedzia/sprawdz_rejestr.py`: czy przy każdym wpisie w rejestr.json reguła trafiła do git przed wynikiem.
