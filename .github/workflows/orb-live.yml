@@ -45,7 +45,7 @@ jobs:
           git config user.name "paper-signals"
           git config user.email "paper-signals@users.noreply.github.com"
           save() {
-            for f in paper/ledger.json status/orb-live.txt status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
+            for f in paper/ledger.json paper/etf5m.json status/orb-live.txt status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
             git diff --cached --quiet && return 0
             git commit -qm "paper ledger update"
             for i in 1 2 3; do
@@ -58,9 +58,10 @@ jobs:
           endts=$(date -u -d "today $end" +%s)
           n=0
           while :; do
-            before=$(git hash-object paper/ledger.json 2>/dev/null || echo none)
+            before=$(cat paper/ledger.json paper/etf5m.json 2>/dev/null | git hash-object --stdin)
             python3 paper.py orb || echo "a message failed, see status/orb-live.txt"
-            after=$(git hash-object paper/ledger.json 2>/dev/null || echo none)
+            python3 etf5m.py live || echo "etf5m failed"   # paper ETF trader on 5-minute bars (etf5m/REGULA.md)
+            after=$(cat paper/ledger.json paper/etf5m.json 2>/dev/null | git hash-object --stdin)
             # commit when the ledger changed, a send failed, or every 30 minutes as a heartbeat
             if [ "$before" != "$after" ] || grep -q '^blad' status/orb-live.txt 2>/dev/null || [ $((n % 15)) -eq 0 ]; then save; else git checkout -q -- status/orb-live.txt 2>/dev/null || true; fi
             n=$((n + 1))

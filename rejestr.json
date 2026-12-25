@@ -547,5 +547,13 @@
   "wynik": "nie",
   "plik": "petla/WYNIKI.md",
   "wniosek": "0 z 182 z dodatnią medianą przewagi; na spadek najlepiej −5,6/−11,2 pkt rocznie."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Trader ETF 5-min (EMA9/21 + VWAP, long i short, do 20 transakcji dziennie), 64 sesje",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "etf5m/WYNIKI.md",
+  "wniosek": "−0,059% na transakcję po kosztach, trafność 28%, −587 USD na 995 transakcjach."
  }
 ]
