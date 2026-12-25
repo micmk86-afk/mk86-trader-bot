@@ -603,5 +603,13 @@
   "wynik": "częściowo",
   "plik": "plan6/WYNIKI.md",
   "wniosek": "Filtr 12m w planie szkodzi (36,6% okien >10% spadku wobec 22,7%); cel zmienności tnie spadki SPY (−36% wobec −57%); tanie kraje nie; WIG lata 90.: filtr mniej pomaga."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "5 analiz planu: IKZE, część bezpieczna w zł, wpłaty do brakującej części, koszt walut, podział na 30 lat",
+  "prob": 5,
+  "wynik": "opis",
+  "plik": "plan5/WYNIKI.md",
+  "wniosek": "Przekroczenia limitu 10% wynikały z kursu euro w XEON: gotówka w zł daje 0% okien >10% (przybliżone stopy NBP); IKZE przy 32% wyraźnie lepsze."
  }
 ]

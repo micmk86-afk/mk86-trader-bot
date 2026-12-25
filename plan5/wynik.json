@@ -1,0 +1,120 @@
+{
+ "A_IKZE": {
+  "zwrot_4.4_lat_5": {
+   "IKE": 1240,
+   "zwykle_konto": 1195,
+   "IKZE_12": 1259,
+   "IKZE_32": 1496
+  },
+  "zwrot_4.4_lat_20": {
+   "IKE": 2366,
+   "zwykle_konto": 2106,
+   "IKZE_12": 2401,
+   "IKZE_32": 2855
+  },
+  "zwrot_4.4_lat_30": {
+   "IKE": 3639,
+   "zwykle_konto": 3138,
+   "IKZE_12": 3694,
+   "IKZE_32": 4391
+  },
+  "zwrot_7.0_lat_5": {
+   "IKE": 1403,
+   "zwykle_konto": 1326,
+   "IKZE_12": 1420,
+   "IKZE_32": 1682
+  },
+  "zwrot_7.0_lat_20": {
+   "IKE": 3870,
+   "zwykle_konto": 3324,
+   "IKZE_12": 3917,
+   "IKZE_32": 4640
+  },
+  "zwrot_7.0_lat_30": {
+   "IKE": 7612,
+   "zwykle_konto": 6356,
+   "IKZE_12": 7705,
+   "IKZE_32": 9128
+  },
+  "limit_2027_zl": 12039.6,
+  "zwrot_z_PIT_przy_pelnym_limicie_zl": {
+   "12%": 1445,
+   "32%": 3853
+  },
+  "uwaga": "IKZE: wypłata od 65 lat (IKE od 60); ryczałt 10% przy wypłacie; rozliczenie w Polsce niepotwierdzone"
+ },
+ "B_czesc_bezpieczna_w_zl": {
+  "XEON_z_kursem_obecnie": {
+   "okien": 172,
+   "mediana_zl": 33386,
+   "najgorszy_zl": 29838,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -10.9
+  },
+  "B1_gotowka_euro_bez_kursu": {
+   "okien": 172,
+   "mediana_zl": 33253,
+   "najgorszy_zl": 29910,
+   "okien_ze_spadkiem_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -9.2
+  },
+  "B2_gotowka_w_zl_przyblizona": {
+   "okien": 172,
+   "mediana_zl": 33963,
+   "najgorszy_zl": 30765,
+   "okien_ze_spadkiem_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.8
+  }
+ },
+ "C_wplaty_do_brakujacej": {
+  "wplaty_do_brakujacej": {
+   "mediana_zl": 33331,
+   "najgorszy_zl": 29762,
+   "okien_ze_spadkiem_ponad_10proc": 23.3
+  },
+  "wyrownywanie_co_miesiac": {
+   "okien": 172,
+   "mediana_zl": 33386,
+   "najgorszy_zl": 29838,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -10.9
+  },
+  "wyrownywanie_co_rok": {
+   "okien": 172,
+   "mediana_zl": 33338,
+   "najgorszy_zl": 29867,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -11.2
+  }
+ },
+ "D_przewalutowanie": {
+  "koszt_przy_kupnie_zl": 98,
+  "koszt_przy_sprzedazy_na_koncu_zl": 109,
+  "razem_zl": 206,
+  "proc_wplat": 0.69,
+  "uwaga": "rzadsze, większe wpłaty nie zmieniają kosztu w %; zmienia go tylko udział części w euro"
+ },
+ "E_po_5_latach_30_lat": {
+  "stale_25_akcji": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 403888,
+   "zly_1_na_10_zl": 318521,
+   "dobry_1_na_10_zl": 526903,
+   "najwiekszy_spadek_mediana_proc": -10.9
+  },
+  "stale_60_akcji": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 744894,
+   "zly_1_na_10_zl": 512252,
+   "dobry_1_na_10_zl": 1072876,
+   "najwiekszy_spadek_mediana_proc": -20.1
+  },
+  "malejaco_80_do_20": {
+   "wplaty_zl": 180000,
+   "mediana_zl": 552222,
+   "zly_1_na_10_zl": 413061,
+   "dobry_1_na_10_zl": 755946,
+   "najwiekszy_spadek_mediana_proc": -20.5
+  }
+ }
+}

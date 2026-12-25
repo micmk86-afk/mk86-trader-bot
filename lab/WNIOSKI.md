@@ -19,5 +19,9 @@
 - Częstotliwość wyrównywania podziału bez znaczenia (ok. 150 zł na 5 lat). Wcześniej zainwestowane pieniądze zwykle wygrywają.
 - Cel zmienności 15% na dużych rynkach USA tnie spadki o ok. 1/3 przy podobnym zysku; na małych spółkach nie działa.
 - Tanie kraje: bez przewagi. Na WIG w latach 90. filtr trendu kosztował 7 pkt rocznie i mało chronił.
+## 5 analiz planu (plan5/WYNIKI.md)
+- Spadki ponad 10% w historii planu brały się z kursu euro w XEON; gotówka w zł: 0% okien ze spadkiem > 10% przy podobnym wyniku.
+- IKZE: przy uldze 32% wyraźnie lepsze od IKE, przy 12% tylko trochę. Koszt walut ok. 206 zł na 5 lat.
+- Na 30 lat więcej akcji dawało dużo więcej (60%: 745 tys. wobec 404 tys. przy 25%), ale spadki ok. −20%.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.
