@@ -114,5 +114,9 @@ open(os.path.join(komendy.HERE, "status", "wyslane-x.txt"), "w").write("2027-01-
 open(os.path.join(komendy.HERE, "status", "wyslane-komendy.txt"), "w").write("2027-01-09")
 out.clear(); assert komendy.wieczor(_dt.datetime(2027, 1, 9, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and out   # only replies to commands: still sent
 out.clear(); assert not komendy.wieczor(_dt.datetime(2027, 1, 8, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and not out   # a message went out: silent
+komendy.SKRZYNKA = os.path.join(komendy.HERE, "status", "do_wyslania.txt")
+assert not komendy.skrzynka()
+open(komendy.SKRZYNKA, "w").write("<b>Podsumowanie</b> test")
+out.clear(); assert komendy.skrzynka() and "Podsumowanie" in out[-1] and not os.path.exists(komendy.SKRZYNKA)
 komendy.HERE = _stary_here
-print("test_komendy (wieczór): OK")
+print("test_komendy (wieczór, skrzynka): OK")

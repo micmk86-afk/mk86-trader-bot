@@ -289,6 +289,20 @@ def jutro_tekst(dzis):
 WIECZOR = os.path.join(HERE, "status", "wieczor.txt")
 
 
+SKRZYNKA = os.path.join(HERE, "status", "do_wyslania.txt")
+
+
+def skrzynka():
+    """One-off outbox: a message committed to status/do_wyslania.txt (Telegram HTML) is sent once, then the file is removed."""
+    if not os.path.exists(SKRZYNKA):
+        return False
+    tekst = open(SKRZYNKA, encoding="utf-8").read().strip()
+    if tekst:
+        notify.send(tekst[:4000], html=True)
+    os.remove(SKRZYNKA)
+    return bool(tekst)
+
+
 def wieczor(teraz=None):
     """After 20:00 (Warsaw): if no workflow sent anything today, say so: quiet day, the bot works, what is tomorrow."""
     from zoneinfo import ZoneInfo
@@ -337,6 +351,10 @@ def obsluz():
             seen.add(klucz); n += 1
     os.makedirs(os.path.dirname(OFFSET), exist_ok=True)
     open(OFFSET, "w").write(str(off))
+    try:
+        skrzynka()
+    except Exception as e:
+        print("skrzynka: %s" % type(e).__name__)
     try:
         wieczor()
     except Exception as e:
