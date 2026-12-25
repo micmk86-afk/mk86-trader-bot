@@ -1,0 +1,16 @@
+[
+ ["TSLA","2016-03-31","Model 3 – pokaz"], ["TSLA","2017-07-28","Model 3 – pierwsze dostawy"], ["TSLA","2017-11-16","Semi i Roadster – pokaz"],
+ ["TSLA","2019-03-14","Model Y – pokaz"], ["TSLA","2019-11-21","Cybertruck – pokaz"], ["TSLA","2020-09-22","Battery Day"],
+ ["TSLA","2021-06-10","Model S Plaid – dostawy"], ["TSLA","2021-08-19","AI Day"], ["TSLA","2022-09-30","AI Day 2 (robot Optimus)"],
+ ["TSLA","2022-12-01","Semi – pierwsze dostawy"], ["TSLA","2023-03-01","Investor Day"], ["TSLA","2023-11-30","Cybertruck – dostawy"],
+ ["TSLA","2024-10-10","We, Robot (Cybercab)"], ["TSLA","2025-01-10","nowy Model Y – premiera"],
+ ["F","2019-11-17","Mustang Mach-E – pokaz"], ["F","2020-06-25","F-150 nowej generacji – pokaz"], ["F","2020-07-13","Bronco – pokaz"],
+ ["F","2021-05-19","F-150 Lightning – pokaz"], ["F","2022-04-26","F-150 Lightning – start produkcji"],
+ ["GM","2020-10-20","Hummer EV – pokaz"], ["GM","2022-01-05","Silverado EV – pokaz"], ["GM","2022-09-08","Chevrolet Equinox EV – pokaz"], ["GM","2023-07-25","Chevrolet Blazer EV – dostawy"],
+ ["RIVN","2024-03-07","R2 i R3 – pokaz"], ["LCID","2020-09-09","Air – pokaz"], ["LCID","2021-10-30","Air – pierwsze dostawy"], ["LCID","2023-11-16","Gravity – pokaz"],
+ ["NIO","2021-01-09","NIO Day 2020 (ET7)"], ["NIO","2021-12-18","NIO Day 2021 (ET5)"], ["NIO","2022-12-24","NIO Day 2022"], ["NIO","2023-12-23","NIO Day 2023 (ET9)"],
+ ["RACE","2019-05-29","SF90 Stradale – pokaz"], ["RACE","2022-09-13","Purosangue – pokaz"], ["RACE","2024-05-02","12Cilindri – pokaz"], ["RACE","2024-10-17","F80 – pokaz"],
+ ["VOW3.DE","2019-09-09","ID.3 – premiera (Frankfurt)"], ["VOW3.DE","2020-09-23","ID.4 – premiera"], ["VOW3.DE","2022-03-09","ID. Buzz – premiera"],
+ ["P911.DE","2024-01-25","Macan Electric – premiera"], ["TM","2021-12-14","Toyota – prezentacja 16 aut elektrycznych"], ["TM","2022-11-16","Prius 5. generacji – pokaz"],
+ ["STLA","2023-07-27","Ram 1500 REV – pokaz"], ["HMC","2025-01-07","Honda 0 Series – pokaz CES"], ["XPEV","2023-08-27","G6/X9 – premiera"]
+]
