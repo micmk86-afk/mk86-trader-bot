@@ -1,0 +1,2782 @@
+{
+ "test1": {
+  "lat": 25,
+  "srednio": 8.7,
+  "dolna": 0.77,
+  "na_plus": 64,
+  "na_miesiac_sty_cze": 1.74,
+  "na_miesiac_cze_sty": 0.1,
+  "lata": {
+   "2001": -14.1,
+   "2002": -18.2,
+   "2003": -2.1,
+   "2004": 30.6,
+   "2005": 5.9,
+   "2006": 42.3,
+   "2007": 59.2,
+   "2008": 9.6,
+   "2009": 0.6,
+   "2010": 7.6,
+   "2011": -25.6,
+   "2012": -0.1,
+   "2013": 6.4,
+   "2014": -6.4,
+   "2015": 23.0,
+   "2016": 12.4,
+   "2017": -2.9,
+   "2018": -4.9,
+   "2019": 23.9,
+   "2020": 35.1,
+   "2021": 4.5,
+   "2022": 12.7,
+   "2023": 13.2,
+   "2024": 7.5,
+   "2025": -2.7
+  },
+  "zaliczony": true
+ },
+ "test2": {
+  "2001_2012_pkt_na_mies": 2.0,
+  "2013_2025_pkt_na_mies": 1.71,
+  "dolna": 0.34,
+  "lata_lepsze_2013_2025": 77,
+  "zaliczony": true
+ },
+ "podsumowanie": {
+  "spolek": 303,
+  "mediana_rocznie": 5.9,
+  "na_plusie_od_2015": 65,
+  "lepsze_od_koszyka_PL": null,
+  "mediana_spadku": -75,
+  "dzis_ponad_50proc_pod_szczytem": 137
+ },
+ "spolki": [
+  {
+   "spolka": "SCANWAY",
+   "ticker": "SCW.WA",
+   "od": "2023",
+   "rocznie": 82.8,
+   "maks_spadek": -48,
+   "rok": 73.0,
+   "pod_szczytem": -34
+  },
+  {
+   "spolka": "CEZ",
+   "ticker": "CEZ.WA",
+   "od": "2015",
+   "rocznie": 76.4,
+   "maks_spadek": -36,
+   "rok": 25.6,
+   "pod_szczytem": -8
+  },
+  {
+   "spolka": "ASBIS",
+   "ticker": "ASB.WA",
+   "od": "2015",
+   "rocznie": 55.4,
+   "maks_spadek": -72,
+   "rok": 401.3,
+   "pod_szczytem": -18
+  },
+  {
+   "spolka": "CREOTECH",
+   "ticker": "CRI.WA",
+   "od": "2021",
+   "rocznie": 55.4,
+   "maks_spadek": -48,
+   "rok": 97.8,
+   "pod_szczytem": -30
+  },
+  {
+   "spolka": "MOBRUK",
+   "ticker": "MBR.WA",
+   "od": "2015",
+   "rocznie": 43.8,
+   "maks_spadek": -47,
+   "rok": 59.6,
+   "pod_szczytem": -1
+  },
+  {
+   "spolka": "XPLUS",
+   "ticker": "XPL.WA",
+   "od": "2015",
+   "rocznie": 36.5,
+   "maks_spadek": -70,
+   "rok": 33.4,
+   "pod_szczytem": -32
+  },
+  {
+   "spolka": "YANOSIK",
+   "ticker": "YAN.WA",
+   "od": "2015",
+   "rocznie": 34.6,
+   "maks_spadek": -33,
+   "rok": 114.2,
+   "pod_szczytem": -19
+  },
+  {
+   "spolka": "PASSUS",
+   "ticker": "PAS.WA",
+   "od": "2018",
+   "rocznie": 34.2,
+   "maks_spadek": -74,
+   "rok": 96.5,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "XTB",
+   "ticker": "XTB.WA",
+   "od": "2016",
+   "rocznie": 32.1,
+   "maks_spadek": -78,
+   "rok": 73.6,
+   "pod_szczytem": -36
+  },
+  {
+   "spolka": "BENEFIT",
+   "ticker": "BFT.WA",
+   "od": "2015",
+   "rocznie": 31.0,
+   "maks_spadek": -62,
+   "rok": 109.2,
+   "pod_szczytem": -1
+  },
+  {
+   "spolka": "IFIRMA",
+   "ticker": "IFI.WA",
+   "od": "2015",
+   "rocznie": 31.0,
+   "maks_spadek": -54,
+   "rok": -41.4,
+   "pod_szczytem": -52
+  },
+  {
+   "spolka": "QUANTUM",
+   "ticker": "QNT.WA",
+   "od": "2015",
+   "rocznie": 31.0,
+   "maks_spadek": -64,
+   "rok": 32.8,
+   "pod_szczytem": -10
+  },
+  {
+   "spolka": "VOXEL",
+   "ticker": "VOX.WA",
+   "od": "2015",
+   "rocznie": 30.7,
+   "maks_spadek": -48,
+   "rok": 30.5,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "PTWP",
+   "ticker": "PTW.WA",
+   "od": "2015",
+   "rocznie": 30.3,
+   "maks_spadek": -75,
+   "rok": 10.9,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "CDPROJEKT",
+   "ticker": "CDR.WA",
+   "od": "2015",
+   "rocznie": 28.5,
+   "maks_spadek": -82,
+   "rok": 29.2,
+   "pod_szczytem": -29
+  },
+  {
+   "spolka": "DADELO",
+   "ticker": "DAD.WA",
+   "od": "2021",
+   "rocznie": 28.5,
+   "maks_spadek": -68,
+   "rok": 43.6,
+   "pod_szczytem": -22
+  },
+  {
+   "spolka": "SYNEKTIK",
+   "ticker": "SNT.WA",
+   "od": "2015",
+   "rocznie": 28.1,
+   "maks_spadek": -62,
+   "rok": 27.1,
+   "pod_szczytem": -14
+  },
+  {
+   "spolka": "UNIMOT",
+   "ticker": "UNT.WA",
+   "od": "2015",
+   "rocznie": 27.7,
+   "maks_spadek": -90,
+   "rok": 38.5,
+   "pod_szczytem": -15
+  },
+  {
+   "spolka": "NWAI",
+   "ticker": "NWA.WA",
+   "od": "2015",
+   "rocznie": 27.3,
+   "maks_spadek": -81,
+   "rok": 19.9,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "NTTSYSTEM",
+   "ticker": "NTT.WA",
+   "od": "2015",
+   "rocznie": 27.0,
+   "maks_spadek": -53,
+   "rok": 127.8,
+   "pod_szczytem": -50
+  },
+  {
+   "spolka": "DINOPL",
+   "ticker": "DNP.WA",
+   "od": "2017",
+   "rocznie": 26.8,
+   "maks_spadek": -50,
+   "rok": -8.8,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "ATREM",
+   "ticker": "ATR.WA",
+   "od": "2015",
+   "rocznie": 26.7,
+   "maks_spadek": -79,
+   "rok": -14.2,
+   "pod_szczytem": -22
+  },
+  {
+   "spolka": "SPYROSOFT",
+   "ticker": "SPR.WA",
+   "od": "2020",
+   "rocznie": 26.0,
+   "maks_spadek": -61,
+   "rok": -39.3,
+   "pod_szczytem": -46
+  },
+  {
+   "spolka": "DOMDEV",
+   "ticker": "DOM.WA",
+   "od": "2015",
+   "rocznie": 25.8,
+   "maks_spadek": -44,
+   "rok": 8.4,
+   "pod_szczytem": -1
+  },
+  {
+   "spolka": "OPONEO.PL",
+   "ticker": "OPN.WA",
+   "od": "2015",
+   "rocznie": 25.3,
+   "maks_spadek": -67,
+   "rok": 36.6,
+   "pod_szczytem": -2
+  },
+  {
+   "spolka": "DEVELIA",
+   "ticker": "DVL.WA",
+   "od": "2015",
+   "rocznie": 24.9,
+   "maks_spadek": -47,
+   "rok": 16.4,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "JRH",
+   "ticker": "JRH.WA",
+   "od": "2015",
+   "rocznie": 24.7,
+   "maks_spadek": -88,
+   "rok": 5.4,
+   "pod_szczytem": -82
+  },
+  {
+   "spolka": "ASSECOSEE",
+   "ticker": "ASE.WA",
+   "od": "2015",
+   "rocznie": 24.4,
+   "maks_spadek": -32,
+   "rok": 23.7,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "ARCHICOM",
+   "ticker": "ARH.WA",
+   "od": "2017",
+   "rocznie": 24.3,
+   "maks_spadek": -46,
+   "rok": 32.2,
+   "pod_szczytem": -1
+  },
+  {
+   "spolka": "MIRBUD",
+   "ticker": "MRB.WA",
+   "od": "2015",
+   "rocznie": 24.0,
+   "maks_spadek": -62,
+   "rok": 5.9,
+   "pod_szczytem": -3
+  },
+  {
+   "spolka": "COMP",
+   "ticker": "CMP.WA",
+   "od": "2015",
+   "rocznie": 23.9,
+   "maks_spadek": -45,
+   "rok": 112.0,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "PLAYWAY",
+   "ticker": "PLW.WA",
+   "od": "2017",
+   "rocznie": 23.6,
+   "maks_spadek": -62,
+   "rok": 11.0,
+   "pod_szczytem": -45
+  },
+  {
+   "spolka": "TORPOL",
+   "ticker": "TOR.WA",
+   "od": "2015",
+   "rocznie": 23.2,
+   "maks_spadek": -78,
+   "rok": 13.1,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "ODLEWNIE",
+   "ticker": "ODL.WA",
+   "od": "2015",
+   "rocznie": 23.1,
+   "maks_spadek": -41,
+   "rok": 52.5,
+   "pod_szczytem": -34
+  },
+  {
+   "spolka": "ASSECOBS",
+   "ticker": "ABS.WA",
+   "od": "2015",
+   "rocznie": 22.4,
+   "maks_spadek": -34,
+   "rok": 5.7,
+   "pod_szczytem": -8
+  },
+  {
+   "spolka": "BUDIMEX",
+   "ticker": "BDX.WA",
+   "od": "2015",
+   "rocznie": 22.4,
+   "maks_spadek": -59,
+   "rok": 29.0,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "AUTOPARTN",
+   "ticker": "APR.WA",
+   "od": "2016",
+   "rocznie": 22.3,
+   "maks_spadek": -46,
+   "rok": 91.3,
+   "pod_szczytem": -3
+  },
+  {
+   "spolka": "VERCOM",
+   "ticker": "VRC.WA",
+   "od": "2021",
+   "rocznie": 22.3,
+   "maks_spadek": -44,
+   "rok": 22.1,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "WASKO",
+   "ticker": "WAS.WA",
+   "od": "2015",
+   "rocznie": 22.2,
+   "maks_spadek": -67,
+   "rok": 453.8,
+   "pod_szczytem": -10
+  },
+  {
+   "spolka": "RAINBOW",
+   "ticker": "RBW.WA",
+   "od": "2015",
+   "rocznie": 22.0,
+   "maks_spadek": -88,
+   "rok": -11.8,
+   "pod_szczytem": -19
+  },
+  {
+   "spolka": "BLOOBER",
+   "ticker": "BLO.WA",
+   "od": "2015",
+   "rocznie": 21.6,
+   "maks_spadek": -74,
+   "rok": -23.8,
+   "pod_szczytem": -44
+  },
+  {
+   "spolka": "LSISOFT",
+   "ticker": "LSI.WA",
+   "od": "2015",
+   "rocznie": 21.5,
+   "maks_spadek": -57,
+   "rok": 46.7,
+   "pod_szczytem": -32
+  },
+  {
+   "spolka": "VOTUM",
+   "ticker": "VOT.WA",
+   "od": "2015",
+   "rocznie": 21.4,
+   "maks_spadek": -79,
+   "rok": 12.5,
+   "pod_szczytem": -5
+  },
+  {
+   "spolka": "MEDINICE",
+   "ticker": "ICE.WA",
+   "od": "2018",
+   "rocznie": 21.1,
+   "maks_spadek": -83,
+   "rok": 209.0,
+   "pod_szczytem": -42
+  },
+  {
+   "spolka": "ELEKTROTI",
+   "ticker": "ELT.WA",
+   "od": "2015",
+   "rocznie": 20.9,
+   "maks_spadek": -82,
+   "rok": 52.3,
+   "pod_szczytem": -12
+  },
+  {
+   "spolka": "TARCZYNSKI",
+   "ticker": "TAR.WA",
+   "od": "2015",
+   "rocznie": 20.7,
+   "maks_spadek": -39,
+   "rok": -24.3,
+   "pod_szczytem": -39
+  },
+  {
+   "spolka": "ASSECOPOL",
+   "ticker": "ACP.WA",
+   "od": "2015",
+   "rocznie": 20.5,
+   "maks_spadek": -34,
+   "rok": 24.3,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "LUBAWA",
+   "ticker": "LBW.WA",
+   "od": "2015",
+   "rocznie": 20.5,
+   "maks_spadek": -66,
+   "rok": 36.2,
+   "pod_szczytem": -31
+  },
+  {
+   "spolka": "KETY",
+   "ticker": "KTY.WA",
+   "od": "2015",
+   "rocznie": 20.4,
+   "maks_spadek": -31,
+   "rok": 34.3,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "EUROHOLD",
+   "ticker": "EHG.WA",
+   "od": "2015",
+   "rocznie": 20.2,
+   "maks_spadek": -90,
+   "rok": 511.1,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "ORZBIALY",
+   "ticker": "OBL.WA",
+   "od": "2015",
+   "rocznie": 19.9,
+   "maks_spadek": -47,
+   "rok": 18.4,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "FABRITY",
+   "ticker": "FAB.WA",
+   "od": "2015",
+   "rocznie": 19.2,
+   "maks_spadek": -63,
+   "rok": 27.0,
+   "pod_szczytem": -4
+  },
+  {
+   "spolka": "CREEPYJAR",
+   "ticker": "CRJ.WA",
+   "od": "2018",
+   "rocznie": 18.9,
+   "maks_spadek": -80,
+   "rok": -10.4,
+   "pod_szczytem": -69
+  },
+  {
+   "spolka": "DEKPOL",
+   "ticker": "DEK.WA",
+   "od": "2017",
+   "rocznie": 18.9,
+   "maks_spadek": -65,
+   "rok": -32.4,
+   "pod_szczytem": -41
+  },
+  {
+   "spolka": "BOWIM",
+   "ticker": "BOW.WA",
+   "od": "2015",
+   "rocznie": 18.4,
+   "maks_spadek": -81,
+   "rok": 82.2,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "ATAL",
+   "ticker": "1AT.WA",
+   "od": "2016",
+   "rocznie": 18.1,
+   "maks_spadek": -44,
+   "rok": 30.4,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "DATAWALK",
+   "ticker": "DAT.WA",
+   "od": "2015",
+   "rocznie": 18.1,
+   "maks_spadek": -88,
+   "rok": -14.9,
+   "pod_szczytem": -66
+  },
+  {
+   "spolka": "HELIO",
+   "ticker": "HEL.WA",
+   "od": "2015",
+   "rocznie": 18.0,
+   "maks_spadek": -63,
+   "rok": 21.1,
+   "pod_szczytem": -34
+  },
+  {
+   "spolka": "FERRO",
+   "ticker": "FRO.WA",
+   "od": "2015",
+   "rocznie": 17.5,
+   "maks_spadek": -47,
+   "rok": 20.9,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "NOCTILUCA",
+   "ticker": "NCL.WA",
+   "od": "2022",
+   "rocznie": 16.9,
+   "maks_spadek": -55,
+   "rok": -9.9,
+   "pod_szczytem": -49
+  },
+  {
+   "spolka": "SYGNITY",
+   "ticker": "SGN.WA",
+   "od": "2015",
+   "rocznie": 16.7,
+   "maks_spadek": -86,
+   "rok": -1.4,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "NEWAG",
+   "ticker": "NWG.WA",
+   "od": "2015",
+   "rocznie": 16.4,
+   "maks_spadek": -51,
+   "rok": 8.7,
+   "pod_szczytem": -19
+  },
+  {
+   "spolka": "ECHO",
+   "ticker": "ECH.WA",
+   "od": "2015",
+   "rocznie": 16.3,
+   "maks_spadek": -36,
+   "rok": 39.0,
+   "pod_szczytem": -2
+  },
+  {
+   "spolka": "ZREMB",
+   "ticker": "ZRE.WA",
+   "od": "2015",
+   "rocznie": 16.3,
+   "maks_spadek": -90,
+   "rok": 20.1,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "MAKARONPL",
+   "ticker": "MAK.WA",
+   "od": "2015",
+   "rocznie": 16.0,
+   "maks_spadek": -42,
+   "rok": -2.9,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "LPP",
+   "ticker": "LPP.WA",
+   "od": "2015",
+   "rocznie": 15.7,
+   "maks_spadek": -59,
+   "rok": 62.0,
+   "pod_szczytem": -4
+  },
+  {
+   "spolka": "EUROTEL",
+   "ticker": "ETL.WA",
+   "od": "2015",
+   "rocznie": 15.6,
+   "maks_spadek": -72,
+   "rok": 7.6,
+   "pod_szczytem": -52
+  },
+  {
+   "spolka": "COGNOR",
+   "ticker": "COG.WA",
+   "od": "2015",
+   "rocznie": 15.3,
+   "maks_spadek": -66,
+   "rok": -5.9,
+   "pod_szczytem": -51
+  },
+  {
+   "spolka": "SELENAFM",
+   "ticker": "SEL.WA",
+   "od": "2015",
+   "rocznie": 14.9,
+   "maks_spadek": -66,
+   "rok": 4.6,
+   "pod_szczytem": -11
+  },
+  {
+   "spolka": "DELKO",
+   "ticker": "DEL.WA",
+   "od": "2015",
+   "rocznie": 14.8,
+   "maks_spadek": -60,
+   "rok": 0.5,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "DGA",
+   "ticker": "DGA.WA",
+   "od": "2015",
+   "rocznie": 14.8,
+   "maks_spadek": -60,
+   "rok": -12.4,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "PJPMAKRUM",
+   "ticker": "PJP.WA",
+   "od": "2015",
+   "rocznie": 14.8,
+   "maks_spadek": -74,
+   "rok": 28.3,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "INTERCARS",
+   "ticker": "CAR.WA",
+   "od": "2015",
+   "rocznie": 14.7,
+   "maks_spadek": -60,
+   "rok": 104.3,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "KRKA",
+   "ticker": "KRK.WA",
+   "od": "2015",
+   "rocznie": 14.7,
+   "maks_spadek": -31,
+   "rok": 27.4,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "ATLANTAPL",
+   "ticker": "ATP.WA",
+   "od": "2015",
+   "rocznie": 14.6,
+   "maks_spadek": -62,
+   "rok": 18.4,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "BIOMAXIMA",
+   "ticker": "BMX.WA",
+   "od": "2015",
+   "rocznie": 14.5,
+   "maks_spadek": -85,
+   "rok": 13.0,
+   "pod_szczytem": -77
+  },
+  {
+   "spolka": "MURAPOL",
+   "ticker": "MUR.WA",
+   "od": "2023",
+   "rocznie": 14.1,
+   "maks_spadek": -24,
+   "rok": 9.3,
+   "pod_szczytem": -3
+  },
+  {
+   "spolka": "TRANSPOL",
+   "ticker": "TRN.WA",
+   "od": "2015",
+   "rocznie": 14.0,
+   "maks_spadek": -69,
+   "rok": 240.4,
+   "pod_szczytem": -49
+  },
+  {
+   "spolka": "GRODNO",
+   "ticker": "GRN.WA",
+   "od": "2015",
+   "rocznie": 13.9,
+   "maks_spadek": -86,
+   "rok": 15.7,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "INGBSK",
+   "ticker": "ING.WA",
+   "od": "2015",
+   "rocznie": 13.9,
+   "maks_spadek": -54,
+   "rok": 41.6,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "MERCATOR",
+   "ticker": "MRC.WA",
+   "od": "2015",
+   "rocznie": 13.9,
+   "maks_spadek": -94,
+   "rok": 54.1,
+   "pod_szczytem": -92
+  },
+  {
+   "spolka": "ATENDE",
+   "ticker": "ATD.WA",
+   "od": "2015",
+   "rocznie": 13.7,
+   "maks_spadek": -62,
+   "rok": 139.8,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "LOKUM",
+   "ticker": "LKD.WA",
+   "od": "2017",
+   "rocznie": 13.6,
+   "maks_spadek": -49,
+   "rok": 20.0,
+   "pod_szczytem": -4
+  },
+  {
+   "spolka": "BEST",
+   "ticker": "BST.WA",
+   "od": "2015",
+   "rocznie": 13.5,
+   "maks_spadek": -55,
+   "rok": -5.0,
+   "pod_szczytem": -17
+  },
+  {
+   "spolka": "WIKANA",
+   "ticker": "WIK.WA",
+   "od": "2015",
+   "rocznie": 13.5,
+   "maks_spadek": -85,
+   "rok": 21.8,
+   "pod_szczytem": -18
+  },
+  {
+   "spolka": "IMCOMPANY",
+   "ticker": "IMC.WA",
+   "od": "2015",
+   "rocznie": 13.4,
+   "maks_spadek": -77,
+   "rok": -12.3,
+   "pod_szczytem": -47
+  },
+  {
+   "spolka": "MENNICA",
+   "ticker": "MNC.WA",
+   "od": "2015",
+   "rocznie": 13.4,
+   "maks_spadek": -43,
+   "rok": -9.5,
+   "pod_szczytem": -19
+  },
+  {
+   "spolka": "NEUCA",
+   "ticker": "NEU.WA",
+   "od": "2015",
+   "rocznie": 13.4,
+   "maks_spadek": -44,
+   "rok": -1.1,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "GPW",
+   "ticker": "GPW.WA",
+   "od": "2015",
+   "rocznie": 13.2,
+   "maks_spadek": -40,
+   "rok": 60.5,
+   "pod_szczytem": -9
+  },
+  {
+   "spolka": "PKNORLEN",
+   "ticker": "PKN.WA",
+   "od": "2015",
+   "rocznie": 13.2,
+   "maks_spadek": -69,
+   "rok": 40.9,
+   "pod_szczytem": -23
+  },
+  {
+   "spolka": "PCCROKITA",
+   "ticker": "PCR.WA",
+   "od": "2015",
+   "rocznie": 12.8,
+   "maks_spadek": -71,
+   "rok": 1.4,
+   "pod_szczytem": -44
+  },
+  {
+   "spolka": "PKOBP",
+   "ticker": "PKO.WA",
+   "od": "2015",
+   "rocznie": 12.7,
+   "maks_spadek": -58,
+   "rok": 31.2,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "TOYA",
+   "ticker": "TOA.WA",
+   "od": "2015",
+   "rocznie": 12.7,
+   "maks_spadek": -81,
+   "rok": 53.6,
+   "pod_szczytem": -4
+  },
+  {
+   "spolka": "BIOCELTIX",
+   "ticker": "BCX.WA",
+   "od": "2021",
+   "rocznie": 12.6,
+   "maks_spadek": -55,
+   "rok": -19.5,
+   "pod_szczytem": -49
+  },
+  {
+   "spolka": "KRUK",
+   "ticker": "KRU.WA",
+   "od": "2015",
+   "rocznie": 12.6,
+   "maks_spadek": -81,
+   "rok": -30.3,
+   "pod_szczytem": -32
+  },
+  {
+   "spolka": "CIGAMES",
+   "ticker": "CIG.WA",
+   "od": "2015",
+   "rocznie": 12.5,
+   "maks_spadek": -89,
+   "rok": 25.8,
+   "pod_szczytem": -55
+  },
+  {
+   "spolka": "AMBRA",
+   "ticker": "AMB.WA",
+   "od": "2015",
+   "rocznie": 12.3,
+   "maks_spadek": -44,
+   "rok": 11.2,
+   "pod_szczytem": -38
+  },
+  {
+   "spolka": "NOVITA",
+   "ticker": "NVT.WA",
+   "od": "2015",
+   "rocznie": 12.3,
+   "maks_spadek": -59,
+   "rok": 10.0,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "KOMPAP",
+   "ticker": "KMP.WA",
+   "od": "2015",
+   "rocznie": 12.2,
+   "maks_spadek": -51,
+   "rok": -3.0,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "VINDEXUS",
+   "ticker": "VIN.WA",
+   "od": "2015",
+   "rocznie": 12.2,
+   "maks_spadek": -57,
+   "rok": -7.0,
+   "pod_szczytem": -27
+  },
+  {
+   "spolka": "IPOPEMA",
+   "ticker": "IPE.WA",
+   "od": "2015",
+   "rocznie": 12.1,
+   "maks_spadek": -77,
+   "rok": 119.0,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "OPTEAM",
+   "ticker": "OPM.WA",
+   "od": "2015",
+   "rocznie": 12.0,
+   "maks_spadek": -81,
+   "rok": 31.0,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "INSTALKRK",
+   "ticker": "INK.WA",
+   "od": "2015",
+   "rocznie": 11.9,
+   "maks_spadek": -44,
+   "rok": 1.7,
+   "pod_szczytem": -21
+  },
+  {
+   "spolka": "GREENX",
+   "ticker": "GRX.WA",
+   "od": "2019",
+   "rocznie": 11.7,
+   "maks_spadek": -71,
+   "rok": 11.9,
+   "pod_szczytem": -29
+  },
+  {
+   "spolka": "SNIEZKA",
+   "ticker": "SKA.WA",
+   "od": "2015",
+   "rocznie": 11.3,
+   "maks_spadek": -41,
+   "rok": 10.6,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "VRG",
+   "ticker": "VRG.WA",
+   "od": "2015",
+   "rocznie": 11.0,
+   "maks_spadek": -70,
+   "rok": 11.7,
+   "pod_szczytem": -6
+  },
+  {
+   "spolka": "YARRL",
+   "ticker": "YRL.WA",
+   "od": "2015",
+   "rocznie": 10.8,
+   "maks_spadek": -53,
+   "rok": -17.6,
+   "pod_szczytem": -42
+  },
+  {
+   "spolka": "PZU",
+   "ticker": "PZU.WA",
+   "od": "2015",
+   "rocznie": 10.5,
+   "maks_spadek": -51,
+   "rok": 16.4,
+   "pod_szczytem": -1
+  },
+  {
+   "spolka": "MCI",
+   "ticker": "MCI.WA",
+   "od": "2015",
+   "rocznie": 10.4,
+   "maks_spadek": -48,
+   "rok": 6.3,
+   "pod_szczytem": -2
+  },
+  {
+   "spolka": "ORANGEPL",
+   "ticker": "OPL.WA",
+   "od": "2015",
+   "rocznie": 10.2,
+   "maks_spadek": -55,
+   "rok": 94.9,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "MUZA",
+   "ticker": "MZA.WA",
+   "od": "2015",
+   "rocznie": 10.0,
+   "maks_spadek": -59,
+   "rok": 6.5,
+   "pod_szczytem": -56
+  },
+  {
+   "spolka": "MBANK",
+   "ticker": "MBK.WA",
+   "od": "2015",
+   "rocznie": 9.9,
+   "maks_spadek": -78,
+   "rok": 38.3,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "RAWLPLUG",
+   "ticker": "RWL.WA",
+   "od": "2015",
+   "rocznie": 9.6,
+   "maks_spadek": -58,
+   "rok": 16.0,
+   "pod_szczytem": -23
+  },
+  {
+   "spolka": "VIGOPHOTN",
+   "ticker": "VGO.WA",
+   "od": "2015",
+   "rocznie": 9.6,
+   "maks_spadek": -50,
+   "rok": 24.9,
+   "pod_szczytem": -31
+  },
+  {
+   "spolka": "INPRO",
+   "ticker": "INP.WA",
+   "od": "2015",
+   "rocznie": 9.4,
+   "maks_spadek": -45,
+   "rok": -23.2,
+   "pod_szczytem": -27
+  },
+  {
+   "spolka": "SEKO",
+   "ticker": "SEK.WA",
+   "od": "2015",
+   "rocznie": 9.3,
+   "maks_spadek": -59,
+   "rok": 18.3,
+   "pod_szczytem": -24
+  },
+  {
+   "spolka": "SONEL",
+   "ticker": "SON.WA",
+   "od": "2015",
+   "rocznie": 9.3,
+   "maks_spadek": -55,
+   "rok": -9.5,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "TEXT",
+   "ticker": "TXT.WA",
+   "od": "2015",
+   "rocznie": 9.3,
+   "maks_spadek": -71,
+   "rok": 23.3,
+   "pod_szczytem": -62
+  },
+  {
+   "spolka": "AILLERON",
+   "ticker": "ALL.WA",
+   "od": "2015",
+   "rocznie": 9.1,
+   "maks_spadek": -82,
+   "rok": 30.5,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "MEXPOLSKA",
+   "ticker": "MEX.WA",
+   "od": "2015",
+   "rocznie": 8.9,
+   "maks_spadek": -87,
+   "rok": -20.8,
+   "pod_szczytem": -54
+  },
+  {
+   "spolka": "MFO",
+   "ticker": "MFO.WA",
+   "od": "2015",
+   "rocznie": 8.9,
+   "maks_spadek": -71,
+   "rok": -33.2,
+   "pod_szczytem": -57
+  },
+  {
+   "spolka": "MLPGROUP",
+   "ticker": "MLG.WA",
+   "od": "2015",
+   "rocznie": 8.9,
+   "maks_spadek": -35,
+   "rok": -3.8,
+   "pod_szczytem": -27
+  },
+  {
+   "spolka": "PEKAO",
+   "ticker": "PEO.WA",
+   "od": "2015",
+   "rocznie": 8.9,
+   "maks_spadek": -70,
+   "rok": 24.0,
+   "pod_szczytem": -18
+  },
+  {
+   "spolka": "HANDLOWY",
+   "ticker": "BHW.WA",
+   "od": "2015",
+   "rocznie": 8.7,
+   "maks_spadek": -66,
+   "rok": 25.0,
+   "pod_szczytem": -4
+  },
+  {
+   "spolka": "ERG",
+   "ticker": "ERG.WA",
+   "od": "2015",
+   "rocznie": 8.5,
+   "maks_spadek": -73,
+   "rok": 21.1,
+   "pod_szczytem": -37
+  },
+  {
+   "spolka": "QUERCUS",
+   "ticker": "QRS.WA",
+   "od": "2015",
+   "rocznie": 8.4,
+   "maks_spadek": -72,
+   "rok": -2.7,
+   "pod_szczytem": -12
+  },
+  {
+   "spolka": "4MASS",
+   "ticker": "4MS.WA",
+   "od": "2019",
+   "rocznie": 8.1,
+   "maks_spadek": -93,
+   "rok": 24.9,
+   "pod_szczytem": -78
+  },
+  {
+   "spolka": "BNPPPL",
+   "ticker": "BNP.WA",
+   "od": "2015",
+   "rocznie": 8.1,
+   "maks_spadek": -59,
+   "rok": 39.3,
+   "pod_szczytem": -10
+  },
+  {
+   "spolka": "GETIN",
+   "ticker": "GTN.WA",
+   "od": "2015",
+   "rocznie": 8.0,
+   "maks_spadek": -95,
+   "rok": -51.1,
+   "pod_szczytem": -61
+  },
+  {
+   "spolka": "MILLENNIUM",
+   "ticker": "MIL.WA",
+   "od": "2015",
+   "rocznie": 8.0,
+   "maks_spadek": -78,
+   "rok": 23.3,
+   "pod_szczytem": -14
+  },
+  {
+   "spolka": "GOBARTO",
+   "ticker": "GOB.WA",
+   "od": "2015",
+   "rocznie": 7.9,
+   "maks_spadek": -65,
+   "rok": -3.7,
+   "pod_szczytem": -62
+  },
+  {
+   "spolka": "KGHM",
+   "ticker": "KGH.WA",
+   "od": "2015",
+   "rocznie": 7.9,
+   "maks_spadek": -63,
+   "rok": -13.4,
+   "pod_szczytem": -40
+  },
+  {
+   "spolka": "STALEXP",
+   "ticker": "STX.WA",
+   "od": "2015",
+   "rocznie": 7.9,
+   "maks_spadek": -44,
+   "rok": -9.5,
+   "pod_szczytem": -17
+  },
+  {
+   "spolka": "EFEKT",
+   "ticker": "EFK.WA",
+   "od": "2015",
+   "rocznie": 7.8,
+   "maks_spadek": -80,
+   "rok": 11.8,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "AGROTON",
+   "ticker": "AGT.WA",
+   "od": "2015",
+   "rocznie": 7.6,
+   "maks_spadek": -79,
+   "rok": -43.4,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "ALIOR",
+   "ticker": "ALR.WA",
+   "od": "2015",
+   "rocznie": 7.6,
+   "maks_spadek": -87,
+   "rok": 20.2,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "APLISENS",
+   "ticker": "APN.WA",
+   "od": "2015",
+   "rocznie": 7.6,
+   "maks_spadek": -37,
+   "rok": 16.0,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "POLIMEXMS",
+   "ticker": "PXM.WA",
+   "od": "2015",
+   "rocznie": 7.6,
+   "maks_spadek": -92,
+   "rok": 5.3,
+   "pod_szczytem": -39
+  },
+  {
+   "spolka": "ENTER",
+   "ticker": "ENT.WA",
+   "od": "2017",
+   "rocznie": 7.5,
+   "maks_spadek": -74,
+   "rok": -11.6,
+   "pod_szczytem": -24
+  },
+  {
+   "spolka": "KOGENERA",
+   "ticker": "KGN.WA",
+   "od": "2015",
+   "rocznie": 7.4,
+   "maks_spadek": -77,
+   "rok": 77.4,
+   "pod_szczytem": -3
+  },
+  {
+   "spolka": "UNIBEP",
+   "ticker": "UNI.WA",
+   "od": "2015",
+   "rocznie": 7.2,
+   "maks_spadek": -69,
+   "rok": 5.7,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "MCR",
+   "ticker": "MCR.WA",
+   "od": "2015",
+   "rocznie": 6.9,
+   "maks_spadek": -60,
+   "rok": -44.2,
+   "pod_szczytem": -59
+  },
+  {
+   "spolka": "ROPCZYCE",
+   "ticker": "RPC.WA",
+   "od": "2015",
+   "rocznie": 6.9,
+   "maks_spadek": -55,
+   "rok": -6.4,
+   "pod_szczytem": -43
+  },
+  {
+   "spolka": "IZOLACJA",
+   "ticker": "IZO.WA",
+   "od": "2015",
+   "rocznie": 6.8,
+   "maks_spadek": -47,
+   "rok": -8.6,
+   "pod_szczytem": -29
+  },
+  {
+   "spolka": "MARVIPOL",
+   "ticker": "MVP.WA",
+   "od": "2017",
+   "rocznie": 6.6,
+   "maks_spadek": -58,
+   "rok": -3.3,
+   "pod_szczytem": -30
+  },
+  {
+   "spolka": "PEP",
+   "ticker": "PEP.WA",
+   "od": "2015",
+   "rocznie": 6.4,
+   "maks_spadek": -69,
+   "rok": -0.2,
+   "pod_szczytem": -53
+  },
+  {
+   "spolka": "RAFAMET",
+   "ticker": "RAF.WA",
+   "od": "2015",
+   "rocznie": 6.3,
+   "maks_spadek": -80,
+   "rok": -10.1,
+   "pod_szczytem": -75
+  },
+  {
+   "spolka": "AGORA",
+   "ticker": "AGO.WA",
+   "od": "2015",
+   "rocznie": 6.2,
+   "maks_spadek": -74,
+   "rok": 51.9,
+   "pod_szczytem": -18
+  },
+  {
+   "spolka": "FOODHUB",
+   "ticker": "FHB.WA",
+   "od": "2015",
+   "rocznie": 6.1,
+   "maks_spadek": -71,
+   "rok": -28.3,
+   "pod_szczytem": -70
+  },
+  {
+   "spolka": "IMMOBILE",
+   "ticker": "GKI.WA",
+   "od": "2015",
+   "rocznie": 6.0,
+   "maks_spadek": -60,
+   "rok": 4.1,
+   "pod_szczytem": -24
+  },
+  {
+   "spolka": "ZUE",
+   "ticker": "ZUE.WA",
+   "od": "2015",
+   "rocznie": 6.0,
+   "maks_spadek": -79,
+   "rok": 0.9,
+   "pod_szczytem": -16
+  },
+  {
+   "spolka": "ATMGRUPA",
+   "ticker": "ATG.WA",
+   "od": "2015",
+   "rocznie": 5.9,
+   "maks_spadek": -51,
+   "rok": -4.2,
+   "pod_szczytem": -23
+  },
+  {
+   "spolka": "ESOTIQ",
+   "ticker": "EAH.WA",
+   "od": "2015",
+   "rocznie": 5.7,
+   "maks_spadek": -86,
+   "rok": 3.0,
+   "pod_szczytem": -41
+  },
+  {
+   "spolka": "DEBICA",
+   "ticker": "DBC.WA",
+   "od": "2015",
+   "rocznie": 5.5,
+   "maks_spadek": -57,
+   "rok": 17.7,
+   "pod_szczytem": -11
+  },
+  {
+   "spolka": "CASPAR",
+   "ticker": "CSR.WA",
+   "od": "2015",
+   "rocznie": 5.4,
+   "maks_spadek": -82,
+   "rok": 85.8,
+   "pod_szczytem": -56
+  },
+  {
+   "spolka": "INTROL",
+   "ticker": "INL.WA",
+   "od": "2015",
+   "rocznie": 5.4,
+   "maks_spadek": -79,
+   "rok": 13.5,
+   "pod_szczytem": -14
+  },
+  {
+   "spolka": "TAURONPE",
+   "ticker": "TPE.WA",
+   "od": "2015",
+   "rocznie": 5.3,
+   "maks_spadek": -83,
+   "rok": 3.8,
+   "pod_szczytem": -23
+  },
+  {
+   "spolka": "TRITON",
+   "ticker": "TRI.WA",
+   "od": "2015",
+   "rocznie": 5.3,
+   "maks_spadek": -66,
+   "rok": 15.4,
+   "pod_szczytem": -37
+  },
+  {
+   "spolka": "PATENTUS",
+   "ticker": "PAT.WA",
+   "od": "2015",
+   "rocznie": 5.1,
+   "maks_spadek": -66,
+   "rok": -45.5,
+   "pod_szczytem": -65
+  },
+  {
+   "spolka": "PEPEES",
+   "ticker": "PPS.WA",
+   "od": "2015",
+   "rocznie": 4.9,
+   "maks_spadek": -61,
+   "rok": -24.1,
+   "pod_szczytem": -60
+  },
+  {
+   "spolka": "WIRTUALNA",
+   "ticker": "WPL.WA",
+   "od": "2015",
+   "rocznie": 4.9,
+   "maks_spadek": -67,
+   "rok": -11.6,
+   "pod_szczytem": -63
+  },
+  {
+   "spolka": "SOPHARMA",
+   "ticker": "SPH.WA",
+   "od": "2015",
+   "rocznie": 4.8,
+   "maks_spadek": -68,
+   "rok": 6.7,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "SECOGROUP",
+   "ticker": "SWG.WA",
+   "od": "2015",
+   "rocznie": 4.8,
+   "maks_spadek": -54,
+   "rok": -4.7,
+   "pod_szczytem": -30
+  },
+  {
+   "spolka": "JSW",
+   "ticker": "JSW.WA",
+   "od": "2015",
+   "rocznie": 4.6,
+   "maks_spadek": -91,
+   "rok": 22.3,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "SKARBIEC",
+   "ticker": "SKH.WA",
+   "od": "2017",
+   "rocznie": 4.6,
+   "maks_spadek": -62,
+   "rok": 7.9,
+   "pod_szczytem": -23
+  },
+  {
+   "spolka": "MANGATA",
+   "ticker": "MGT.WA",
+   "od": "2015",
+   "rocznie": 4.5,
+   "maks_spadek": -62,
+   "rok": 7.8,
+   "pod_szczytem": -32
+  },
+  {
+   "spolka": "RYVU",
+   "ticker": "RVU.WA",
+   "od": "2015",
+   "rocznie": 4.5,
+   "maks_spadek": -82,
+   "rok": -33.8,
+   "pod_szczytem": -78
+  },
+  {
+   "spolka": "ACTION",
+   "ticker": "ACT.WA",
+   "od": "2015",
+   "rocznie": 4.1,
+   "maks_spadek": -96,
+   "rok": 101.7,
+   "pod_szczytem": -15
+  },
+  {
+   "spolka": "ARCTIC",
+   "ticker": "ATC.WA",
+   "od": "2015",
+   "rocznie": 4.1,
+   "maks_spadek": -80,
+   "rok": -34.5,
+   "pod_szczytem": -78
+  },
+  {
+   "spolka": "ADATEX",
+   "ticker": "ADX.WA",
+   "od": "2015",
+   "rocznie": 4.0,
+   "maks_spadek": -93,
+   "rok": -6.2,
+   "pod_szczytem": -38
+  },
+  {
+   "spolka": "11BIT",
+   "ticker": "11B.WA",
+   "od": "2015",
+   "rocznie": 3.9,
+   "maks_spadek": -87,
+   "rok": -22.0,
+   "pod_szczytem": -85
+  },
+  {
+   "spolka": "TALEX",
+   "ticker": "TLX.WA",
+   "od": "2015",
+   "rocznie": 3.9,
+   "maks_spadek": -58,
+   "rok": 5.9,
+   "pod_szczytem": -13
+  },
+  {
+   "spolka": "IMPERIO",
+   "ticker": "IMP.WA",
+   "od": "2015",
+   "rocznie": 3.6,
+   "maks_spadek": -82,
+   "rok": 77.1,
+   "pod_szczytem": -61
+  },
+  {
+   "spolka": "SANWIL",
+   "ticker": "SNW.WA",
+   "od": "2015",
+   "rocznie": 3.6,
+   "maks_spadek": -80,
+   "rok": 31.6,
+   "pod_szczytem": -68
+  },
+  {
+   "spolka": "REMAK",
+   "ticker": "RMK.WA",
+   "od": "2015",
+   "rocznie": 3.5,
+   "maks_spadek": -72,
+   "rok": 74.0,
+   "pod_szczytem": -31
+  },
+  {
+   "spolka": "ENEA",
+   "ticker": "ENA.WA",
+   "od": "2015",
+   "rocznie": 3.4,
+   "maks_spadek": -77,
+   "rok": 9.4,
+   "pod_szczytem": -19
+  },
+  {
+   "spolka": "ERBUD",
+   "ticker": "ERB.WA",
+   "od": "2015",
+   "rocznie": 3.3,
+   "maks_spadek": -80,
+   "rok": 16.7,
+   "pod_szczytem": -68
+  },
+  {
+   "spolka": "MOSTALZAB",
+   "ticker": "MSZ.WA",
+   "od": "2015",
+   "rocznie": 3.2,
+   "maks_spadek": -94,
+   "rok": 2.6,
+   "pod_szczytem": -10
+  },
+  {
+   "spolka": "ASTARTA",
+   "ticker": "AST.WA",
+   "od": "2015",
+   "rocznie": 3.0,
+   "maks_spadek": -86,
+   "rok": -37.9,
+   "pod_szczytem": -60
+  },
+  {
+   "spolka": "ENERGA",
+   "ticker": "ENG.WA",
+   "od": "2015",
+   "rocznie": 2.5,
+   "maks_spadek": -75,
+   "rok": 37.3,
+   "pod_szczytem": 0
+  },
+  {
+   "spolka": "BETACOM",
+   "ticker": "BCM.WA",
+   "od": "2015",
+   "rocznie": 2.3,
+   "maks_spadek": -57,
+   "rok": -0.2,
+   "pod_szczytem": -25
+  },
+  {
+   "spolka": "ULMA",
+   "ticker": "ULM.WA",
+   "od": "2015",
+   "rocznie": 2.2,
+   "maks_spadek": -37,
+   "rok": -20.7,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "PEPCO",
+   "ticker": "PCO.WA",
+   "od": "2021",
+   "rocznie": 2.1,
+   "maks_spadek": -75,
+   "rok": 65.9,
+   "pod_szczytem": -12
+  },
+  {
+   "spolka": "MOSTALPLC",
+   "ticker": "MSP.WA",
+   "od": "2015",
+   "rocznie": 2.0,
+   "maks_spadek": -85,
+   "rok": -25.7,
+   "pod_szczytem": -70
+  },
+  {
+   "spolka": "PROCHEM",
+   "ticker": "PRM.WA",
+   "od": "2015",
+   "rocznie": 2.0,
+   "maks_spadek": -58,
+   "rok": -15.3,
+   "pod_szczytem": -57
+  },
+  {
+   "spolka": "WIELTON",
+   "ticker": "WLT.WA",
+   "od": "2015",
+   "rocznie": 1.9,
+   "maks_spadek": -85,
+   "rok": -26.5,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "BORYSZEW",
+   "ticker": "BRS.WA",
+   "od": "2015",
+   "rocznie": 1.8,
+   "maks_spadek": -78,
+   "rok": -22.6,
+   "pod_szczytem": -42
+  },
+  {
+   "spolka": "GRUPRACUJ",
+   "ticker": "GPP.WA",
+   "od": "2021",
+   "rocznie": 1.8,
+   "maks_spadek": -55,
+   "rok": 42.2,
+   "pod_szczytem": -7
+  },
+  {
+   "spolka": "KCI",
+   "ticker": "KCI.WA",
+   "od": "2015",
+   "rocznie": 1.8,
+   "maks_spadek": -75,
+   "rok": -21.6,
+   "pod_szczytem": -59
+  },
+  {
+   "spolka": "LENTEX",
+   "ticker": "LTX.WA",
+   "od": "2015",
+   "rocznie": 1.8,
+   "maks_spadek": -45,
+   "rok": 8.8,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "ZEPAK",
+   "ticker": "ZEP.WA",
+   "od": "2015",
+   "rocznie": 1.8,
+   "maks_spadek": -74,
+   "rok": 41.3,
+   "pod_szczytem": -33
+  },
+  {
+   "spolka": "RELPOL",
+   "ticker": "RLP.WA",
+   "od": "2015",
+   "rocznie": 1.7,
+   "maks_spadek": -49,
+   "rok": 7.8,
+   "pod_szczytem": -40
+  },
+  {
+   "spolka": "FASING",
+   "ticker": "FSG.WA",
+   "od": "2015",
+   "rocznie": 0.8,
+   "maks_spadek": -54,
+   "rok": 2.1,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "INTERBUD",
+   "ticker": "ITB.WA",
+   "od": "2015",
+   "rocznie": 0.7,
+   "maks_spadek": -95,
+   "rok": -38.9,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "PEKABEX",
+   "ticker": "PBX.WA",
+   "od": "2017",
+   "rocznie": 0.5,
+   "maks_spadek": -70,
+   "rok": -15.2,
+   "pod_szczytem": -63
+  },
+  {
+   "spolka": "APATOR",
+   "ticker": "APT.WA",
+   "od": "2015",
+   "rocznie": 0.4,
+   "maks_spadek": -63,
+   "rok": 15.7,
+   "pod_szczytem": -17
+  },
+  {
+   "spolka": "WAWEL",
+   "ticker": "WWL.WA",
+   "od": "2015",
+   "rocznie": 0.3,
+   "maks_spadek": -65,
+   "rok": 14.2,
+   "pod_szczytem": -26
+  },
+  {
+   "spolka": "WITTCHEN",
+   "ticker": "WTN.WA",
+   "od": "2017",
+   "rocznie": -0.1,
+   "maks_spadek": -74,
+   "rok": -32.2,
+   "pod_szczytem": -72
+  },
+  {
+   "spolka": "XTPL",
+   "ticker": "XTP.WA",
+   "od": "2017",
+   "rocznie": -0.1,
+   "maks_spadek": -82,
+   "rok": -15.9,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "MODIVO",
+   "ticker": "MDV.WA",
+   "od": "2015",
+   "rocznie": -0.2,
+   "maks_spadek": -92,
+   "rok": 5.5,
+   "pod_szczytem": -60
+  },
+  {
+   "spolka": "SELVITA",
+   "ticker": "SLV.WA",
+   "od": "2019",
+   "rocznie": -0.3,
+   "maks_spadek": -83,
+   "rok": -49.1,
+   "pod_szczytem": -77
+  },
+  {
+   "spolka": "PGE",
+   "ticker": "PGE.WA",
+   "od": "2015",
+   "rocznie": -0.5,
+   "maks_spadek": -86,
+   "rok": 91.6,
+   "pod_szczytem": -17
+  },
+  {
+   "spolka": "ARTIFEX",
+   "ticker": "ART.WA",
+   "od": "2016",
+   "rocznie": -0.6,
+   "maks_spadek": -92,
+   "rok": 68.9,
+   "pod_szczytem": -30
+  },
+  {
+   "spolka": "STAPORKOW",
+   "ticker": "STF.WA",
+   "od": "2015",
+   "rocznie": -0.8,
+   "maks_spadek": -73,
+   "rok": 12.7,
+   "pod_szczytem": -25
+  },
+  {
+   "spolka": "ALLEGRO",
+   "ticker": "ALE.WA",
+   "od": "2020",
+   "rocznie": -0.9,
+   "maks_spadek": -81,
+   "rok": 146.5,
+   "pod_szczytem": -20
+  },
+  {
+   "spolka": "FEERUM",
+   "ticker": "FEE.WA",
+   "od": "2015",
+   "rocznie": -0.9,
+   "maks_spadek": -79,
+   "rok": -7.5,
+   "pod_szczytem": -52
+  },
+  {
+   "spolka": "PMPG",
+   "ticker": "PGM.WA",
+   "od": "2015",
+   "rocznie": -0.9,
+   "maks_spadek": -86,
+   "rok": 10.0,
+   "pod_szczytem": -71
+  },
+  {
+   "spolka": "IZOSTAL",
+   "ticker": "IZS.WA",
+   "od": "2015",
+   "rocznie": -1.1,
+   "maks_spadek": -70,
+   "rok": -12.7,
+   "pod_szczytem": -46
+  },
+  {
+   "spolka": "KOMPUTRON",
+   "ticker": "KOM.WA",
+   "od": "2015",
+   "rocznie": -1.1,
+   "maks_spadek": -94,
+   "rok": -18.4,
+   "pod_szczytem": -49
+  },
+  {
+   "spolka": "SILVANO",
+   "ticker": "SFG.WA",
+   "od": "2015",
+   "rocznie": -1.1,
+   "maks_spadek": -75,
+   "rok": -2.1,
+   "pod_szczytem": -64
+  },
+  {
+   "spolka": "BIOTON",
+   "ticker": "BIO.WA",
+   "od": "2015",
+   "rocznie": -1.2,
+   "maks_spadek": -87,
+   "rok": -8.4,
+   "pod_szczytem": -78
+  },
+  {
+   "spolka": "PCCEXOL",
+   "ticker": "PCX.WA",
+   "od": "2015",
+   "rocznie": -1.2,
+   "maks_spadek": -81,
+   "rok": -14.6,
+   "pod_szczytem": -81
+  },
+  {
+   "spolka": "AMREST",
+   "ticker": "EAT.WA",
+   "od": "2015",
+   "rocznie": -1.4,
+   "maks_spadek": -84,
+   "rok": -37.4,
+   "pod_szczytem": -84
+  },
+  {
+   "spolka": "LENA",
+   "ticker": "LEN.WA",
+   "od": "2015",
+   "rocznie": -1.5,
+   "maks_spadek": -61,
+   "rok": -33.1,
+   "pod_szczytem": -61
+  },
+  {
+   "spolka": "NEXITY",
+   "ticker": "NXG.WA",
+   "od": "2017",
+   "rocznie": -1.6,
+   "maks_spadek": -98,
+   "rok": -22.3,
+   "pod_szczytem": -97
+  },
+  {
+   "spolka": "UNFOLD",
+   "ticker": "UNF.WA",
+   "od": "2015",
+   "rocznie": -2.3,
+   "maks_spadek": -83,
+   "rok": 2.8,
+   "pod_szczytem": -76
+  },
+  {
+   "spolka": "TATRY",
+   "ticker": "TMR.WA",
+   "od": "2015",
+   "rocznie": -2.4,
+   "maks_spadek": -71,
+   "rok": -24.2,
+   "pod_szczytem": -67
+  },
+  {
+   "spolka": "LARQ",
+   "ticker": "LRQ.WA",
+   "od": "2015",
+   "rocznie": -2.5,
+   "maks_spadek": -96,
+   "rok": 40.8,
+   "pod_szczytem": -89
+  },
+  {
+   "spolka": "CYFRPLSAT",
+   "ticker": "CPS.WA",
+   "od": "2015",
+   "rocznie": -2.6,
+   "maks_spadek": -72,
+   "rok": 16.5,
+   "pod_szczytem": -59
+  },
+  {
+   "spolka": "KERNEL",
+   "ticker": "KER.WA",
+   "od": "2015",
+   "rocznie": -2.6,
+   "maks_spadek": -92,
+   "rok": -5.6,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "KPPD",
+   "ticker": "KPD.WA",
+   "od": "2015",
+   "rocznie": -2.9,
+   "maks_spadek": -82,
+   "rok": -1.6,
+   "pod_szczytem": -81
+  },
+  {
+   "spolka": "LIBET",
+   "ticker": "LBT.WA",
+   "od": "2015",
+   "rocznie": -3.0,
+   "maks_spadek": -84,
+   "rok": 26.4,
+   "pod_szczytem": -40
+  },
+  {
+   "spolka": "MIRACULUM",
+   "ticker": "MIR.WA",
+   "od": "2015",
+   "rocznie": -3.0,
+   "maks_spadek": -83,
+   "rok": -4.2,
+   "pod_szczytem": -81
+  },
+  {
+   "spolka": "STALPROD",
+   "ticker": "STP.WA",
+   "od": "2015",
+   "rocznie": -3.1,
+   "maks_spadek": -85,
+   "rok": -0.9,
+   "pod_szczytem": -58
+  },
+  {
+   "spolka": "OTLOG",
+   "ticker": "OTS.WA",
+   "od": "2015",
+   "rocznie": -3.3,
+   "maks_spadek": -91,
+   "rok": 31.8,
+   "pod_szczytem": -68
+  },
+  {
+   "spolka": "ULTGAMES",
+   "ticker": "ULG.WA",
+   "od": "2019",
+   "rocznie": -3.6,
+   "maks_spadek": -75,
+   "rok": 9.1,
+   "pod_szczytem": -56
+  },
+  {
+   "spolka": "EQUNICO",
+   "ticker": "EQU.WA",
+   "od": "2015",
+   "rocznie": -3.7,
+   "maks_spadek": -97,
+   "rok": 62.7,
+   "pod_szczytem": -67
+  },
+  {
+   "spolka": "SANOK",
+   "ticker": "SNK.WA",
+   "od": "2015",
+   "rocznie": -3.9,
+   "maks_spadek": -84,
+   "rok": -3.2,
+   "pod_szczytem": -58
+  },
+  {
+   "spolka": "ELKOP",
+   "ticker": "EKP.WA",
+   "od": "2015",
+   "rocznie": -4.5,
+   "maks_spadek": -94,
+   "rok": 18.7,
+   "pod_szczytem": -83
+  },
+  {
+   "spolka": "ANSWEAR",
+   "ticker": "ANR.WA",
+   "od": "2021",
+   "rocznie": -4.6,
+   "maks_spadek": -58,
+   "rok": -6.5,
+   "pod_szczytem": -35
+  },
+  {
+   "spolka": "BUMECH",
+   "ticker": "BMC.WA",
+   "od": "2015",
+   "rocznie": -4.9,
+   "maks_spadek": -94,
+   "rok": -37.5,
+   "pod_szczytem": -90
+  },
+  {
+   "spolka": "DIGITREE",
+   "ticker": "DTR.WA",
+   "od": "2015",
+   "rocznie": -4.9,
+   "maks_spadek": -89,
+   "rok": -31.1,
+   "pod_szczytem": -76
+  },
+  {
+   "spolka": "WARIMPEX",
+   "ticker": "WXF.WA",
+   "od": "2015",
+   "rocznie": -5.1,
+   "maks_spadek": -83,
+   "rok": -30.6,
+   "pod_szczytem": -83
+  },
+  {
+   "spolka": "HERKULES",
+   "ticker": "HRS.WA",
+   "od": "2015",
+   "rocznie": -5.2,
+   "maks_spadek": -89,
+   "rok": -0.7,
+   "pod_szczytem": -68
+  },
+  {
+   "spolka": "AMICA",
+   "ticker": "AMC.WA",
+   "od": "2015",
+   "rocznie": -5.3,
+   "maks_spadek": -74,
+   "rok": -31.2,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "OTMUCHOW",
+   "ticker": "OTM.WA",
+   "od": "2015",
+   "rocznie": -5.3,
+   "maks_spadek": -88,
+   "rok": -7.9,
+   "pod_szczytem": -54
+  },
+  {
+   "spolka": "ALTUS",
+   "ticker": "ALI.WA",
+   "od": "2015",
+   "rocznie": -5.5,
+   "maks_spadek": -96,
+   "rok": 23.0,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "KGL",
+   "ticker": "KGL.WA",
+   "od": "2017",
+   "rocznie": -5.6,
+   "maks_spadek": -71,
+   "rok": 11.1,
+   "pod_szczytem": -52
+  },
+  {
+   "spolka": "MOSTALWAR",
+   "ticker": "MSW.WA",
+   "od": "2015",
+   "rocznie": -6.1,
+   "maks_spadek": -90,
+   "rok": -62.5,
+   "pod_szczytem": -83
+  },
+  {
+   "spolka": "GTC",
+   "ticker": "GTC.WA",
+   "od": "2015",
+   "rocznie": -6.3,
+   "maks_spadek": -79,
+   "rok": -40.0,
+   "pod_szczytem": -79
+  },
+  {
+   "spolka": "ZAMET",
+   "ticker": "ZMT.WA",
+   "od": "2015",
+   "rocznie": -6.3,
+   "maks_spadek": -80,
+   "rok": 12.8,
+   "pod_szczytem": -63
+  },
+  {
+   "spolka": "ONESANO",
+   "ticker": "ONO.WA",
+   "od": "2015",
+   "rocznie": -6.4,
+   "maks_spadek": -83,
+   "rok": -18.3,
+   "pod_szczytem": -80
+  },
+  {
+   "spolka": "TESGAS",
+   "ticker": "TSG.WA",
+   "od": "2015",
+   "rocznie": -6.4,
+   "maks_spadek": -80,
+   "rok": -30.0,
+   "pod_szczytem": -78
+  },
+  {
+   "spolka": "NANOGROUP",
+   "ticker": "NNG.WA",
+   "od": "2018",
+   "rocznie": -6.8,
+   "maks_spadek": -93,
+   "rok": -11.5,
+   "pod_szczytem": -82
+  },
+  {
+   "spolka": "PHN",
+   "ticker": "PHN.WA",
+   "od": "2015",
+   "rocznie": -6.8,
+   "maks_spadek": -66,
+   "rok": -8.4,
+   "pod_szczytem": -57
+  },
+  {
+   "spolka": "POLICE",
+   "ticker": "PCE.WA",
+   "od": "2015",
+   "rocznie": -7.0,
+   "maks_spadek": -74,
+   "rok": -9.5,
+   "pod_szczytem": -74
+  },
+  {
+   "spolka": "TRAKCJA",
+   "ticker": "TRK.WA",
+   "od": "2015",
+   "rocznie": -7.0,
+   "maks_spadek": -95,
+   "rok": -10.1,
+   "pod_szczytem": -83
+  },
+  {
+   "spolka": "BOGDANKA",
+   "ticker": "LWB.WA",
+   "od": "2015",
+   "rocznie": -7.3,
+   "maks_spadek": -84,
+   "rok": 64.6,
+   "pod_szczytem": -61
+  },
+  {
+   "spolka": "COMPERIA",
+   "ticker": "CPL.WA",
+   "od": "2015",
+   "rocznie": -7.4,
+   "maks_spadek": -91,
+   "rok": 15.1,
+   "pod_szczytem": -61
+  },
+  {
+   "spolka": "CLNPHARMA",
+   "ticker": "CLN.WA",
+   "od": "2017",
+   "rocznie": -7.5,
+   "maks_spadek": -77,
+   "rok": -24.5,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "MONNARI",
+   "ticker": "MON.WA",
+   "od": "2015",
+   "rocznie": -7.6,
+   "maks_spadek": -93,
+   "rok": -37.7,
+   "pod_szczytem": -80
+  },
+  {
+   "spolka": "CDRL",
+   "ticker": "CDL.WA",
+   "od": "2017",
+   "rocznie": -7.7,
+   "maks_spadek": -75,
+   "rok": 4.8,
+   "pod_szczytem": -69
+  },
+  {
+   "spolka": "HYDROTOR",
+   "ticker": "HDR.WA",
+   "od": "2015",
+   "rocznie": -8.2,
+   "maks_spadek": -82,
+   "rok": -46.6,
+   "pod_szczytem": -82
+  },
+  {
+   "spolka": "MEGARON",
+   "ticker": "MEG.WA",
+   "od": "2015",
+   "rocznie": -8.2,
+   "maks_spadek": -74,
+   "rok": -19.4,
+   "pod_szczytem": -73
+  },
+  {
+   "spolka": "PULAWY",
+   "ticker": "ZAP.WA",
+   "od": "2015",
+   "rocznie": -8.2,
+   "maks_spadek": -83,
+   "rok": -28.4,
+   "pod_szczytem": -82
+  },
+  {
+   "spolka": "BOS",
+   "ticker": "BOS.WA",
+   "od": "2015",
+   "rocznie": -9.5,
+   "maks_spadek": -89,
+   "rok": 6.2,
+   "pod_szczytem": -72
+  },
+  {
+   "spolka": "MWTRADE",
+   "ticker": "MWT.WA",
+   "od": "2015",
+   "rocznie": -9.6,
+   "maks_spadek": -86,
+   "rok": -26.0,
+   "pod_szczytem": -72
+  },
+  {
+   "spolka": "HUUUGE",
+   "ticker": "HUG.WA",
+   "od": "2021",
+   "rocznie": -10.1,
+   "maks_spadek": -68,
+   "rok": 11.1,
+   "pod_szczytem": -46
+  },
+  {
+   "spolka": "SUNEX",
+   "ticker": "SNX.WA",
+   "od": "2015",
+   "rocznie": -10.1,
+   "maks_spadek": -97,
+   "rok": -23.0,
+   "pod_szczytem": -90
+  },
+  {
+   "spolka": "PHARMENA",
+   "ticker": "PHR.WA",
+   "od": "2015",
+   "rocznie": -10.2,
+   "maks_spadek": -92,
+   "rok": -5.9,
+   "pod_szczytem": -91
+  },
+  {
+   "spolka": "RENDER",
+   "ticker": "RND.WA",
+   "od": "2021",
+   "rocznie": -10.3,
+   "maks_spadek": -70,
+   "rok": -11.6,
+   "pod_szczytem": -68
+  },
+  {
+   "spolka": "MLSYSTEM",
+   "ticker": "MLS.WA",
+   "od": "2018",
+   "rocznie": -11.0,
+   "maks_spadek": -94,
+   "rok": -27.6,
+   "pod_szczytem": -94
+  },
+  {
+   "spolka": "COMPREMUM",
+   "ticker": "CPR.WA",
+   "od": "2015",
+   "rocznie": -11.1,
+   "maks_spadek": -89,
+   "rok": -10.2,
+   "pod_szczytem": -83
+  },
+  {
+   "spolka": "FORTE",
+   "ticker": "FTE.WA",
+   "od": "2015",
+   "rocznie": -11.1,
+   "maks_spadek": -88,
+   "rok": -55.7,
+   "pod_szczytem": -86
+  },
+  {
+   "spolka": "GRUPAAZOTY",
+   "ticker": "ATT.WA",
+   "od": "2015",
+   "rocznie": -11.3,
+   "maks_spadek": -88,
+   "rok": -18.2,
+   "pod_szczytem": -86
+  },
+  {
+   "spolka": "CAVATINA",
+   "ticker": "CAV.WA",
+   "od": "2021",
+   "rocznie": -11.3,
+   "maks_spadek": -54,
+   "rok": -4.9,
+   "pod_szczytem": -49
+  },
+  {
+   "spolka": "MBWS",
+   "ticker": "MBW.WA",
+   "od": "2015",
+   "rocznie": -11.8,
+   "maks_spadek": -94,
+   "rok": -8.2,
+   "pod_szczytem": -89
+  },
+  {
+   "spolka": "PROTEKTOR",
+   "ticker": "PRT.WA",
+   "od": "2015",
+   "rocznie": -11.9,
+   "maks_spadek": -93,
+   "rok": -52.0,
+   "pod_szczytem": -93
+  },
+  {
+   "spolka": "SFINKS",
+   "ticker": "SFS.WA",
+   "od": "2015",
+   "rocznie": -12.1,
+   "maks_spadek": -95,
+   "rok": 4.1,
+   "pod_szczytem": -92
+  },
+  {
+   "spolka": "URTESTE",
+   "ticker": "URT.WA",
+   "od": "2021",
+   "rocznie": -12.2,
+   "maks_spadek": -84,
+   "rok": 26.5,
+   "pod_szczytem": -72
+  },
+  {
+   "spolka": "MABION",
+   "ticker": "MAB.WA",
+   "od": "2015",
+   "rocznie": -12.4,
+   "maks_spadek": -95,
+   "rok": 15.8,
+   "pod_szczytem": -94
+  },
+  {
+   "spolka": "MOVIEGAMES",
+   "ticker": "MOV.WA",
+   "od": "2018",
+   "rocznie": -13.1,
+   "maks_spadek": -96,
+   "rok": -36.3,
+   "pod_szczytem": -96
+  },
+  {
+   "spolka": "REINO",
+   "ticker": "RNC.WA",
+   "od": "2015",
+   "rocznie": -13.1,
+   "maks_spadek": -94,
+   "rok": 60.5,
+   "pod_szczytem": -84
+  },
+  {
+   "spolka": "EUROCASH",
+   "ticker": "EUR.WA",
+   "od": "2015",
+   "rocznie": -13.2,
+   "maks_spadek": -91,
+   "rok": -14.9,
+   "pod_szczytem": -88
+  },
+  {
+   "spolka": "BOOMBIT",
+   "ticker": "BBT.WA",
+   "od": "2019",
+   "rocznie": -14.1,
+   "maks_spadek": -82,
+   "rok": -8.2,
+   "pod_szczytem": -80
+  },
+  {
+   "spolka": "CORMAY",
+   "ticker": "CRM.WA",
+   "od": "2015",
+   "rocznie": -14.5,
+   "maks_spadek": -90,
+   "rok": 9.3,
+   "pod_szczytem": -88
+  },
+  {
+   "spolka": "HARPER",
+   "ticker": "HRP.WA",
+   "od": "2015",
+   "rocznie": -15.0,
+   "maks_spadek": -98,
+   "rok": -8.7,
+   "pod_szczytem": -88
+  },
+  {
+   "spolka": "MEDICALG",
+   "ticker": "MDG.WA",
+   "od": "2015",
+   "rocznie": -16.2,
+   "maks_spadek": -98,
+   "rok": -35.9,
+   "pod_szczytem": -94
+  },
+  {
+   "spolka": "PKPCARGO",
+   "ticker": "PKP.WA",
+   "od": "2015",
+   "rocznie": -16.6,
+   "maks_spadek": -90,
+   "rok": -31.5,
+   "pod_szczytem": -90
+  },
+  {
+   "spolka": "ENERGOINS",
+   "ticker": "ENI.WA",
+   "od": "2015",
+   "rocznie": -16.8,
+   "maks_spadek": -96,
+   "rok": -51.9,
+   "pod_szczytem": -89
+  },
+  {
+   "spolka": "MOLECURE",
+   "ticker": "MOC.WA",
+   "od": "2018",
+   "rocznie": -17.8,
+   "maks_spadek": -93,
+   "rok": -16.7,
+   "pod_szczytem": -92
+  },
+  {
+   "spolka": "ONDE",
+   "ticker": "OND.WA",
+   "od": "2021",
+   "rocznie": -18.0,
+   "maks_spadek": -72,
+   "rok": 6.2,
+   "pod_szczytem": -67
+  },
+  {
+   "spolka": "POLWAX",
+   "ticker": "PWX.WA",
+   "od": "2017",
+   "rocznie": -18.2,
+   "maks_spadek": -85,
+   "rok": -30.2,
+   "pod_szczytem": -85
+  },
+  {
+   "spolka": "SOHODEV",
+   "ticker": "SHD.WA",
+   "od": "2015",
+   "rocznie": -18.3,
+   "maks_spadek": -96,
+   "rok": -62.5,
+   "pod_szczytem": -96
+  },
+  {
+   "spolka": "MAXCOM",
+   "ticker": "MXC.WA",
+   "od": "2017",
+   "rocznie": -18.5,
+   "maks_spadek": -87,
+   "rok": 5.7,
+   "pod_szczytem": -86
+  },
+  {
+   "spolka": "REINHOLD",
+   "ticker": "RHD.WA",
+   "od": "2015",
+   "rocznie": -20.3,
+   "maks_spadek": -96,
+   "rok": -20.0,
+   "pod_szczytem": -95
+  },
+  {
+   "spolka": "STARHEDGE",
+   "ticker": "SHG.WA",
+   "od": "2015",
+   "rocznie": -21.2,
+   "maks_spadek": -96,
+   "rok": -45.0,
+   "pod_szczytem": -96
+  },
+  {
+   "spolka": "VIVID",
+   "ticker": "VVD.WA",
+   "od": "2015",
+   "rocznie": -21.2,
+   "maks_spadek": -97,
+   "rok": -57.6,
+   "pod_szczytem": -97
+  },
+  {
+   "spolka": "GENOMTEC",
+   "ticker": "GMT.WA",
+   "od": "2021",
+   "rocznie": -24.5,
+   "maks_spadek": -90,
+   "rok": -29.2,
+   "pod_szczytem": -86
+  },
+  {
+   "spolka": "NOVATURAS",
+   "ticker": "NTU.WA",
+   "od": "2018",
+   "rocznie": -24.5,
+   "maks_spadek": -93,
+   "rok": -17.8,
+   "pod_szczytem": -93
+  },
+  {
+   "spolka": "POLTREG",
+   "ticker": "PTG.WA",
+   "od": "2021",
+   "rocznie": -26.1,
+   "maks_spadek": -82,
+   "rok": -45.7,
+   "pod_szczytem": -82
+  },
+  {
+   "spolka": "REDAN",
+   "ticker": "RDN.WA",
+   "od": "2015",
+   "rocznie": -26.2,
+   "maks_spadek": -99,
+   "rok": 0.0,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "EUCO",
+   "ticker": "EUC.WA",
+   "od": "2015",
+   "rocznie": -26.8,
+   "maks_spadek": -99,
+   "rok": -58.5,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "KRAKCHEM",
+   "ticker": "KCH.WA",
+   "od": "2015",
+   "rocznie": -28.8,
+   "maks_spadek": -99,
+   "rok": -85.8,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "SIMFABRIC",
+   "ticker": "SIM.WA",
+   "od": "2020",
+   "rocznie": -28.9,
+   "maks_spadek": -99,
+   "rok": -27.6,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "SATIS",
+   "ticker": "STS.WA",
+   "od": "2015",
+   "rocznie": -29.2,
+   "maks_spadek": -99,
+   "rok": -24.4,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "MULTIQURE",
+   "ticker": "MQR.WA",
+   "od": "2018",
+   "rocznie": -30.8,
+   "maks_spadek": -99,
+   "rok": -67.8,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "TOWERINVT",
+   "ticker": "TOW.WA",
+   "od": "2016",
+   "rocznie": -32.9,
+   "maks_spadek": -99,
+   "rok": -63.8,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "TENDERHUT",
+   "ticker": "THG.WA",
+   "od": "2021",
+   "rocznie": -33.2,
+   "maks_spadek": -93,
+   "rok": -17.9,
+   "pod_szczytem": -93
+  },
+  {
+   "spolka": "ADIUVO",
+   "ticker": "ADV.WA",
+   "od": "2016",
+   "rocznie": -34.0,
+   "maks_spadek": -99,
+   "rok": -14.6,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "CAPITEA",
+   "ticker": "CAP.WA",
+   "od": "2017",
+   "rocznie": -37.0,
+   "maks_spadek": -99,
+   "rok": 11.8,
+   "pod_szczytem": -99
+  },
+  {
+   "spolka": "ATLANTIS",
+   "ticker": "ATS.WA",
+   "od": "2015",
+   "rocznie": -39.1,
+   "maks_spadek": -100,
+   "rok": -49.9,
+   "pod_szczytem": -100
+  },
+  {
+   "spolka": "PCFGROUP",
+   "ticker": "PCF.WA",
+   "od": "2020",
+   "rocznie": -40.7,
+   "maks_spadek": -97,
+   "rok": -8.1,
+   "pod_szczytem": -96
+  }
+ ]
+}

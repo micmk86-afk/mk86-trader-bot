@@ -435,5 +435,29 @@
   "wynik": "w toku",
   "plik": "budowy/WYNIKI.md",
   "wniosek": "Bez prawdziwych pieniędzy."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "GPW: 17 innych budowlańców/deweloperów, sty→cze (sprawdzian poza próbą)",
+  "prob": 1,
+  "wynik": "zaliczony",
+  "plik": "gpw/WYNIKI.md",
+  "wniosek": "+8,7 pkt, dolna +0,8, 64% lat."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "GPW: wszystkie spółki, sty–maj wobec cze–gru",
+  "prob": 1,
+  "wynik": "częściowo",
+  "plik": "gpw/WYNIKI.md",
+  "wniosek": "+1,7–2,0 pkt/mies. tylko w małych spółkach; WIG20 bez efektu; trzymanie cały rok i tak lepsze."
+ },
+ {
+  "data": "2027-06",
+  "co": "ETF Beta sWIG80TR 4.01–1.06.2027 wobec całego roku (papier)",
+  "prob": 0,
+  "wynik": "w toku",
+  "plik": "gpw/WYNIKI.md",
+  "wniosek": "Bez prawdziwych pieniędzy."
  }
 ]
