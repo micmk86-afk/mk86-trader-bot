@@ -14,5 +14,10 @@
 - Trend SMA20/50 na 20 latach: +0,66% na transakcję, ale przegrywa z kupnem i trzymaniem (3 z 48 instrumentów lepsze); w 2008 −4,5%.
 - Trend 12-miesięczny na klasach aktywów: nie zarabia więcej, ale największy spadek −11% zamiast −33% (2008: +5,5% zamiast −18%).
 - Wielkość pozycji decyduje o spadku; stopy ucinają katastrofy kosztem średniej; 13–18 strat z rzędu to norma; potrzeba setek transakcji.
+## 6 testów pod plan (plan6/WYNIKI.md)
+- Filtr 12m na części akcyjnej planu 25/35/40 szkodzi (więcej okien ze spadkiem > 10%); plan zostaje bez zmian.
+- Częstotliwość wyrównywania podziału bez znaczenia (ok. 150 zł na 5 lat). Wcześniej zainwestowane pieniądze zwykle wygrywają.
+- Cel zmienności 15% na dużych rynkach USA tnie spadki o ok. 1/3 przy podobnym zysku; na małych spółkach nie działa.
+- Tanie kraje: bez przewagi. Na WIG w latach 90. filtr trendu kosztował 7 pkt rocznie i mało chronił.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.

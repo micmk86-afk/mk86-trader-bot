@@ -1,0 +1,401 @@
+{
+ "T1": {
+  "bez_filtra": {
+   "okien": 172,
+   "mediana_zl": 33386,
+   "najgorszy_zl": 29838,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -10.9
+  },
+  "z_filtrem": {
+   "okien": 172,
+   "mediana_zl": 32607,
+   "najgorszy_zl": 29102,
+   "okien_ze_spadkiem_ponad_10proc": 36.6,
+   "najwiekszy_spadek_proc": -13.2
+  },
+  "mediana_z_filtrem_do_bez_proc": 97.7,
+  "zaliczony": false
+ },
+ "T2": {
+  "nigdy": {
+   "okien": 172,
+   "mediana_zl": 33492,
+   "najgorszy_zl": 29962,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -11.1
+  },
+  "miesiac": {
+   "okien": 172,
+   "mediana_zl": 33386,
+   "najgorszy_zl": 29838,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -10.9
+  },
+  "rok": {
+   "okien": 172,
+   "mediana_zl": 33338,
+   "najgorszy_zl": 29867,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -11.2
+  },
+  "pasmo": {
+   "okien": 172,
+   "mediana_zl": 33452,
+   "najgorszy_zl": 29875,
+   "okien_ze_spadkiem_ponad_10proc": 22.7,
+   "najwiekszy_spadek_proc": -11.1
+  }
+ },
+ "T3": {
+  "okien": 172,
+  "calosc_od_razu_wygrywa_proc": 95.3,
+  "mediana_roznicy_zl": 2968,
+  "najgorszy_calosc_zl": 32433,
+  "najgorszy_co_miesiac_zl": 29764,
+  "uwaga": "wpłaty co miesiąc tylko przez 60 miesięcy; całość od razu zakłada, że 30 000 zł jest dostępne na starcie"
+ },
+ "T4": {
+  "SPY": {
+   "caly": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 8.24,
+     "sharpe": 0.67,
+     "najwiekszy_spadek_proc": -36.2
+    },
+    "trzymanie": {
+     "cagr_proc": 8.71,
+     "sharpe": 0.53,
+     "najwiekszy_spadek_proc": -56.5
+    }
+   },
+   "2005_2014": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 6.56,
+     "sharpe": 0.54,
+     "najwiekszy_spadek_proc": -36.2
+    },
+    "trzymanie": {
+     "cagr_proc": 5.65,
+     "sharpe": 0.37,
+     "najwiekszy_spadek_proc": -56.5
+    }
+   },
+   "2015_2025": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 9.78,
+     "sharpe": 0.78,
+     "najwiekszy_spadek_proc": -19.8
+    },
+    "trzymanie": {
+     "cagr_proc": 11.55,
+     "sharpe": 0.7,
+     "najwiekszy_spadek_proc": -34.1
+    }
+   }
+  },
+  "QQQ": {
+   "caly": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 12.48,
+     "sharpe": 0.87,
+     "najwiekszy_spadek_proc": -31.7
+    },
+    "trzymanie": {
+     "cagr_proc": 14.32,
+     "sharpe": 0.73,
+     "najwiekszy_spadek_proc": -53.6
+    }
+   },
+   "2005_2014": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 10.56,
+     "sharpe": 0.76,
+     "najwiekszy_spadek_proc": -31.7
+    },
+    "trzymanie": {
+     "cagr_proc": 10.75,
+     "sharpe": 0.59,
+     "najwiekszy_spadek_proc": -53.6
+    }
+   },
+   "2015_2025": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 14.25,
+     "sharpe": 0.97,
+     "najwiekszy_spadek_proc": -22.2
+    },
+    "trzymanie": {
+     "cagr_proc": 17.64,
+     "sharpe": 0.85,
+     "najwiekszy_spadek_proc": -35.6
+    }
+   }
+  },
+  "IWM": {
+   "caly": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 4.72,
+     "sharpe": 0.38,
+     "najwiekszy_spadek_proc": -32.6
+    },
+    "trzymanie": {
+     "cagr_proc": 6.75,
+     "sharpe": 0.39,
+     "najwiekszy_spadek_proc": -59.5
+    }
+   },
+   "2005_2014": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 6.4,
+     "sharpe": 0.48,
+     "najwiekszy_spadek_proc": -32.6
+    },
+    "trzymanie": {
+     "cagr_proc": 6.7,
+     "sharpe": 0.38,
+     "najwiekszy_spadek_proc": -59.5
+    }
+   },
+   "2015_2025": {
+    "zmiennosc_15proc": {
+     "cagr_proc": 3.22,
+     "sharpe": 0.28,
+     "najwiekszy_spadek_proc": -28.6
+    },
+    "trzymanie": {
+     "cagr_proc": 6.8,
+     "sharpe": 0.4,
+     "najwiekszy_spadek_proc": -42.3
+    }
+   }
+  },
+  "zaliczony": true
+ },
+ "T5": {
+  "lat": 19,
+  "srednia_przewaga_pkt": 1.9,
+  "t": 0.93,
+  "lat_lepszych": 12,
+  "lata": [
+   {
+    "rok": 2007,
+    "kupione": [
+     "EWJ",
+     "EWN",
+     "EWU"
+    ],
+    "top3_proc": 6.3,
+    "wszystkie_proc": 14.3
+   },
+   {
+    "rok": 2008,
+    "kupione": [
+     "EWJ",
+     "EWU",
+     "EWL"
+    ],
+    "top3_proc": -33.5,
+    "wszystkie_proc": -44.9
+   },
+   {
+    "rok": 2009,
+    "kupione": [
+     "EWK",
+     "EWO",
+     "EWU"
+    ],
+    "top3_proc": 47.9,
+    "wszystkie_proc": 41.6
+   },
+   {
+    "rok": 2010,
+    "kupione": [
+     "EWJ",
+     "EWK",
+     "EWI"
+    ],
+    "top3_proc": 1.5,
+    "wszystkie_proc": 12.9
+   },
+   {
+    "rok": 2011,
+    "kupione": [
+     "EWI",
+     "EWK",
+     "EWJ"
+    ],
+    "top3_proc": -18.1,
+    "wszystkie_proc": -16.2
+   },
+   {
+    "rok": 2012,
+    "kupione": [
+     "EWI",
+     "EWO",
+     "EWK"
+    ],
+    "top3_proc": 27.2,
+    "wszystkie_proc": 21.3
+   },
+   {
+    "rok": 2013,
+    "kupione": [
+     "EWI",
+     "EWO",
+     "EWJ"
+    ],
+    "top3_proc": 18.8,
+    "wszystkie_proc": 14.5
+   },
+   {
+    "rok": 2014,
+    "kupione": [
+     "EWI",
+     "EWZ",
+     "EWO"
+    ],
+    "top3_proc": -15.8,
+    "wszystkie_proc": -6.4
+   },
+   {
+    "rok": 2015,
+    "kupione": [
+     "EWO",
+     "EWZ",
+     "EWI"
+    ],
+    "top3_proc": -11.3,
+    "wszystkie_proc": -6.7
+   },
+   {
+    "rok": 2016,
+    "kupione": [
+     "EWZ",
+     "EWO",
+     "EWI"
+    ],
+    "top3_proc": 21.3,
+    "wszystkie_proc": 6.7
+   },
+   {
+    "rok": 2017,
+    "kupione": [
+     "EWZ",
+     "EWI",
+     "EWW"
+    ],
+    "top3_proc": 22.3,
+    "wszystkie_proc": 27.9
+   },
+   {
+    "rok": 2018,
+    "kupione": [
+     "EWZ",
+     "EWW",
+     "EWI"
+    ],
+    "top3_proc": -11.4,
+    "wszystkie_proc": -14.3
+   },
+   {
+    "rok": 2019,
+    "kupione": [
+     "EWW",
+     "EWZ",
+     "EWI"
+    ],
+    "top3_proc": 22.4,
+    "wszystkie_proc": 21.6
+   },
+   {
+    "rok": 2020,
+    "kupione": [
+     "EWW",
+     "EWP",
+     "EWY"
+    ],
+    "top3_proc": 10.8,
+    "wszystkie_proc": 6.6
+   },
+   {
+    "rok": 2021,
+    "kupione": [
+     "EWW",
+     "EWZ",
+     "EWP"
+    ],
+    "top3_proc": 1.1,
+    "wszystkie_proc": 12.3
+   },
+   {
+    "rok": 2022,
+    "kupione": [
+     "EWZ",
+     "EWP",
+     "EWW"
+    ],
+    "top3_proc": 2.7,
+    "wszystkie_proc": -13.7
+   },
+   {
+    "rok": 2023,
+    "kupione": [
+     "EWP",
+     "EWY",
+     "EWG"
+    ],
+    "top3_proc": 24.2,
+    "wszystkie_proc": 19.6
+   },
+   {
+    "rok": 2024,
+    "kupione": [
+     "EWH",
+     "EWS",
+     "EWY"
+    ],
+    "top3_proc": 0.5,
+    "wszystkie_proc": 0.3
+   },
+   {
+    "rok": 2025,
+    "kupione": [
+     "EWY",
+     "EWH",
+     "EWZ"
+    ],
+    "top3_proc": 59.5,
+    "wszystkie_proc": 42.9
+   }
+  ],
+  "zaliczony": false
+ },
+ "T6": {
+  "1992_2004": {
+   "trzymanie": {
+    "cagr_proc": 32.22,
+    "sharpe": 0.76,
+    "najwiekszy_spadek_proc": -69.5
+   },
+   "filtr_12m": {
+    "cagr_proc": 25.23,
+    "sharpe": 0.66,
+    "najwiekszy_spadek_proc": -62.7
+   }
+  },
+  "2005_2025": {
+   "trzymanie": {
+    "cagr_proc": 7.31,
+    "sharpe": 0.46,
+    "najwiekszy_spadek_proc": -67.2
+   },
+   "filtr_12m": {
+    "cagr_proc": 7.92,
+    "sharpe": 0.63,
+    "najwiekszy_spadek_proc": -27.7
+   }
+  },
+  "zaliczony": true
+ }
+}

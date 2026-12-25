@@ -595,5 +595,13 @@
   "wynik": "częściowo",
   "plik": "trader7/WYNIKI.md",
   "wniosek": "Trend SMA20/50 +0,66%/trans. ale przegrywa z trzymaniem (−5,4 pkt rocznie); trend 12m tnie spadki (−11% wobec −33%), nie zarabia więcej; filtr SMA200 nic."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "6 testów pod plan: filtr 12m w IKE, przywracanie podziału, całość od razu, cel zmienności, tanie kraje, lata 90. WIG",
+  "prob": 6,
+  "wynik": "częściowo",
+  "plik": "plan6/WYNIKI.md",
+  "wniosek": "Filtr 12m w planie szkodzi (36,6% okien >10% spadku wobec 22,7%); cel zmienności tnie spadki SPY (−36% wobec −57%); tanie kraje nie; WIG lata 90.: filtr mniej pomaga."
  }
 ]
