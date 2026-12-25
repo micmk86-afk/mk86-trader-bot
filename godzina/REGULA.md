@@ -23,3 +23,6 @@ Uwaga z góry: SPY to nie świat, a IEF w zł to nie polskie obligacje – to te
 **H. Akcje z zabezpieczeniem walutowym (zapisane przed liczeniem, opis).** Plan 25/35/40 z ETFBCASH (prawdziwe stopy NBP), 172 okna.
 Część akcyjna: (1) VWCE jak dotąd (akcje świata w zł, z kursem); (2) akcje świata „zabezpieczone”: zwrot ACWI w USD + różnica stóp
 (stopa NBP − stopa 3M USA z ^IRX) / 252, bez kursu. Miara: okna > 10%, największy spadek, mediana. Bez werdyktu – informacja.
+**J. Polskie obligacje zamiast IEF (zapisane przed liczeniem).** Miesięczna rentowność polskich obligacji 10-letnich (Trading Economics
+przez Firecrawl Alexandria). Zwrot miesięczny ≈ y/12 − 5 × Δy (czas trwania ok. 5 jak ETFBTBSP), rozłożony równo na dni miesiąca.
+Te same 172 okna, plan 25/35/40 z ETFBCASH (prawdziwe stopy NBP). Miara: okna > 10%, największy spadek, mediana; porównanie z IEF.
