@@ -571,5 +571,13 @@
   "wynik": "nie",
   "plik": "krypto24/WYNIKI.md",
   "wniosek": "−0,19% na transakcję po kosztach (brutto +0,01%), trafność 22%, −2 194 USD na 1 160 transakcjach."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Mniej transakcji: etf5m i krypto24 na świecach 1 h, z filtrem trendu i limitem 3 dziennie",
+  "prob": 6,
+  "wynik": "nie",
+  "plik": "mniej_kosztow/WYNIKI.md",
+  "wniosek": "0 z 6; strata mniejsza (ETF −35 USD zamiast −587), ale brutto ≈ 0, więc netto zawsze na minusie."
  }
 ]

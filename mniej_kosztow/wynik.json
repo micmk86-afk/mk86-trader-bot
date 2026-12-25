@@ -1,0 +1,80 @@
+{
+ "etf_A": {
+  "dni": 53,
+  "transakcji": 195,
+  "na_dzien": 3.7,
+  "netto_proc": -0.046,
+  "brutto_proc": 0.014,
+  "t": -1.24,
+  "trafnosc": 39,
+  "pol1": -0.036,
+  "pol2": -0.061,
+  "suma_usd_po_1000": -90.14,
+  "zaliczony": false
+ },
+ "etf_B": {
+  "dni": 53,
+  "transakcji": 165,
+  "na_dzien": 3.1,
+  "netto_proc": -0.054,
+  "brutto_proc": 0.006,
+  "t": -1.26,
+  "trafnosc": 38,
+  "pol1": -0.039,
+  "pol2": -0.079,
+  "suma_usd_po_1000": -89.87,
+  "zaliczony": false
+ },
+ "etf_C": {
+  "dni": 53,
+  "transakcji": 112,
+  "na_dzien": 2.1,
+  "netto_proc": -0.031,
+  "brutto_proc": 0.029,
+  "t": -0.55,
+  "trafnosc": 39,
+  "pol1": -0.022,
+  "pol2": -0.046,
+  "suma_usd_po_1000": -35.19,
+  "zaliczony": false
+ },
+ "krypto_A": {
+  "dni": 58,
+  "transakcji": 390,
+  "na_dzien": 6.7,
+  "netto_proc": -0.23,
+  "brutto_proc": -0.03,
+  "t": -2.74,
+  "trafnosc": 33,
+  "pol1": -0.34,
+  "pol2": -0.097,
+  "suma_usd_po_1000": -897.55,
+  "zaliczony": false
+ },
+ "krypto_B": {
+  "dni": 58,
+  "transakcji": 305,
+  "na_dzien": 5.3,
+  "netto_proc": -0.208,
+  "brutto_proc": -0.008,
+  "t": -2.09,
+  "trafnosc": 34,
+  "pol1": -0.242,
+  "pol2": -0.166,
+  "suma_usd_po_1000": -633.03,
+  "zaliczony": false
+ },
+ "krypto_C": {
+  "dni": 58,
+  "transakcji": 126,
+  "na_dzien": 2.2,
+  "netto_proc": -0.478,
+  "brutto_proc": -0.278,
+  "t": -3.16,
+  "trafnosc": 24,
+  "pol1": -0.517,
+  "pol2": -0.435,
+  "suma_usd_po_1000": -601.96,
+  "zaliczony": false
+ }
+}
