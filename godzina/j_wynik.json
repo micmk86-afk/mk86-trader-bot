@@ -1,0 +1,22 @@
+{
+ "obligacje_IEF": {
+  "okien": 172,
+  "mediana_zl": 33976,
+  "najgorszy_zl": 30792,
+  "okien_ze_spadkiem_ponad_10proc": 0.0,
+  "najwiekszy_spadek_proc": -8.0,
+  "realnie_mediana_proc": 7.7,
+  "realnie_najgorszy_proc": -18.0,
+  "okien_realnie_na_minusie_proc": 29.7
+ },
+ "obligacje_PL_z_rentownosci": {
+  "okien": 172,
+  "mediana_zl": 34338,
+  "najgorszy_zl": 30733,
+  "okien_ze_spadkiem_ponad_10proc": 0.0,
+  "najwiekszy_spadek_proc": -9.3,
+  "realnie_mediana_proc": 8.3,
+  "realnie_najgorszy_proc": -14.4,
+  "okien_realnie_na_minusie_proc": 27.9
+ }
+}

@@ -44,3 +44,15 @@ zabezpieczenia + ETFBTBSP i ETFBCASH w złotych – jest właściwy w obu miejsc
 W tym okresie IEF był gorszy: największy spadek −18,3% wobec −14,5%; roczne zmiany 2023 +2,8% wobec +11,3%, 2024 −0,3% wobec +3,1%,
 2025 +8,0% wobec +8,6%, 2026 −1,7% wobec +1,5%. Przybliżenie jest więc raczej ostrożne. Zastrzeżenie: w krachu 2008 obligacje USA
 mocno zyskiwały, a polskie mogły chronić słabiej – tego nie da się sprawdzić bez danych ETFBTBSP sprzed 2022.
+**J. Polskie obligacje zamiast IEF (rentowność 10-latek Polski, FRED/OECD 2001–2026, czas trwania 5).** Przybliżenie sprawdzone na
+prawdziwym ETFBTBSP: 2023 +13,5% wobec +11,3%, 2024 +2,9% wobec +3,1%, 2025 +8,3% wobec +8,6%.
+172 okna, plan 25/35/40 z ETFBCASH: **0% okien ponad 10%**, mediana 34 338 zł (z IEF 33 976), ale największy spadek **−9,3%**
+(z IEF −8,0%). Ta sama metoda co w D (5 000 ścieżek) z polskimi obligacjami:
+| akcje | szansa spadku > 10% | spadek „1 na 20” | mediana |
+|---|---|---|---|
+| 20% | 1,4% | −8,2% | 34 412 zł |
+| **25% (obecnie)** | **4,3%** | −9,7% | 34 810 zł |
+| 30% | 11,9% | −11,4% | 35 194 zł |
+**Uczciwa aktualizacja D:** z bardziej realistycznymi (polskimi) obligacjami zapas przy 25% akcji jest cieńszy – ok. 4% szans na
+przekroczenie limitu w 5 lat (nadal poniżej przyjętych 5%). Kto chce większego zapasu: 20% akcji (1,4%) kosztem ok. 400 zł mediany.
+Decyzja właściciela; podział bez zmian.

@@ -683,5 +683,13 @@
   "wynik": "opis",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "Zabezpieczenie: 33% okien >10% i −12,3% wobec 0% i −8,0%; obca waluta amortyzuje w akcjach."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Polskie obligacje (rentowność 10 l., FRED) zamiast IEF + zapas z 5000 ścieżek",
+  "prob": 4,
+  "wynik": "opis",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "0% okien >10%, ale spadek −9,3%; szansa przekroczenia przy 25% akcji 4,3% (z IEF 2%), przy 20% 1,4%."
  }
 ]
