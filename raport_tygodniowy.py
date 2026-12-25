@@ -3,7 +3,7 @@ weekly change of the IKE funds and the 10 largest VWCE companies, their SEC fili
 and the average news mood from wiadomosci/dane. Information only: our tests show none of it predicts prices."""
 import datetime as dt, glob, json, os, statistics as st, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
-FUNDUSZE = {"VWCE.DE": "VWCE (akcje świata)", "ETFBTBSP.WA": "Obligacje PL", "ETFBCASH.WA": "ETFBCASH (gotówka w zł)", "XEON.DE": "XEON (euro-gotówka)"}
+FUNDUSZE = {"VWCE.DE": "VWCE (akcje świata)", "ETFBTBSP.WA": "Obligacje PL", "ETFBCASH.WA": "ETFBCASH (gotówka w zł)"}
 SPOLKI = ["AAPL", "NVDA", "MSFT", "AMZN", "META", "GOOGL", "AVGO", "TSM", "TSLA", "BRK-B"]
 WAZNE = {"8-K": "ważne zdarzenie", "10-Q": "raport kwartalny", "10-K": "raport roczny"}
 UA_SEC = {"User-Agent": "research-script contact@example.com"}
