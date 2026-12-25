@@ -701,6 +701,11 @@ def summary():
     if dt.date.today().weekday() == 4:  # E1: Friday's summary brings the week's lesson and the weekly chart
         import lekcje
         say(lekcje.lekcja(), html=True)
+        try:   # weekly briefing: IKE funds, top VWCE companies, SEC filings, news mood (information only)
+            import raport_tygodniowy
+            say(raport_tygodniowy.tekst(), html=True)
+        except Exception as e:
+            print("raport_tygodniowy: %s" % e)
         try:   # 5.7 and 6.6: the week's discipline score and one question about how the plan feels
             import dyscyplina
             say(dyscyplina.zgodnosc() + "\n\n❓ Pytanie tygodnia: czy coś w tym tygodniu Cię zestresowało albo zajęło za "
