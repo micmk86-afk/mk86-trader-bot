@@ -1,0 +1,74 @@
+{
+ "okna": {
+  "A. przed wiosną (1 gru → 1 mar)": {
+   "2000_2012": 4.7,
+   "2013_2025": 2.71,
+   "dolna": -1.06,
+   "lata_na_plus_2013_2025": 69,
+   "zaliczone": false,
+   "polska_2013_2025": 6.9,
+   "spolki_2013_2025": {
+    "Vulcan Materials": 1.5,
+    "Martin Marietta": 2.1,
+    "CRH": 4.9,
+    "Heidelberg Materials": 4.5,
+    "Home Depot": -2.0,
+    "Lowe's": 0.5,
+    "Caterpillar": 1.1,
+    "Deere": 2.8,
+    "Budimex": 5.9,
+    "deweloperzy USA (ETF ITB)": 0.0,
+    "budownictwo USA (ETF XHB)": -0.8,
+    "Dom Development": 1.6,
+    "Mirbud": 13.2
+   }
+  },
+  "B. wiosna (1 mar → 1 cze)": {
+   "2000_2012": -0.05,
+   "2013_2025": 0.77,
+   "dolna": -1.13,
+   "lata_na_plus_2013_2025": 69,
+   "zaliczone": false,
+   "polska_2013_2025": 6.44,
+   "spolki_2013_2025": {
+    "Vulcan Materials": -0.1,
+    "Martin Marietta": 2.2,
+    "CRH": -0.5,
+    "Heidelberg Materials": 0.3,
+    "Home Depot": -0.2,
+    "Lowe's": -1.3,
+    "Caterpillar": -1.8,
+    "Deere": -3.8,
+    "Budimex": 7.5,
+    "budownictwo USA (ETF XHB)": -2.3,
+    "deweloperzy USA (ETF ITB)": -1.7,
+    "Dom Development": 8.0,
+    "Mirbud": 3.8
+   }
+  },
+  "C. 1 sty → 1 cze": {
+   "2000_2012": 3.3,
+   "2013_2025": 3.71,
+   "dolna": 0.86,
+   "lata_na_plus_2013_2025": 69,
+   "zaliczone": true,
+   "polska_2013_2025": 12.82,
+   "spolki_2013_2025": {
+    "Vulcan Materials": 2.7,
+    "Martin Marietta": 6.7,
+    "CRH": 2.8,
+    "Heidelberg Materials": 6.5,
+    "Home Depot": -1.3,
+    "Lowe's": -2.0,
+    "Caterpillar": -1.8,
+    "Deere": -1.4,
+    "Budimex": 12.4,
+    "deweloperzy USA (ETF ITB)": -0.8,
+    "budownictwo USA (ETF XHB)": -1.6,
+    "Dom Development": 11.2,
+    "Mirbud": 14.9
+   }
+  }
+ },
+ "jakiekolwiek": true
+}

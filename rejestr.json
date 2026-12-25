@@ -419,5 +419,21 @@
   "wynik": "nie",
   "plik": "narzedzia/WYNIKI.md",
   "wniosek": "2000–2012 +2,8, 2013–2025 −0,2 pkt; od 2015 tylko Techtronic pobił S&P 500."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Sezon budowlany w sektorze (13 instrumentów USA/DE/PL), 3 okna",
+  "prob": 3,
+  "wynik": "częściowo",
+  "plik": "budowy/WYNIKI.md",
+  "wniosek": "Okno sty→cze formalnie zaliczone, ale tylko dzięki 3 polskim budowlańcom (+12,8 pkt); USA i Niemcy bez sezonu."
+ },
+ {
+  "data": "2027-06",
+  "co": "Polscy budowlańcy (Budimex, Dom Development, Mirbud) 4.01–1.06.2027, obserwacja na papierze",
+  "prob": 0,
+  "wynik": "w toku",
+  "plik": "budowy/WYNIKI.md",
+  "wniosek": "Bez prawdziwych pieniędzy."
  }
 ]
