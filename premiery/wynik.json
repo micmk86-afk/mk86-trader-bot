@@ -1,0 +1,436 @@
+{
+ "zdarzenia": [
+  {
+   "spolka": "TSLA",
+   "data": "2016-03-31",
+   "co": "Model 3 – pokaz",
+   "strategia": 32.8,
+   "przed": 18.3,
+   "po5": 12.8,
+   "po20_od_dnia0": 6.0
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2017-07-28",
+   "co": "Model 3 – pierwsze dostawy",
+   "strategia": -4.4,
+   "przed": -9.3,
+   "po5": 6.3,
+   "po20_od_dnia0": 4.0
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2017-11-16",
+   "co": "Semi i Roadster – pokaz",
+   "strategia": -12.9,
+   "przed": -12.1,
+   "po5": 0.3,
+   "po20_od_dnia0": 5.4
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2019-03-14",
+   "co": "Model Y – pokaz",
+   "strategia": -15.8,
+   "przed": -7.9,
+   "po5": -7.1,
+   "po20_od_dnia0": -11.3
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2019-11-21",
+   "co": "Cybertruck – pokaz",
+   "strategia": 4.8,
+   "przed": 15.3,
+   "po5": -8.2,
+   "po20_od_dnia0": 9.5
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2020-09-22",
+   "co": "Battery Day",
+   "strategia": 5.8,
+   "przed": 8.7,
+   "po5": -1.8,
+   "po20_od_dnia0": -5.4
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2021-06-10",
+   "co": "Model S Plaid – dostawy",
+   "strategia": -0.4,
+   "przed": -0.9,
+   "po5": 1.5,
+   "po20_od_dnia0": 3.6
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2021-08-19",
+   "co": "AI Day",
+   "strategia": 4.6,
+   "przed": 2.9,
+   "po5": 2.7,
+   "po20_od_dnia0": 11.2
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2022-09-30",
+   "co": "AI Day 2 (robot Optimus)",
+   "strategia": -12.3,
+   "przed": 5.3,
+   "po5": -17.4,
+   "po20_od_dnia0": -23.6
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2022-12-01",
+   "co": "Semi – pierwsze dostawy",
+   "strategia": -25.7,
+   "przed": -17.9,
+   "po5": -8.1,
+   "po20_od_dnia0": -31.9
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2023-03-01",
+   "co": "Investor Day",
+   "strategia": 6.1,
+   "przed": 20.1,
+   "po5": -11.3,
+   "po20_od_dnia0": -7.3
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2023-11-30",
+   "co": "Cybertruck – dostawy",
+   "strategia": 8.8,
+   "przed": 9.0,
+   "po5": 0.7,
+   "po20_od_dnia0": -1.9
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2024-10-10",
+   "co": "We, Robot (Cybercab)",
+   "strategia": -9.3,
+   "przed": 0.6,
+   "po5": -8.6,
+   "po20_od_dnia0": 20.0
+  },
+  {
+   "spolka": "TSLA",
+   "data": "2025-01-10",
+   "co": "nowy Model Y – premiera",
+   "strategia": 6.0,
+   "przed": 1.9,
+   "po5": 5.1,
+   "po20_od_dnia0": -16.3
+  },
+  {
+   "spolka": "F",
+   "data": "2019-11-17",
+   "co": "Mustang Mach-E – pokaz",
+   "strategia": -5.6,
+   "przed": -4.7,
+   "po5": 0.2,
+   "po20_od_dnia0": 1.7
+  },
+  {
+   "spolka": "F",
+   "data": "2020-06-25",
+   "co": "F-150 nowej generacji – pokaz",
+   "strategia": -0.9,
+   "przed": 1.3,
+   "po5": -1.2,
+   "po20_od_dnia0": 8.8
+  },
+  {
+   "spolka": "F",
+   "data": "2020-07-13",
+   "co": "Bronco – pokaz",
+   "strategia": -4.8,
+   "przed": -9.9,
+   "po5": 6.8,
+   "po20_od_dnia0": 9.5
+  },
+  {
+   "spolka": "F",
+   "data": "2021-05-19",
+   "co": "F-150 Lightning – pokaz",
+   "strategia": 17.0,
+   "przed": 4.6,
+   "po5": 12.8,
+   "po20_od_dnia0": 18.4
+  },
+  {
+   "spolka": "F",
+   "data": "2022-04-26",
+   "co": "F-150 Lightning – start produkcji",
+   "strategia": -4.3,
+   "przed": -2.4,
+   "po5": -1.0,
+   "po20_od_dnia0": -11.0
+  },
+  {
+   "spolka": "GM",
+   "data": "2020-10-20",
+   "co": "Hummer EV – pokaz",
+   "strategia": 15.2,
+   "przed": 17.1,
+   "po5": -0.5,
+   "po20_od_dnia0": 12.1
+  },
+  {
+   "spolka": "GM",
+   "data": "2022-01-05",
+   "co": "Silverado EV – pokaz",
+   "strategia": -2.7,
+   "przed": 1.7,
+   "po5": -3.3,
+   "po20_od_dnia0": -11.6
+  },
+  {
+   "spolka": "GM",
+   "data": "2022-09-08",
+   "co": "Chevrolet Equinox EV – pokaz",
+   "strategia": 13.7,
+   "przed": 11.8,
+   "po5": 3.0,
+   "po20_od_dnia0": -9.0
+  },
+  {
+   "spolka": "GM",
+   "data": "2023-07-25",
+   "co": "Chevrolet Blazer EV – dostawy",
+   "strategia": -2.9,
+   "przed": -2.2,
+   "po5": 0.3,
+   "po20_od_dnia0": -10.2
+  },
+  {
+   "spolka": "RIVN",
+   "data": "2024-03-07",
+   "co": "R2 i R3 – pokaz",
+   "strategia": -33.6,
+   "przed": -20.8,
+   "po5": -14.4,
+   "po20_od_dnia0": -21.2
+  },
+  {
+   "spolka": "LCID",
+   "data": "2021-10-30",
+   "co": "Air – pierwsze dostawy",
+   "strategia": 79.9,
+   "przed": 44.0,
+   "po5": 23.8,
+   "po20_od_dnia0": 45.0
+  },
+  {
+   "spolka": "LCID",
+   "data": "2023-11-16",
+   "co": "Gravity – pokaz",
+   "strategia": -9.9,
+   "przed": -6.8,
+   "po5": -2.1,
+   "po20_od_dnia0": 5.8
+  },
+  {
+   "spolka": "NIO",
+   "data": "2021-01-09",
+   "co": "NIO Day 2020 (ET7)",
+   "strategia": 24.7,
+   "przed": 35.1,
+   "po5": -6.8,
+   "po20_od_dnia0": -3.7
+  },
+  {
+   "spolka": "NIO",
+   "data": "2021-12-18",
+   "co": "NIO Day 2021 (ET5)",
+   "strategia": -26.2,
+   "przed": -24.4,
+   "po5": 0.4,
+   "po20_od_dnia0": 1.4
+  },
+  {
+   "spolka": "NIO",
+   "data": "2022-12-24",
+   "co": "NIO Day 2022",
+   "strategia": 6.8,
+   "przed": 2.8,
+   "po5": 5.0,
+   "po20_od_dnia0": 13.9
+  },
+  {
+   "spolka": "NIO",
+   "data": "2023-12-23",
+   "co": "NIO Day 2023 (ET9)",
+   "strategia": 13.8,
+   "przed": 24.8,
+   "po5": -7.4,
+   "po20_od_dnia0": -38.8
+  },
+  {
+   "spolka": "RACE",
+   "data": "2019-05-29",
+   "co": "SF90 Stradale – pokaz",
+   "strategia": 9.6,
+   "przed": 10.7,
+   "po5": -0.3,
+   "po20_od_dnia0": 5.8
+  },
+  {
+   "spolka": "RACE",
+   "data": "2022-09-13",
+   "co": "Purosangue – pokaz",
+   "strategia": -0.4,
+   "przed": -0.4,
+   "po5": 1.2,
+   "po20_od_dnia0": 1.4
+  },
+  {
+   "spolka": "RACE",
+   "data": "2024-05-02",
+   "co": "12Cilindri – pokaz",
+   "strategia": -3.3,
+   "przed": 4.8,
+   "po5": -7.0,
+   "po20_od_dnia0": -8.4
+  },
+  {
+   "spolka": "RACE",
+   "data": "2024-10-17",
+   "co": "F80 – pokaz",
+   "strategia": -0.1,
+   "przed": -0.5,
+   "po5": 1.4,
+   "po20_od_dnia0": -11.5
+  },
+  {
+   "spolka": "VOW3.DE",
+   "data": "2019-09-09",
+   "co": "ID.3 – premiera (Frankfurt)",
+   "strategia": 4.8,
+   "przed": 4.6,
+   "po5": 1.0,
+   "po20_od_dnia0": -2.1
+  },
+  {
+   "spolka": "VOW3.DE",
+   "data": "2020-09-23",
+   "co": "ID.4 – premiera",
+   "strategia": 1.1,
+   "przed": 1.6,
+   "po5": 0.5,
+   "po20_od_dnia0": 4.6
+  },
+  {
+   "spolka": "VOW3.DE",
+   "data": "2022-03-09",
+   "co": "ID. Buzz – premiera",
+   "strategia": -11.2,
+   "przed": -9.2,
+   "po5": -0.7,
+   "po20_od_dnia0": -2.0
+  },
+  {
+   "spolka": "P911.DE",
+   "data": "2024-01-25",
+   "co": "Macan Electric – premiera",
+   "strategia": -3.4,
+   "przed": -8.6,
+   "po5": 6.7,
+   "po20_od_dnia0": 6.0
+  },
+  {
+   "spolka": "TM",
+   "data": "2021-12-14",
+   "co": "Toyota – prezentacja 16 aut elektrycznych",
+   "strategia": -1.1,
+   "przed": -0.9,
+   "po5": 0.8,
+   "po20_od_dnia0": 11.3
+  },
+  {
+   "spolka": "TM",
+   "data": "2022-11-16",
+   "co": "Prius 5. generacji – pokaz",
+   "strategia": 0.3,
+   "przed": -0.3,
+   "po5": 1.5,
+   "po20_od_dnia0": 0.3
+  },
+  {
+   "spolka": "STLA",
+   "data": "2023-07-27",
+   "co": "Ram 1500 REV – pokaz",
+   "strategia": 11.8,
+   "przed": 13.4,
+   "po5": -0.4,
+   "po20_od_dnia0": -7.2
+  },
+  {
+   "spolka": "HMC",
+   "data": "2025-01-07",
+   "co": "Honda 0 Series – pokaz CES",
+   "strategia": 9.5,
+   "przed": 19.4,
+   "po5": -7.8,
+   "po20_od_dnia0": -10.6
+  },
+  {
+   "spolka": "XPEV",
+   "data": "2023-08-27",
+   "co": "G6/X9 – premiera",
+   "strategia": -9.4,
+   "przed": -8.4,
+   "po5": 0.1,
+   "po20_od_dnia0": -9.5
+  }
+ ],
+ "wyniki": {
+  "strategia": {
+   "n": 43,
+   "srednio": 1.78,
+   "mediana": -0.4,
+   "dolna": -3.02,
+   "na_plus": 47
+  },
+  "przed": {
+   "n": 43,
+   "srednio": 3.07,
+   "mediana": 1.6,
+   "dolna": -0.9,
+   "na_plus": 56
+  },
+  "po5": {
+   "n": 43,
+   "srednio": -0.48,
+   "mediana": 0.2,
+   "dolna": -2.62,
+   "na_plus": 53
+  },
+  "po20_od_dnia0": {
+   "n": 43,
+   "srednio": -1.13,
+   "mediana": 0.3,
+   "dolna": -5.32,
+   "na_plus": 51
+  },
+  "tesla_strategia": {
+   "n": 14,
+   "srednio": -0.85,
+   "mediana": 2.1,
+   "dolna": -7.81,
+   "na_plus": 50
+  },
+  "tesla_po5": {
+   "n": 14,
+   "srednio": -2.36,
+   "mediana": -0.75,
+   "dolna": -6.37,
+   "na_plus": 50
+  }
+ },
+ "zaliczona": false
+}

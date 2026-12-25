@@ -403,5 +403,13 @@
   "wynik": "opis",
   "plik": "ai_lancuch/WYNIKI.md",
   "wniosek": "Po ChatGPT najwięcej pamięci i dyski (mediana 89%/rok), oprogramowanie najmniej (17%); spadki 45–85% normalne."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Premiery samochodów (43): kup 20 sesji przed, sprzedaj 5 po",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "premiery/WYNIKI.md",
+  "wniosek": "Średnio +1,8 pkt, mediana −0,4, na plusie 47%; Tesla −0,9."
  }
 ]
