@@ -1,0 +1,28 @@
+{
+ "od": "2002-07-31",
+ "do": "2026-12-22",
+ "20": {
+  "okien": 225,
+  "okien_ponad_10proc": 34.2,
+  "najwiekszy_spadek_proc": -16.9,
+  "mediana_zl": 34881,
+  "najgorszy_zl": 26505,
+  "starty_okien_ponad_10proc": "2002-07…2009-02"
+ },
+ "25": {
+  "okien": 225,
+  "okien_ponad_10proc": 34.2,
+  "najwiekszy_spadek_proc": -18.5,
+  "mediana_zl": 35197,
+  "najgorszy_zl": 26107,
+  "starty_okien_ponad_10proc": "2002-07…2009-02"
+ },
+ "30": {
+  "okien": 225,
+  "okien_ponad_10proc": 34.2,
+  "najwiekszy_spadek_proc": -20.1,
+  "mediana_zl": 35605,
+  "najgorszy_zl": 25710,
+  "starty_okien_ponad_10proc": "2002-07…2009-02"
+ }
+}

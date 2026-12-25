@@ -29,3 +29,10 @@ za trzy razy większą szansę przekroczenia limitu. Podział zostaje (reguła D
 (60/40: 8,12%, −31,4%). 2007–2016: 6,98% / −9,1% wobec 7,03% / −31,4% – prawie ten sam zysk przy trzy razy mniejszym spadku.
 2017–2026: 3,95% / −20,8% wobec 9,23% / −21,0% – dużo mniej zysku, ochrona żadna (2022: akcje i obligacje spadały razem, a powroty
 trendu były szybkie). Wniosek: ochrona trendem działa w powolnych bessach (2008), nie zawsze; kosztuje zysk w dobrych latach.
+**G. Dłuższa historia 2002–2026 (225 okien) – wynik według reguły nieważny, bo przybliżenie obligacji okazało się złe.**
+Według reguły (obligacje = IEF w zł): 34% okien ponad 10% przy każdym udziale akcji (20–30%), największy spadek −17 do −20%.
+Przyczyna (sprawdzone po fakcie): dolar spadł w latach 2002–2008 z 4,15 do 2,02 zł, więc IEF w zł stracił 39% (w USD 24%).
+Prawdziwy ETFBTBSP jest w złotych i takiego ryzyka nie ma.
+Diagnostyka po fakcie (obligacje jako gotówka w zł + 1 pkt, bez kursu): 25% akcji – 0% okien ponad 10%, najgorszy spadek **−9,5%**
+(cały krach 2007–2009 od szczytu, akcje w zł). Mieści się, ale blisko granicy; ta wersja zaniża wahania obligacji (2022: ETFBTBSP −14,5%).
+Lekcja, która się powtarza: **największe ryzyko w części „bezpiecznej” to obca waluta** – kolejny argument za ETFBCASH i ETFBTBSP w złotych.

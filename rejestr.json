@@ -667,5 +667,13 @@
   "wynik": "nie",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "2007–2016 świetny (−9% spadku), 2017–2026 3,95% wobec 9,23% dla 60/40 przy tym samym spadku."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Dłuższa historia 2002–2026 dla 20–30% akcji",
+  "prob": 3,
+  "wynik": "nieważny (złe przybliżenie obligacji)",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "IEF w zł stracił 39% przez kurs dolara; z obligacjami w zł 25% akcji: 0% okien >10%, najgorszy −9,5%."
  }
 ]
