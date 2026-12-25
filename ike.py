@@ -570,7 +570,7 @@ def koszty_aktualne():
         return None
 
 
-TER = {"VWCE.DE": 0.0014, "ETFBTBSP.WA": 0.0060, "ETFBCASH.WA": 0.0050, "XEON.DE": 0.0010}   # yearly fund fees, approximate (VWCE: justETF 21.12.2026; ETFBCASH: to check)
+TER = {"VWCE.DE": 0.0014, "ETFBTBSP.WA": 0.0060, "ETFBCASH.WA": 0.0037, "XEON.DE": 0.0010}   # yearly fund fees (VWCE: justETF 21.12.2026; ETFBCASH: KID via XTB 25.12.2026)
 
 
 def koszty_tekst(c, wart):
@@ -830,8 +830,22 @@ def hicp_pl():
                     best = przedluz(best, parse_hicp(json.loads(r.read())))
             except Exception as e:
                 HICP_BLAD[:] = ["RCH_M %s: %s" % (type(e).__name__, str(e)[:120])]
-        _HICP.update(best)
+        _HICP.update(best or gus_indeks())
     return _HICP
+
+
+def gus_indeks():
+    """Fallback when Eurostat is unreachable: a monthly index from GUS yearly CPI (dane/inflacja_pl_gus.json), spread evenly."""
+    try:
+        rok = json.load(open(os.path.join(HERE, "dane", "inflacja_pl_gus.json")))["rok"]
+    except Exception:
+        return {}
+    out, v = {}, 100.0
+    for y in sorted(rok, key=int):
+        for m in range(1, 13):
+            v *= (rok[y] / 100) ** (1 / 12)
+            out["%s-%02d" % (y, m)] = v
+    return out
 
 
 def przedluz(indeks, mies_zmiany):

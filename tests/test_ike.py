@@ -111,3 +111,7 @@ _c = _json.loads(_json.dumps(ike.DOMYSLNE))
 _w = [d for d in range(4, 12) if any("Pierwsza wpłata" in m for m in ike.przed_wplata(_c, _dt.date(2027, 1, d), {s: 1.0 for s in _c["podzial"]}))]
 assert _w == [5], _w   # the guide goes out once, three working days before the first deposit
 print("test_ike (ściąga pierwszej wpłaty): OK")
+# GUS fallback index: grows with yearly CPI, so a deposit made earlier is worth more in today's prices
+_g = ike.gus_indeks()
+assert _g and _g["2023-12"] > _g["2022-12"] * 1.10 and ike.realnie(1000, [("2022-01", 1000)], _g)[0] < 0
+print("test_ike (inflacja GUS zapasowo): OK")
