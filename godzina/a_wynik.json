@@ -1,0 +1,170 @@
+{
+ "staly": [
+  {
+   "akcje_proc": 20,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.5,
+   "mediana_zl": 33610,
+   "najgorszy_zl": 30680,
+   "realnie_mediana_proc": 6.6,
+   "okien_realnie_na_minusie_proc": 30.8
+  },
+  {
+   "akcje_proc": 25,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.9,
+   "mediana_zl": 34085,
+   "najgorszy_zl": 30979,
+   "realnie_mediana_proc": 8.0,
+   "okien_realnie_na_minusie_proc": 29.1
+  },
+  {
+   "akcje_proc": 30,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -8.2,
+   "mediana_zl": 34556,
+   "najgorszy_zl": 31275,
+   "realnie_mediana_proc": 9.4,
+   "okien_realnie_na_minusie_proc": 28.5
+  },
+  {
+   "akcje_proc": 35,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -9.8,
+   "mediana_zl": 34993,
+   "najgorszy_zl": 31569,
+   "realnie_mediana_proc": 10.5,
+   "okien_realnie_na_minusie_proc": 26.7
+  },
+  {
+   "akcje_proc": 40,
+   "okien_ponad_10proc": 37.8,
+   "najwiekszy_spadek_proc": -11.6,
+   "mediana_zl": 35386,
+   "najgorszy_zl": 31816,
+   "realnie_mediana_proc": 11.8,
+   "okien_realnie_na_minusie_proc": 23.3
+  },
+  {
+   "akcje_proc": 45,
+   "okien_ponad_10proc": 37.8,
+   "najwiekszy_spadek_proc": -13.3,
+   "mediana_zl": 35733,
+   "najgorszy_zl": 31907,
+   "realnie_mediana_proc": 12.9,
+   "okien_realnie_na_minusie_proc": 21.5
+  },
+  {
+   "akcje_proc": 50,
+   "okien_ponad_10proc": 51.2,
+   "najwiekszy_spadek_proc": -15.0,
+   "mediana_zl": 36034,
+   "najgorszy_zl": 31994,
+   "realnie_mediana_proc": 14.0,
+   "okien_realnie_na_minusie_proc": 21.5
+  },
+  {
+   "akcje_proc": 55,
+   "okien_ponad_10proc": 55.8,
+   "najwiekszy_spadek_proc": -16.7,
+   "mediana_zl": 36449,
+   "najgorszy_zl": 32077,
+   "realnie_mediana_proc": 15.1,
+   "okien_realnie_na_minusie_proc": 21.5
+  },
+  {
+   "akcje_proc": 60,
+   "okien_ponad_10proc": 87.8,
+   "najwiekszy_spadek_proc": -18.3,
+   "mediana_zl": 36879,
+   "najgorszy_zl": 32156,
+   "realnie_mediana_proc": 16.3,
+   "okien_realnie_na_minusie_proc": 18.6
+  }
+ ],
+ "staly_najwiecej_akcji_bez_przekroczen": 35,
+ "cel_zmiennosci_15": [
+  {
+   "akcje_proc": 20,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.0,
+   "mediana_zl": 33128,
+   "najgorszy_zl": 30514,
+   "realnie_mediana_proc": 4.8,
+   "okien_realnie_na_minusie_proc": 33.7
+  },
+  {
+   "akcje_proc": 25,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.1,
+   "mediana_zl": 33420,
+   "najgorszy_zl": 30774,
+   "realnie_mediana_proc": 5.5,
+   "okien_realnie_na_minusie_proc": 31.4
+  },
+  {
+   "akcje_proc": 30,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.3,
+   "mediana_zl": 33798,
+   "najgorszy_zl": 31033,
+   "realnie_mediana_proc": 6.2,
+   "okien_realnie_na_minusie_proc": 29.7
+  },
+  {
+   "akcje_proc": 35,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -7.8,
+   "mediana_zl": 34094,
+   "najgorszy_zl": 31292,
+   "realnie_mediana_proc": 7.2,
+   "okien_realnie_na_minusie_proc": 29.1
+  },
+  {
+   "akcje_proc": 40,
+   "okien_ponad_10proc": 0.0,
+   "najwiekszy_spadek_proc": -9.0,
+   "mediana_zl": 34413,
+   "najgorszy_zl": 31352,
+   "realnie_mediana_proc": 8.1,
+   "okien_realnie_na_minusie_proc": 28.5
+  },
+  {
+   "akcje_proc": 45,
+   "okien_ponad_10proc": 34.3,
+   "najwiekszy_spadek_proc": -10.2,
+   "mediana_zl": 34738,
+   "najgorszy_zl": 31385,
+   "realnie_mediana_proc": 8.8,
+   "okien_realnie_na_minusie_proc": 26.7
+  },
+  {
+   "akcje_proc": 50,
+   "okien_ponad_10proc": 34.3,
+   "najwiekszy_spadek_proc": -11.5,
+   "mediana_zl": 35091,
+   "najgorszy_zl": 31414,
+   "realnie_mediana_proc": 9.5,
+   "okien_realnie_na_minusie_proc": 23.8
+  },
+  {
+   "akcje_proc": 55,
+   "okien_ponad_10proc": 34.9,
+   "najwiekszy_spadek_proc": -12.9,
+   "mediana_zl": 35396,
+   "najgorszy_zl": 31439,
+   "realnie_mediana_proc": 10.4,
+   "okien_realnie_na_minusie_proc": 22.7
+  },
+  {
+   "akcje_proc": 60,
+   "okien_ponad_10proc": 48.8,
+   "najwiekszy_spadek_proc": -14.2,
+   "mediana_zl": 35684,
+   "najgorszy_zl": 31461,
+   "realnie_mediana_proc": 11.5,
+   "okien_realnie_na_minusie_proc": 19.8
+  }
+ ],
+ "cel_zmiennosci_15_najwiecej_akcji_bez_przekroczen": 40
+}

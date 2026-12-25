@@ -1,0 +1,59 @@
+{
+ "BTC-USD": 0.771,
+ "ETH-USD": 0.971,
+ "SOL-USD": 0.968,
+ "XRP-USD": 0.956,
+ "BNB-USD": 0.664,
+ "DOGE-USD": 1.011,
+ "_krypto": {
+  "spread_szacowany_proc": 0.962,
+  "polowa_spreadu_na_strone_proc": 0.481,
+  "koszt_w_lab_na_strone_proc": 0.1
+ },
+ "AAPL": 0.478,
+ "MSFT": 0.395,
+ "NVDA": 0.638,
+ "AMZN": 0.514,
+ "TSLA": 0.611,
+ "META": 0.581,
+ "JPM": 0.447,
+ "XOM": 0.407,
+ "_akcje USA": {
+  "spread_szacowany_proc": 0.496,
+  "polowa_spreadu_na_strone_proc": 0.248,
+  "koszt_w_lab_na_strone_proc": 0.05
+ },
+ "SPY": 0.171,
+ "QQQ": 0.242,
+ "IWM": 0.297,
+ "GLD": 0.189,
+ "TLT": 0.102,
+ "EEM": 0.162,
+ "_ETF USA": {
+  "spread_szacowany_proc": 0.18,
+  "polowa_spreadu_na_strone_proc": 0.09,
+  "koszt_w_lab_na_strone_proc": 0.05
+ },
+ "VWCE.DE": 0.173,
+ "EUNL.DE": 0.158,
+ "SXR8.DE": 0.169,
+ "_ETF Europa": {
+  "spread_szacowany_proc": 0.169,
+  "polowa_spreadu_na_strone_proc": 0.084,
+  "koszt_w_lab_na_strone_proc": 0.1
+ },
+ "PKO.WA": 0.543,
+ "PKN.WA": 0.812,
+ "PZU.WA": 0.391,
+ "KGH.WA": 0.671,
+ "CDR.WA": 0.824,
+ "ALE.WA": 0.656,
+ "LPP.WA": 0.678,
+ "DNP.WA": 0.713,
+ "ETFBW20TR.WA": 0.321,
+ "_GPW": {
+  "spread_szacowany_proc": 0.671,
+  "polowa_spreadu_na_strone_proc": 0.335,
+  "koszt_w_lab_na_strone_proc": 0.2
+ }
+}

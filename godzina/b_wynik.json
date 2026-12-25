@@ -1,0 +1,109 @@
+{
+ "EFA": {
+  "lat": 25.3,
+  "cel_zmiennosci_proc": 14.3,
+  "cel_zmiennosci": {
+   "cagr_proc": 5.56,
+   "sharpe": 0.46,
+   "najwiekszy_spadek_proc": -36.6
+  },
+  "trzymanie": {
+   "cagr_proc": 6.77,
+   "sharpe": 0.42,
+   "najwiekszy_spadek_proc": -61.0
+  },
+  "zaliczony": true
+ },
+ "EEM": {
+  "lat": 23.7,
+  "cel_zmiennosci_proc": 18.4,
+  "cel_zmiennosci": {
+   "cagr_proc": 7.21,
+   "sharpe": 0.48,
+   "najwiekszy_spadek_proc": -41.0
+  },
+  "trzymanie": {
+   "cagr_proc": 8.87,
+   "sharpe": 0.45,
+   "najwiekszy_spadek_proc": -66.4
+  },
+  "zaliczony": true
+ },
+ "GLD": {
+  "lat": 22.1,
+  "cel_zmiennosci_proc": 14.3,
+  "cel_zmiennosci": {
+   "cagr_proc": 8.75,
+   "sharpe": 0.67,
+   "najwiekszy_spadek_proc": -41.8
+  },
+  "trzymanie": {
+   "cagr_proc": 9.56,
+   "sharpe": 0.59,
+   "najwiekszy_spadek_proc": -45.6
+  },
+  "zaliczony": true
+ },
+ "TLT": {
+  "lat": 24.4,
+  "cel_zmiennosci_proc": 11.6,
+  "cel_zmiennosci": {
+   "cagr_proc": 2.89,
+   "sharpe": 0.31,
+   "najwiekszy_spadek_proc": -39.4
+  },
+  "trzymanie": {
+   "cagr_proc": 3.24,
+   "sharpe": 0.3,
+   "najwiekszy_spadek_proc": -48.4
+  },
+  "zaliczony": true
+ },
+ "VNQ": {
+  "lat": 22.2,
+  "cel_zmiennosci_proc": 15.5,
+  "cel_zmiennosci": {
+   "cagr_proc": 7.54,
+   "sharpe": 0.56,
+   "najwiekszy_spadek_proc": -33.9
+  },
+  "trzymanie": {
+   "cagr_proc": 7.25,
+   "sharpe": 0.39,
+   "najwiekszy_spadek_proc": -73.1
+  },
+  "zaliczony": true
+ },
+ "EWJ": {
+  "lat": 26.9,
+  "cel_zmiennosci_proc": 16.9,
+  "cel_zmiennosci": {
+   "cagr_proc": 2.77,
+   "sharpe": 0.25,
+   "najwiekszy_spadek_proc": -51.2
+  },
+  "trzymanie": {
+   "cagr_proc": 3.05,
+   "sharpe": 0.25,
+   "najwiekszy_spadek_proc": -58.9
+  },
+  "zaliczony": true
+ },
+ "EWG": {
+  "lat": 26.9,
+  "cel_zmiennosci_proc": 18.3,
+  "cel_zmiennosci": {
+   "cagr_proc": 3.34,
+   "sharpe": 0.27,
+   "najwiekszy_spadek_proc": -59.2
+  },
+  "trzymanie": {
+   "cagr_proc": 4.14,
+   "sharpe": 0.29,
+   "najwiekszy_spadek_proc": -67.6
+  },
+  "zaliczony": true
+ },
+ "zaliczonych": 7,
+ "zaliczony": true
+}

@@ -643,5 +643,13 @@
   "wynik": "nie",
   "plik": "waluty_miesiace/WYNIKI.md",
   "wniosek": "Żaden miesiąc nie przechodzi Bonferroniego; handel po kosztach −0,8% (EUR) i −0,66% (USD) na transakcję."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Godzina: udział akcji w limicie 10%, cel zmienności na 7 nowych rynkach, spread z wykresu",
+  "prob": 7,
+  "wynik": "częściowo",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "Cel zmienności 7/7 (mniejsze spadki, Sharpe nie gorszy); plan z ETFBCASH mieści ok. 30% akcji z zapasem; estymator spreadu zawyża."
  }
 ]

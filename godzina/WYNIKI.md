@@ -1,0 +1,17 @@
+# Trzy obliczenia (25.12.2026, reguły: REGULA.md). IKE bez zmian – decyzja należy do właściciela.
+**A. Ile akcji mieści się w limicie 10% (plan z ETFBCASH, prawdziwe stopy NBP, 172 okna 5-letnie):**
+| akcje | okna > 10% | największy spadek | mediana | realnie ponad inflację |
+|---|---|---|---|---|
+| 25% (obecnie) | 0% | −7,9% | 34 085 zł | +8,0% |
+| 30% | 0% | −8,2% | 34 556 zł | +9,4% |
+| 35% | 0% | **−9,8%** (bez zapasu) | 34 993 zł | +10,5% |
+| 40% | 37,8% | −11,6% | 35 386 zł | +11,8% |
+Z celem zmienności 15% na akcjach mieści się 40% (spadek −9,0%), ale mediana 34 413 zł – mniej niż zwykłe 30%.
+Wniosek: rozsądny górny pułap to ok. 30% akcji (+ok. 470 zł mediany wobec 25%); 35% to już granica bez zapasu, a historia to jedna ścieżka.
+**B. Cel zmienności na 7 nowych rynkach – ✅ 7 z 7.** Największy spadek zawsze mniejszy (EFA −37% wobec −61%, EEM −41% wobec −66%,
+VNQ −34% wobec −73%, TLT −39% wobec −48%), Sharpe równy albo lepszy; zysk roczny zwykle ok. 0,3–1,6 pkt niższy (VNQ wyższy).
+Sprawdzenie po fakcie: cel = mediana zmienności z całego okresu (poziom znany z góry, ale nie tworzy mniejszych spadków); gotówka liczona
+na 0% (w praktyce coś zarabia, więc wynik raczej zaniżony); koszt zmian 0,02%. Najmocniejszy wynik projektu: zmienność mówi, ile ryzyka trzymać.
+**C. Koszt z wykresu (Corwin-Schultz):** krypto 0,96%, akcje USA 0,50%, ETF USA 0,18%, ETF Europa 0,17%, GPW 0,67% (cały spread).
+Ten estymator na świecach dziennych łapie zwykłe wahania, nie tylko koszt: dla płynnych rynków wyraźnie zawyża (prawdziwy spread dużych
+spółek USA i BTC to setne części procenta). Nie używam go do zmiany kosztów w lab.py; prawdziwy koszt da tylko zapis cen z realnych zleceń.
