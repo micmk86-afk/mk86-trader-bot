@@ -14,3 +14,10 @@ dolna granica 95% przedziału (bootstrap po latach) > 0 i koszyk bije rynek w �
 **Kontrola przypadku:** ilu „pewniaków” (≥ 9 z 13 lat) daje sam przypadek: to samo liczone dla losowego okna 10 sesji
 w innym miesiącu (średnio z 20 losowań).
 Jedna próba (prob 1).
+
+## Dopisek przed liczeniem (25.12.2026, na prośbę właściciela): dłuższe okna
+Ta sama procedura (wybór na 2000–2012, sprawdzian na 2013–2025, ten sam próg) dla dwóch okien:
+**1 miesiąc:** kupno na pierwszej sesji od 25.11, sprzedaż na ostatniej sesji przed 25.12.
+**2 miesiące:** kupno na pierwszej sesji od 25.10, sprzedaż na ostatniej sesji przed 25.12.
+Koszt CFD za trzymanie: +0,7% (1 mies.) i +1,5% (2 mies.) do kosztu wejścia i wyjścia (8,8% rocznie).
+Razem 3 okna, więc korekta Bonferroniego: przedział 98,3% zamiast 95%.
