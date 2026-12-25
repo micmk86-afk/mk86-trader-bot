@@ -8,6 +8,8 @@ import komendy
 done = []
 komendy.odpowiedz = lambda c, a=(): done.append(c) or c in ("stan", "ike", "pomoc")
 komendy.OFFSET = os.path.join(tempfile.mkdtemp(), "off.txt")
+komendy.WIECZOR = os.path.join(tempfile.mkdtemp(), "w.txt")            # never touch the real status files
+komendy.SKRZYNKA = os.path.join(tempfile.mkdtemp(), "do_wyslania.txt")
 now = int(time.time())
 msg = lambda uid, chat, text, age=0: {"update_id": uid, "message": {"chat": {"id": chat}, "text": text, "date": now - age}}
 komendy.updates = lambda off: [msg(5, -100123, "/stan@MojBot"), msg(6, 999, "/ike"), msg(7, -100123, "/stan"),

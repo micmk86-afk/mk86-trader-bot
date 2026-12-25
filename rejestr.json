@@ -563,5 +563,13 @@
   "wynik": "nie",
   "plik": "sektory_rok/WYNIKI.md",
   "wniosek": "Top1 7,2%/rok, top3 7,0%, SPY 8,0%; lepsze od SPY w 10 i 9 z 26 lat."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Trader kryptowalut 24/7 (EMA9/21 + VWAP, long i short, do 20 dziennie), 58 dób",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "krypto24/WYNIKI.md",
+  "wniosek": "−0,19% na transakcję po kosztach (brutto +0,01%), trafność 22%, −2 194 USD na 1 160 transakcjach."
  }
 ]
