@@ -1,0 +1,14 @@
+# Laboratorium: wnioski na przyszłość (aktualizowane; stan 25.12.2026)
+## Historia (ok. 2 lata, 193 434 transakcje na papierze, lab/HISTORIA.md)
+- **Zaszkodziło (18 z 24):** wszystkie pomysły godzinowe (przecięcia średnich, RSI, wybicia, kup i sprzedaj naraz, powrót do średniej)
+  na kupnie, CFD i opcjach; „trzy dni w jedną stronę” na CFD i opcjach; RSI(2) na opcjach.
+- **Kup i sprzedaj naraz** (H4): 80 122 transakcji, średnio −1,5%; jedna noga zawsze traci, a koszty płaci się dwa razy.
+- **Strata zamieniona na zysk:** 67 611 pozycji było po drodze na minusie i zamknęło się na plusie, ale tyle samo poszło odwrotnie;
+  czekanie na odwrócenie straty samo w sobie nie daje zysku.
+- **Pomogło (2 z 24): trend SMA20/50 na wzrost** (kupno +1,8% na transakcję, t 2,8; opcja teoretyczna). Sprawdzenie po fakcie:
+  działało na krypto i ETF-ach USA, szkodziło na GPW; tylko strona „na wzrost” (spadek bez znaczenia); w drugiej połowie okresu słabiej
+  (kupno +3,0% → +0,7%); przy 24 kombinacjach i progu t > 2 jedna lub dwie mogą wyjść przypadkiem; lata 2025–2026 to hossa.
+  Status: **obiecujący, niepewny** – sprawdzany na żywo do 29.01.2027.
+- **Opcje teoretyczne** wzmacniają wszystko: dobre pomysły bardziej zarabiają, złe szybciej tracą (koszt 4% premii).
+## Lista przydatnych (pomógł w historii i na żywo)
+Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.

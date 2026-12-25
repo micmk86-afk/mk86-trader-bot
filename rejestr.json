@@ -579,5 +579,13 @@
   "wynik": "nie",
   "plik": "mniej_kosztow/WYNIKI.md",
   "wniosek": "0 z 6; strata mniejsza (ETF −35 USD zamiast −587), ale brutto ≈ 0, więc netto zawsze na minusie."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Laboratorium: 8 pomysłów × kupno/CFD/opcja na 5 rynkach, historia ok. 2 lat",
+  "prob": 24,
+  "wynik": "częściowo",
+  "plik": "lab/HISTORIA.md",
+  "wniosek": "18 z 24 zaszkodziło, 2 pomogły (trend SMA20/50 na wzrost, kupno i opcja), po fakcie niepewne: hossa, tylko krypto i ETF USA."
  }
 ]

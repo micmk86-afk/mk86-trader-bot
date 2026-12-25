@@ -1,0 +1,43 @@
+name: lab
+
+# Paper trading laboratory (lab/REGULA.md), separate from the bot: no messages, no orders.
+# Every 15 minutes it replays all ideas from the start date on fresh data and rewrites lab/STATYSTYKI.md;
+# on 29.01.2027 it writes lab/PODSUMOWANIE.md and the long positions are closed there.
+on:
+  schedule:
+    - cron: "7-59/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Laboratory
+        run: python3 lab.py live
+      - name: Save
+        run: |
+          git config user.name "lab"
+          git config user.email "lab@users.noreply.github.com"
+          git add lab/stan.json lab/STATYSTYKI.md
+          [ -f lab/PODSUMOWANIE.md ] && git add lab/PODSUMOWANIE.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "lab: paper results"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1
