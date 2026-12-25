@@ -1,0 +1,230 @@
+{
+ "podsumowanie": {
+  "A_najlepszy": {
+   "cagr_proc": 7.22,
+   "przewaga_srednio_pkt": 0.28,
+   "lat_lepszy_od_SPY": 10,
+   "t": 0.07,
+   "p": 0.474,
+   "najgorszy_rok_proc": -41.9,
+   "zaliczony": false
+  },
+  "B_top3": {
+   "cagr_proc": 6.98,
+   "przewaga_srednio_pkt": -1.23,
+   "lat_lepszy_od_SPY": 9,
+   "t": -0.62,
+   "p": 0.732,
+   "najgorszy_rok_proc": -37.3,
+   "zaliczony": false
+  },
+  "najgorszy": {
+   "cagr_proc": 4.38,
+   "przewaga_srednio_pkt": -1.6,
+   "lat_lepszy_od_SPY": 13,
+   "t": -0.45,
+   "p": 0.674,
+   "najgorszy_rok_proc": -54.9
+  },
+  "wszystkie": {
+   "cagr_proc": 8.61,
+   "przewaga_srednio_pkt": 0.21,
+   "lat_lepszy_od_SPY": 14,
+   "t": 0.19,
+   "p": 0.423,
+   "najgorszy_rok_proc": -35.4
+  },
+  "SPY": {
+   "cagr_proc": 7.99,
+   "przewaga_srednio_pkt": 0.0,
+   "lat_lepszy_od_SPY": 0,
+   "t": 0,
+   "p": 1,
+   "najgorszy_rok_proc": -36.8
+  }
+ },
+ "lata": [
+  {
+   "rok": 2000,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 65.1,
+   "jego_zwrot": -41.9,
+   "SPY": -9.7
+  },
+  {
+   "rok": 2001,
+   "kupiony": "XLF",
+   "jego_zwrot_rok_wczesniej": 25.9,
+   "jego_zwrot": -9.4,
+   "SPY": -11.8
+  },
+  {
+   "rok": 2002,
+   "kupiony": "XLY",
+   "jego_zwrot_rok_wczesniej": 12.7,
+   "jego_zwrot": -18.7,
+   "SPY": -21.6
+  },
+  {
+   "rok": 2003,
+   "kupiony": "XLV",
+   "jego_zwrot_rok_wczesniej": -0.7,
+   "jego_zwrot": 14.9,
+   "SPY": 28.2
+  },
+  {
+   "rok": 2004,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 38.7,
+   "jego_zwrot": 5.6,
+   "SPY": 10.7
+  },
+  {
+   "rok": 2005,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 33.9,
+   "jego_zwrot": 40.2,
+   "SPY": 4.8
+  },
+  {
+   "rok": 2006,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 40.2,
+   "jego_zwrot": 18.1,
+   "SPY": 15.8
+  },
+  {
+   "rok": 2007,
+   "kupiony": "XLU",
+   "jego_zwrot_rok_wczesniej": 20.9,
+   "jego_zwrot": 18.4,
+   "SPY": 5.1
+  },
+  {
+   "rok": 2008,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 36.9,
+   "jego_zwrot": -39.0,
+   "SPY": -36.8
+  },
+  {
+   "rok": 2009,
+   "kupiony": "XLP",
+   "jego_zwrot_rok_wczesniej": -15.0,
+   "jego_zwrot": 14.3,
+   "SPY": 26.4
+  },
+  {
+   "rok": 2010,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 51.3,
+   "jego_zwrot": 11.4,
+   "SPY": 15.1
+  },
+  {
+   "rok": 2011,
+   "kupiony": "XLI",
+   "jego_zwrot_rok_wczesniej": 27.8,
+   "jego_zwrot": -1.1,
+   "SPY": 1.9
+  },
+  {
+   "rok": 2012,
+   "kupiony": "XLU",
+   "jego_zwrot_rok_wczesniej": 19.6,
+   "jego_zwrot": 1.0,
+   "SPY": 16.0
+  },
+  {
+   "rok": 2013,
+   "kupiony": "XLF",
+   "jego_zwrot_rok_wczesniej": 28.4,
+   "jego_zwrot": 35.5,
+   "SPY": 32.3
+  },
+  {
+   "rok": 2014,
+   "kupiony": "XLY",
+   "jego_zwrot_rok_wczesniej": 42.7,
+   "jego_zwrot": 9.5,
+   "SPY": 13.5
+  },
+  {
+   "rok": 2015,
+   "kupiony": "XLU",
+   "jego_zwrot_rok_wczesniej": 28.7,
+   "jego_zwrot": -4.9,
+   "SPY": 1.2
+  },
+  {
+   "rok": 2016,
+   "kupiony": "XLY",
+   "jego_zwrot_rok_wczesniej": 9.9,
+   "jego_zwrot": 6.0,
+   "SPY": 12.0
+  },
+  {
+   "rok": 2017,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 28.0,
+   "jego_zwrot": -0.9,
+   "SPY": 21.7
+  },
+  {
+   "rok": 2018,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 34.3,
+   "jego_zwrot": -1.7,
+   "SPY": -4.6
+  },
+  {
+   "rok": 2019,
+   "kupiony": "XLV",
+   "jego_zwrot_rok_wczesniej": 6.3,
+   "jego_zwrot": 20.5,
+   "SPY": 31.2
+  },
+  {
+   "rok": 2020,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 49.9,
+   "jego_zwrot": 43.6,
+   "SPY": 18.3
+  },
+  {
+   "rok": 2021,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 43.6,
+   "jego_zwrot": 34.7,
+   "SPY": 28.7
+  },
+  {
+   "rok": 2022,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 53.3,
+   "jego_zwrot": 64.3,
+   "SPY": -18.2
+  },
+  {
+   "rok": 2023,
+   "kupiony": "XLE",
+   "jego_zwrot_rok_wczesniej": 64.3,
+   "jego_zwrot": -0.6,
+   "SPY": 26.2
+  },
+  {
+   "rok": 2024,
+   "kupiony": "XLK",
+   "jego_zwrot_rok_wczesniej": 56.0,
+   "jego_zwrot": 21.6,
+   "SPY": 24.9
+  },
+  {
+   "rok": 2025,
+   "kupiony": "XLF",
+   "jego_zwrot_rok_wczesniej": 30.6,
+   "jego_zwrot": 14.9,
+   "SPY": 17.7
+  }
+ ]
+}

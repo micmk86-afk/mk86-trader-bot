@@ -555,5 +555,13 @@
   "wynik": "nie",
   "plik": "etf5m/WYNIKI.md",
   "wniosek": "−0,059% na transakcję po kosztach, trafność 28%, −587 USD na 995 transakcjach."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Zeszłoroczny najlepszy sektor (1 i 3 najlepsze), 9 sektorów USA 2000–2025",
+  "prob": 2,
+  "wynik": "nie",
+  "plik": "sektory_rok/WYNIKI.md",
+  "wniosek": "Top1 7,2%/rok, top3 7,0%, SPY 8,0%; lepsze od SPY w 10 i 9 z 26 lat."
  }
 ]
