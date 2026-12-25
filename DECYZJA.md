@@ -105,3 +105,11 @@ XEON przeliczony na złote wobec inflacji w Polsce (HICP, Eurostat): od 2008 r. 
 −3,2%, od 2021 r. −4,6%. Część 40% chroni przed spadkami, ale co roku traci siłę nabywczą. Dla porównania EDO z
 założenia daje inflację + 2%. Informacja przy okazji analizy artykułu M. Iwucia (punkt 1); podział bez zmian –
 decyzja właściciela.
+
+## 25.12.2026: DECYZJA WŁAŚCICIELA – ETFBCASH zamiast XEON
+Część bezpieczna 40%: Beta ETF Obligacji 6M (ETFBCASH, GPW, w złotych) zamiast XEON (euro-gotówka). Podział 25/35/40 bez zmian.
+Powód (plan5/WYNIKI_LACZNE.md): w 172 oknach 5-letnich 2008–2026 przekroczenia limitu 10% brały się z kursu euro w XEON;
+z gotówką w zł 0% okien ponad 10% (mediana 33 951 zł wobec 33 386 zł), także przy stopach o 1 pkt niższych. Przy okazji
+mniej przewalutowania (tylko VWCE) i brak utraty siły nabywczej przez kurs euro. Minus: w ostrej panice (2008, 2020) euro
+chroniło plan. Stopy NBP w symulacji przybliżone. Asystent IKE przestawiony (przypomnienia, /kupione CASH, /xtb CASH).
+IKZE bez decyzji (zależy od stawki PIT i rozliczenia w Polsce).

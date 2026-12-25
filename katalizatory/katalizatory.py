@@ -14,7 +14,7 @@ RPP = ["2027-01-13", "2027-02-03", "2027-03-03", "2027-04-07", "2027-05-06", "20
        "2027-10-06", "2027-11-04", "2027-12-08"]
 RODZAJE = {
     "fed": ("🇺🇸", "Fed: decyzja o stopach w USA ({godz} w Polsce)", "akcje USA, dolar, obligacje, złoto, a przez dolar też złoty"),
-    "ebc": ("🇪🇺", "EBC: decyzja o stopach w strefie euro (14:15 w Polsce)", "euro, EUR/PLN, banki europejskie, XEON w Twoim IKE"),
+    "ebc": ("🇪🇺", "EBC: decyzja o stopach w strefie euro (14:15 w Polsce)", "euro, EUR/PLN, banki europejskie, VWCE (w euro) w Twoim IKE"),
     "rpp": ("🇵🇱", "RPP: decyzja o stopach w Polsce (zwykle po południu)", "złoty, banki z GPW, ETFBTBSP w Twoim IKE"),
 }
 # what we measure on each event day: (Yahoo symbol, name)

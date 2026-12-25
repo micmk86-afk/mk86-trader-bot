@@ -27,12 +27,13 @@ DOMYSLNE = {
     "dzien_wplaty": 10,
     "start": "2027-01-01",   # pierwsza wpłata w styczniu 2027 (wcześniej żadnych przypomnień)
     "kwota_zl": 500,
-    # 25% akcje świata, 75% bezpieczna część rozłożona na polskie obligacje skarbowe i euro-gotówkę:
-    # sam ETFBTBSP spadł w 2022 o 14,5%, a w mieszance 25/75 dałby −12,8%, czyli ponad limit 10%.
-    "podzial": {"VWCE.DE": 0.25, "ETFBTBSP.WA": 0.35, "XEON.DE": 0.40},
+    # 25% akcje świata, 75% bezpieczna część: polskie obligacje skarbowe i gotówka w złotych (ETFBCASH).
+    # Od 25.12.2026 ETFBCASH zamiast XEON (euro-gotówki): w historii 2008–2026 przekroczenia limitu 10% brały się
+    # z kursu euro; z gotówką w zł 0 z 172 okien 5-letnich ponad 10% (plan5/WYNIKI_LACZNE.md, DECYZJA.md).
+    "podzial": {"VWCE.DE": 0.25, "ETFBTBSP.WA": 0.35, "ETFBCASH.WA": 0.40},
     "nazwy": {"VWCE.DE": "Vanguard FTSE All-World (akcje całego świata)",
               "ETFBTBSP.WA": "Beta ETF Obligacji Skarbowych (polskie obligacje)",
-              "XEON.DE": "Xtrackers EUR Overnight (euro-gotówka)"},
+              "ETFBCASH.WA": "Beta ETF Obligacji 6M (gotówka w złotych)"},
     "progi_spadku": [0.05, 0.07, 0.10],   # 7%: early warning before the 10% limit
     # roczne limity wpłat (obwieszczenia MRPiPS): IKE, IKZE dla osób bez działalności
     "limity": {"2026": {"IKE": 28260, "IKZE": 11304}, "2027": {"IKE": 30099, "IKZE": 12039.60}},
@@ -64,6 +65,11 @@ def _uzupelnij(c):
         c.setdefault(k, v)
     for k, v in d["stan"].items():
         c["stan"].setdefault(k, v)
+    # 25.12.2026: XEON replaced by ETFBCASH (same 40% weight), only while no XEON units were bought
+    if "XEON.DE" in c["podzial"] and not c["stan"].get("jednostki", {}).get("XEON.DE"):
+        c["podzial"] = {("ETFBCASH.WA" if s == "XEON.DE" else s): w for s, w in c["podzial"].items()}
+        c.setdefault("nazwy", {}).pop("XEON.DE", None)
+        c["nazwy"]["ETFBCASH.WA"] = DOMYSLNE["nazwy"]["ETFBCASH.WA"]
     return c
 
 
@@ -274,7 +280,7 @@ def dzien(dzis=None):
                 L.append("🎉 <b>Kamień milowy: %s wpłacone!</b> Regularność to Twoja najmocniejsza strona." % zl(k).replace(",00", ""))
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
-              "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 XEON 200.</i>"]
+              "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 CASH 200.</i>"]
         if c["kwota_zl"] != stala_kwota:
             L.insert(1, "✏️ W tym miesiącu kwota jednorazowa (/kwota); od następnego wraca %s." % zl(stala_kwota))
         c["kwota_zl"] = stala_kwota
@@ -486,7 +492,7 @@ def podsumowanie_kwartalu(c, dzis, ceny):
 
 
 def potwierdz_zakup(c, args):
-    """/kupione: confirms this month's purchase; '/kupione VWCE 120 TBSP 180 XEON 200' corrects the amounts (zł)."""
+    """/kupione: confirms this month's purchase; '/kupione VWCE 120 TBSP 180 CASH 200' corrects the amounts (zł)."""
     op = c["stan"].get("ostatni_plan")
     if not op:
         return "✍️ Nie ma jeszcze zakupu do potwierdzenia: pierwszy będzie w dniu wpłaty."
@@ -503,7 +509,7 @@ def potwierdz_zakup(c, args):
         except ValueError:
             sym = None
         if not sym:
-            return "✍️ Nie rozumiem „%s %s”. Przykład: <code>/kupione VWCE 120 TBSP 180 XEON 200</code>" % (k, v)
+            return "✍️ Nie rozumiem „%s %s”. Przykład: <code>/kupione VWCE 120 TBSP 180 CASH 200</code>" % (k, v)
         zmiany[sym] = kw
     roznice = []
     for sym, kw in zmiany.items():   # replace the planned amount and units with the real ones
@@ -564,7 +570,7 @@ def koszty_aktualne():
         return None
 
 
-TER = {"VWCE.DE": 0.0014, "ETFBTBSP.WA": 0.0060, "XEON.DE": 0.0010}   # yearly fund fees, approximate (VWCE: justETF 21.12.2026)
+TER = {"VWCE.DE": 0.0014, "ETFBTBSP.WA": 0.0060, "ETFBCASH.WA": 0.0050, "XEON.DE": 0.0010}   # yearly fund fees, approximate (VWCE: justETF 21.12.2026; ETFBCASH: to check)
 
 
 def koszty_tekst(c, wart):
@@ -593,9 +599,9 @@ def odchylenie_podzialu(c, ceny):
 
 
 def porownaj_xtb(c, args):
-    """4.3: /xtb VWCE 0,1657 TBSP 0,7584 XEON 0,2985 – units from the XTB account against the bot's record."""
+    """4.3: /xtb VWCE 0,1657 TBSP 0,7584 CASH 1,3425 – units from the XTB account against the bot's record."""
     if not args or len(args) % 2:
-        return ("🔁 Wpisz liczbę jednostek z XTB, np. <code>/xtb VWCE 0,1657 TBSP 0,7584 XEON 0,2985</code>. "
+        return ("🔁 Wpisz liczbę jednostek z XTB, np. <code>/xtb VWCE 0,1657 TBSP 0,7584 CASH 1,3425</code>. "
                 "Porównam ze stanem w bocie i poprawię go na Twoje dane.")
     kody = {s.split(".")[0].replace("ETFB", ""): s for s in c["podzial"]}
     L = ["🔁 <b>Porównanie z XTB</b>"]

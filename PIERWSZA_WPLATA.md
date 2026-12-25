@@ -1,6 +1,6 @@
 # Pierwsza wpłata na IKE w XTB: ściąga krok po kroku (11.01.2027)
 
-Plan: 500 zł miesięcznie, podział 25% VWCE / 35% ETFBTBSP / 40% XEON (decyzja z 24.12.2026, DECYZJA.md).
+Plan: 500 zł miesięcznie, podział 25% VWCE / 35% ETFBTBSP / 40% ETFBCASH (decyzja z 24.12.2026, od 25.12.2026 ETFBCASH zamiast XEON, DECYZJA.md).
 
 ## Dzień przed (piątek 08.01 albo dzień roboczy przed 11.01)
 1. Bot przypomni o przelewie. Wejdź w aplikację XTB, wybierz **rachunek IKE** (nie zwykły rachunek!) i **Wpłać**.
@@ -14,12 +14,13 @@ Plan: 500 zł miesięcznie, podział 25% VWCE / 35% ETFBTBSP / 40% XEON (decyzja
 6. Dla każdego ETF-u na rachunku IKE: wyszukaj symbol, **Kup**, typ zlecenia **z limitem**, wpisz liczbę sztuk albo
    kwotę i cenę limitu z wiadomości bota (albo o grosz wyżej), potwierdź.
    - **ETFBTBSP** (GPW, w złotych): mały obrót, więc zawsze z limitem.
-   - **VWCE** i **XEON** (giełda w Niemczech, w euro): XTB przewalutuje złote na euro (opłata ok. 0,5%).
+   - **VWCE** (giełda w Niemczech, w euro): XTB przewalutuje złote na euro (opłata ok. 0,5%).
+   - **ETFBCASH** (Beta ETF Obligacji 6M, GPW, w złotych): bez przewalutowania.
 7. Gdy zlecenie się nie wykona w kilka minut, nie goń ceny. Podnieś limit o grosz albo poczekaj do popołudnia.
 
 ## Po zakupie
 8. Napisz botu na Telegramie **/kupione** (gdy kupiłeś dokładnie to, co podpowiedział), albo z kwotami w złotych,
-   jeśli wyszło inaczej, np. `/kupione VWCE 125 TBSP 175 XEON 200`. Po @ możesz dopisać cenę w złotych, po której
+   jeśli wyszło inaczej, np. `/kupione VWCE 125 TBSP 175 CASH 200`. Po @ możesz dopisać cenę w złotych, po której
    naprawdę kupiłeś, np. `VWCE 125@612,40`, a bot pokaże różnicę względem swojej ceny.
 9. Sprawdź **/ike**: pokaże stan portfela. Dane są prywatne (nie trafiają do publicznego repozytorium), a w niedzielę
    dostaniesz ich kopię na Telegram.

@@ -62,7 +62,7 @@ def tabela(wyniki, dzis=None):
     if blisko:
         L += ["", "📅 Zwykle w tym lub następnym miesiącu: " + ", ".join(blisko)]
     L += ["", "<i>Miesiąc to szacunek z poprzednich lat, nie ogłoszona data. Wysoka stopa bywa jednorazowa. "
-          "ETF-y w Twoim IKE (VWCE, XEON, ETFBTBSP) nie wypłacają dywidend, tylko je doliczają do ceny; "
+          "ETF-y w Twoim IKE (VWCE, ETFBTBSP, ETFBCASH) nie wypłacają dywidend, tylko je doliczają do ceny; "
           "w IKE nie płacisz od nich podatku Belki. Nie porada inwestycyjna.</i>"]
     return "\n".join(L)
 

@@ -7,7 +7,7 @@ def main():
     ike.PLIK = os.path.join(tempfile.mkdtemp(), "ike.json")
     sent = []
     ike.notify.send = lambda t, html=False, **k: sent.append(t) or "test"
-    px = {"VWCE.DE": 600.0, "ETFBTBSP.WA": 230.0, "XEON.DE": 600.0}
+    px = {"VWCE.DE": 600.0, "ETFBTBSP.WA": 230.0, "ETFBCASH.WA": 600.0}
     ike.ceny_pln = lambda syms: dict(px)
     ike.dzien(dt.date(2026, 12, 24)); assert not sent, sent   # before the plan starts: nothing
     assert "Następna wpłata 11.01.2027" in ike.krotko(dt.date(2026, 12, 24))
@@ -33,7 +33,7 @@ def main():
     for k in px: px[k] *= 1.25                        # recovery to a new peak resets the alerts
     ike.dzien(dt.date(2027, 2, 18)); assert ike.wczytaj()["stan"]["alerty"] == []
     ike.stan(); assert "stan portfela" in sent[-1] and "🎯 Cel 30 000 zł: ▓░" in sent[-1]
-    assert "Przewalutowanie w XTB (0,5% na ETF-ach w euro): ok. 1,62 zł" in sent[0], sent[0]
+    assert "Przewalutowanie w XTB (0,5% na ETF-ach w euro): ok. 0,62 zł" in sent[0], sent[0]
     assert any("Seria: 2 miesiące" in t for t in sent) and any("Kamień milowy: 1 000 zł" in t for t in sent), sent
     assert "Wpłacone w 2027: 1 000,00 zł" in sent[2] or any("Wpłacone w 2027: 1 000,00 zł" in t for t in sent), sent
     n = len(sent); ike.dzien(dt.date(2027, 3, 1)); assert len(sent) == n + 1 and "raport miesięczny" in sent[-1]
@@ -64,9 +64,9 @@ print("test_ike (waluta, przegląd roku, PIT): OK")
 
 # /kupione corrects units, savings comparison, calendar, crisis plan in alerts
 c = ike.wczytaj()
-c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "XEON.DE": 0.0}
+c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "ETFBCASH.WA": 0.0}
 c["stan"]["ostatni_plan"] = {"miesiac": "2027-01", "kupione": False,
-                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "XEON.DE": [200.0, 400.0]}}
+                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "ETFBCASH.WA": [200.0, 400.0]}}
 t = ike.potwierdz_zakup(c, ["VWCE", "250"])
 assert "poprawione" in t and abs(c["stan"]["jednostki"]["VWCE.DE"] - 2.0) < 1e-9, (t, c["stan"]["jednostki"])
 assert "Nie rozumiem" in ike.potwierdz_zakup(c, ["ABC", "10"])
@@ -97,9 +97,9 @@ assert "300,00 zł" in ike.przed_wplata(c, dt.date(2027, 1, 8), ceny)[0]
 ike.ustaw_kwote(c, ["500"], dt.date(2027, 1, 8)); assert c["stan"]["kwota_jednorazowa"] == {}
 c["stan"]["wplaty_lista"] = [["2027-01", 500]]; c["stan"]["historia"] = [["2027-01-11", 500.0, 500]]
 assert ike.historia_csv(c).count("\n") == 3
-c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "XEON.DE": 0.0}
+c["stan"]["jednostki"] = {"VWCE.DE": 1.0, "ETFBTBSP.WA": 0.0, "ETFBCASH.WA": 0.0}
 c["stan"]["ostatni_plan"] = {"miesiac": "2027-01", "kupione": False,
-                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "XEON.DE": [200.0, 400.0]}}
+                             "pozycje": {"VWCE.DE": [125.0, 125.0], "ETFBTBSP.WA": [175.0, 100.0], "ETFBCASH.WA": [200.0, 400.0]}}
 t = ike.potwierdz_zakup(c, ["VWCE", "125@127,5"])
 assert "+2,00%" in t and abs(c["stan"]["jednostki"]["VWCE.DE"] - (1.0 - 1 + 125 / 127.5)) < 1e-9, t
 c["stan"]["wplaty_zl"] = 1500

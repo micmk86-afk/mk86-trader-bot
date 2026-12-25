@@ -47,7 +47,7 @@ Ostatni test automatyczny: zobacz `status/last-run.txt`.
 
 ## Asystent planu IKE/IKZE (`ike.py`)
 - Codziennie rano (workflow `paper-signals`, zadanie `ike`): w dniu wpłaty (domyślnie 10., albo pierwszy dzień roboczy po nim)
-  wysyła, co kupić za 500 zł: 25% VWCE (akcje świata), 35% ETFBTBSP (polskie obligacje), 40% XEON (euro-gotówka).
+  wysyła, co kupić za 500 zł: 25% VWCE (akcje świata), 35% ETFBTBSP (polskie obligacje), 40% ETFBCASH (gotówka w złotych; od 25.12.2026 zamiast XEON).
   Wpłaty idą najpierw tam, gdzie brakuje do podziału. Ostrzega przy spadku portfela o 5% i 10% od szczytu.
 - Ustawienia i stan: `paper/ike.json` (tworzony przy pierwszym uruchomieniu). Stan portfela: zadanie `ike-stan`.
 - Testy: `tests/` (uruchamiane przez workflow `testy`). Porównanie z innymi projektami: `PORÓWNANIE.md`.

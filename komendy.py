@@ -85,7 +85,7 @@ def odpowiedz(cmd, args=()):
         spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
         sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
         c = ike.wczytaj()
-        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "ETFBCASH.WA": "CASH", "XEON.DE": "XEON"}
         pdz = {mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None
         try:
             n = int(args[0]) if args else (3 if cmd == "przerwa" else 0)
@@ -206,7 +206,7 @@ def odpowiedz(cmd, args=()):
         spec = importlib.util.spec_from_file_location("sym2", os.path.join(HERE, "ike_historia", "symulacja2.py"))
         sym2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(sym2)
         c = ike.wczytaj()
-        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+        mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "ETFBCASH.WA": "CASH", "XEON.DE": "XEON"}
         notify.send(sym2.horyzont_tekst({mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None,
                                         kwota=c["kwota_zl"]), html=True)
         return True
@@ -219,7 +219,7 @@ def odpowiedz(cmd, args=()):
         else:
             import ike
             c = ike.wczytaj()
-            mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "XEON.DE": "XEON"}
+            mapa = {"VWCE.DE": "VWCE", "ETFBTBSP.WA": "TBSP", "ETFBCASH.WA": "CASH", "XEON.DE": "XEON"}
             w = {mapa[k]: v for k, v in c["podzial"].items() if k in mapa} or None
             notify.send(sym2.cel_tekst(list(args), podzial=w, kwota=c["kwota_zl"]), html=True)
         return True

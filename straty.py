@@ -19,7 +19,7 @@ def tekst():
         "• akcje zależne od zmienności, sygnały ostrzegawcze, panika VIX, kupowanie spadków: żadne nie przeszło,",
         "• sama gotówka: euro-gotówka w złotych traciła w 32% okien 5-letnich (kurs euro), a pieniądze na koncie tracą przez inflację.", "",
         "<b>Twoje źródło wahań:</b> w planie spadek >10% zdarzał się w 79% okien 5-letnich, głównie przez kurs EUR/PLN "
-        "(VWCE i XEON są w euro). Strat na koniec okna nie było. Podział 25/35/40 zmieniasz tylko Ty, spokojnie i po namyśle.",
+        "(VWCE jest w euro). Strat na koniec okna nie było. Podział 25/35/40 zmieniasz tylko Ty, spokojnie i po namyśle.",
         "", "Szczegóły: /emocje (koszt paniki), /koszty (CFD), /kryzys (plan na spadki), /slepe (co nie działa)."])
 
 
