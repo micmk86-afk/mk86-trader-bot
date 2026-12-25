@@ -235,5 +235,29 @@
   "wynik": "nie",
   "plik": "swieta/WYNIKI.md",
   "wniosek": "Średnio +0,8–1,5% wobec +0,1–0,2% zwykle, ale p 0,08–0,27; w USA, Niemczech i Francji przewaga zniknęła po 2012 r."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Skan 862 spółek i ETF-ów przed świętami (10 sesji, 1 i 2 miesiące), wybór 2000–2012, sprawdzian 2013–2025",
+  "prob": 3,
+  "wynik": "nie",
+  "plik": "swieta_skan/WYNIKI.md",
+  "wniosek": "Najlepsi z 2000–2012 potem gorsi od rynku; „pewniaków” tyle, ile daje przypadek."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Spółki i ETF-y z artykułów (IndependentTrader 2026, StockWatch 2012, ETF-y świąteczne) w 3 oknach przed świętami",
+  "prob": 9,
+  "wynik": "nie",
+  "plik": "swieta_skan/WYNIKI.md",
+  "wniosek": "Wszystkie listy poniżej rynku po kosztach; wyjątek LPP do obserwacji na papierze."
+ },
+ {
+  "data": "2027-12",
+  "co": "LPP 2 miesiące przed świętami (25.10–24.12.2027), obserwacja na papierze",
+  "prob": 0,
+  "wynik": "w toku",
+  "plik": "swieta_skan/WYNIKI.md",
+  "wniosek": "Ocena po sezonie 2027, bez prawdziwych pieniędzy."
  }
 ]
