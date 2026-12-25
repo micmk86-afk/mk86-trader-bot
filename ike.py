@@ -773,11 +773,12 @@ def podatek_ike(wart, wplaty):
 
 
 def prognoza(wart, wplaty, kwota, miesiecy_razem=60):
-    """Value at the end of the 5-year plan at +3.4%, +5.0% and +6.5% a year (the range from ike_historia/WYNIKI.md),
-    with the remaining monthly deposits."""
+    """Value at the end of the 5-year plan at +3.0%, +5.5% and +8.0% a year, with the remaining monthly deposits: the 10th,
+    50th and 90th percentile of 5 000 bootstrapped 5-year paths of the 25/35/40 plan with ETFBCASH, real NBP rates
+    (godzina/WYNIKI.md, 25.12.2026)."""
     zostalo = max(0, miesiecy_razem - int(round(wplaty / kwota)))
     out = []
-    for r in (0.034, 0.05, 0.065):
+    for r in (0.030, 0.055, 0.080):
         m = (1 + r) ** (1 / 12) - 1
         v = wart
         for _ in range(zostalo):

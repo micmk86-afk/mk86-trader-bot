@@ -24,3 +24,4 @@ spółek USA i BTC to setne części procenta). Nie używam go do zmiany kosztó
 | 35% | 16,4% | −12,1% | 35 182 zł | 31 768 zł |
 **Wniosek: obecne 25% akcji to największy udział z zapasem (szansa przekroczenia limitu poniżej 5%).** 30% dałoby ok. +440 zł mediany
 za trzy razy większą szansę przekroczenia limitu. Podział zostaje (reguła D dopisana przed liczeniem, wysłana razem z wynikiem).
+**E. Prognoza w bocie przeliczona:** 10./50./90. percentyl z 5 000 ścieżek planu z ETFBCASH = 32 326 / 34 353 / 36 434 zł, czyli ok. +3,0% / +5,5% / +8,0% rocznie (wcześniej 3,4 / 5,0 / 6,5%, liczone dla XEON).
