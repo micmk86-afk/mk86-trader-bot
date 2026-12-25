@@ -40,3 +40,7 @@ Lekcja, która się powtarza: **największe ryzyko w części „bezpiecznej” 
 mediana 33 545 zł; VWCE z kursem – 0%, −8,0%, 33 976 zł. W panice złoty słabnie, więc akcje w obcej walucie amortyzują spadek.
 **Wniosek (spójny z ETFBCASH): obca waluta pomaga w części akcyjnej, szkodzi w części bezpiecznej.** Obecny układ – VWCE bez
 zabezpieczenia + ETFBTBSP i ETFBCASH w złotych – jest właściwy w obu miejscach.
+**I. Sprawdzenie przybliżenia obligacji (IEF zamiast ETFBTBSP w symulacjach IKE):** prawdziwy ETFBTBSP jest notowany od 01.2022.
+W tym okresie IEF był gorszy: największy spadek −18,3% wobec −14,5%; roczne zmiany 2023 +2,8% wobec +11,3%, 2024 −0,3% wobec +3,1%,
+2025 +8,0% wobec +8,6%, 2026 −1,7% wobec +1,5%. Przybliżenie jest więc raczej ostrożne. Zastrzeżenie: w krachu 2008 obligacje USA
+mocno zyskiwały, a polskie mogły chronić słabiej – tego nie da się sprawdzić bez danych ETFBTBSP sprzed 2022.
