@@ -1,0 +1,47 @@
+{
+ "trend (pod średnią 200)": {
+  "2000_2012_lacznie": -49,
+  "2013_2025_lacznie": -46,
+  "sredni_rok": -4.5,
+  "dolna": -7.8,
+  "lata_na_plus": "4 z 26",
+  "dni_w_pozycji": 1722,
+  "wejsc": 92,
+  "najlepsze": {
+   "2008": 24,
+   "2002": 8,
+   "2001": 5
+  },
+  "zaliczony": false
+ },
+ "po spadku ≤ −2% w bessie": {
+  "2000_2012_lacznie": -56,
+  "2013_2025_lacznie": -21,
+  "sredni_rok": -3.8,
+  "dolna": -6.5,
+  "lata_na_plus": "3 z 26",
+  "dni_w_pozycji": 777,
+  "wejsc": 99,
+  "najlepsze": {
+   "2008": 9,
+   "2001": 3,
+   "2016": 3
+  },
+  "zaliczony": false
+ },
+ "po 3 wzrostach w bessie": {
+  "2000_2012_lacznie": 26,
+  "2013_2025_lacznie": -12,
+  "sredni_rok": 0.5,
+  "dolna": -1.5,
+  "lata_na_plus": "7 z 26",
+  "dni_w_pozycji": 543,
+  "wejsc": 80,
+  "najlepsze": {
+   "2008": 20,
+   "2001": 8,
+   "2011": 7
+  },
+  "zaliczony": false
+ }
+}

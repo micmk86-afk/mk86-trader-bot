@@ -483,5 +483,13 @@
   "wynik": "nie",
   "plik": "wyniki_kwartalne/WYNIKI.md",
   "wniosek": "+1,06 pkt/kw., dolna −0,2, 55% kwartałów; najgorsze też +0,94."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Krótka pozycja na S&P 500 (CFD), 3 warianty krótkoterminowe",
+  "prob": 3,
+  "wynik": "nie",
+  "plik": "krotka/WYNIKI.md",
+  "wniosek": "Wszystkie 3 tracą lub przestały działać po 2013 (−46%, −21%, −12%)."
  }
 ]
