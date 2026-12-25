@@ -375,12 +375,21 @@ def losowanie(rek):
     return out
 
 
+def pewnosc(t):
+    """Rough chance that the true average after costs is above zero, from the t statistic (normal approximation);
+    one idea at a time, so with many ideas a few will look sure by chance."""
+    return None if t is None else 0.5 * (1 + math.erf(t / math.sqrt(2)))
+
+
 def tabela(tytul, g, nazwa_klucza):
-    lin = ["### " + tytul, "| %s | transakcji | zysk / strata | średnio | t | strata→zysk | suma |" % nazwa_klucza, "|---|---|---|---|---|---|---|"]
+    lin = ["### " + tytul, "| %s | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |" % nazwa_klucza,
+           "|---|---|---|---|---|---|---|---|"]
     for k, v in g.items():
         k = " · ".join(k) if isinstance(k, tuple) else k
-        lin.append("| %s | %d | %d / %d | %+.3f%% | %s | %d | %s |" % (k, v["transakcji"], v["zysk"], v["strata"], v["srednio_proc"],
-                   v["t"] if v["t"] is not None else "–", v["strata_w_zysk"], ", ".join("%+.0f %s" % (s, w) for w, s in v["suma"].items())))
+        p = pewnosc(v["t"])
+        lin.append("| %s | %d | %d / %d | %+.3f%% | %s | %s | %d | %s |" % (k, v["transakcji"], v["zysk"], v["strata"], v["srednio_proc"],
+                   v["t"] if v["t"] is not None else "–", ("–" if p is None else ">99%" if p > 0.99 else "<1%" if p < 0.01 else "%.0f%%" % (100 * p)), v["strata_w_zysk"],
+                   ", ".join("%+.0f %s" % (s, w) for w, s in v["suma"].items())))
     return "\n".join(lin)
 
 
@@ -389,7 +398,8 @@ def raport(rek, dl, tytul):
     zysk = sum(r["wynik"] > 0 for r in rek)
     lin = ["# " + tytul, "",
            "Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN), bez przewalutowania.",
-           "Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.", "",
+           "Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.",
+           "„Pewność zysku” = przybliżona szansa, że pomysł naprawdę zarabia po kosztach (z t). Przy wielu pomysłach kilka wygląda pewnie przypadkiem.", "",
            "**Transakcji zamkniętych: %d, na zysk: %d, na stratę: %d; pozycji, które były na minusie i zamknęły się na plusie: %d.**"
            % (len(rek), zysk, len(rek) - zysk, sum(r["strata_w_zysk"] for r in rek)), ""]
     if rek:
