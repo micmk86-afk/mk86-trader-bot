@@ -219,5 +219,13 @@
   "wynik": "opis: plan bez straty w żadnym 5-letnim okresie",
   "plik": "plan_test/WYNIKI.md",
   "wniosek": "Plan +86 tys. zł na 113 tys. wpłat, najgorzej +4,7% w 5 lat; panika −11 tys. zł; spadek >10% chwilowo w 79% okresów (kurs euro)."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Przewidywanie straty na ETF w 12 mies.: trend 10 mies., momentum 12 mies., odwrócona krzywa, VIX>30, wysoka wycena (S&P 500 od 1985)",
+  "prob": 5,
+  "wynik": "nie",
+  "plik": "szansa/WYNIKI.md",
+  "wniosek": "Żaden sygnał nie przeszedł; szansa zysku rośnie z czasem trzymania: plan IKE 100% po 3 latach (od 2008)."
  }
 ]

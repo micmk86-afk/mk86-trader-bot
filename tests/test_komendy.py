@@ -85,6 +85,9 @@ assert komendy.odpowiedz("pierwsza", ()) and "Pierwsza wpłata" in out[-1] and "
 print("test_komendy (pierwsza): OK")
 assert komendy.odpowiedz("test", ()) and "Test planu IKE" in out[-1] and "na minusie" in out[-1], out
 print("test_komendy (test planu): OK")
+assert komendy.odpowiedz("szansa", ()) and "Szansa na zysk" in out[-1] and "Sygnały ostrzegawcze" in out[-1], out
+assert komendy.z_pytania("kiedy zysk na etf?") == "szansa"
+print("test_komendy (szansa): OK")
 import paper
 paper.SPOKOJNIE = os.path.join(tempfile.mkdtemp(), "s.json")
 assert paper.spokojnie() and paper.wyciszone()   # calm mode is on by default

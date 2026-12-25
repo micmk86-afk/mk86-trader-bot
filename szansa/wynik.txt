@@ -1,0 +1,23 @@
+Zegar zysku, S&P 500 od 1985-01 (bez dywidend):
+    1 mies.: zysk w 64% okresów, najgorzej -21.8%
+    3 mies.: zysk w 70% okresów, najgorzej -30.2%
+   12 mies.: zysk w 80% okresów, najgorzej -44.8%
+   24 mies.: zysk w 86% okresów, najgorzej -47.7%
+   36 mies.: zysk w 85% okresów, najgorzej -43.4%
+   60 mies.: zysk w 81% okresów, najgorzej -35.8%
+  120 mies.: zysk w 93% okresów, najgorzej -40.6%
+Zegar zysku, plan IKE w zł od 2008:
+    1 mies.: zysk w 57% okresów, najgorzej -3.8%
+    3 mies.: zysk w 64% okresów, najgorzej -8.6%
+   12 mies.: zysk w 86% okresów, najgorzej -7.9%
+   24 mies.: zysk w 94% okresów, najgorzej -4.8%
+   36 mies.: zysk w 100% okresów, najgorzej +1.8%
+   60 mies.: zysk w 100% okresów, najgorzej +17.2%
+  120 mies.: zysk w 100% okresów, najgorzej +48.0%
+Sygnały (strata w 12 mies.: szansa z sygnałem / bez / różnica, połowy, przedział 99%):
+  cena poniżej średniej z 10 miesięcy     29% /  18% / +11.0 pkt  (+16.6, +4.6)  [-17.1; +40.0]  nie
+  spadek w ostatnich 12 miesiącach        29% /  18% / +10.3 pkt  (+21.4, -1.6)  [-20.1; +44.4]  nie
+  odwrócona krzywa rentowności            20% /  20% /  +0.6 pkt  (+63.8, -9.2)  [-24.6; +47.9]  nie
+  VIX powyżej 30                          12% /  20% /  -8.2 pkt  (-4.7, -8.4)  [-25.4; +12.0]  nie
+  cena >125% średniej z 5 lat             21% /  18% /  +3.0 pkt  (-3.8, +10.2)  [-17.4; +28.7]  nie
+Bez żadnego sygnału strata po 12 mies. zdarzała się w 20% okresów.

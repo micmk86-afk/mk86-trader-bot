@@ -1,0 +1,200 @@
+{
+ "zegar_spx": {
+  "1": {
+   "okresow": 503,
+   "zysk_proc": 64,
+   "najgorszy": -21.8,
+   "sredni": 0.8
+  },
+  "3": {
+   "okresow": 501,
+   "zysk_proc": 70,
+   "najgorszy": -30.2,
+   "sredni": 2.5
+  },
+  "12": {
+   "okresow": 492,
+   "zysk_proc": 80,
+   "najgorszy": -44.8,
+   "sredni": 10.6
+  },
+  "24": {
+   "okresow": 480,
+   "zysk_proc": 86,
+   "najgorszy": -47.7,
+   "sredni": 21.6
+  },
+  "36": {
+   "okresow": 468,
+   "zysk_proc": 85,
+   "najgorszy": -43.4,
+   "sredni": 33.0
+  },
+  "60": {
+   "okresow": 444,
+   "zysk_proc": 81,
+   "najgorszy": -35.8,
+   "sredni": 58.8
+  },
+  "120": {
+   "okresow": 384,
+   "zysk_proc": 93,
+   "najgorszy": -40.6,
+   "sredni": 141.6
+  }
+ },
+ "zegar_plan": {
+  "1": {
+   "okresow": 225,
+   "zysk_proc": 57,
+   "najgorszy": -3.8,
+   "sredni": 0.6
+  },
+  "3": {
+   "okresow": 223,
+   "zysk_proc": 64,
+   "najgorszy": -8.6,
+   "sredni": 1.7
+  },
+  "12": {
+   "okresow": 214,
+   "zysk_proc": 86,
+   "najgorszy": -7.9,
+   "sredni": 6.6
+  },
+  "24": {
+   "okresow": 202,
+   "zysk_proc": 94,
+   "najgorszy": -4.8,
+   "sredni": 12.6
+  },
+  "36": {
+   "okresow": 190,
+   "zysk_proc": 100,
+   "najgorszy": 1.8,
+   "sredni": 18.7
+  },
+  "60": {
+   "okresow": 166,
+   "zysk_proc": 100,
+   "najgorszy": 17.2,
+   "sredni": 31.8
+  },
+  "120": {
+   "okresow": 106,
+   "zysk_proc": 100,
+   "najgorszy": 48.0,
+   "sredni": 70.7
+  }
+ },
+ "sygnaly": {
+  "trend": {
+   "nazwa": "cena poniżej średniej z 10 miesięcy",
+   "miesiecy": 482,
+   "z_sygnalem": 29,
+   "bez": 18,
+   "roznica": 11.0,
+   "polowy": [
+    16.6,
+    4.6
+   ],
+   "przedzial": [
+    -17.1,
+    40.0
+   ],
+   "ile_razy_proc": 23,
+   "zaliczony": false
+  },
+  "momentum": {
+   "nazwa": "spadek w ostatnich 12 miesiącach",
+   "miesiecy": 480,
+   "z_sygnalem": 29,
+   "bez": 19,
+   "roznica": 10.3,
+   "polowy": [
+    21.4,
+    -1.6
+   ],
+   "przedzial": [
+    -20.1,
+    44.4
+   ],
+   "ile_razy_proc": 21,
+   "zaliczony": false
+  },
+  "krzywa": {
+   "nazwa": "odwrócona krzywa rentowności",
+   "miesiecy": 492,
+   "z_sygnalem": 21,
+   "bez": 20,
+   "roznica": 0.6,
+   "polowy": [
+    63.8,
+    -9.2
+   ],
+   "przedzial": [
+    -24.6,
+    47.9
+   ],
+   "ile_razy_proc": 10,
+   "zaliczony": false
+  },
+  "vix": {
+   "nazwa": "VIX powyżej 30",
+   "miesiecy": 432,
+   "z_sygnalem": 12,
+   "bez": 20,
+   "roznica": -8.2,
+   "polowy": [
+    -4.7,
+    -8.4
+   ],
+   "przedzial": [
+    -25.4,
+    12.0
+   ],
+   "ile_razy_proc": 8,
+   "zaliczony": false
+  },
+  "wycena": {
+   "nazwa": "cena >125% średniej z 5 lat",
+   "miesiecy": 432,
+   "z_sygnalem": 21,
+   "bez": 18,
+   "roznica": 3.0,
+   "polowy": [
+    -3.8,
+    10.2
+   ],
+   "przedzial": [
+    -17.4,
+    28.7
+   ],
+   "ile_razy_proc": 47,
+   "zaliczony": false
+  }
+ },
+ "dzis": {
+  "trend": {
+   "miesiac": "2026-12",
+   "wlaczony": false
+  },
+  "momentum": {
+   "miesiac": "2026-12",
+   "wlaczony": false
+  },
+  "krzywa": {
+   "miesiac": "2026-12",
+   "wlaczony": false
+  },
+  "vix": {
+   "miesiac": "2026-12",
+   "wlaczony": false
+  },
+  "wycena": {
+   "miesiac": "2026-12",
+   "wlaczony": true
+  }
+ },
+ "baza_strata_12m": 20
+}
