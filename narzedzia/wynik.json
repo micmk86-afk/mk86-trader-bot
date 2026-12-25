@@ -1,0 +1,50 @@
+{
+ "sezon_2000_2012": 2.84,
+ "sezon_2013_2025": -0.23,
+ "dolna_2013_2025": -5.27,
+ "lata_na_plus_2013_2025": 69,
+ "spolki_srednio": {
+  "Stanley Black & Decker (DeWalt)": -2.7,
+  "Techtronic (Milwaukee, Ryobi)": 4.06,
+  "Makita": 4.25,
+  "Snap-on": -0.38
+ },
+ "zaliczony": false,
+ "opis_od_2015": {
+  "Stanley Black & Decker (DeWalt)": {
+   "rocznie_od_2015": 3.2,
+   "maks_spadek": -71,
+   "pod_szczytem": -44
+  },
+  "Techtronic (Milwaukee, Ryobi)": {
+   "rocznie_od_2015": 17.2,
+   "maks_spadek": -59,
+   "pod_szczytem": -12
+  },
+  "Makita": {
+   "rocznie_od_2015": 7.7,
+   "maks_spadek": -62,
+   "pod_szczytem": -16
+  },
+  "Snap-on": {
+   "rocznie_od_2015": 10.8,
+   "maks_spadek": -47,
+   "pod_szczytem": -15
+  },
+  "S&P 500": {
+   "rocznie_od_2015": 11.3,
+   "maks_spadek": -34,
+   "pod_szczytem": -5
+  },
+  "Hang Seng": {
+   "rocznie_od_2015": -0.4,
+   "maks_spadek": -56,
+   "pod_szczytem": -32
+  },
+  "Nikkei": {
+   "rocznie_od_2015": 11.0,
+   "maks_spadek": -32,
+   "pod_szczytem": -16
+  }
+ }
+}

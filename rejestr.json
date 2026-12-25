@@ -411,5 +411,13 @@
   "wynik": "nie",
   "plik": "premiery/WYNIKI.md",
   "wniosek": "Średnio +1,8 pkt, mediana −0,4, na plusie 47%; Tesla −0,9."
+ },
+ {
+  "data": "2026-12-25",
+  "co": "Elektronarzędzia (SWK, TTI, Makita, Snap-on): sezon luty–czerwiec",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "narzedzia/WYNIKI.md",
+  "wniosek": "2000–2012 +2,8, 2013–2025 −0,2 pkt; od 2015 tylko Techtronic pobił S&P 500."
  }
 ]
