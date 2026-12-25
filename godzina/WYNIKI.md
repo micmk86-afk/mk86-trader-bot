@@ -56,3 +56,7 @@ prawdziwym ETFBTBSP: 2023 +13,5% wobec +11,3%, 2024 +2,9% wobec +3,1%, 2025 +8,3
 **Uczciwa aktualizacja D:** z bardziej realistycznymi (polskimi) obligacjami zapas przy 25% akcji jest cieńszy – ok. 4% szans na
 przekroczenie limitu w 5 lat (nadal poniżej przyjętych 5%). Kto chce większego zapasu: 20% akcji (1,4%) kosztem ok. 400 zł mediany.
 Decyzja właściciela; podział bez zmian.
+**K. Plan dokładnie tak, jak prowadzi go bot** (wpłata dzielona proporcjonalnie do braków, bez sprzedaży; polskie obligacje z rentowności,
+ETFBCASH na stopie NBP): 0% okien ponad 10%, największy spadek −9,3%, mediana 34 345 zł; ale **30,8% okien ze spadkiem ponad 9%**
+(okna z krachem 2008). Przy kryzysie jak 2008 plan dochodzi blisko limitu 10% – alarm bota przy 7% jest więc potrzebny i na miejscu.
+(Uproszczenie „cała wpłata do jednego funduszu” dawało −10,0%; bot dzieli proporcjonalnie, więc to nie dotyczy planu.)
