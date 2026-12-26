@@ -691,5 +691,13 @@
   "wynik": "opis",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "0% okien >10%, ale spadek −9,3%; szansa przekroczenia przy 25% akcji 4,3% (z IEF 2%), przy 20% 1,4%."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Podział części bezpiecznej ETFBTBSP/ETFBCASH (15–65%)",
+  "prob": 6,
+  "wynik": "opis",
+  "plik": "godzina/WYNIKI.md",
+  "wniosek": "Reguła wybiera obecne 35/40; od 45% obligacji przekroczenia limitu; 25/50 daje większy zapas za ok. 120 zł mediany."
  }
 ]

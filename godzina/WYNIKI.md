@@ -60,3 +60,14 @@ Decyzja właściciela; podział bez zmian.
 ETFBCASH na stopie NBP): 0% okien ponad 10%, największy spadek −9,3%, mediana 34 345 zł; ale **30,8% okien ze spadkiem ponad 9%**
 (okna z krachem 2008). Przy kryzysie jak 2008 plan dochodzi blisko limitu 10% – alarm bota przy 7% jest więc potrzebny i na miejscu.
 (Uproszczenie „cała wpłata do jednego funduszu” dawało −10,0%; bot dzieli proporcjonalnie, więc to nie dotyczy planu.)
+**L. Podział części bezpiecznej (akcje 25%, wpłaty jak bot, polskie obligacje):**
+| ETFBTBSP / ETFBCASH | historia: okna > 10% | historia: największy spadek | 5 000 ścieżek: szansa > 10% | mediana (ścieżki) |
+|---|---|---|---|---|
+| 15 / 60 | 0% | −8,1% | 1,9% | 34 383 zł |
+| 25 / 50 | 0% | −8,0% | 2,5% | 34 504 zł |
+| **35 / 40 (obecnie)** | 0% | −9,3% | 4,3% | 34 622 zł |
+| 45 / 30 | 32,0% | −11,5% | 7,2% | 34 738 zł |
+| 55 / 20 | 32,6% | −13,8% | 11,3% | 34 864 zł |
+**Według reguły wybór = 35/40, czyli obecny podział.** Więcej obligacji dodaje ok. 120 zł mediany na każde 10 pkt, ale od 45% plan
+przekracza limit (polskie obligacje traciły razem z akcjami, np. 2022). Kto chce większego zapasu przy prawie tym samym wyniku:
+25/50 (2,5% szans, −120 zł mediany). Decyzja właściciela; podział bez zmian.

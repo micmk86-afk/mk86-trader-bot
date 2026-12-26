@@ -1,0 +1,45 @@
+{
+ "15": {
+  "historia_okien_ponad_10proc": 0.0,
+  "historia_najwiekszy_spadek_proc": -8.1,
+  "sciezki_szansa_ponad_10proc": 1.9,
+  "sciezki_mediana_zl": 34383,
+  "historia_mediana_zl": 34032
+ },
+ "25": {
+  "historia_okien_ponad_10proc": 0.0,
+  "historia_najwiekszy_spadek_proc": -8.0,
+  "sciezki_szansa_ponad_10proc": 2.5,
+  "sciezki_mediana_zl": 34504,
+  "historia_mediana_zl": 34172
+ },
+ "35": {
+  "historia_okien_ponad_10proc": 0.0,
+  "historia_najwiekszy_spadek_proc": -9.3,
+  "sciezki_szansa_ponad_10proc": 4.3,
+  "sciezki_mediana_zl": 34622,
+  "historia_mediana_zl": 34345
+ },
+ "45": {
+  "historia_okien_ponad_10proc": 32.0,
+  "historia_najwiekszy_spadek_proc": -11.5,
+  "sciezki_szansa_ponad_10proc": 7.2,
+  "sciezki_mediana_zl": 34738,
+  "historia_mediana_zl": 34385
+ },
+ "55": {
+  "historia_okien_ponad_10proc": 32.6,
+  "historia_najwiekszy_spadek_proc": -13.8,
+  "sciezki_szansa_ponad_10proc": 11.3,
+  "sciezki_mediana_zl": 34864,
+  "historia_mediana_zl": 34583
+ },
+ "65": {
+  "historia_okien_ponad_10proc": 33.1,
+  "historia_najwiekszy_spadek_proc": -16.0,
+  "sciezki_szansa_ponad_10proc": 17.7,
+  "sciezki_mediana_zl": 35008,
+  "historia_mediana_zl": 34904
+ },
+ "wybor_ETFBTBSP_proc": 35
+}
