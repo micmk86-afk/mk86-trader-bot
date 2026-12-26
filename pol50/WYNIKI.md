@@ -93,3 +93,7 @@ też miejsca, gdzie błąd przeżywalności jest największy (spółki, które z
 ## P7. Dokupowanie w spadku przy planie 500 zł/mies. (26.12.2026, dopisek 4) – ❌
 Mediana wartości po 10 latach (wpłacone 60 000): S&P 500 od 1927 – A 89 970, B 88 411, C 79 729; WIG – A 84 693, B 84 294, C 82 909; Nikkei – A 89 064, B 87 122, C 79 941.
 Trzymanie gotówki „na krach” było gorsze niż wpłacanie wszystkiego od razu na wszystkich 3 rynkach (B lepszy od A tylko w 34–53% okien). Czekająca gotówka traci więcej, niż zyskuje się na tańszym kupnie.
+
+## P9. Spółki USA po −50%: z zyskiem czy ze stratą (26.12.2026, dopisek 5) – ❌
+Z zyskiem netto przed sygnałem: 16 sygnałów, 75% na plus po 3 latach, ale mediana przewagi nad dowolnym dniem **−35,7 pkt** (kupno w dowolnym dniu dawało więcej).
+Ze stratą: tylko 3 sygnały (100% na plus, +130 pkt) – za mało, żeby cokolwiek wnioskować. Zysk spółki nie poprawia kupna po krachu kursu.

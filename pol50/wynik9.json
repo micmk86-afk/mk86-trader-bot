@@ -1,0 +1,153 @@
+{
+ "brak_danych": [
+  "WBA"
+ ],
+ "z_zyskiem": {
+  "sygnalow": 16,
+  "proc_na_plus": 75.0,
+  "mediana_przewagi_pkt": -35.7,
+  "lista": [
+   {
+    "spolka": "AMZN",
+    "data": "2022-11-02",
+    "zysk_netto_mln": 33364,
+    "po_3_latach_proc": 165.3,
+    "przewaga_pkt": 25.8
+   },
+   {
+    "spolka": "NVDA",
+    "data": "2018-12-17",
+    "zysk_netto_mln": 3047,
+    "po_3_latach_proc": 695.9,
+    "przewaga_pkt": 444.8
+   },
+   {
+    "spolka": "NVDA",
+    "data": "2022-05-11",
+    "zysk_netto_mln": 9752,
+    "po_3_latach_proc": 715.5,
+    "przewaga_pkt": 464.4
+   },
+   {
+    "spolka": "META",
+    "data": "2022-03-07",
+    "zysk_netto_mln": 39370,
+    "po_3_latach_proc": 231.7,
+    "przewaga_pkt": 109.9
+   },
+   {
+    "spolka": "TSLA",
+    "data": "2022-11-07",
+    "zysk_netto_mln": 5519,
+    "po_3_latach_proc": 118.5,
+    "przewaga_pkt": -271.9
+   },
+   {
+    "spolka": "NFLX",
+    "data": "2011-09-19",
+    "zysk_netto_mln": 161,
+    "po_3_latach_proc": 208.0,
+    "przewaga_pkt": 13.0
+   },
+   {
+    "spolka": "NFLX",
+    "data": "2022-03-08",
+    "zysk_netto_mln": 5116,
+    "po_3_latach_proc": 160.5,
+    "przewaga_pkt": -34.6
+   },
+   {
+    "spolka": "INTC",
+    "data": "2022-08-30",
+    "zysk_netto_mln": 19868,
+    "po_3_latach_proc": -20.2,
+    "przewaga_pkt": -89.5
+   },
+   {
+    "spolka": "F",
+    "data": "2022-05-12",
+    "zysk_netto_mln": 7373,
+    "po_3_latach_proc": 9.2,
+    "przewaga_pkt": -43.6
+   },
+   {
+    "spolka": "PYPL",
+    "data": "2022-02-02",
+    "zysk_netto_mln": 4202,
+    "po_3_latach_proc": -41.7,
+    "przewaga_pkt": -97.0
+   },
+   {
+    "spolka": "BABA",
+    "data": "2015-09-25",
+    "zysk_netto_mln": 24261,
+    "po_3_latach_proc": 179.2,
+    "przewaga_pkt": 150.7
+   },
+   {
+    "spolka": "BABA",
+    "data": "2021-08-20",
+    "zysk_netto_mln": 150578,
+    "po_3_latach_proc": -44.0,
+    "przewaga_pkt": -72.5
+   },
+   {
+    "spolka": "CCL",
+    "data": "2020-02-27",
+    "zysk_netto_mln": 2990,
+    "po_3_latach_proc": -66.7,
+    "przewaga_pkt": -110.3
+   },
+   {
+    "spolka": "PFE",
+    "data": "2023-12-13",
+    "zysk_netto_mln": 31372,
+    "po_3_latach_proc": 17.4,
+    "przewaga_pkt": -34.1
+   },
+   {
+    "spolka": "DIS",
+    "data": "2022-06-10",
+    "zysk_netto_mln": 1995,
+    "po_3_latach_proc": 20.3,
+    "przewaga_pkt": -43.9
+   },
+   {
+    "spolka": "AMD",
+    "data": "2022-06-28",
+    "zysk_netto_mln": 3162,
+    "po_3_latach_proc": 70.7,
+    "przewaga_pkt": -36.8
+   }
+  ]
+ },
+ "ze_strata": {
+  "sygnalow": 3,
+  "proc_na_plus": 100.0,
+  "mediana_przewagi_pkt": 130.1,
+  "lista": [
+   {
+    "spolka": "TSLA",
+    "data": "2019-05-24",
+    "zysk_netto_mln": -976,
+    "po_3_latach_proc": 1547.6,
+    "przewaga_pkt": 1157.2
+   },
+   {
+    "spolka": "TSLA",
+    "data": "2020-03-16",
+    "zysk_netto_mln": -862,
+    "po_3_latach_proc": 520.6,
+    "przewaga_pkt": 130.1
+   },
+   {
+    "spolka": "BA",
+    "data": "2020-03-11",
+    "zysk_netto_mln": -636,
+    "po_3_latach_proc": 7.6,
+    "przewaga_pkt": -63.6
+   }
+  ]
+ },
+ "zaliczony": false
+}

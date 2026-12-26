@@ -867,5 +867,13 @@
   "wynik": "tak formalnie (spadek ≤ połowy, krótsze odrabianie 3/3); kontrola: to mniejsze ryzyko, nie przewaga, kosztuje 3-4 pkt zysku rocznego",
   "plik": "odrabianie/WYNIKI.md",
   "wniosek": "Schemat działa jako ochrona także poza USA."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P9: spółki USA po -50% z zyskiem netto (SEC) vs ze stratą, 3 lata",
+  "prob": 1,
+  "wynik": "nie (z zyskiem 75% na plus, ale przewaga -35,7 pkt; ze stratą 3 sygnały)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Dodatni zysk netto nie robi z krachu okazji."
  }
 ]
