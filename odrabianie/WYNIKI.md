@@ -15,3 +15,12 @@ Przywracanie zmniejsza spadek, ale nie zawsze daje więcej pieniędzy 2 lata po 
 USD: 100% akcji −58% / −41% / −27%; 60/40 −35% / −23% / −16%; 25/75 −21% / −13% / −9%.
 PLN: 25/75 z obligacjami **w dolarach** wypada gorzej niż 60/40 (−37% / −24% / −17%) – bo 75% portfela niesie ryzyko kursu dolara.
 To potwierdza wybór z IKE: bezpieczna część w **złotych** (ETFBTBSP, ETFBCASH), akcje w walucie (VWCE).
+
+## R5. Schemat 25/75 poza USA (26.12.2026) – ✅ formalnie, z zastrzeżeniem
+| rynek | największy spadek 25/75 / 100% akcji | najdłuższe odrabianie (mies.) 25/75 / 100% | zysk roczny 25/75 / 100% |
+|---|---|---|---|
+| Japonia od 1990 | 20,9% / 79,6% | 203 / 409 | 1,5% / 1,3% |
+| Niemcy od 1990 | 17,7% / 68,3% | 62 / 87 | 4,5% / 7,5% |
+| GPW od 1991 | 16,0% / 69,5% | 25 / 167 | 11,4% / 15,4% |
+**Kontrola po fakcie:** mniejszy spadek wynika wprost z mniejszej części w akcjach – to nie przewaga, tylko świadomy wybór mniejszego ryzyka za cenę 3–4 pkt
+niższego zysku rocznego (poza Japonią). Bezpieczna część liczona jako lokata o stałej stopie; prawdziwe obligacje długie traciły w 2022 (krach_pl/WYNIKI.md), więc wynik jest nieco zbyt ładny.

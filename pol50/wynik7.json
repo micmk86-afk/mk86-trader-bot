@@ -1,0 +1,39 @@
+{
+ "^GSPC": {
+  "okien": 1069,
+  "mediana_konca_zl": {
+   "A": 89970,
+   "B": 88411,
+   "C": 79729
+  },
+  "proc_okien_lepszych_od_A": {
+   "B": 33.7,
+   "C": 36.1
+  }
+ },
+ "WIG": {
+  "okien": 309,
+  "mediana_konca_zl": {
+   "A": 84693,
+   "B": 84294,
+   "C": 82909
+  },
+  "proc_okien_lepszych_od_A": {
+   "B": 53.4,
+   "C": 43.7
+  }
+ },
+ "^N225": {
+  "okien": 624,
+  "mediana_konca_zl": {
+   "A": 89064,
+   "B": 87122,
+   "C": 79941
+  },
+  "proc_okien_lepszych_od_A": {
+   "B": 41.8,
+   "C": 41.0
+  }
+ },
+ "zaliczony": false
+}

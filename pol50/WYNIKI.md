@@ -89,3 +89,7 @@ też miejsca, gdzie błąd przeżywalności jest największy (spółki, które z
 - wejść: nie ma progu, który regularnie daje więcej niż zwykły zakup; im głębszy spadek, tym dłużej się czeka i tym częściej pojedyncza spółka nie wraca;
 - czekać: na szerokim indeksie po −20% typowo 1,5 roku, po −40–50% ok. 4–5 lat (Japonia: 34 lata); na spółce – ryzyko, że nie wróci nigdy (10–50%);
 - sprzedać: realizacja zysku przy +10…+90% zawsze przegrywała z trzymaniem – lepiej trzymać szeroki rynek, a ryzyko kontrolować podziałem.
+
+## P7. Dokupowanie w spadku przy planie 500 zł/mies. (26.12.2026, dopisek 4) – ❌
+Mediana wartości po 10 latach (wpłacone 60 000): S&P 500 od 1927 – A 89 970, B 88 411, C 79 729; WIG – A 84 693, B 84 294, C 82 909; Nikkei – A 89 064, B 87 122, C 79 941.
+Trzymanie gotówki „na krach” było gorsze niż wpłacanie wszystkiego od razu na wszystkich 3 rynkach (B lepszy od A tylko w 34–53% okien). Czekająca gotówka traci więcej, niż zyskuje się na tańszym kupnie.

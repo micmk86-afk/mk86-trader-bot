@@ -1,0 +1,33 @@
+{
+ "^N225": {
+  "od": "1990-01",
+  "spadek_25_75_proc": 20.9,
+  "spadek_100_proc": 79.6,
+  "najdluzsze_odrabianie_mies_25_75": 203,
+  "najdluzsze_odrabianie_mies_100": 409,
+  "ok": true,
+  "zysk_roczny_proc_25": 1.5,
+  "zysk_roczny_proc_100": 1.3
+ },
+ "^GDAXI": {
+  "od": "1990-01",
+  "spadek_25_75_proc": 17.7,
+  "spadek_100_proc": 68.3,
+  "najdluzsze_odrabianie_mies_25_75": 62,
+  "najdluzsze_odrabianie_mies_100": 87,
+  "ok": true,
+  "zysk_roczny_proc_25": 4.5,
+  "zysk_roczny_proc_100": 7.5
+ },
+ "WIG": {
+  "od": "1991-04",
+  "spadek_25_75_proc": 16.0,
+  "spadek_100_proc": 69.5,
+  "najdluzsze_odrabianie_mies_25_75": 25,
+  "najdluzsze_odrabianie_mies_100": 167,
+  "ok": true,
+  "zysk_roczny_proc_25": 11.4,
+  "zysk_roczny_proc_100": 15.4
+ },
+ "zaliczony": true
+}

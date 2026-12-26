@@ -851,5 +851,21 @@
   "wynik": "nie (0/6 po kontroli; F3 formalnie tak, kontrola: tylko Nasdaq; F1 20/30 p=0,049)",
   "plik": "youtube/WYNIKI.md",
   "wniosek": "Najlepszy jest odwrót do średniej, ale za słaby; przerwa po 3 stratach szkodzi strategii."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P7: rezerwa gotówki i dokupowanie w spadku ≥20/30/40% przy planie 500 zł/mies. (S&P od 1927, WIG, Nikkei)",
+  "prob": 2,
+  "wynik": "nie (A najlepszy na 3/3)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Wpłacać od razu; czekająca gotówka kosztuje więcej, niż daje tańsze kupno."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "R5: 25/75 z kwartalnym przywracaniem w Japonii, Niemczech, na GPW",
+  "prob": 1,
+  "wynik": "tak formalnie (spadek ≤ połowy, krótsze odrabianie 3/3); kontrola: to mniejsze ryzyko, nie przewaga, kosztuje 3-4 pkt zysku rocznego",
+  "plik": "odrabianie/WYNIKI.md",
+  "wniosek": "Schemat działa jako ochrona także poza USA."
  }
 ]

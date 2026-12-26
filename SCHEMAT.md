@@ -8,3 +8,6 @@ Nie znalazłem schematu, który przewiduje dno, szczyt albo krach z datą. Znala
 | 4. Po odbiciu | trzymać, nie sprzedawać „na zysku” | sprzedaż przy +10…+90% przegrała 138 z 138 razy (pol50 P10); rok po +50% od dołka na plus 61–73% (P2) |
 | Czego nie robić | kupować pojedynczej spółki „bo spadła 50%”; grać na spadek; odwracać pozycję | dalszy spadek 29–42%, 15–50% nie wraca (P1/P10); gra na spadek 0 z 5 (odwrot) |
 Słaby punkt schematu: krach, w którym spadają akcje i obligacje naraz (2022) – wtedy odrabianie trwa dłużej (868 sesji przy 25/75 w USD).
+
+**Sprawdzenie poza USA (R5, 26.12.2026):** w Japonii, Niemczech i na GPW schemat 25/75 też miał spadek ≤ 1/4 spadku samych akcji i krótsze odrabianie
+(GPW: 25 zamiast 167 miesięcy), kosztem 3–4 pkt mniejszego zysku rocznego. Ochrona działa, ale nie jest darmowa.
