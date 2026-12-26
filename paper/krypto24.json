@@ -1,5 +1,11 @@
 {
- "doby": {},
+ "doby": {
+  "2026-12-26": {
+   "transakcje": [],
+   "wynik_usd": 0,
+   "otwarte": {}
+  }
+ },
  "wyslane": [],
  "razem_usd": 0,
  "transakcji_razem": 0
