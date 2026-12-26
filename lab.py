@@ -34,6 +34,7 @@ RYNKI = {
 KOSZTY = {"krypto": (0.001, 0.0015), "akcje USA": (0.0005, 0.0005), "ETF USA": (0.0005, 0.0003),
           "ETF Europa": (0.001, 0.0005), "GPW": (0.002, 0.001)}
 FIN_DZIEN = 0.00025
+KOSZT_WALUTY = 0.005        # XTB currency conversion per side, buying USD/EUR instruments from a PLN account (since 26.12.2026)
 KOSZT_OPCJI = 0.04          # round trip, share of the premium
 NOMINAL = 1000.0
 
@@ -197,8 +198,8 @@ def instrumenty(t, rynek, dzienne, horyzont):
     kup, cfd = KOSZTY[rynek]
     dni = (t["do"] - t["od"]) / 86400
     wyn = {}
-    if t["k"] == 1:
-        wyn["kupno"] = t["ruch"] - 2 * kup
+    if t["k"] == 1:   # PLN account at XTB: 0.5% currency conversion each way on foreign instruments
+        wyn["kupno"] = t["ruch"] - 2 * kup - (2 * KOSZT_WALUTY if RYNKI[rynek][0] != "PLN" else 0)
     wyn["CFD"] = t["ruch"] - 2 * cfd - FIN_DZIEN * dni
     sigma = zmiennosc(dzienne, t["od"], rynek)
     T = (30 if horyzont != "godzinowe" else 7) / 365
@@ -344,7 +345,9 @@ def grupuj(rek, klucz):
     for k, xs in sorted(g.items()):
         w = [x["wynik_proc"] for x in xs]
         out[k] = {"transakcji": len(xs), "zysk": sum(x > 0 for x in w), "strata": sum(x <= 0 for x in w),
-                  "srednio_proc": round(st.fmean(w), 3), "t": round(st.fmean(w) / (st.stdev(w) / math.sqrt(len(w))), 2) if len(w) > 2 and st.stdev(w) > 0 else None,
+                  "srednio_proc": round(st.fmean(w), 3),
+                  "przedzial": [round(st.fmean(w) - 1.96 * st.stdev(w) / math.sqrt(len(w)), 3), round(st.fmean(w) + 1.96 * st.stdev(w) / math.sqrt(len(w)), 3)] if len(w) > 2 else None,
+                  "t": round(st.fmean(w) / (st.stdev(w) / math.sqrt(len(w))), 2) if len(w) > 2 and st.stdev(w) > 0 else None,
                   "strata_w_zysk": sum(x["strata_w_zysk"] for x in xs),
                   "suma": {wal: round(sum(x["wynik"] for x in xs if x["waluta"] == wal), 2) for wal in ("USD", "EUR", "PLN")
                            if any(x["waluta"] == wal for x in xs)}}
@@ -382,12 +385,14 @@ def pewnosc(t):
 
 
 def tabela(tytul, g, nazwa_klucza):
-    lin = ["### " + tytul, "| %s | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |" % nazwa_klucza,
-           "|---|---|---|---|---|---|---|---|"]
+    lin = ["### " + tytul, "| %s | transakcji | zysk / strata | średnio | przedział 95%% | t | pewność zysku | strata→zysk | suma |" % nazwa_klucza,
+           "|---|---|---|---|---|---|---|---|---|"]
     for k, v in g.items():
         k = " · ".join(k) if isinstance(k, tuple) else k
         p = pewnosc(v["t"])
-        lin.append("| %s | %d | %d / %d | %+.3f%% | %s | %s | %d | %s |" % (k, v["transakcji"], v["zysk"], v["strata"], v["srednio_proc"],
+        pr = v.get("przedzial")
+        lin.append("| %s | %d | %d / %d | %+.3f%% | %s | %s | %s | %d | %s |" % (k, v["transakcji"], v["zysk"], v["strata"], v["srednio_proc"],
+                   ("%+.2f…%+.2f%%" % tuple(pr)).replace(".", ",") if pr else "–",
                    v["t"] if v["t"] is not None else "–", ("–" if p is None else ">99%" if p > 0.99 else "<1%" if p < 0.01 else "%.0f%%" % (100 * p)), v["strata_w_zysk"],
                    ", ".join("%+.0f %s" % (s, w) for w, s in v["suma"].items())))
     return "\n".join(lin)
@@ -397,7 +402,7 @@ def raport(rek, dl, tytul):
     werdykt, _ = ocena_pomyslow(rek) if rek else ({}, {})
     zysk = sum(r["wynik"] > 0 for r in rek)
     lin = ["# " + tytul, "",
-           "Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN), bez przewalutowania.",
+           "Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.",
            "Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.",
            "„Pewność zysku” = przybliżona szansa, że pomysł naprawdę zarabia po kosztach (z t). Przy wielu pomysłach kilka wygląda pewnie przypadkiem.", "",
            "**Transakcji zamkniętych: %d, na zysk: %d, na stratę: %d; pozycji, które były na minusie i zamknęły się na plusie: %d.**"
@@ -528,6 +533,11 @@ def live():
     open(os.path.join(KAT, "STATYSTYKI.md"), "w").write(raport(rek, dl, "Laboratorium na papierze: stan na %s" % teraz.strftime("%Y-%m-%d %H:%M UTC")))
     open(os.path.join(KAT, "IKE_PAPIER.md"), "w").write(ike_papier(teraz))
     open(os.path.join(KAT, "NASTROJE.md"), "w").write(nastroje())
+    try:   # chart reading with logged forecasts, once a day (scored after a year)
+        import wykresy
+        wykresy.dzienny(KAT, teraz)
+    except Exception as e:
+        print("wykresy:", type(e).__name__)
     if teraz >= KONIEC and not os.path.exists(os.path.join(KAT, "PODSUMOWANIE.md")):
         open(os.path.join(KAT, "PODSUMOWANIE.md"), "w").write(raport(rek, dl, "Laboratorium: podsumowanie 26.12.2026 – 29.01.2027"))
 

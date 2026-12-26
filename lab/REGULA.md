@@ -32,3 +32,10 @@ odświeżane co 15 minut), na koniec lab/PODSUMOWANIE.md 29.01.2027. Pomysł „
   40% ETFBCASH, przewalutowanie 0,5%; wynik, największy spadek, porównanie z prawdziwym kontem w bocie (lab/IKE_PAPIER.md).
 - **Nastroje (lab/NASTROJE.md):** transakcje ORB na papierze (paper/ledger.json) z nastrojem „pozytywny” a pozostałe; wynik w R.
   Ocena dopiero przy co najmniej 100 transakcjach w każdej grupie: nastrój pomaga, gdy różnica > 0 i t > 2.
+
+## Ulepszenia 26.12.2026 (zapisane przed wdrożeniem)
+1. **Przedział 95%** przy każdym średnim wyniku w raportach (średnia ± 1,96 × błąd standardowy) – widać, co pewne, a co przypadkowe.
+2. **Przewalutowanie XTB 0,5% na stronę** przy „kupnie” instrumentów w USD i EUR (konto w złotych). CFD bez zmian (przeliczany tylko wynik).
+   Od tej chwili wyniki „kupna” na rynkach zagranicznych są niższe o ok. 1 pkt na transakcję – to realny koszt, nie pogorszenie pomysłu.
+3. **Odczyt wykresów z zapisem prognoz** (wykresy.py, raz dziennie): dla 8 rynków stan wykresu i historyczna szansa „wyżej za rok” w podobnym stanie;
+   każda prognoza zapisana z datą w lab/wykresy_prognozy.json i oceniana po roku (trafność i wynik Briera wobec samej szansy bazowej).

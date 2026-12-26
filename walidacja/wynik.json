@@ -1,0 +1,75 @@
+{
+ "trening_1990_2009": {
+  "0.1": 0.505,
+  "0.12": 0.502,
+  "0.15": 0.483,
+  "0.18": 0.461,
+  "0.2": 0.449,
+  "0.25": 0.422
+ },
+ "wybrany_cel": 0.1,
+ "test_2010_2026": {
+  "^GSPC": {
+   "strategia_zysk_na_ryzyko": 0.7,
+   "trzymanie": 0.675,
+   "strategia_spadek": -15.0,
+   "trzymanie_spadek": -33.9
+  },
+  "^IXIC": {
+   "strategia_zysk_na_ryzyko": 0.786,
+   "trzymanie": 0.729,
+   "strategia_spadek": -16.7,
+   "trzymanie_spadek": -36.4
+  },
+  "^GDAXI": {
+   "strategia_zysk_na_ryzyko": 0.342,
+   "trzymanie": 0.462,
+   "strategia_spadek": -25.8,
+   "trzymanie_spadek": -38.8
+  },
+  "^FTSE": {
+   "strategia_zysk_na_ryzyko": 0.1,
+   "trzymanie": 0.264,
+   "strategia_spadek": -28.7,
+   "trzymanie_spadek": -36.6
+  },
+  "^N225": {
+   "strategia_zysk_na_ryzyko": 0.457,
+   "trzymanie": 0.506,
+   "strategia_spadek": -21.1,
+   "trzymanie_spadek": -31.8
+  },
+  "^HSI": {
+   "strategia_zysk_na_ryzyko": 0.015,
+   "trzymanie": 0.01,
+   "strategia_spadek": -40.9,
+   "trzymanie_spadek": -55.7
+  },
+  "^BVSP": {
+   "strategia_zysk_na_ryzyko": 0.267,
+   "trzymanie": 0.228,
+   "strategia_spadek": -36.9,
+   "trzymanie_spadek": -48.6
+  },
+  "^KS11": {
+   "strategia_zysk_na_ryzyko": 0.21,
+   "trzymanie": 0.321,
+   "strategia_spadek": -30.1,
+   "trzymanie_spadek": -48.5
+  },
+  "^BSESN": {
+   "strategia_zysk_na_ryzyko": 0.592,
+   "trzymanie": 0.6,
+   "strategia_spadek": -19.1,
+   "trzymanie_spadek": -38.1
+  }
+ },
+ "lepszy_zysk_na_ryzyko": 4,
+ "mniejszy_spadek": 9,
+ "roznica_zysk_na_ryzyko_przedzial_95": [
+  -0.097,
+  -0.037,
+  0.027
+ ],
+ "zaliczony": false
+}

@@ -36,6 +36,7 @@ Ale wysoki strach nie oznacza niższego zysku (po VIX > 25 rok dawał średnio +
 | Bitcoin | 39,2% / 49,2% | −75% / −83% |
 **Kontrola po fakcie:** zysk w złotówkach (procentach) jest wszędzie niższy o 1–2 pkt rocznie (Brazylia −17 pkt: tam wysoka inflacja i stopy, a gotówkę liczyłem na 0%
 – w rzeczywistości gotówka dostaje odsetki, co zmniejsza tę stratę). Zysk na jednostkę ryzyka lepszy dokładnie na 7 z 10 – na granicy progu.
+**Poprawka po teście na danych niewidzianych (walidacja/WYNIKI.md): lepszy zysk na jednostkę ryzyka się nie powtórzył (4 z 9); płytsze krachy tak (9 z 9).**
 **Wniosek – jak „zamienić krach na zarobek”:** nie zarobi się więcej, ale traci się dużo mniej w krachu (o 10–30 pkt), za cenę ok. 1–2 pkt rocznie.
 To samo wyszło wcześniej (godzina/WYNIKI.md, test B: 7 z 7 rynków). W Twoim IKE tę rolę pełni stały podział 25/75 – działa podobnie i prościej.
 

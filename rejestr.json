@@ -811,5 +811,13 @@
   "wynik": "tylko D7 statystycznie, ale nie do zarobienia po kosztach",
   "plik": "dodatki/WYNIKI.md",
   "wniosek": "Kupować co miesiąc od razu po wpłacie przez cały rok; momentum i czynniki bez przewagi."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Walidacja P5 na danych niewidzianych: cel zmienności dobrany na 1990-2009, test 2010-2026, 9 indeksów, bootstrap",
+  "prob": 6,
+  "wynik": "spadek mniejszy 9/9 tak; zysk/ryzyko 4/9 nie (CI -0,10..+0,03)",
+  "plik": "walidacja/WYNIKI.md",
+  "wniosek": "Poza próbą zostaje tylko płytszy krach; poprawiono wniosek P5 i SCHEMAT."
  }
 ]
