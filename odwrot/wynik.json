@@ -1,0 +1,97 @@
+{
+ "V1_SPY_SMA200": {
+  "pomysl_rocznie": 1.95,
+  "trzymanie_rocznie": 10.62,
+  "pomysl_spadek": -59.3,
+  "trzymanie_spadek": -55.2,
+  "zmian_kierunku": 217,
+  "okresy_na_spadek_razem_proc": -79.4,
+  "1_polowa": [
+   1.86,
+   7.07
+  ],
+  "2_polowa": [
+   2.05,
+   14.29
+  ],
+  "zaliczony": false
+ },
+ "V2_SPY_SMA50_200": {
+  "pomysl_rocznie": 6.22,
+  "trzymanie_rocznie": 10.62,
+  "pomysl_spadek": -41.0,
+  "trzymanie_spadek": -55.2,
+  "zmian_kierunku": 30,
+  "okresy_na_spadek_razem_proc": -63.8,
+  "1_polowa": [
+   10.06,
+   7.07
+  ],
+  "2_polowa": [
+   2.51,
+   14.29
+  ],
+  "zaliczony": false
+ },
+ "V3_SPY_wybicie50": {
+  "pomysl_rocznie": -0.81,
+  "trzymanie_rocznie": 10.62,
+  "pomysl_spadek": -60.7,
+  "trzymanie_spadek": -55.2,
+  "zmian_kierunku": 97,
+  "okresy_na_spadek_razem_proc": -89.1,
+  "1_polowa": [
+   -1.68,
+   7.07
+  ],
+  "2_polowa": [
+   0.06,
+   14.29
+  ],
+  "zaliczony": false
+ },
+ "V4_WIG_SMA10m": {
+  "pomysl_rocznie": 8.62,
+  "trzymanie_rocznie": 15.9,
+  "pomysl_spadek": -96.0,
+  "trzymanie_spadek": -69.5,
+  "zmian_kierunku": 52,
+  "okresy_na_spadek_razem_proc": -85.4,
+  "1_polowa": [
+   10.79,
+   23.25
+  ],
+  "2_polowa": [
+   6.49,
+   8.98
+  ],
+  "zaliczony": false
+ },
+ "V5_BTC_SMA200": {
+  "pomysl_rocznie": 32.92,
+  "trzymanie_rocznie": 55.74,
+  "pomysl_spadek": -87.7,
+  "trzymanie_spadek": -83.4,
+  "zmian_kierunku": 76,
+  "okresy_na_spadek_razem_proc": -84.4,
+  "1_polowa": [
+   86.4,
+   143.0
+  ],
+  "2_polowa": [
+   -5.22,
+   -0.18
+  ],
+  "zaliczony": false
+ },
+ "V1_bez_kosztow": {
+  "rocznie": 4.01,
+  "trzymanie": 10.62,
+  "okresy_na_spadek_proc": -74.2
+ },
+ "V2_bez_kosztow": {
+  "rocznie": 7.14,
+  "trzymanie": 10.62,
+  "okresy_na_spadek_proc": -54.6
+ }
+}

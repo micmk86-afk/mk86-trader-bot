@@ -747,5 +747,13 @@
   "wynik": "nie wg reguły (mediana -1 000 zł), ale 0% spadku i 0 okien pod inflacją",
   "plik": "edo/WYNIKI.md",
   "wniosek": "Opcja pewności do decyzji właściciela; wymaga IKE-Obligacje w PKO BP zamiast IKE w XTB."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Pomysł właściciela: zawsze w rynku, na spadek w trendzie spadkowym, na wzrost po odbiciu (SPY x3, WIG, BTC)",
+  "prob": 5,
+  "wynik": "nie (0 z 5)",
+  "plik": "odwrot/WYNIKI.md",
+  "wniosek": "Okresy gry na spadek tracą 64-89% łącznie; bez kosztów też gorzej niż trzymanie."
  }
 ]
