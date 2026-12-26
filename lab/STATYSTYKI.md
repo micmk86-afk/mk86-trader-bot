@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-26 05:16 UTC
+# Laboratorium na papierze: stan na 2026-12-26 05:58 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN), bez przewalutowania.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -9,19 +9,19 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pomysły
 | pomysł | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| H4 kup i sprzedaj naraz | 26 | 8 / 18 | -1.582% | -0.73 | 23% | 8 | -411 USD |
+| H4 kup i sprzedaj naraz | 26 | 8 / 18 | -1.581% | -0.73 | 23% | 8 | -411 USD |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
 | CFD | 10 | 4 / 6 | -0.115% | -0.21 | 42% | 4 | -11 USD |
 | kupno | 6 | 0 / 6 | -1.325% | -24.33 | <1% | 0 | -80 USD |
-| opcja | 10 | 4 / 6 | -3.204% | -0.56 | 29% | 4 | -320 USD |
+| opcja | 10 | 4 / 6 | -3.202% | -0.55 | 29% | 4 | -320 USD |
 
 ### Rynek
 | rynek | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| krypto | 26 | 8 / 18 | -1.582% | -0.73 | 23% | 8 | -411 USD |
+| krypto | 26 | 8 / 18 | -1.581% | -0.73 | 23% | 8 | -411 USD |
 
 ### Kierunek
 | typ · kierunek | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
@@ -29,30 +29,30 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | CFD · spadek | 4 | 4 / 0 | +1.856% | 12.92 | >99% | 4 | +74 USD |
 | CFD · wzrost | 6 | 0 / 6 | -1.428% | -26.13 | <1% | 0 | -86 USD |
 | kupno · wzrost | 6 | 0 / 6 | -1.325% | -24.33 | <1% | 0 | -80 USD |
-| opcja · spadek | 4 | 4 / 0 | +17.858% | 14.99 | >99% | 4 | +714 USD |
-| opcja · wzrost | 6 | 0 / 6 | -17.245% | -20.95 | <1% | 0 | -1035 USD |
+| opcja · spadek | 4 | 4 / 0 | +17.866% | 14.94 | >99% | 4 | +715 USD |
+| opcja · wzrost | 6 | 0 / 6 | -17.247% | -20.94 | <1% | 0 | -1035 USD |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| H4 kup i sprzedaj naraz · krypto | 26 | 8 / 18 | -1.582% | -0.73 | 23% | 8 | -411 USD |
+| H4 kup i sprzedaj naraz · krypto | 26 | 8 / 18 | -1.581% | -0.73 | 23% | 8 | -411 USD |
 
 ### Stan rynku przy wejściu
 | stan rynku | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| panika | 13 | 4 / 9 | -1.484% | -0.46 | 32% | 4 | -193 USD |
+| panika | 13 | 4 / 9 | -1.483% | -0.46 | 32% | 4 | -193 USD |
 | trend spadkowy | 13 | 4 / 9 | -1.680% | -0.55 | 29% | 4 | -218 USD |
 
 ### Pomysł w każdym stanie rynku
 | pomysł · stan | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| H4 kup i sprzedaj naraz · panika | 13 | 4 / 9 | -1.484% | -0.46 | 32% | 4 | -193 USD |
+| H4 kup i sprzedaj naraz · panika | 13 | 4 / 9 | -1.483% | -0.46 | 32% | 4 | -193 USD |
 | H4 kup i sprzedaj naraz · trend spadkowy | 13 | 4 / 9 | -1.680% | -0.55 | 29% | 4 | -218 USD |
 
 ### Przyczyna straty (tylko straty)
 | przyczyna | transakcji | zysk / strata | średnio | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|
-| stop | 18 | 0 / 18 | -6.666% | -3.64 | <1% | 0 | -1200 USD |
+| stop | 18 | 0 / 18 | -6.667% | -3.64 | <1% | 0 | -1200 USD |
 
 ### Pomysł a losowy bliźniak (ta sama transakcja, losowe wejście)
 | pomysł · typ | par | różnica | t | bije losowanie |
