@@ -4,7 +4,7 @@ Zasady (stan prawny 2026): IKE – wcześniejsza wypłata: 19% od zysku. IKZE �
 12% lub 32%, przy liniowym 19%); wcześniejszy „zwrot” z IKZE: cała kwota doliczona do dochodu i opodatkowana skalą.
 Zwrot podatku z IKZE zakładamy dołożony do zwykłego konta (zysk z niego płaci 19%).
 """
-import sys
+
 
 def sim(monthly=500, years=5, r=0.05, stawka=0.12, stawka_wyplata=None):
     stawka_wyplata = stawka if stawka_wyplata is None else stawka_wyplata

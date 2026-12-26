@@ -5,7 +5,7 @@ Dla każdego podziału: szansa, że portfel (jak fundusz) spadnie kiedyś > 10% 
 któregoś miesiąca konto pokaże stratę > 10% wobec wpłat; wynik na koniec (mediana, zły 1 na 10, dobry 1 na 10).
 python3 ike_historia/symulacja.py → ike_historia/symulacja.txt
 """
-import importlib.util, os, random, statistics as st
+import importlib.util, os, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("ike_t", os.path.join(HERE, "test.py"))

@@ -7,7 +7,7 @@ C5 – wpłata 500 USD co miesiąc: (a) od razu w SPY; (b) zbieraj w gotówce (o
      i kup całość, gdy SPY jest ≥ 10% pod szczytem z 52 tygodni. Przechodzi, gdy (b) kończy z większą kwotą.
 Ceny miesięczne z dywidendami (Yahoo adjclose). Lista ETF-ów dzisiejsza (survivorship: ETF-y, które przetrwały).
 """
-import datetime as dt, json, math, statistics, sys, urllib.request
+import datetime as dt, json, statistics, sys, urllib.request
 
 def monthly(sym):
     r = urllib.request.Request("https://query1.finance.yahoo.com/v8/finance/chart/%s?range=max&interval=1mo" % sym,

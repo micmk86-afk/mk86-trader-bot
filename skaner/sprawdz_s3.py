@@ -1,5 +1,5 @@
 """Sprawdzenie reguły S3 (RSI < 30): poprawka na 5 prób w USA i niezależny test na spółkach z GPW."""
-import datetime as dt, os, random, statistics as st, sys
+import os, random, statistics as st, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, "raporty"))
 import importlib.util

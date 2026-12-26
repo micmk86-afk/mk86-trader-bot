@@ -10,7 +10,7 @@ całych dni i poprawką Bonferroniego (12 porównań → przedział 99,6% zamias
 grupa „obiecująca” musi powtórzyć wynik na nowych sesjach (`--od=2026-12-24`, po 60 sesjach), zanim cokolwiek zmienimy.
 Przy ≥ 100 transakcjach papierowych raport dokłada tło rynku zapisane przy wejściu (paper.py, pole „kontekst”).
 """
-import datetime as dt, json, os, random, statistics, sys
+import datetime as dt, os, random, statistics, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import backtest as bt, statystyki_spolek as ss

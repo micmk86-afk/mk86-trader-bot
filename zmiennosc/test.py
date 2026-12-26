@@ -1,5 +1,5 @@
 """Volatility-managed equity share in the IKE plan (rule: zmiennosc/REGULA.md). python3 zmiennosc/test.py"""
-import importlib.util, math, os, statistics as st, sys
+import importlib.util, math, os, statistics as st
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 spec = importlib.util.spec_from_file_location("ih", os.path.join(ROOT, "ike_historia", "test.py"))
 ih = importlib.util.module_from_spec(spec); spec.loader.exec_module(ih)

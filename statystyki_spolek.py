@@ -9,7 +9,7 @@ zakresu) i ten sam cel, ale stop-loss 10% albo 15% poniżej ceny wejścia.
 Yahoo daje dane 5-minutowe tylko z ostatnich 60 dni; zbieraj_5m.py dopisuje każdą sesję do data-5m/,
 więc historia rośnie z każdym dniem.
 """
-import json, math, os, urllib.request, concurrent.futures as cf
+import json, os, urllib.request, concurrent.futures as cf
 import backtest as bt
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,5 +1,5 @@
 """Holiday and event seasonal trades (rule: swieta/REGULA.md). python3 swieta/test.py -> wynik.json, wynik.txt"""
-import datetime as dt, json, math, os, random, statistics as st, sys, time, urllib.request
+import datetime as dt, json, os, random, statistics as st, sys, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 import ike

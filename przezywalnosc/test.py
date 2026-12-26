@@ -1,5 +1,5 @@
 """Test bez błędu przeżywalności (reguła: przezywalnosc/REGULA.md). python3 przezywalnosc/test.py → wynik.txt"""
-import concurrent.futures as cf, csv, datetime as dt, importlib.util, os, statistics as st, sys
+import concurrent.futures as cf, csv, importlib.util, os, statistics as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("sk", os.path.join(os.path.dirname(HERE), "skaner", "test.py"))

@@ -11,7 +11,7 @@ REGUŁA (zapisana przed liczeniem, 23.12.2026):
 - A1 przechodzi, jeśli najgorszy spadek od szczytu < 10% w obu zastępstwach.
 - A2: porównanie przywracania podziału co miesiąc (jak wpłaty) i raz w roku (styczeń).
 """
-import datetime as dt, json, os, sys, urllib.request
+import datetime as dt, json, urllib.request
 
 def hist(sym):
     # range=max silently returns monthly bars; an explicit period gives real daily prices

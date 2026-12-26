@@ -14,7 +14,7 @@ not charged per trade; the złoty amount is shown only as extra information.
 """
 import datetime as dt
 import json
-import math
+
 import os
 import random
 import statistics

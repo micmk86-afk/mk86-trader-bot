@@ -1,5 +1,5 @@
 """Daily news headlines + simple lexicon mood (rule: wiadomosci/REGULA.md, part B). Run after the session in dane-5m."""
-import datetime as dt, json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+import datetime as dt, json, os, re, urllib.request, xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 SYMBOLE = "SPY,VT,QQQ,VWCE.DE"
 POZ = set("gain gains rise rises rising rally rallies surge surges soar soars record high highs beat beats strong growth jump jumps rebound upgrade bullish boom optimism recovery".split())
