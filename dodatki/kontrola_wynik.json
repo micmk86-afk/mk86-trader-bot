@@ -1,0 +1,14 @@
+{
+ "SPY_zl_od_2013_12": {
+  "rocznie_zl": 15.72,
+  "maks_spadek_zl": -29.7
+ },
+ "^GSPC_handel_tylko_w_oknie_od_2006": {
+  "rocznie": -0.37,
+  "trzymanie": 8.74
+ },
+ "^GDAXI_handel_tylko_w_oknie_od_2006": {
+  "rocznie": -0.68,
+  "trzymanie": 7.69
+ }
+}

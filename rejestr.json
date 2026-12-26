@@ -803,5 +803,13 @@
   "wynik": "R2 nie w USD / tak w PLN; R1/R3 opis",
   "plik": "odrabianie/WYNIKI.md",
   "wniosek": "25/75: krach -11% i 1,5 roku zamiast -55% i 4,9 roku (2008); wyjątek 2022; bezpieczna część musi być w złotych."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Dodatki D1-D7: momentum krajów/sektorów, ETF czynnikowe, zakupy co miesiąc vs kwartał, dzień zakupu, sell in May, przełom miesiąca",
+  "prob": 7,
+  "wynik": "tylko D7 statystycznie, ale nie do zarobienia po kosztach",
+  "plik": "dodatki/WYNIKI.md",
+  "wniosek": "Kupować co miesiąc od razu po wpłacie przez cały rok; momentum i czynniki bez przewagi."
  }
 ]
