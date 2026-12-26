@@ -18,3 +18,12 @@ SPY: 20 transakcji, 3 na plus, suma −77%; WIG: 18 transakcji, 3 na plus, suma 
 | akcje świata w zł | 54% | 58% | 65% | 74% | 81% | 91% | 99,8% | 100% |
 | WIG (miesięcznie) | – | – | 57% | 61% | 66% | 67% | 68% | 81% |
 **Wniosek dla bota:** po otwarciu pozycji czekamy – w krótkim terminie to prawie rzut monetą; szansa na zysk rośnie z czasem.
+
+## K5 i K6 (dopisek, reguła zapisana przed liczeniem)
+**K5. Kupno przy panice (VIX > 30), trzymanie rok:** formalnie ✅ (35 kupień, średnio +13,4% wobec +12,1% w dowolnym dniu, 74% na plus).
+**Kontrola po fakcie – przewagi właściwie nie ma:** zakup w dowolnym dniu był na plus po roku w 82% przypadków, czyli **częściej** niż zakup w panice (74%).
+Średnią podnoszą 2–3 odbicia (2009, 2020); najgorszy zakup −40% (wrzesień 2008). Próg 70% w regule był za łagodny – zapisuję to jako lekcję.
+**K6. Ucieczka do gotówki pod SMA200:** 1994–2010 ✅ (spadek −29% zamiast −55%, zysk 7,0% zamiast 7,5% rocznie);
+2010–2026 ❌ (zysk 9,7% zamiast 14,0% rocznie – fałszywe alarmy kosztowały 4,3 pkt rocznie). Działa w długich bessach, przegrywa w szybkich odbiciach.
+**Razem dla bota:** nie ma wiarygodnego sygnału „teraz krach – sprzedaj / teraz dno – kup”. W planie IKE ochronę przed krachem daje podział
+25% akcji / 75% obligacje i gotówka, a nie zgadywanie momentu. Bot przy krachu mówi: czekaj, nie sprzedawaj w panice, wpłacaj dalej.

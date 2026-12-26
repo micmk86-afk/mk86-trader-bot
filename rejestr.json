@@ -715,5 +715,13 @@
   "wynik": "tak (mała przewaga, dobór po fakcie)",
   "plik": "bogaci/WYNIKI.md",
   "wniosek": "Buffett +1 pkt rocznie w 30 lat, +0,3 pkt w ostatniej dekadzie; Dalio trzyma głównie ETF S&P 500."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Krach K5 (kupno przy VIX>30) i K6 (gotówka pod SMA200) na SPY",
+  "prob": 3,
+  "wynik": "K5 formalnie tak, po fakcie nie; K6 nie (2010-2026)",
+  "plik": "krach/WYNIKI.md",
+  "wniosek": "Panika nie daje wyższej szansy zysku niż dowolny dzień (74% vs 82%); SMA200 chroni w długich bessach, traci 4 pkt rocznie w szybkich odbiciach."
  }
 ]
