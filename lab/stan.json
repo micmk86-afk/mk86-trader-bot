@@ -1,5 +1,5 @@
 {
-"aktualizacja": "2026-12-26 01:29 UTC",
+"aktualizacja": "2026-12-26 02:19 UTC",
 "transakcje": [],
 "dlugie": [
 {
@@ -9,9 +9,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49871.0195,
-"wynik_proc": -0.18,
-"wynik": -1.78,
+"teraz": 49971.6719,
+"wynik_proc": 0.02,
+"wynik": 0.23,
 "zamknieta": false
 },
 {
@@ -21,9 +21,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49871.0195,
-"wynik_proc": -0.28,
-"wynik": -2.78,
+"teraz": 49971.6719,
+"wynik_proc": -0.08,
+"wynik": -0.78,
 "zamknieta": false
 },
 {
@@ -33,105 +33,105 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 49860.25,
-"teraz": 49871.0195,
+"teraz": 49971.6719,
+"wynik_proc": -0.52,
+"wynik": -5.25,
+"zamknieta": false
+},
+{
+"sym": "ETH-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "kupno",
+"kierunek": "wzrost",
+"otwarcie": 1587.65,
+"teraz": 1589.21,
+"wynik_proc": -0.1,
+"wynik": -1.02,
+"zamknieta": false
+},
+{
+"sym": "ETH-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "wzrost",
+"otwarcie": 1587.65,
+"teraz": 1589.21,
+"wynik_proc": -0.2,
+"wynik": -2.03,
+"zamknieta": false
+},
+{
+"sym": "ETH-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"otwarcie": 1587.65,
+"teraz": 1589.21,
+"wynik_proc": -0.4,
+"wynik": -3.99,
+"zamknieta": false
+},
+{
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "kupno",
+"kierunek": "wzrost",
+"otwarcie": 61.3,
+"teraz": 61.26,
+"wynik_proc": -0.27,
+"wynik": -2.65,
+"zamknieta": false
+},
+{
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "wzrost",
+"otwarcie": 61.3,
+"teraz": 61.26,
+"wynik_proc": -0.37,
+"wynik": -3.66,
+"zamknieta": false
+},
+{
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"otwarcie": 61.3,
+"teraz": 61.26,
+"wynik_proc": -0.24,
+"wynik": -2.36,
+"zamknieta": false
+},
+{
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "kupno",
+"kierunek": "wzrost",
+"otwarcie": 0.8182,
+"teraz": 0.8172,
 "wynik_proc": -0.32,
 "wynik": -3.22,
 "zamknieta": false
 },
 {
-"sym": "ETH-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "kupno",
-"kierunek": "wzrost",
-"otwarcie": 1587.65,
-"teraz": 1587.39,
-"wynik_proc": -0.22,
-"wynik": -2.16,
-"zamknieta": false
-},
-{
-"sym": "ETH-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "CFD",
-"kierunek": "wzrost",
-"otwarcie": 1587.65,
-"teraz": 1587.39,
-"wynik_proc": -0.32,
-"wynik": -3.16,
-"zamknieta": false
-},
-{
-"sym": "ETH-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "CFD",
-"kierunek": "spadek",
-"otwarcie": 1587.65,
-"teraz": 1587.39,
-"wynik_proc": -0.28,
-"wynik": -2.84,
-"zamknieta": false
-},
-{
-"sym": "SOL-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "kupno",
-"kierunek": "wzrost",
-"otwarcie": 61.3,
-"teraz": 61.19,
-"wynik_proc": -0.38,
-"wynik": -3.79,
-"zamknieta": false
-},
-{
-"sym": "SOL-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "CFD",
-"kierunek": "wzrost",
-"otwarcie": 61.3,
-"teraz": 61.19,
-"wynik_proc": -0.48,
-"wynik": -4.79,
-"zamknieta": false
-},
-{
-"sym": "SOL-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "CFD",
-"kierunek": "spadek",
-"otwarcie": 61.3,
-"teraz": 61.19,
-"wynik_proc": -0.12,
-"wynik": -1.21,
-"zamknieta": false
-},
-{
-"sym": "XRP-USD",
-"rynek": "krypto",
-"waluta": "USD",
-"typ": "kupno",
-"kierunek": "wzrost",
-"otwarcie": 0.8182,
-"teraz": 0.8167,
-"wynik_proc": -0.38,
-"wynik": -3.83,
-"zamknieta": false
-},
-{
 "sym": "XRP-USD",
 "rynek": "krypto",
 "waluta": "USD",
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.8182,
-"teraz": 0.8167,
-"wynik_proc": -0.48,
-"wynik": -4.83,
+"teraz": 0.8172,
+"wynik_proc": -0.42,
+"wynik": -4.23,
 "zamknieta": false
 },
 {
@@ -141,9 +141,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.8182,
-"teraz": 0.8167,
-"wynik_proc": -0.12,
-"wynik": -1.17,
+"teraz": 0.8172,
+"wynik_proc": -0.18,
+"wynik": -1.79,
 "zamknieta": false
 },
 {
@@ -153,9 +153,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 467.09,
-"wynik_proc": -0.27,
-"wynik": -2.75,
+"teraz": 466.72,
+"wynik_proc": -0.35,
+"wynik": -3.54,
 "zamknieta": false
 },
 {
@@ -165,9 +165,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 467.09,
-"wynik_proc": -0.37,
-"wynik": -3.75,
+"teraz": 466.72,
+"wynik_proc": -0.46,
+"wynik": -4.55,
 "zamknieta": false
 },
 {
@@ -177,9 +177,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 467.44,
-"teraz": 467.09,
-"wynik_proc": -0.23,
-"wynik": -2.25,
+"teraz": 466.72,
+"wynik_proc": -0.15,
+"wynik": -1.47,
 "zamknieta": false
 },
 {
@@ -189,9 +189,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0502,
-"wynik_proc": -0.38,
-"wynik": -3.79,
+"teraz": 0.0501,
+"wynik_proc": -0.4,
+"wynik": -3.99,
 "zamknieta": false
 },
 {
@@ -201,9 +201,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0502,
-"wynik_proc": -0.48,
-"wynik": -4.79,
+"teraz": 0.0501,
+"wynik_proc": -0.5,
+"wynik": -5.0,
 "zamknieta": false
 },
 {
@@ -213,9 +213,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.0503,
-"teraz": 0.0502,
-"wynik_proc": -0.12,
-"wynik": -1.21,
+"teraz": 0.0501,
+"wynik_proc": -0.1,
+"wynik": -1.02,
 "zamknieta": false
 }
 ]
