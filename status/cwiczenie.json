@@ -1,12 +1,6 @@
 {
 "trafne": 0,
-"wszystkie": 0,
+"wszystkie": 1,
 "zawsze_w_gore_trafne": 0,
-"pytanie": {
-"sym": "PLN=X",
-"data": "2005-12-02",
-"cena": 3.296799898147583,
-"po": 3.2458999156951904,
-"data_po": "2005-12-30"
-}
+"pytanie": null
 }

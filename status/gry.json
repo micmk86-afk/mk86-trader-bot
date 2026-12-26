@@ -1,7 +1,7 @@
 {
 "quiz": {
-"trafne": 0,
-"wszystkie": 0,
+"trafne": 1,
+"wszystkie": 1,
 "baza": 0
 },
 "plan": {
@@ -9,21 +9,21 @@
 "wszystkie": 0,
 "baza": 0
 },
-"pytanie": {
-"gra": "quiz",
-"dobra": 1,
-"lekcja": 16
-},
+"pytanie": null,
 "live": {
 "trafne": 0,
 "wszystkie": 0,
 "baza": 0,
-"otwarte": []
-},
-"live_pytanie": {
+"otwarte": [
+{
 "sym": "BTC-USD",
 "nazwa": "bitcoin",
 "cena": 49603.8515625,
-"t": 1798309239
+"t": 1798309239,
+"wyzej": true,
+"termin": 1798315807
 }
+]
+},
+"live_pytanie": null
 }
