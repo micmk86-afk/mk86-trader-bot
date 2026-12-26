@@ -118,6 +118,11 @@ def tekst(dzien=None):
         L.append(dyscyplina.zasada_dnia(dzien))
     except Exception:
         pass
+    try:
+        import szkola
+        L.append(szkola.krotko(dzien))
+    except Exception:
+        pass
     return "\n".join(L)
 
 
