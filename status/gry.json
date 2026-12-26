@@ -1,0 +1,29 @@
+{
+"quiz": {
+"trafne": 0,
+"wszystkie": 0,
+"baza": 0
+},
+"plan": {
+"trafne": 0,
+"wszystkie": 0,
+"baza": 0
+},
+"pytanie": {
+"gra": "quiz",
+"dobra": 1,
+"lekcja": 16
+},
+"live": {
+"trafne": 0,
+"wszystkie": 0,
+"baza": 0,
+"otwarte": []
+},
+"live_pytanie": {
+"sym": "BTC-USD",
+"nazwa": "bitcoin",
+"cena": 49603.8515625,
+"t": 1798309239
+}
+}
