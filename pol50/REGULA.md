@@ -1,0 +1,14 @@
+# Szczyt i dół ±50%: jak na tym zarobić i od czego zależy spadek / krach (reguły zapisane 26.12.2026, 08:45 UTC, przed liczeniem)
+Dane: Yahoo, dzienne, skorygowane. Indeksy: S&P 500 (od 1927), Nasdaq, DAX, FTSE, Nikkei, Hang Seng, Bovespa, KOSPI, Sensex (od 1990–1997), WIG (miesięcznie od 1991);
+krypto: BTC, ETH; spółki: 30 dużych spółek USA i 15 z GPW (lista w test.py, w tym znane upadłe „gwiazdy” wciąż notowane: INTC, GE, C, AIG, F, BA, PYPL, BABA, NOK, WBA, CCL).
+Uwaga z góry: spółki, które zbankrutowały i zniknęły z giełdy, nie są w danych (błąd przeżywalności) – wyniki dla spółek są zawyżone.
+**P1. Kupno po spadku −50% od szczytu:** pierwszy dzień spadku ≥ 50% od szczytu (każda bessa osobno), trzymanie 1, 3 i 5 lat; porównanie z kupnem w dowolnym dniu
+tego samego instrumentu. Podaję też: jak głęboko spadało dalej, ile procent nie wróciło do szczytu do dziś.
+Zaliczony (dla grupy: indeksy / krypto / spółki), gdy średnia przewaga 3-letnia > 0, mediana przewagi > 0 i ≥ 60% zakupów na plus po 3 latach.
+**P2. Sprzedaż po wzroście +50% od dołka:** pierwszy dzień wzrostu ≥ 50% od dołka (po spadku ≥ 30%); czy kolejny rok jest gorszy niż dowolny rok?
+Zaliczony („warto sprzedać”), gdy średni wynik roku po sygnale < 0 i niższy od dowolnego roku w każdej grupie.
+**P3. Od czego zależy krach / zysk (S&P 500, 1990–2026, miesięcznie):** dla każdego czynnika dzielę miesiące na 5 grup (kwintyle) i porównuję wynik
+następnych 12 miesięcy oraz szansę spadku ≥ 20% w 12 miesiącach: (a) wzrost z 12 mies., (b) odległość od szczytu, (c) zmienność 1 mies., (d) VIX,
+(e) zmiana stopy 3-mies. (^IRX) w 12 mies., (f) krzywa ^TNX−^IRX, (g) cena / SMA200. Czynnik „działa”, gdy różnica 12-mies. wyniku między
+skrajnymi grupami ma |t| > 2,7 (Bonferroni dla 7 testów, t liczone na niezachodzących latach) i ten sam znak w 1990–2008 i 2008–2026.
+**P4. Zamiana na zarobek:** tylko dla czynników, które przejdą P3: prosta reguła (więcej akcji, gdy czynnik dobry, mniej, gdy zły) a 60/40 stałe, 1990–2026, koszty 0,1%.
