@@ -1,12 +1,88 @@
 {
  "doby": {
   "2026-12-26": {
-   "transakcje": [],
-   "wynik_usd": 0,
-   "otwarte": {}
+   "transakcje": [
+    {
+     "moneta": "BTC",
+     "kierunek": "kup",
+     "wejscie_czas": "00:45",
+     "wyjscie_czas": "01:15",
+     "wejscie": 49882.0,
+     "wyjscie": 49813.871094,
+     "powod": "przeciecie",
+     "wynik_proc": -0.337,
+     "wynik_usd": -3.37
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "kup",
+     "wejscie_czas": "00:45",
+     "wyjscie_czas": "01:15",
+     "wejscie": 0.8184000253677368,
+     "wyjscie": 0.8166,
+     "powod": "przeciecie",
+     "wynik_proc": -0.42,
+     "wynik_usd": -4.2
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "01:15",
+     "wyjscie_czas": "01:20",
+     "wejscie": 0.8166000247001648,
+     "wyjscie": 0.8176,
+     "powod": "przeciecie",
+     "wynik_proc": -0.322,
+     "wynik_usd": -3.22
+    },
+    {
+     "moneta": "BNB",
+     "kierunek": "kup",
+     "wejscie_czas": "01:30",
+     "wyjscie_czas": "02:05",
+     "wejscie": 467.6199951171875,
+     "wyjscie": 466.420013,
+     "powod": "przeciecie",
+     "wynik_proc": -0.457,
+     "wynik_usd": -4.57
+    }
+   ],
+   "wynik_usd": -15.36,
+   "otwarte": {
+    "BTC": {
+     "kierunek": "kup",
+     "wejscie": 49881.96875,
+     "czas": "01:20"
+    },
+    "XRP": {
+     "kierunek": "kup",
+     "wejscie": 0.8176000118255615,
+     "czas": "01:20"
+    },
+    "ETH": {
+     "kierunek": "kup",
+     "wejscie": 1590.530029296875,
+     "czas": "01:25"
+    },
+    "DOGE": {
+     "kierunek": "kup",
+     "wejscie": 0.05031000077724457,
+     "czas": "01:25"
+    },
+    "SOL": {
+     "kierunek": "kup",
+     "wejscie": 61.41999816894531,
+     "czas": "01:30"
+    },
+    "BNB": {
+     "kierunek": "short",
+     "wejscie": 466.4200134277344,
+     "czas": "02:05"
+    }
+   }
   }
  },
  "wyslane": [],
- "razem_usd": 0,
- "transakcji_razem": 0
+ "razem_usd": -15.36,
+ "transakcji_razem": 4
 }
