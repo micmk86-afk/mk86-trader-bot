@@ -1,0 +1,1835 @@
+{
+ "indeksy": {
+  "10": {
+   "wejsc": 185,
+   "dalszy_spadek_mediana_proc": -8.6,
+   "wrocilo_do_szczytu_proc": 96.0,
+   "czas_powrotu_mediana_sesji": 114.0,
+   "1l": {
+    "n": 174,
+    "srednio": 28.4,
+    "dowolny": 28.7,
+    "przewaga_med": -4.5,
+    "na_plus": 63.0
+   },
+   "3l": {
+    "n": 164,
+    "srednio": 74.3,
+    "dowolny": 70.0,
+    "przewaga_med": -14.1,
+    "na_plus": 77.0
+   },
+   "5l": {
+    "n": 158,
+    "srednio": 106.3,
+    "dowolny": 121.6,
+    "przewaga_med": -34.4,
+    "na_plus": 72.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 74.3,
+    "+10": {
+     "srednio": 5.4,
+     "t": -2.75,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 11.8,
+     "t": -2.5,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 17.2,
+     "t": -2.29,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 25.6,
+     "t": -1.97,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 30.0,
+     "t": -1.81,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 33.4,
+     "t": -1.68,
+     "lepszy": false
+    }
+   }
+  },
+  "20": {
+   "wejsc": 87,
+   "dalszy_spadek_mediana_proc": -14.3,
+   "wrocilo_do_szczytu_proc": 95.0,
+   "czas_powrotu_mediana_sesji": 402,
+   "1l": {
+    "n": 84,
+    "srednio": 47.9,
+    "dowolny": 27.9,
+    "przewaga_med": -5.9,
+    "na_plus": 63.0
+   },
+   "3l": {
+    "n": 82,
+    "srednio": 109.9,
+    "dowolny": 70.2,
+    "przewaga_med": -7.9,
+    "na_plus": 76.0
+   },
+   "5l": {
+    "n": 77,
+    "srednio": 162.8,
+    "dowolny": 123.4,
+    "przewaga_med": -25.7,
+    "na_plus": 77.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 109.9,
+    "+10": {
+     "srednio": 7.8,
+     "t": -1.87,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 12.2,
+     "t": -1.8,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 17.0,
+     "t": -1.71,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 26.3,
+     "t": -1.54,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 30.3,
+     "t": -1.48,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 34.2,
+     "t": -1.42,
+     "lepszy": false
+    }
+   }
+  },
+  "30": {
+   "wejsc": 49,
+   "dalszy_spadek_mediana_proc": -25.2,
+   "wrocilo_do_szczytu_proc": 96.0,
+   "czas_powrotu_mediana_sesji": 605,
+   "1l": {
+    "n": 48,
+    "srednio": 12.0,
+    "dowolny": 25.3,
+    "przewaga_med": -6.3,
+    "na_plus": 58.0
+   },
+   "3l": {
+    "n": 48,
+    "srednio": 31.4,
+    "dowolny": 63.4,
+    "przewaga_med": -21.7,
+    "na_plus": 73.0
+   },
+   "5l": {
+    "n": 45,
+    "srednio": 62.6,
+    "dowolny": 110.6,
+    "przewaga_med": -16.4,
+    "na_plus": 87.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 31.4,
+    "+10": {
+     "srednio": 9.1,
+     "t": -3.56,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 16.4,
+     "t": -2.49,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 18.8,
+     "t": -2.56,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 27.1,
+     "t": -1.07,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 31.9,
+     "t": 0.14,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 33.7,
+     "t": 0.74,
+     "lepszy": false
+    }
+   }
+  },
+  "40": {
+   "wejsc": 31,
+   "dalszy_spadek_mediana_proc": -25.6,
+   "wrocilo_do_szczytu_proc": 94.0,
+   "czas_powrotu_mediana_sesji": 1123,
+   "1l": {
+    "n": 30,
+    "srednio": 12.7,
+    "dowolny": 33.1,
+    "przewaga_med": -12.5,
+    "na_plus": 73.0
+   },
+   "3l": {
+    "n": 30,
+    "srednio": 36.3,
+    "dowolny": 79.1,
+    "przewaga_med": -12.4,
+    "na_plus": 83.0
+   },
+   "5l": {
+    "n": 29,
+    "srednio": 84.9,
+    "dowolny": 137.5,
+    "przewaga_med": -17.9,
+    "na_plus": 90.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 36.3,
+    "+10": {
+     "srednio": 8.4,
+     "t": -3.4,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 16.7,
+     "t": -2.46,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 23.5,
+     "t": -1.67,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 29.5,
+     "t": -1.17,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 36.2,
+     "t": -0.0,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 38.0,
+     "t": 0.35,
+     "lepszy": false
+    }
+   }
+  },
+  "50": {
+   "wejsc": 24,
+   "dalszy_spadek_mediana_proc": -18.1,
+   "wrocilo_do_szczytu_proc": 96.0,
+   "czas_powrotu_mediana_sesji": 1093,
+   "1l": {
+    "n": 24,
+    "srednio": 29.4,
+    "dowolny": 32.8,
+    "przewaga_med": -5.7,
+    "na_plus": 88.0
+   },
+   "3l": {
+    "n": 24,
+    "srednio": 67.9,
+    "dowolny": 78.8,
+    "przewaga_med": 11.3,
+    "na_plus": 88.0
+   },
+   "5l": {
+    "n": 23,
+    "srednio": 129.0,
+    "dowolny": 137.9,
+    "przewaga_med": 8.1,
+    "na_plus": 91.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 67.9,
+    "+10": {
+     "srednio": 10.0,
+     "t": -3.75,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 14.5,
+     "t": -3.73,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 23.3,
+     "t": -3.16,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 38.9,
+     "t": -2.14,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 51.5,
+     "t": -1.27,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 57.0,
+     "t": -0.9,
+     "lepszy": false
+    }
+   }
+  },
+  "60": {
+   "wejsc": 12,
+   "dalszy_spadek_mediana_proc": -12.4,
+   "wrocilo_do_szczytu_proc": 100.0,
+   "czas_powrotu_mediana_sesji": 1319.0,
+   "1l": {
+    "n": 12,
+    "srednio": 63.5,
+    "dowolny": 35.0,
+    "przewaga_med": 18.1,
+    "na_plus": 83.0
+   },
+   "3l": {
+    "n": 12,
+    "srednio": 91.0,
+    "dowolny": 84.5,
+    "przewaga_med": 14.1,
+    "na_plus": 92.0
+   },
+   "5l": {
+    "n": 12,
+    "srednio": 153.1,
+    "dowolny": 144.5,
+    "przewaga_med": -1.7,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": true,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 91.0,
+    "+10": {
+     "srednio": 10.0,
+     "t": -2.43,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -2.13,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 23.9,
+     "t": -2.09,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 37.0,
+     "t": -1.75,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 51.2,
+     "t": -1.32,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 64.5,
+     "t": -0.9,
+     "lepszy": false
+    }
+   }
+  },
+  "70": {
+   "wejsc": 4,
+   "dalszy_spadek_mediana_proc": -31.7,
+   "wrocilo_do_szczytu_proc": 100.0,
+   "czas_powrotu_mediana_sesji": 4475.5,
+   "1l": {
+    "n": 4,
+    "srednio": 7.9,
+    "dowolny": 10.3,
+    "przewaga_med": -23.3,
+    "na_plus": 25.0
+   },
+   "3l": {
+    "n": 4,
+    "srednio": 41.1,
+    "dowolny": 32.1,
+    "przewaga_med": -22.2,
+    "na_plus": 50.0
+   },
+   "5l": {
+    "n": 4,
+    "srednio": 92.9,
+    "dowolny": 58.4,
+    "przewaga_med": 11.6,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 41.1,
+    "+10": {
+     "srednio": 5.6,
+     "t": -1.16,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 13.1,
+     "t": -0.94,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 11.8,
+     "t": -1.13,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 16.3,
+     "t": -1.15,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 21.3,
+     "t": -1.15,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 26.3,
+     "t": -1.15,
+     "lepszy": false
+    }
+   }
+  }
+ },
+ "krypto": {
+  "10": {
+   "wejsc": 31,
+   "dalszy_spadek_mediana_proc": -16.0,
+   "wrocilo_do_szczytu_proc": 94.0,
+   "czas_powrotu_mediana_sesji": 41,
+   "1l": {
+    "n": 31,
+    "srednio": 44.9,
+    "dowolny": 72.7,
+    "przewaga_med": -72.2,
+    "na_plus": 52.0
+   },
+   "3l": {
+    "n": 26,
+    "srednio": 184.8,
+    "dowolny": 410.5,
+    "przewaga_med": -420.0,
+    "na_plus": 42.0
+   },
+   "5l": {
+    "n": 25,
+    "srednio": 477.2,
+    "dowolny": 662.9,
+    "przewaga_med": -389.4,
+    "na_plus": 92.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 184.8,
+    "+10": {
+     "srednio": 4.0,
+     "t": -1.52,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 6.9,
+     "t": -1.5,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": -1.6,
+     "t": -1.59,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 7.2,
+     "t": -1.53,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 18.7,
+     "t": -1.43,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 25.4,
+     "t": -1.39,
+     "lepszy": false
+    }
+   }
+  },
+  "20": {
+   "wejsc": 21,
+   "dalszy_spadek_mediana_proc": -17.5,
+   "wrocilo_do_szczytu_proc": 90.0,
+   "czas_powrotu_mediana_sesji": 102,
+   "1l": {
+    "n": 21,
+    "srednio": 78.8,
+    "dowolny": 73.7,
+    "przewaga_med": -53.5,
+    "na_plus": 57.0
+   },
+   "3l": {
+    "n": 18,
+    "srednio": 250.2,
+    "dowolny": 416.7,
+    "przewaga_med": -401.8,
+    "na_plus": 56.0
+   },
+   "5l": {
+    "n": 17,
+    "srednio": 706.1,
+    "dowolny": 688.0,
+    "przewaga_med": -356.6,
+    "na_plus": 88.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 250.2,
+    "+10": {
+     "srednio": 5.8,
+     "t": -1.82,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 9.2,
+     "t": -1.8,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 13.9,
+     "t": -1.77,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 13.9,
+     "t": -1.8,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 26.1,
+     "t": -1.72,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 38.3,
+     "t": -1.64,
+     "lepszy": false
+    }
+   }
+  },
+  "30": {
+   "wejsc": 12,
+   "dalszy_spadek_mediana_proc": -47.3,
+   "wrocilo_do_szczytu_proc": 83.0,
+   "czas_powrotu_mediana_sesji": 260.0,
+   "1l": {
+    "n": 12,
+    "srednio": 43.5,
+    "dowolny": 71.8,
+    "przewaga_med": -102.6,
+    "na_plus": 33.0
+   },
+   "3l": {
+    "n": 10,
+    "srednio": 90.4,
+    "dowolny": 411.0,
+    "przewaga_med": -390.3,
+    "na_plus": 40.0
+   },
+   "5l": {
+    "n": 10,
+    "srednio": 638.0,
+    "dowolny": 668.8,
+    "przewaga_med": -405.0,
+    "na_plus": 90.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 90.4,
+    "+10": {
+     "srednio": -0.2,
+     "t": -1.69,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 3.1,
+     "t": -1.67,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 10.1,
+     "t": -1.55,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 15.5,
+     "t": -1.53,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 16.5,
+     "t": -1.64,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 26.5,
+     "t": -1.47,
+     "lepszy": false
+    }
+   }
+  },
+  "40": {
+   "wejsc": 9,
+   "dalszy_spadek_mediana_proc": -53.1,
+   "wrocilo_do_szczytu_proc": 78.0,
+   "czas_powrotu_mediana_sesji": 773,
+   "1l": {
+    "n": 9,
+    "srednio": -27.6,
+    "dowolny": 69.7,
+    "przewaga_med": -91.4,
+    "na_plus": 22.0
+   },
+   "3l": {
+    "n": 7,
+    "srednio": 21.5,
+    "dowolny": 401.6,
+    "przewaga_med": -392.9,
+    "na_plus": 43.0
+   },
+   "5l": {
+    "n": 7,
+    "srednio": 428.2,
+    "dowolny": 630.8,
+    "przewaga_med": -463.6,
+    "na_plus": 86.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 21.5,
+    "+10": {
+     "srednio": 10.0,
+     "t": -0.31,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 2.2,
+     "t": -0.58,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 9.3,
+     "t": -0.37,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 16.8,
+     "t": -0.14,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 25.4,
+     "t": 0.12,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 16.5,
+     "t": -0.18,
+     "lepszy": false
+    }
+   }
+  },
+  "50": {
+   "wejsc": 9,
+   "dalszy_spadek_mediana_proc": -41.5,
+   "wrocilo_do_szczytu_proc": 78.0,
+   "czas_powrotu_mediana_sesji": 665,
+   "1l": {
+    "n": 8,
+    "srednio": -9.1,
+    "dowolny": 68.6,
+    "przewaga_med": -90.3,
+    "na_plus": 50.0
+   },
+   "3l": {
+    "n": 7,
+    "srednio": 62.6,
+    "dowolny": 401.6,
+    "przewaga_med": -358.8,
+    "na_plus": 57.0
+   },
+   "5l": {
+    "n": 7,
+    "srednio": 510.0,
+    "dowolny": 630.8,
+    "przewaga_med": -457.0,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 62.6,
+    "+10": {
+     "srednio": 10.0,
+     "t": -1.02,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -0.83,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 30.0,
+     "t": -0.63,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 20.7,
+     "t": -0.92,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 32.1,
+     "t": -0.69,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 43.5,
+     "t": -0.43,
+     "lepszy": false
+    }
+   }
+  },
+  "60": {
+   "wejsc": 7,
+   "dalszy_spadek_mediana_proc": -41.0,
+   "wrocilo_do_szczytu_proc": 71.0,
+   "czas_powrotu_mediana_sesji": 1029,
+   "1l": {
+    "n": 6,
+    "srednio": -7.7,
+    "dowolny": 68.6,
+    "przewaga_med": -79.2,
+    "na_plus": 33.0
+   },
+   "3l": {
+    "n": 5,
+    "srednio": 129.5,
+    "dowolny": 403.7,
+    "przewaga_med": -324.2,
+    "na_plus": 80.0
+   },
+   "5l": {
+    "n": 5,
+    "srednio": 903.0,
+    "dowolny": 639.2,
+    "przewaga_med": -358.0,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 129.5,
+    "+10": {
+     "srednio": 10.0,
+     "t": -1.38,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -1.26,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 30.0,
+     "t": -1.15,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 25.7,
+     "t": -1.33,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 41.7,
+     "t": -1.14,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 45.2,
+     "t": -1.17,
+     "lepszy": false
+    }
+   }
+  },
+  "70": {
+   "wejsc": 5,
+   "dalszy_spadek_mediana_proc": -17.5,
+   "wrocilo_do_szczytu_proc": 80.0,
+   "czas_powrotu_mediana_sesji": 894.0,
+   "1l": {
+    "n": 4,
+    "srednio": 14.5,
+    "dowolny": 68.6,
+    "przewaga_med": -37.0,
+    "na_plus": 75.0
+   },
+   "3l": {
+    "n": 4,
+    "srednio": 133.3,
+    "dowolny": 396.4,
+    "przewaga_med": -215.5,
+    "na_plus": 75.0
+   },
+   "5l": {
+    "n": 4,
+    "srednio": 473.7,
+    "dowolny": 609.6,
+    "przewaga_med": -245.1,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 133.3,
+    "+10": {
+     "srednio": 10.0,
+     "t": -2.23,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -2.05,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 30.0,
+     "t": -1.87,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 50.0,
+     "t": -1.51,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 70.0,
+     "t": -1.15,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 90.0,
+     "t": -0.78,
+     "lepszy": false
+    }
+   }
+  },
+  "90": {
+   "wejsc": 1,
+   "dalszy_spadek_mediana_proc": -35.3,
+   "wrocilo_do_szczytu_proc": 100.0,
+   "czas_powrotu_mediana_sesji": 805,
+   "1l": {
+    "n": 1,
+    "srednio": 61.5,
+    "dowolny": 59.1,
+    "przewaga_med": 2.4,
+    "na_plus": 100.0
+   },
+   "3l": {
+    "n": 1,
+    "srednio": 352.2,
+    "dowolny": 360.0,
+    "przewaga_med": -7.8,
+    "na_plus": 100.0
+   },
+   "5l": {
+    "n": 1,
+    "srednio": 2035.6,
+    "dowolny": 461.6,
+    "przewaga_med": 1573.9,
+    "na_plus": 100.0
+   },
+   "wejscie_zaliczone": false
+  }
+ },
+ "spolki USA": {
+  "10": {
+   "wejsc": 904,
+   "dalszy_spadek_mediana_proc": -7.3,
+   "wrocilo_do_szczytu_proc": 97.0,
+   "czas_powrotu_mediana_sesji": 63,
+   "1l": {
+    "n": 867,
+    "srednio": 32.9,
+    "dowolny": 28.3,
+    "przewaga_med": -2.3,
+    "na_plus": 71.0
+   },
+   "3l": {
+    "n": 819,
+    "srednio": 104.7,
+    "dowolny": 98.0,
+    "przewaga_med": -22.8,
+    "na_plus": 73.0
+   },
+   "5l": {
+    "n": 796,
+    "srednio": 215.8,
+    "dowolny": 204.9,
+    "przewaga_med": -51.6,
+    "na_plus": 78.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 104.7,
+    "+10": {
+     "srednio": 6.6,
+     "t": -13.13,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 13.0,
+     "t": -12.41,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 19.4,
+     "t": -11.64,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 30.8,
+     "t": -10.28,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 39.7,
+     "t": -9.23,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 47.6,
+     "t": -8.29,
+     "lepszy": false
+    }
+   }
+  },
+  "20": {
+   "wejsc": 387,
+   "dalszy_spadek_mediana_proc": -13.9,
+   "wrocilo_do_szczytu_proc": 93.0,
+   "czas_powrotu_mediana_sesji": 156,
+   "1l": {
+    "n": 362,
+    "srednio": 32.2,
+    "dowolny": 29.4,
+    "przewaga_med": -7.2,
+    "na_plus": 64.0
+   },
+   "3l": {
+    "n": 342,
+    "srednio": 111.8,
+    "dowolny": 101.4,
+    "przewaga_med": -27.8,
+    "na_plus": 70.0
+   },
+   "5l": {
+    "n": 325,
+    "srednio": 204.7,
+    "dowolny": 207.5,
+    "przewaga_med": -54.0,
+    "na_plus": 75.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 111.8,
+    "+10": {
+     "srednio": 7.2,
+     "t": -6.9,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 12.6,
+     "t": -6.58,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 17.5,
+     "t": -6.31,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 27.9,
+     "t": -5.7,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 37.8,
+     "t": -5.08,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 44.4,
+     "t": -4.7,
+     "lepszy": false
+    }
+   }
+  },
+  "30": {
+   "wejsc": 228,
+   "dalszy_spadek_mediana_proc": -19.3,
+   "wrocilo_do_szczytu_proc": 91.0,
+   "czas_powrotu_mediana_sesji": 313,
+   "1l": {
+    "n": 216,
+    "srednio": 38.5,
+    "dowolny": 30.8,
+    "przewaga_med": -5.5,
+    "na_plus": 68.0
+   },
+   "3l": {
+    "n": 206,
+    "srednio": 121.8,
+    "dowolny": 107.5,
+    "przewaga_med": -23.7,
+    "na_plus": 70.0
+   },
+   "5l": {
+    "n": 188,
+    "srednio": 229.7,
+    "dowolny": 217.3,
+    "przewaga_med": -51.6,
+    "na_plus": 77.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 121.8,
+    "+10": {
+     "srednio": 5.7,
+     "t": -6.93,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 12.7,
+     "t": -6.56,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 17.3,
+     "t": -6.37,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 26.4,
+     "t": -5.95,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 37.7,
+     "t": -5.33,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 46.6,
+     "t": -4.86,
+     "lepszy": false
+    }
+   }
+  },
+  "40": {
+   "wejsc": 139,
+   "dalszy_spadek_mediana_proc": -29.1,
+   "wrocilo_do_szczytu_proc": 89.0,
+   "czas_powrotu_mediana_sesji": 462.5,
+   "1l": {
+    "n": 135,
+    "srednio": 26.9,
+    "dowolny": 29.6,
+    "przewaga_med": -14.5,
+    "na_plus": 60.0
+   },
+   "3l": {
+    "n": 131,
+    "srednio": 92.7,
+    "dowolny": 102.3,
+    "przewaga_med": -31.0,
+    "na_plus": 63.0
+   },
+   "5l": {
+    "n": 117,
+    "srednio": 196.2,
+    "dowolny": 203.4,
+    "przewaga_med": -49.5,
+    "na_plus": 77.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 92.7,
+    "+10": {
+     "srednio": 4.8,
+     "t": -5.16,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 11.3,
+     "t": -4.82,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 18.7,
+     "t": -4.41,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 23.8,
+     "t": -4.28,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 34.0,
+     "t": -3.72,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 42.5,
+     "t": -3.26,
+     "lepszy": false
+    }
+   }
+  },
+  "50": {
+   "wejsc": 104,
+   "dalszy_spadek_mediana_proc": -28.9,
+   "wrocilo_do_szczytu_proc": 86.0,
+   "czas_powrotu_mediana_sesji": 604,
+   "1l": {
+    "n": 99,
+    "srednio": 39.3,
+    "dowolny": 31.6,
+    "przewaga_med": -8.1,
+    "na_plus": 61.0
+   },
+   "3l": {
+    "n": 96,
+    "srednio": 120.7,
+    "dowolny": 108.9,
+    "przewaga_med": -34.4,
+    "na_plus": 65.0
+   },
+   "5l": {
+    "n": 85,
+    "srednio": 246.0,
+    "dowolny": 219.7,
+    "przewaga_med": -26.7,
+    "na_plus": 74.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 120.7,
+    "+10": {
+     "srednio": 7.3,
+     "t": -4.44,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 11.5,
+     "t": -4.33,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 18.0,
+     "t": -4.1,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 28.2,
+     "t": -3.76,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 34.7,
+     "t": -3.58,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 40.4,
+     "t": -3.43,
+     "lepszy": false
+    }
+   }
+  },
+  "60": {
+   "wejsc": 66,
+   "dalszy_spadek_mediana_proc": -31.6,
+   "wrocilo_do_szczytu_proc": 85.0,
+   "czas_powrotu_mediana_sesji": 1009.0,
+   "1l": {
+    "n": 64,
+    "srednio": 54.8,
+    "dowolny": 30.6,
+    "przewaga_med": -6.2,
+    "na_plus": 66.0
+   },
+   "3l": {
+    "n": 63,
+    "srednio": 128.0,
+    "dowolny": 108.5,
+    "przewaga_med": -25.2,
+    "na_plus": 68.0
+   },
+   "5l": {
+    "n": 55,
+    "srednio": 174.8,
+    "dowolny": 211.1,
+    "przewaga_med": -46.7,
+    "na_plus": 67.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 128.0,
+    "+10": {
+     "srednio": 5.3,
+     "t": -4.33,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 12.5,
+     "t": -4.1,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 17.8,
+     "t": -3.97,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 27.3,
+     "t": -3.72,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 37.3,
+     "t": -3.43,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 43.2,
+     "t": -3.32,
+     "lepszy": false
+    }
+   }
+  },
+  "70": {
+   "wejsc": 41,
+   "dalszy_spadek_mediana_proc": -40.5,
+   "wrocilo_do_szczytu_proc": 80.0,
+   "czas_powrotu_mediana_sesji": 1106,
+   "1l": {
+    "n": 40,
+    "srednio": 48.4,
+    "dowolny": 32.4,
+    "przewaga_med": -18.3,
+    "na_plus": 52.0
+   },
+   "3l": {
+    "n": 39,
+    "srednio": 112.9,
+    "dowolny": 114.2,
+    "przewaga_med": -73.5,
+    "na_plus": 67.0
+   },
+   "5l": {
+    "n": 34,
+    "srednio": 193.0,
+    "dowolny": 225.7,
+    "przewaga_med": -104.3,
+    "na_plus": 79.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 112.9,
+    "+10": {
+     "srednio": 7.3,
+     "t": -3.06,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 15.1,
+     "t": -2.85,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 21.5,
+     "t": -2.69,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 32.3,
+     "t": -2.42,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 35.1,
+     "t": -2.45,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 38.9,
+     "t": -2.43,
+     "lepszy": false
+    }
+   }
+  },
+  "90": {
+   "wejsc": 11,
+   "dalszy_spadek_mediana_proc": -52.6,
+   "wrocilo_do_szczytu_proc": 64.0,
+   "czas_powrotu_mediana_sesji": 3084,
+   "1l": {
+    "n": 11,
+    "srednio": 88.1,
+    "dowolny": 27.6,
+    "przewaga_med": 45.6,
+    "na_plus": 73.0
+   },
+   "3l": {
+    "n": 11,
+    "srednio": 229.5,
+    "dowolny": 86.2,
+    "przewaga_med": 193.3,
+    "na_plus": 82.0
+   },
+   "5l": {
+    "n": 10,
+    "srednio": 204.5,
+    "dowolny": 171.8,
+    "przewaga_med": -34.0,
+    "na_plus": 80.0
+   },
+   "wejscie_zaliczone": true,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 229.5,
+    "+10": {
+     "srednio": 2.8,
+     "t": -3.8,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 11.9,
+     "t": -3.67,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 21.0,
+     "t": -3.53,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 39.2,
+     "t": -3.25,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 57.4,
+     "t": -2.97,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 59.1,
+     "t": -3.31,
+     "lepszy": false
+    }
+   }
+  }
+ },
+ "spolki GPW": {
+  "10": {
+   "wejsc": 148,
+   "dalszy_spadek_mediana_proc": -9.5,
+   "wrocilo_do_szczytu_proc": 93.0,
+   "czas_powrotu_mediana_sesji": 66.5,
+   "1l": {
+    "n": 132,
+    "srednio": 17.7,
+    "dowolny": 23.8,
+    "przewaga_med": -10.5,
+    "na_plus": 58.0
+   },
+   "3l": {
+    "n": 111,
+    "srednio": 38.3,
+    "dowolny": 83.7,
+    "przewaga_med": -57.4,
+    "na_plus": 47.0
+   },
+   "5l": {
+    "n": 108,
+    "srednio": 97.3,
+    "dowolny": 166.0,
+    "przewaga_med": -72.6,
+    "na_plus": 60.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 38.3,
+    "+10": {
+     "srednio": 4.0,
+     "t": -2.89,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 6.8,
+     "t": -2.72,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 9.7,
+     "t": -2.53,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 16.4,
+     "t": -2.01,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 18.4,
+     "t": -1.94,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 22.6,
+     "t": -1.59,
+     "lepszy": false
+    }
+   }
+  },
+  "20": {
+   "wejsc": 75,
+   "dalszy_spadek_mediana_proc": -12.7,
+   "wrocilo_do_szczytu_proc": 88.0,
+   "czas_powrotu_mediana_sesji": 180.5,
+   "1l": {
+    "n": 68,
+    "srednio": 11.4,
+    "dowolny": 24.6,
+    "przewaga_med": -18.0,
+    "na_plus": 53.0
+   },
+   "3l": {
+    "n": 61,
+    "srednio": 56.7,
+    "dowolny": 83.5,
+    "przewaga_med": -54.8,
+    "na_plus": 59.0
+   },
+   "5l": {
+    "n": 55,
+    "srednio": 108.2,
+    "dowolny": 166.9,
+    "przewaga_med": -73.0,
+    "na_plus": 62.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 56.7,
+    "+10": {
+     "srednio": 6.3,
+     "t": -2.73,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 10.1,
+     "t": -2.59,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 11.4,
+     "t": -2.59,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 19.9,
+     "t": -2.17,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 28.3,
+     "t": -1.72,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 27.9,
+     "t": -1.87,
+     "lepszy": false
+    }
+   }
+  },
+  "30": {
+   "wejsc": 42,
+   "dalszy_spadek_mediana_proc": -33.4,
+   "wrocilo_do_szczytu_proc": 83.0,
+   "czas_powrotu_mediana_sesji": 425,
+   "1l": {
+    "n": 39,
+    "srednio": -0.8,
+    "dowolny": 23.4,
+    "przewaga_med": -20.9,
+    "na_plus": 44.0
+   },
+   "3l": {
+    "n": 36,
+    "srednio": 29.2,
+    "dowolny": 76.4,
+    "przewaga_med": -56.0,
+    "na_plus": 67.0
+   },
+   "5l": {
+    "n": 33,
+    "srednio": 60.0,
+    "dowolny": 159.8,
+    "przewaga_med": -63.7,
+    "na_plus": 55.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 29.2,
+    "+10": {
+     "srednio": 7.3,
+     "t": -1.54,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 10.0,
+     "t": -1.42,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 13.0,
+     "t": -1.24,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 22.0,
+     "t": -0.57,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 27.3,
+     "t": -0.16,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 33.8,
+     "t": 0.38,
+     "lepszy": false
+    }
+   }
+  },
+  "40": {
+   "wejsc": 31,
+   "dalszy_spadek_mediana_proc": -34.8,
+   "wrocilo_do_szczytu_proc": 81.0,
+   "czas_powrotu_mediana_sesji": 526,
+   "1l": {
+    "n": 29,
+    "srednio": 10.0,
+    "dowolny": 23.4,
+    "przewaga_med": -20.8,
+    "na_plus": 52.0
+   },
+   "3l": {
+    "n": 29,
+    "srednio": 30.4,
+    "dowolny": 78.4,
+    "przewaga_med": -40.6,
+    "na_plus": 72.0
+   },
+   "5l": {
+    "n": 27,
+    "srednio": 73.0,
+    "dowolny": 159.3,
+    "przewaga_med": -55.4,
+    "na_plus": 52.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 30.4,
+    "+10": {
+     "srednio": 10.0,
+     "t": -1.58,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -0.81,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 24.3,
+     "t": -0.49,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 25.5,
+     "t": -0.47,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 34.4,
+     "t": 0.38,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 40.0,
+     "t": 0.9,
+     "lepszy": false
+    }
+   }
+  },
+  "50": {
+   "wejsc": 25,
+   "dalszy_spadek_mediana_proc": -33.9,
+   "wrocilo_do_szczytu_proc": 80.0,
+   "czas_powrotu_mediana_sesji": 766.5,
+   "1l": {
+    "n": 24,
+    "srednio": 22.9,
+    "dowolny": 24.0,
+    "przewaga_med": -20.2,
+    "na_plus": 58.0
+   },
+   "3l": {
+    "n": 24,
+    "srednio": 44.4,
+    "dowolny": 79.8,
+    "przewaga_med": -28.7,
+    "na_plus": 67.0
+   },
+   "5l": {
+    "n": 21,
+    "srednio": 148.5,
+    "dowolny": 158.5,
+    "przewaga_med": 0.5,
+    "na_plus": 81.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 44.4,
+    "+10": {
+     "srednio": 4.9,
+     "t": -2.16,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 13.7,
+     "t": -1.69,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 18.0,
+     "t": -1.53,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 28.0,
+     "t": -1.01,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 38.3,
+     "t": -0.39,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 41.9,
+     "t": -0.17,
+     "lepszy": false
+    }
+   }
+  },
+  "60": {
+   "wejsc": 17,
+   "dalszy_spadek_mediana_proc": -32.5,
+   "wrocilo_do_szczytu_proc": 76.0,
+   "czas_powrotu_mediana_sesji": 1301,
+   "1l": {
+    "n": 17,
+    "srednio": 20.5,
+    "dowolny": 21.7,
+    "przewaga_med": -4.7,
+    "na_plus": 53.0
+   },
+   "3l": {
+    "n": 17,
+    "srednio": 56.0,
+    "dowolny": 71.4,
+    "przewaga_med": -9.4,
+    "na_plus": 76.0
+   },
+   "5l": {
+    "n": 16,
+    "srednio": 187.8,
+    "dowolny": 140.0,
+    "przewaga_med": 22.9,
+    "na_plus": 81.0
+   },
+   "wejscie_zaliczone": false,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 56.0,
+    "+10": {
+     "srednio": 10.0,
+     "t": -2.12,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 15.3,
+     "t": -1.95,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 21.4,
+     "t": -1.7,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 35.8,
+     "t": -1.02,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 49.9,
+     "t": -0.31,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 61.1,
+     "t": 0.26,
+     "lepszy": false
+    }
+   }
+  },
+  "70": {
+   "wejsc": 10,
+   "dalszy_spadek_mediana_proc": -41.1,
+   "wrocilo_do_szczytu_proc": 60.0,
+   "czas_powrotu_mediana_sesji": 2737.0,
+   "1l": {
+    "n": 10,
+    "srednio": 27.2,
+    "dowolny": 16.3,
+    "przewaga_med": 7.8,
+    "na_plus": 60.0
+   },
+   "3l": {
+    "n": 10,
+    "srednio": 94.8,
+    "dowolny": 55.6,
+    "przewaga_med": 20.7,
+    "na_plus": 90.0
+   },
+   "5l": {
+    "n": 8,
+    "srednio": 129.1,
+    "dowolny": 99.3,
+    "przewaga_med": 73.2,
+    "na_plus": 88.0
+   },
+   "wejscie_zaliczone": true,
+   "sprzedaz": {
+    "trzymaj_3l_srednio": 94.8,
+    "+10": {
+     "srednio": 10.0,
+     "t": -1.82,
+     "lepszy": false
+    },
+    "+20": {
+     "srednio": 20.0,
+     "t": -1.61,
+     "lepszy": false
+    },
+    "+30": {
+     "srednio": 30.0,
+     "t": -1.39,
+     "lepszy": false
+    },
+    "+50": {
+     "srednio": 50.0,
+     "t": -0.96,
+     "lepszy": false
+    },
+    "+70": {
+     "srednio": 59.9,
+     "t": -0.77,
+     "lepszy": false
+    },
+    "+90": {
+     "srednio": 67.5,
+     "t": -0.62,
+     "lepszy": false
+    }
+   }
+  },
+  "90": {
+   "wejsc": 2,
+   "dalszy_spadek_mediana_proc": -63.6,
+   "wrocilo_do_szczytu_proc": 50.0,
+   "czas_powrotu_mediana_sesji": 4425,
+   "1l": {
+    "n": 2,
+    "srednio": -40.7,
+    "dowolny": 27.6,
+    "przewaga_med": -68.3,
+    "na_plus": 50.0
+   },
+   "3l": {
+    "n": 2,
+    "srednio": 259.2,
+    "dowolny": 95.9,
+    "przewaga_med": 163.3,
+    "na_plus": 50.0
+   },
+   "5l": {
+    "n": 2,
+    "srednio": -36.2,
+    "dowolny": 213.8,
+    "przewaga_med": -249.9,
+    "na_plus": 50.0
+   },
+   "wejscie_zaliczone": false
+  }
+ }
+}

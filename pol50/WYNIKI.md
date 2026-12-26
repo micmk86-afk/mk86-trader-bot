@@ -66,3 +66,25 @@ ale to nie jest pewny „zegar krachu”. Bezpieczną reakcją jest mniejszy udz
 **Wniosek dla Polaka:** w każdym krachu złoty słabnie, więc zagraniczne akcje bez zabezpieczenia walutowego (jak VWCE w Twoim planie) spadają w złotych
 dużo mniej niż w dolarach – waluta sama działa jak poduszka. Złoto i obligacje USA zawiodły w 2022 (inflacja). Tylko 3 bessy – to opis, nie dowód.
 Sama waluta prawie nie zarabia w długim terminie (0,5–2,3% rocznie), więc to ochrona, nie sposób na zysk.
+
+## P10. Siatka progów 10–90%: kiedy wejść, ile czekać, kiedy sprzedać
+**Ile czekać na powrót do szczytu po wejściu na danym progu (mediana, dni sesyjne ≈ 250 na rok) i jak często w ogóle wracało:**
+| spadek od szczytu | indeksy krajów | duże spółki USA | spółki GPW | krypto |
+|---|---|---|---|---|
+| −10% | 114 (ok. 5 mies.), 96% | 63 (3 mies.), 97% | 67, 93% | 41 dni, 94% |
+| −20% | 402 (1,6 roku), 95% | 156 (7 mies.), 93% | 181, 88% | 102 dni, 90% |
+| −30% | 605 (2,4 roku), 96% | 313 (1,3 roku), 91% | 425, 83% | 260 dni, 83% |
+| −40% | 1 123 (4,5 roku), 94% | 463 (1,9 roku), 89% | 526, 81% | 773 dni, 78% |
+| −50% | 1 093 (4,4 roku), 96% | 604 (2,4 roku), 86% | 767, 80% | 665 dni, 78% |
+| −60% | 1 319 (5,3 roku), 100% | 1 009 (4 lata), 85% | 1 301, 76% | 1 029 dni, 71% |
+| −70% | 4 476 (18 lat: Japonia, USA 1929), 100% | 1 106 (4,4 roku), 80% | 2 737 (11 lat), 60% | 894 dni, 80% |
+| −90% | – | 3 084 (12 lat), 64% | 4 425, 50% | 1 przypadek |
+**Dalszy spadek po wejściu (mediana):** indeksy −9% (przy −10%) do −32% (przy −70%); spółki USA −7% do −53%; GPW −10% do −64%; krypto −16% do −53%.
+**Wejście – zaliczone 3 z 24 kombinacji:** indeksy przy −60% (12 wejść), spółki USA przy −90% (11), GPW przy −70% (10).
+**Kontrola po fakcie:** to dokładnie te progi, gdzie przypadków jest najmniej, a przy 24 próbach 1–2 „sukcesy” wychodzą z przypadku. Spółki −90% i GPW −70% to
+też miejsca, gdzie błąd przeżywalności jest największy (spółki, które zbankrutowały, zniknęły z danych). Wszystkie inne progi: nie lepiej niż kupno w dowolny dzień.
+**Sprzedaż po zysku +10/+20/+30/+50/+70/+90% – ❌ w żadnej grupie i przy żadnym progu nie wygrała z trzymaniem 3 lat** (spółki USA: t od −3 do −13).
+**Odpowiedź na pytanie „kiedy wejść, kiedy czekać, kiedy sprzedać”:**
+- wejść: nie ma progu, który regularnie daje więcej niż zwykły zakup; im głębszy spadek, tym dłużej się czeka i tym częściej pojedyncza spółka nie wraca;
+- czekać: na szerokim indeksie po −20% typowo 1,5 roku, po −40–50% ok. 4–5 lat (Japonia: 34 lata); na spółce – ryzyko, że nie wróci nigdy (10–50%);
+- sprzedać: realizacja zysku przy +10…+90% zawsze przegrywała z trzymaniem – lepiej trzymać szeroki rynek, a ryzyko kontrolować podziałem.

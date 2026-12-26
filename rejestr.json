@@ -787,5 +787,13 @@
   "wynik": "USD/PLN i CHF/PLN 3/3; złoto i obligacje USA nie (2022)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Słabnący złoty chroni Polaka z niezabezpieczonym ETF; tylko 3 bessy."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P10: siatka progów spadku 10-90% (wejście, czas powrotu) i realizacja zysku +10..+90% vs trzymanie 3 lata; indeksy, krypto, spółki USA/GPW",
+  "prob": 168,
+  "wynik": "wejście 3/24 (małe próby, przeżywalność – prawdopodobnie przypadek); sprzedaż 0/138",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Brak progu wejścia; czas powrotu rośnie z głębokością (indeks -20%: 1,6 roku; -50%: 4,4 roku); realizacja zysku zawsze gorsza od trzymania."
  }
 ]

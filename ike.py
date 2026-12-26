@@ -71,6 +71,8 @@ KRACH_TESTY = ("📉 <b>Krach – co pokazały testy 30 lat (krach/WYNIKI.md):</
                "• Kiedy sprzedać? Ucieczka do gotówki pod średnią 200 dni chroniła w długich bessach, ale w 2010–2026 kosztowała ok. 4 pkt rocznie.\n"
                "• Zarabianie na spadku (CFD na spadek): 18–20 prób, tylko 3 na plus, suma mocno na minusie.\n"
                "• Zapowiedź krachu (odwrócona krzywa): ostrzeżenie bez daty, nie sygnał.\n"
+               "• Ile czekać na szczyt (indeks kraju, mediana): po −10% ok. 5 mies., po −20% ok. 1,5 roku, po −30% ok. 2,5 roku, po −50% ok. 4–5 lat.\n"
+               "• Sprzedaż po zysku +10…+90% zawsze przegrywała z trzymaniem przez 3 lata.\n"
                "Najlepiej działało: stały podział, regularne wpłaty i czekanie. <i>To informacja, nie porada inwestycyjna.</i>")
 
 
