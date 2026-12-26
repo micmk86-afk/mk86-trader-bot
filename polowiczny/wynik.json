@@ -1,0 +1,27 @@
+{
+ "razem": {
+  "transakcji": 77108,
+  "A_srednio_proc": -0.1654,
+  "B_srednio_proc": -0.1849,
+  "A_na_plus_proc": 39.2,
+  "B_na_plus_proc": 46.3,
+  "t_parami": -9.17
+ },
+ "pierwsza_polowa": {
+  "transakcji": 38802,
+  "A_srednio_proc": -0.1645,
+  "B_srednio_proc": -0.1846,
+  "A_na_plus_proc": 39.1,
+  "B_na_plus_proc": 46.5,
+  "t_parami": -6.6
+ },
+ "druga_polowa": {
+  "transakcji": 38306,
+  "A_srednio_proc": -0.1664,
+  "B_srednio_proc": -0.1853,
+  "A_na_plus_proc": 39.3,
+  "B_na_plus_proc": 46.1,
+  "t_parami": -6.36
+ },
+ "zaliczony": false
+}

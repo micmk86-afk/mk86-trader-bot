@@ -723,5 +723,13 @@
   "wynik": "K5 formalnie tak, po fakcie nie; K6 nie (2010-2026)",
   "plik": "krach/WYNIKI.md",
   "wniosek": "Panika nie daje wyższej szansy zysku niż dowolny dzień (74% vs 82%); SMA200 chroni w długich bessach, traci 4 pkt rocznie w szybkich odbiciach."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Zysk połowiczny: połowa w połowie drogi do celu + stop na wejściu vs całość (77 tys. wejść lab)",
+  "prob": 1,
+  "wynik": "nie",
+  "plik": "polowiczny/WYNIKI.md",
+  "wniosek": "Trafienia 39%->46%, ale średnio gorzej (t=-9); bot zostaje przy pełnej pozycji."
  }
 ]
