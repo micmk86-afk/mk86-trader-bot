@@ -58,6 +58,15 @@ DOMYSLNE = {
 }
 
 
+# krach/WYNIKI.md and godzina/WYNIKI.md (26.12.2026): how long waiting usually takes.
+CZEKAJ_ZAKUP = ("⏳ <b>Po zakupie czekaj.</b> Akcje świata w złotych były na plus po roku w ok. 9 na 10 przypadków, po 2 latach "
+                "prawie zawsze; cały plan 25/35/40 skończył na plus każde 5-letnie okno od 2008. Krótkie spadki są normalne.")
+CZEKAJ_KRACH = ("⏳ <b>Na odrobienie trzeba czekać.</b> Po spadku akcji świata (w zł) o 20% połowa strat wracała typowo po ok. "
+                "3 miesiącach, całość po ok. 10 (najdłużej ok. roku); w USA i na GPW bywało dłużej (USA: połowa ok. rok, "
+                "całość ok. 3 lata). Spadek o 20% rzadko był dnem, a kupowanie „na dnie” ani gra na spadek nie dawały w testach "
+                "przewagi – regularne wpłaty same kupują taniej.")
+
+
 def _uzupelnij(c):
     """Older ike.json files lack the newer keys."""
     d = json.loads(json.dumps(DOMYSLNE))
@@ -280,7 +289,8 @@ def dzien(dzis=None):
                 L.append("🎉 <b>Kamień milowy: %s wpłacone!</b> Regularność to Twoja najmocniejsza strona." % zl(k).replace(",00", ""))
         L += ["", "<i>Kwoty uzupełniają najpierw to, czego brakuje do podziału 25% akcje / 75% obligacje i gotówka. "
               "W XTB kupisz ułamkowe jednostki planem inwestycyjnym; sprawdź, czy ETF jest dostępny na Twoim IKE/IKZE. "
-              "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 CASH 200.</i>"]
+              "Po zakupie odpisz /kupione, a jeśli kupisz inne kwoty: /kupione VWCE 120 TBSP 180 CASH 200.</i>",
+              "", CZEKAJ_ZAKUP]
         if c["kwota_zl"] != stala_kwota:
             L.insert(1, "✏️ W tym miesiącu kwota jednorazowa (/kwota); od następnego wraca %s." % zl(stala_kwota))
         c["kwota_zl"] = stala_kwota
@@ -311,6 +321,7 @@ def dzien(dzis=None):
                      if ost else ("Wczesne ostrzeżenie: do Twojego limitu 10%% zostały ok. %d punkty. Nic nie sprzedawaj; "
                                   "warto już teraz sprawdzić /podzial, czy chcesz mniej akcji." % round(100 * (0.10 + spadek))
                                   if p >= 0.07 else "To jeszcze nie limit (10%). Kolejne wpłaty idą według planu.")),
+                    "", CZEKAJ_KRACH,
                     "", "🧯 <b>Twój plan na kryzys</b> (zapisany zawczasu):"] + ["• " + x for x in c["plan_kryzysowy"]] +
                     ["<i>To informacja, nie porada inwestycyjna.</i>"]))
     if st["wplaty_zl"]:   # daily value history for the weekly chart (one point per day, last 3 years)

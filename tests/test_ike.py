@@ -115,3 +115,8 @@ print("test_ike (ściąga pierwszej wpłaty): OK")
 _g = ike.gus_indeks()
 assert _g and _g["2023-12"] > _g["2022-12"] * 1.10 and ike.realnie(1000, [("2022-01", 1000)], _g)[0] < 0
 print("test_ike (inflacja GUS zapasowo): OK")
+# "wait" notes: on every buy signal, in the purchase reminder and in the drop alert texts (krach/WYNIKI.md)
+import notify as _n
+assert "czekaj" in _n.signal_html("KUP", "XOM", "Exxon", 100, 99, 102) and "czekaj" not in _n.signal_html("SPRZEDAJ", "XOM", "Exxon", 100)
+assert "czekaj" in ike.CZEKAJ_ZAKUP.lower() and "czekać" in ike.CZEKAJ_KRACH
+print("test_ike (czekaj): OK")

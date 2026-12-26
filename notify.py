@@ -244,8 +244,16 @@ def signal_html(kind, symbol, name, price, stop=None, target=None, details=(), o
     if extra:
         bold = lambda e: "🟣 <b>Nastroje:</b>" + esc(e[len("Nastroje:"):]) if e.startswith("Nastroje:") else esc(e)
         parts.append("\n".join(bold(e) for e in extra))
+    if kind == "KUP":
+        parts.append(CZEKAJ_POZYCJA)
     parts.append("<i>To sygnał z reguły ORB, nie porada inwestycyjna. Decyzja należy do Ciebie.</i>")
     return "\n\n".join(parts)
+
+
+# krach/WYNIKI.md (26.12.2026): the chance of being in profit grows with time; short term is nearly a coin toss.
+CZEKAJ_POZYCJA = ("⏳ <b>Nowa pozycja = czekaj.</b> Na krótką metę to prawie rzut monetą (indeks USA: 54% szans na plus po 1 dniu, "
+                  "66% po miesiącu, 82% po roku). Zysk, nawet połowiczny, wymaga cierpliwości: nie zamykaj w nerwach, "
+                  "trzymaj się stop-lossa i celu.")
 
 
 if __name__ == "__main__":
