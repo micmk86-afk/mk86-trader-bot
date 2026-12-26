@@ -148,6 +148,13 @@ def transakcja(args, teraz=None):
         d["chlodzenie_do"] = (teraz + dt.timedelta(hours=d["chlodzenie_h"])).isoformat(timespec="minutes")
         L.append("🛑 Dziś już %sR: limit dnia (%sR) osiągnięty. Koniec na dziś, przerwa %d h." % (
             pl(dzis, "%+g"), pl(d["limit_dzienny_R"]), d["chlodzenie_h"]))
+    kl = [x for x in d["wpisy"] if x["kliknal"]][-3:]
+    if klik and len(kl) == 3 and all(x["R"] < 0 for x in kl) and not d.get("chlodzenie_do", "") > teraz.isoformat():
+        # 3 losing clicks in a row: a pause for the person (youtube/WYNIKI.md: it guards against revenge trading,
+        # but it is not applied to the bot's signals, where it hurt)
+        d["chlodzenie_do"] = (teraz + dt.timedelta(hours=d["chlodzenie_h"])).isoformat(timespec="minutes")
+        L.append("🧊 Trzy straty z rzędu. Automatyczna przerwa %d h dla Ciebie: to moment, w którym ludzie najczęściej "
+                 "„odbijają się” zbyt dużą transakcją. Sygnały bota idą dalej normalnie." % d["chlodzenie_h"])
     tydz = [x for x in d["wpisy"] if x["kliknal"] and x["czas"][:10] > (teraz.date() - dt.timedelta(days=7)).isoformat()]
     if len(tydz) > d["limit_tygodniowy_transakcji"]:
         L.append("⚠️ %d transakcji w 7 dni, więcej niż %d. Za częsty handel zjada wynik kosztami."
