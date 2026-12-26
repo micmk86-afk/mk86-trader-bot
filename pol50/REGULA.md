@@ -45,3 +45,9 @@ Wynik: wartość końcowa (indeks + rezerwa). Zaliczony, gdy B lub C ma wyższą
 Spółki USA z pol50/test.py. Sygnał jak P1 (pierwszy dzień ≤ −50% od szczytu). Zysk netto z SEC companyfacts (us-gaap NetIncomeLoss, dla spółek zagranicznych
 ifrs-full ProfitLoss): ostatni roczny raport (10-K/20-F, FY) złożony PRZED dniem sygnału. Dane XBRL są od ok. 2009, więc wcześniejsze sygnały odpadają.
 Zaliczony, gdy grupa „z zyskiem” ma ≥ 60% sygnałów na plus po 3 latach i medianę przewagi nad dowolnym dniem > 0, a grupa „ze stratą” wypada gorzej w obu miarach.
+
+## Dopisek 7 (26.12.2026, 15:35 UTC, przed liczeniem): P11. Ochrona po wejściu w spadku
+Wejścia jak w P10 przy progach 20/30/50% (wszystkie razem w każdej z 4 grup). Porównanie z trzymaniem 3 lat od dnia progu:
+A: stop −15% od ceny wejścia (potem gotówka 0% do końca 3 lat); B: stop −25%; C: wejście dopiero po odbiciu +10% od najniższej ceny po progu
+(trzymanie 3 lat od tego dnia; brak odbicia w 3 latach = gotówka 0%). Wariant zaliczony, gdy średni wynik 3-letni wyższy niż trzymanie z t (parami) > 2,9
+w co najmniej 2 z 4 grup.
