@@ -17,3 +17,8 @@ skrajnymi grupami ma |t| > 2,7 (Bonferroni dla 7 testów, t liczone na niezachod
 Na każdym z 9 indeksów (od 1990) i BTC: udział w rynku = min(1, 15% / zmienność z 20 dni rocznie) (dla BTC cel 50%), reszta w gotówce 0%, zmiana raz w tygodniu,
 koszt 0,1% od obrotu. Porównanie z trzymaniem całości. Zaliczony, gdy największy spadek mniejszy na ≥ 8 z 10 rynków ORAZ zysk na jednostkę ryzyka
 (zysk roczny / odchylenie roczne) wyższy na ≥ 7 z 10.
+
+## Dopisek 2 (26.12.2026, 08:46 UTC, przed liczeniem): P6. Czy wskaźniki ryzyka krachu działają też poza USA?
+Na DAX, FTSE, Nikkei, Hang Seng, Bovespa, KOSPI, Sensex (od 1990–1997) i BTC, miesięcznie: szansa spadku ≥ 20% w ciągu 12 mies. w grupie „nerwowo”
+a „spokojnie” dla: zmienności 1 mies. (najwyższy vs najniższy kwintyl) i ceny względem SMA200 (poniżej vs ≥ 5% powyżej).
+Potwierdzony wskaźnik: szansa „nerwowo” ≥ 2× „spokojnie” na ≥ 6 z 8 rynków. Tylko potwierdzone wskaźniki trafią do miernika ryzyka w bocie (/ryzyko).
