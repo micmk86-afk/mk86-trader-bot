@@ -771,5 +771,13 @@
   "wynik": "tak (10/10 mniejszy spadek, 7/10 lepszy zysk/ryzyko)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Krach mniejszy o 10-30 pkt kosztem 1-2 pkt rocznie; nie podnosi zysku."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P6: zmienność 1 mies. i cena vs SMA200 jako wskaźnik ryzyka krachu na 7 indeksach spoza USA + BTC",
+  "prob": 2,
+  "wynik": "nie (zmienność 4/8, SMA200 1/8, próg 6/8)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Wynik z USA się nie powtarza; miernik /ryzyko nie trafia do bota."
  }
 ]

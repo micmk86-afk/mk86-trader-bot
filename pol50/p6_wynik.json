@@ -1,0 +1,76 @@
+{
+ "^GDAXI": {
+  "miesiecy": 419,
+  "zmienn_spokojnie": 25.0,
+  "zmienn_nerwowo": 48.0,
+  "sma_powyzej5": 28.0,
+  "sma_ponizej": 46.0,
+  "zmienn_ok": false,
+  "sma_ok": false
+ },
+ "^FTSE": {
+  "miesiecy": 419,
+  "zmienn_spokojnie": 6.0,
+  "zmienn_nerwowo": 37.0,
+  "sma_powyzej5": 6.0,
+  "sma_ponizej": 34.0,
+  "zmienn_ok": true,
+  "sma_ok": true
+ },
+ "^N225": {
+  "miesiecy": 419,
+  "zmienn_spokojnie": 53.0,
+  "zmienn_nerwowo": 50.0,
+  "sma_powyzej5": 52.0,
+  "sma_ponizej": 57.0,
+  "zmienn_ok": false,
+  "sma_ok": false
+ },
+ "^HSI": {
+  "miesiecy": 419,
+  "zmienn_spokojnie": 30.0,
+  "zmienn_nerwowo": 61.0,
+  "sma_powyzej5": 50.0,
+  "sma_ponizej": 52.0,
+  "zmienn_ok": true,
+  "sma_ok": false
+ },
+ "^BVSP": {
+  "miesiecy": 379,
+  "zmienn_spokojnie": 52.0,
+  "zmienn_nerwowo": 74.0,
+  "sma_powyzej5": 57.0,
+  "sma_ponizej": 67.0,
+  "zmienn_ok": false,
+  "sma_ok": false
+ },
+ "^KS11": {
+  "miesiecy": 335,
+  "zmienn_spokojnie": 22.0,
+  "zmienn_nerwowo": 78.0,
+  "sma_powyzej5": 56.0,
+  "sma_ponizej": 45.0,
+  "zmienn_ok": true,
+  "sma_ok": false
+ },
+ "^BSESN": {
+  "miesiecy": 329,
+  "zmienn_spokojnie": 11.0,
+  "zmienn_nerwowo": 56.0,
+  "sma_powyzej5": 35.0,
+  "sma_ponizej": 40.0,
+  "zmienn_ok": true,
+  "sma_ok": false
+ },
+ "BTC-USD": {
+  "miesiecy": 126,
+  "zmienn_spokojnie": 100.0,
+  "zmienn_nerwowo": 100.0,
+  "sma_powyzej5": 100.0,
+  "sma_ponizej": 100.0,
+  "zmienn_ok": false,
+  "sma_ok": false
+ },
+ "zmiennosc_potwierdzona": false,
+ "sma200_potwierdzona": false
+}

@@ -38,3 +38,19 @@ Ale wysoki strach nie oznacza niższego zysku (po VIX > 25 rok dawał średnio +
 – w rzeczywistości gotówka dostaje odsetki, co zmniejsza tę stratę). Zysk na jednostkę ryzyka lepszy dokładnie na 7 z 10 – na granicy progu.
 **Wniosek – jak „zamienić krach na zarobek”:** nie zarobi się więcej, ale traci się dużo mniej w krachu (o 10–30 pkt), za cenę ok. 1–2 pkt rocznie.
 To samo wyszło wcześniej (godzina/WYNIKI.md, test B: 7 z 7 rynków). W Twoim IKE tę rolę pełni stały podział 25/75 – działa podobnie i prościej.
+
+## P6. Czy wskaźniki ryzyka krachu działają poza USA? – ❌ nie potwierdzone (dlatego nie dodaję miernika /ryzyko do bota)
+Szansa spadku o 20% w ciągu roku, spokojnie → nerwowo:
+| rynek | zmienność: niska → wysoka | cena: wysoko nad SMA200 → pod SMA200 |
+|---|---|---|
+| DAX | 25% → 48% | 28% → 46% |
+| FTSE | 6% → 37% ✅ | 6% → 34% ✅ |
+| Nikkei | 53% → 50% | 52% → 57% |
+| Hang Seng | 30% → 61% ✅ | 50% → 52% |
+| Bovespa | 52% → 74% | 57% → 67% |
+| Korea | 22% → 78% ✅ | 56% → 45% |
+| Indie | 11% → 56% ✅ | 35% → 40% |
+| Bitcoin | 100% → 100% | 100% → 100% |
+Zmienność: wyższe ryzyko na 6 z 8 rynków, ale co najmniej podwójne tylko na 4 (próg 6). Średnia 200 dni: tylko 1 z 8 – wynik z USA był szczęśliwy.
+Na rynkach wschodzących i krypto spadek o 20% w roku jest po prostu normalny (Bitcoin: zawsze). **Wniosek:** nerwowy rynek = zwykle większe ryzyko,
+ale to nie jest pewny „zegar krachu”. Bezpieczną reakcją jest mniejszy udział akcji (P5), nie zgadywanie.
