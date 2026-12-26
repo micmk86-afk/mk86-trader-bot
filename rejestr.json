@@ -779,5 +779,13 @@
   "wynik": "nie (zmienność 4/8, SMA200 1/8, próg 6/8)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Wynik z USA się nie powtarza; miernik /ryzyko nie trafia do bota."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P8: przystanie w bessach S&P 500 od 2003 (GLD, TLT, IEF, USD/PLN, CHF/PLN)",
+  "prob": 5,
+  "wynik": "USD/PLN i CHF/PLN 3/3; złoto i obligacje USA nie (2022)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Słabnący złoty chroni Polaka z niezabezpieczonym ETF; tylko 3 bessy."
  }
 ]

@@ -54,3 +54,15 @@ Szansa spadku o 20% w ciągu roku, spokojnie → nerwowo:
 Zmienność: wyższe ryzyko na 6 z 8 rynków, ale co najmniej podwójne tylko na 4 (próg 6). Średnia 200 dni: tylko 1 z 8 – wynik z USA był szczęśliwy.
 Na rynkach wschodzących i krypto spadek o 20% w roku jest po prostu normalny (Bitcoin: zawsze). **Wniosek:** nerwowy rynek = zwykle większe ryzyko,
 ale to nie jest pewny „zegar krachu”. Bezpieczną reakcją jest mniejszy udział akcji (P5), nie zgadywanie.
+
+## P8. Na czym się zarabia, gdy akcje mają krach? (bessy S&P 500 od 2003: 2007–09 −55%, 2020 −34%, 2022 −25%)
+| | 2007–09 | 2020 | 2022 | średnio | rocznie 2004–2026 |
+|---|---|---|---|---|---|
+| **dolar w złotych** | +42% | +7% | +24% | **+24%** ✅ 3 z 3 | 0,5% |
+| **frank w złotych** | +45% | +6% | +13% | **+21%** ✅ 3 z 3 | 2,3% |
+| złoto (GLD, w USD) | +24% | −4% | −7% | +4% | 9,5% |
+| obligacje USA 20+ lat (TLT) | +25% | +14% | −29% | +3% | 3,2% |
+| obligacje USA 7–10 lat (IEF) | +20% | +6% | −15% | +4% | 3,2% |
+**Wniosek dla Polaka:** w każdym krachu złoty słabnie, więc zagraniczne akcje bez zabezpieczenia walutowego (jak VWCE w Twoim planie) spadają w złotych
+dużo mniej niż w dolarach – waluta sama działa jak poduszka. Złoto i obligacje USA zawiodły w 2022 (inflacja). Tylko 3 bessy – to opis, nie dowód.
+Sama waluta prawie nie zarabia w długim terminie (0,5–2,3% rocznie), więc to ochrona, nie sposób na zysk.

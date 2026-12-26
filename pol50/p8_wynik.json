@@ -1,0 +1,80 @@
+{
+ "bessy": [
+  [
+   "2007-10-09",
+   "2009-03-09",
+   -55.2
+  ],
+  [
+   "2020-02-19",
+   "2020-03-23",
+   -33.7
+  ],
+  [
+   "2022-01-03",
+   "2022-10-12",
+   -24.5
+  ]
+ ],
+ "GLD": {
+  "w_bessach_proc": [
+   23.9,
+   -3.6,
+   -7.3
+  ],
+  "na_plus": 1,
+  "z": 3,
+  "srednio_proc": 4.3,
+  "rocznie_2004_2026_proc": 9.5,
+  "przystan": false
+ },
+ "TLT": {
+  "w_bessach_proc": [
+   25.1,
+   14.2,
+   -29.3
+  ],
+  "na_plus": 2,
+  "z": 3,
+  "srednio_proc": 3.3,
+  "rocznie_2004_2026_proc": 3.17,
+  "przystan": false
+ },
+ "IEF": {
+  "w_bessach_proc": [
+   20.2,
+   6.4,
+   -15.4
+  ],
+  "na_plus": 2,
+  "z": 3,
+  "srednio_proc": 3.7,
+  "rocznie_2004_2026_proc": 3.15,
+  "przystan": false
+ },
+ "PLN=X": {
+  "w_bessach_proc": [
+   41.6,
+   6.5,
+   23.7
+  ],
+  "na_plus": 3,
+  "z": 3,
+  "srednio_proc": 23.9,
+  "rocznie_2004_2026_proc": 0.47,
+  "przystan": true
+ },
+ "CHFPLN=X": {
+  "w_bessach_proc": [
+   44.8,
+   6.3,
+   13.1
+  ],
+  "na_plus": 3,
+  "z": 3,
+  "srednio_proc": 21.4,
+  "rocznie_2004_2026_proc": 2.33,
+  "przystan": true
+ },
+ "SPY_rocznie_2004_2026_proc": 10.52
+}
