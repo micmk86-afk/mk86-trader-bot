@@ -12,18 +12,9 @@
 "pytanie": null,
 "live": {
 "trafne": 0,
-"wszystkie": 0,
+"wszystkie": 1,
 "baza": 0,
-"otwarte": [
-{
-"sym": "BTC-USD",
-"nazwa": "bitcoin",
-"cena": 49603.8515625,
-"t": 1798309239,
-"wyzej": true,
-"termin": 1798315807
-}
-]
+"otwarte": []
 },
 "live_pytanie": null
 }
