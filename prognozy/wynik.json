@@ -1,0 +1,483 @@
+{
+ "SPY|1": {
+  "od": 1999,
+  "prognoz": 7037,
+  "trafnosc": 53.4,
+  "zawsze_w_gore": 54.3,
+  "z": -1.83,
+  "polowy_przewaga_pkt": [
+   -1.5,
+   -0.1
+  ],
+  "brier_model": 0.2494,
+  "brier_baza": 0.2483,
+  "strategia_rocznie": -10.66,
+  "trzymanie_rocznie": 8.5,
+  "zaliczony": false
+ },
+ "SPY|5": {
+  "od": 1999,
+  "prognoz": 7033,
+  "trafnosc": 57.6,
+  "zawsze_w_gore": 57.8,
+  "z": 0.17,
+  "polowy_przewaga_pkt": [
+   0.3,
+   0.0
+  ],
+  "brier_model": 0.2468,
+  "brier_baza": 0.2449,
+  "strategia_rocznie": 1.17,
+  "trzymanie_rocznie": 8.44,
+  "zaliczony": false
+ },
+ "SPY|21": {
+  "od": 1999,
+  "prognoz": 7017,
+  "trafnosc": 62.6,
+  "zawsze_w_gore": 64.2,
+  "z": 0.0,
+  "polowy_przewaga_pkt": [
+   0.6,
+   -0.6
+  ],
+  "brier_model": 0.2404,
+  "brier_baza": 0.2328,
+  "strategia_rocznie": 5.63,
+  "trzymanie_rocznie": 8.44,
+  "zaliczony": false
+ },
+ "QQQ|1": {
+  "od": 2005,
+  "prognoz": 5529,
+  "trafnosc": 54.1,
+  "zawsze_w_gore": 55.3,
+  "z": -2.5,
+  "polowy_przewaga_pkt": [
+   -2.2,
+   -0.1
+  ],
+  "brier_model": 0.2479,
+  "brier_baza": 0.2479,
+  "strategia_rocznie": -11.41,
+  "trzymanie_rocznie": 14.71,
+  "zaliczony": false
+ },
+ "QQQ|5": {
+  "od": 2005,
+  "prognoz": 5525,
+  "trafnosc": 57.9,
+  "zawsze_w_gore": 59.1,
+  "z": -1.21,
+  "polowy_przewaga_pkt": [
+   -2.2,
+   -0.2
+  ],
+  "brier_model": 0.2436,
+  "brier_baza": 0.2445,
+  "strategia_rocznie": 3.62,
+  "trzymanie_rocznie": 14.69,
+  "zaliczony": false
+ },
+ "QQQ|21": {
+  "od": 2005,
+  "prognoz": 5509,
+  "trafnosc": 63.5,
+  "zawsze_w_gore": 65.1,
+  "z": -0.6,
+  "polowy_przewaga_pkt": [
+   -1.5,
+   -0.8
+  ],
+  "brier_model": 0.2366,
+  "brier_baza": 0.234,
+  "strategia_rocznie": 9.91,
+  "trzymanie_rocznie": 14.39,
+  "zaliczony": false
+ },
+ "ACWI|1": {
+  "od": 2014,
+  "prognoz": 3264,
+  "trafnosc": 52.8,
+  "zawsze_w_gore": 54.2,
+  "z": -2.22,
+  "polowy_przewaga_pkt": [
+   -2.3,
+   -0.6
+  ],
+  "brier_model": 0.2499,
+  "brier_baza": 0.2484,
+  "strategia_rocznie": -13.39,
+  "trzymanie_rocznie": 10.01,
+  "zaliczony": false
+ },
+ "ACWI|5": {
+  "od": 2014,
+  "prognoz": 3260,
+  "trafnosc": 57.7,
+  "zawsze_w_gore": 59.5,
+  "z": -2.7,
+  "polowy_przewaga_pkt": [
+   -3.7,
+   0.0
+  ],
+  "brier_model": 0.2456,
+  "brier_baza": 0.2416,
+  "strategia_rocznie": -0.14,
+  "trzymanie_rocznie": 9.86,
+  "zaliczony": false
+ },
+ "ACWI|21": {
+  "od": 2014,
+  "prognoz": 3244,
+  "trafnosc": 63.9,
+  "zawsze_w_gore": 65.3,
+  "z": -1.42,
+  "polowy_przewaga_pkt": [
+   -2.6,
+   0.0
+  ],
+  "brier_model": 0.2417,
+  "brier_baza": 0.229,
+  "strategia_rocznie": 4.6,
+  "trzymanie_rocznie": 9.69,
+  "zaliczony": false
+ },
+ "^GDAXI|1": {
+  "od": 1996,
+  "prognoz": 7855,
+  "trafnosc": 53.1,
+  "zawsze_w_gore": 53.5,
+  "z": -1.02,
+  "polowy_przewaga_pkt": [
+   -0.7,
+   -0.1
+  ],
+  "brier_model": 0.2495,
+  "brier_baza": 0.2489,
+  "strategia_rocznie": -11.9,
+  "trzymanie_rocznie": 8.12,
+  "zaliczony": false
+ },
+ "^GDAXI|5": {
+  "od": 1996,
+  "prognoz": 7851,
+  "trafnosc": 55.4,
+  "zawsze_w_gore": 56.7,
+  "z": -2.32,
+  "polowy_przewaga_pkt": [
+   -3.1,
+   -0.3
+  ],
+  "brier_model": 0.2487,
+  "brier_baza": 0.2459,
+  "strategia_rocznie": -2.89,
+  "trzymanie_rocznie": 8.12,
+  "zaliczony": false
+ },
+ "^GDAXI|21": {
+  "od": 1996,
+  "prognoz": 7835,
+  "trafnosc": 58.1,
+  "zawsze_w_gore": 60.3,
+  "z": -0.53,
+  "polowy_przewaga_pkt": [
+   -1.1,
+   0.0
+  ],
+  "brier_model": 0.2494,
+  "brier_baza": 0.241,
+  "strategia_rocznie": 1.74,
+  "trzymanie_rocznie": 8.07,
+  "zaliczony": false
+ },
+ "ETFBW20TR.WA|1": {
+  "od": 2025,
+  "prognoz": 496,
+  "trafnosc": 54.8,
+  "zawsze_w_gore": 55.2,
+  "z": -0.14,
+  "polowy_przewaga_pkt": [
+   -2.8,
+   2.0
+  ],
+  "brier_model": 0.2477,
+  "brier_baza": 0.2493,
+  "strategia_rocznie": 9.71,
+  "trzymanie_rocznie": 42.95,
+  "zaliczony": false
+ },
+ "ETFBW20TR.WA|5": {
+  "od": 2025,
+  "prognoz": 492,
+  "trafnosc": 51.4,
+  "zawsze_w_gore": 62.4,
+  "z": -2.53,
+  "polowy_przewaga_pkt": [
+   -24.5,
+   0.0
+  ],
+  "brier_model": 0.2507,
+  "brier_baza": 0.2423,
+  "strategia_rocznie": 11.65,
+  "trzymanie_rocznie": 42.34,
+  "zaliczony": false
+ },
+ "ETFBW20TR.WA|21": {
+  "od": 2025,
+  "prognoz": 476,
+  "trafnosc": 60.5,
+  "zawsze_w_gore": 75.2,
+  "z": -1.86,
+  "polowy_przewaga_pkt": [
+   -18.2,
+   -8.3
+  ],
+  "brier_model": 0.24,
+  "brier_baza": 0.2197,
+  "strategia_rocznie": 26.27,
+  "trzymanie_rocznie": 45.49,
+  "zaliczony": false
+ },
+ "BTC-USD|1": {
+  "od": 2020,
+  "prognoz": 2551,
+  "trafnosc": 50.9,
+  "zawsze_w_gore": 50.5,
+  "z": 0.45,
+  "polowy_przewaga_pkt": [
+   -0.5,
+   1.3
+  ],
+  "brier_model": 0.2516,
+  "brier_baza": 0.2512,
+  "strategia_rocznie": -22.17,
+  "trzymanie_rocznie": 31.49,
+  "zaliczony": false
+ },
+ "BTC-USD|5": {
+  "od": 2020,
+  "prognoz": 2547,
+  "trafnosc": 52.6,
+  "zawsze_w_gore": 52.7,
+  "z": 0.91,
+  "polowy_przewaga_pkt": [
+   0.8,
+   0.4
+  ],
+  "brier_model": 0.2514,
+  "brier_baza": 0.2507,
+  "strategia_rocznie": -4.58,
+  "trzymanie_rocznie": 31.91,
+  "zaliczony": false
+ },
+ "BTC-USD|21": {
+  "od": 2020,
+  "prognoz": 2531,
+  "trafnosc": 53.2,
+  "zawsze_w_gore": 52.9,
+  "z": 0.54,
+  "polowy_przewaga_pkt": [
+   -1.7,
+   4.9
+  ],
+  "brier_model": 0.2556,
+  "brier_baza": 0.2532,
+  "strategia_rocznie": 27.16,
+  "trzymanie_rocznie": 29.69,
+  "zaliczony": false
+ },
+ "ETH-USD|1": {
+  "od": 2023,
+  "prognoz": 1455,
+  "trafnosc": 52.0,
+  "zawsze_w_gore": 50.9,
+  "z": 0.65,
+  "polowy_przewaga_pkt": [
+   -2.2,
+   4.4
+  ],
+  "brier_model": 0.2487,
+  "brier_baza": 0.2499,
+  "strategia_rocznie": -11.94,
+  "trzymanie_rocznie": 6.77,
+  "zaliczony": false
+ },
+ "ETH-USD|5": {
+  "od": 2023,
+  "prognoz": 1451,
+  "trafnosc": 51.1,
+  "zawsze_w_gore": 49.9,
+  "z": -0.93,
+  "polowy_przewaga_pkt": [
+   -7.6,
+   2.7
+  ],
+  "brier_model": 0.2524,
+  "brier_baza": 0.251,
+  "strategia_rocznie": -9.1,
+  "trzymanie_rocznie": 6.77,
+  "zaliczony": false
+ },
+ "ETH-USD|21": {
+  "od": 2023,
+  "prognoz": 1435,
+  "trafnosc": 47.9,
+  "zawsze_w_gore": 47.2,
+  "z": 0.2,
+  "polowy_przewaga_pkt": [
+   -8.8,
+   11.4
+  ],
+  "brier_model": 0.2555,
+  "brier_baza": 0.2518,
+  "strategia_rocznie": -25.78,
+  "trzymanie_rocznie": 6.47,
+  "zaliczony": false
+ },
+ "GLD|1": {
+  "od": 2010,
+  "prognoz": 4270,
+  "trafnosc": 52.1,
+  "zawsze_w_gore": 52.8,
+  "z": -0.95,
+  "polowy_przewaga_pkt": [
+   -0.9,
+   -0.4
+  ],
+  "brier_model": 0.2499,
+  "brier_baza": 0.2494,
+  "strategia_rocznie": -11.33,
+  "trzymanie_rocznie": 6.76,
+  "zaliczony": false
+ },
+ "GLD|5": {
+  "od": 2010,
+  "prognoz": 4266,
+  "trafnosc": 53.8,
+  "zawsze_w_gore": 54.2,
+  "z": -1.41,
+  "polowy_przewaga_pkt": [
+   -2.1,
+   -0.9
+  ],
+  "brier_model": 0.2515,
+  "brier_baza": 0.249,
+  "strategia_rocznie": -1.44,
+  "trzymanie_rocznie": 6.76,
+  "zaliczony": false
+ },
+ "GLD|21": {
+  "od": 2010,
+  "prognoz": 4250,
+  "trafnosc": 52.7,
+  "zawsze_w_gore": 53.9,
+  "z": -0.32,
+  "polowy_przewaga_pkt": [
+   1.0,
+   -2.9
+  ],
+  "brier_model": 0.2621,
+  "brier_baza": 0.2517,
+  "strategia_rocznie": 1.36,
+  "trzymanie_rocznie": 6.89,
+  "zaliczony": false
+ },
+ "EURPLN=X|1": {
+  "od": 2008,
+  "prognoz": 4923,
+  "trafnosc": 52.1,
+  "zawsze_w_gore": 48.6,
+  "z": 2.73,
+  "polowy_przewaga_pkt": [
+   2.7,
+   4.3
+  ],
+  "brier_model": 0.2522,
+  "brier_baza": 0.25,
+  "strategia_rocznie": -1.75,
+  "trzymanie_rocznie": 1.07,
+  "zaliczony": false
+ },
+ "EURPLN=X|5": {
+  "od": 2008,
+  "prognoz": 4919,
+  "trafnosc": 51.5,
+  "zawsze_w_gore": 48.8,
+  "z": 1.66,
+  "polowy_przewaga_pkt": [
+   4.3,
+   5.7
+  ],
+  "brier_model": 0.254,
+  "brier_baza": 0.2506,
+  "strategia_rocznie": 0.22,
+  "trzymanie_rocznie": 1.06,
+  "zaliczony": false
+ },
+ "EURPLN=X|21": {
+  "od": 2008,
+  "prognoz": 4903,
+  "trafnosc": 50.7,
+  "zawsze_w_gore": 48.4,
+  "z": 0.14,
+  "polowy_przewaga_pkt": [
+   4.3,
+   -2.6
+  ],
+  "brier_model": 0.2609,
+  "brier_baza": 0.251,
+  "strategia_rocznie": 1.18,
+  "trzymanie_rocznie": 1.13,
+  "zaliczony": false
+ },
+ "PLN=X|1": {
+  "od": 2009,
+  "prognoz": 4681,
+  "trafnosc": 49.9,
+  "zawsze_w_gore": 49.4,
+  "z": 0.43,
+  "polowy_przewaga_pkt": [
+   2.0,
+   -0.9
+  ],
+  "brier_model": 0.2513,
+  "brier_baza": 0.2501,
+  "strategia_rocznie": -2.71,
+  "trzymanie_rocznie": 1.85,
+  "zaliczony": false
+ },
+ "PLN=X|5": {
+  "od": 2009,
+  "prognoz": 4677,
+  "trafnosc": 50.8,
+  "zawsze_w_gore": 49.4,
+  "z": 0.55,
+  "polowy_przewaga_pkt": [
+   1.9,
+   1.5
+  ],
+  "brier_model": 0.2566,
+  "brier_baza": 0.2512,
+  "strategia_rocznie": -0.53,
+  "trzymanie_rocznie": 1.89,
+  "zaliczony": false
+ },
+ "PLN=X|21": {
+  "od": 2009,
+  "prognoz": 4661,
+  "trafnosc": 50.1,
+  "zawsze_w_gore": 50.0,
+  "z": -0.41,
+  "polowy_przewaga_pkt": [
+   0.9,
+   -5.4
+  ],
+  "brier_model": 0.2612,
+  "brier_baza": 0.2519,
+  "strategia_rocznie": 1.75,
+  "trzymanie_rocznie": 1.8,
+  "zaliczony": false
+ },
+ "zaliczonych": 0
+}

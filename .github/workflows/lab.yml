@@ -27,13 +27,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Laboratory
-        run: python3 lab.py live
+        run: pip install -q "scikit-learn==1.10.0" numpy && python3 lab.py live
       - name: Save
         run: |
           git config user.name "lab"
           git config user.email "lab@users.noreply.github.com"
           git add lab/stan.json lab/STATYSTYKI.md lab/IKE_PAPIER.md lab/NASTROJE.md
-          for f in lab/WYKRESY.md lab/wykresy_prognozy.json; do [ -f "$f" ] && git add "$f"; done
+          for f in lab/WYKRESY.md lab/wykresy_prognozy.json lab/PROGNOZY.md lab/prognozy_log.json; do [ -f "$f" ] && git add "$f"; done
           [ -f lab/sec_wyniki.json ] && git add lab/sec_wyniki.json
           [ -f lab/PODSUMOWANIE.md ] && git add lab/PODSUMOWANIE.md
           git diff --cached --quiet && exit 0

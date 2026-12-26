@@ -538,6 +538,12 @@ def live():
         wykresy.dzienny(KAT, teraz)
     except Exception as e:
         print("wykresy:", type(e).__name__)
+    try:   # live walk-forward forecasts, once a day, scored automatically (prognozy/)
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "prognozy"))
+        import na_zywo
+        na_zywo.dzienny(KAT, teraz)
+    except Exception as e:
+        print("prognozy:", type(e).__name__)
     if teraz >= KONIEC and not os.path.exists(os.path.join(KAT, "PODSUMOWANIE.md")):
         open(os.path.join(KAT, "PODSUMOWANIE.md"), "w").write(raport(rek, dl, "Laboratorium: podsumowanie 26.12.2026 – 29.01.2027"))
 

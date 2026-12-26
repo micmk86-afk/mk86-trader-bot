@@ -819,5 +819,13 @@
   "wynik": "spadek mniejszy 9/9 tak; zysk/ryzyko 4/9 nie (CI -0,10..+0,03)",
   "plik": "walidacja/WYNIKI.md",
   "wniosek": "Poza próbą zostaje tylko płytszy krach; poprawiono wniosek P5 i SCHEMAT."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Przewidywanie kierunku: regresja logistyczna, uczenie krokowe, 10 rynków x 1/5/21 sesji, ~110 tys. prognoz poza próbą",
+  "prob": 30,
+  "wynik": "nie (0/30); najbliżej EUR/PLN 1 dzień z=2,7",
+  "plik": "prognozy/WYNIKI.md",
+  "wniosek": "Cechy cenowe nie przewidują kierunku lepiej niż 'zawsze w górę'; prognozy idą na żywo z automatyczną oceną."
  }
 ]
