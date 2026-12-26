@@ -66,6 +66,13 @@ CZEKAJ_KRACH = ("⏳ <b>Na odrobienie trzeba czekać.</b> Po spadku akcji świat
                 "całość ok. 3 lata). Spadek o 20% rzadko był dnem, a kupowanie „na dnie” ani gra na spadek nie dawały w testach "
                 "przewagi – regularne wpłaty same kupują taniej.")
 
+KRACH_TESTY = ("📉 <b>Krach – co pokazały testy 30 lat (krach/WYNIKI.md):</b>\n"
+               "• Kiedy kupić? Kupno „na dnie” po spadku o 20–40% ani przy panice (VIX > 30) nie dawało większej szansy zysku niż zwykły dzień.\n"
+               "• Kiedy sprzedać? Ucieczka do gotówki pod średnią 200 dni chroniła w długich bessach, ale w 2010–2026 kosztowała ok. 4 pkt rocznie.\n"
+               "• Zarabianie na spadku (CFD na spadek): 18–20 prób, tylko 3 na plus, suma mocno na minusie.\n"
+               "• Zapowiedź krachu (odwrócona krzywa): ostrzeżenie bez daty, nie sygnał.\n"
+               "Najlepiej działało: stały podział, regularne wpłaty i czekanie. <i>To informacja, nie porada inwestycyjna.</i>")
+
 
 def _uzupelnij(c):
     """Older ike.json files lack the newer keys."""

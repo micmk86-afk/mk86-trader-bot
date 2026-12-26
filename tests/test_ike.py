@@ -120,3 +120,5 @@ import notify as _n
 assert "czekaj" in _n.signal_html("KUP", "XOM", "Exxon", 100, 99, 102) and "czekaj" not in _n.signal_html("SPRZEDAJ", "XOM", "Exxon", 100)
 assert "czekaj" in ike.CZEKAJ_ZAKUP.lower() and "czekać" in ike.CZEKAJ_KRACH
 print("test_ike (czekaj): OK")
+assert "Krach" in ike.KRACH_TESTY and "porada" in ike.KRACH_TESTY
+print("test_ike (krach): OK")

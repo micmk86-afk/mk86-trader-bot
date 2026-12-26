@@ -192,7 +192,7 @@ def odpowiedz(cmd, args=()):
             notify.send(ike.potwierdz_zakup(c, list(args)), html=True)
         elif cmd == "kryzys":
             notify.send("\n".join(["🧯 <b>Twój plan na kryzys</b> (przypomnę go przy spadku o 5%, 7% i 10%):", ""] +
-                                   ["• " + x for x in c["plan_kryzysowy"]]), html=True)
+                                   ["• " + x for x in c["plan_kryzysowy"]] + ["", ike.CZEKAJ_KRACH, "", ike.KRACH_TESTY]), html=True)
         else:
             rok = max(dt.date.today().year, int(c.get("start", "2027")[:4]))
             plik = os.path.join(HERE, "status", "wplaty_%d.ics" % rok)
