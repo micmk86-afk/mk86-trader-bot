@@ -1,95 +1,96 @@
-# Laboratorium na papierze: stan na 2026-12-26 21:53 UTC
+# Laboratorium na papierze: stan na 2026-12-26 22:35 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
 „Pewność zysku” = przybliżona szansa, że pomysł naprawdę zarabia po kosztach (z t). Przy wielu pomysłach kilka wygląda pewnie przypadkiem.
 
-**Transakcji zamkniętych: 91, na zysk: 34, na stratę: 57; pozycji, które były na minusie i zamknęły się na plusie: 34.**
+**Transakcji zamkniętych: 94, na zysk: 34, na stratę: 60; pozycji, które były na minusie i zamknęły się na plusie: 34.**
 
 ### Pomysły
 | pomysł | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H1 przecięcie średnich | 6 | 0 / 6 | -9.393% | -16,75…-2,04% | -2.5 | <1% | 0 | -564 USD |
-| H3 wybicie 20 świec | 14 | 6 / 8 | -1.296% | -3,17…+0,57% | -1.36 | 9% | 6 | -181 USD |
-| H4 kup i sprzedaj naraz | 56 | 24 / 32 | -1.110% | -3,46…+1,24% | -0.93 | 18% | 24 | -622 USD |
-| H5 powrót do średniej | 15 | 4 / 11 | -0.882% | -2,59…+0,83% | -1.01 | 16% | 4 | -132 USD |
+| H1 przecięcie średnich | 9 | 0 / 9 | -8.095% | -13,49…-2,70% | -2.94 | <1% | 0 | -729 USD |
+| H3 wybicie 20 świec | 14 | 6 / 8 | -1.312% | -3,20…+0,57% | -1.36 | 9% | 6 | -184 USD |
+| H4 kup i sprzedaj naraz | 56 | 24 / 32 | -1.120% | -3,47…+1,23% | -0.93 | 18% | 24 | -627 USD |
+| H5 powrót do średniej | 15 | 4 / 11 | -0.886% | -2,59…+0,82% | -1.02 | 15% | 4 | -133 USD |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| CFD | 37 | 17 / 20 | -0.073% | -0,43…+0,29% | -0.4 | 34% | 17 | -27 USD |
-| kupno | 17 | 2 / 15 | -1.118% | -1,60…-0,64% | -4.57 | <1% | 2 | -190 USD |
-| opcja | 37 | 15 / 22 | -3.465% | -7,37…+0,44% | -1.74 | 4% | 15 | -1282 USD |
+| CFD | 38 | 17 / 21 | -0.101% | -0,46…+0,25% | -0.56 | 29% | 17 | -38 USD |
+| kupno | 18 | 2 / 16 | -1.169% | -1,63…-0,71% | -4.96 | <1% | 2 | -210 USD |
+| opcja | 38 | 15 / 23 | -3.747% | -7,58…+0,08% | -1.92 | 3% | 15 | -1424 USD |
 
 ### Kupno w USD/EUR bez przewalutowania (gdyby był rachunek walutowy w XTB; tylko transakcje od 26.12.2026)
 | rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| krypto | 17 | 9 / 8 | -0.118% | -0,60…+0,36% | -0.48 | 32% | 2 | -20 USD |
+| krypto | 18 | 9 / 9 | -0.169% | -0,63…+0,29% | -0.72 | 24% | 2 | -30 USD |
 
 ### Rynek
 | rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| krypto | 91 | 34 / 57 | -1.647% | -3,26…-0,03% | -2.0 | 2% | 34 | -1499 USD |
+| krypto | 94 | 34 / 60 | -1.779% | -3,36…-0,20% | -2.2 | 1% | 34 | -1673 USD |
 
 ### Kierunek
 | typ · kierunek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| CFD · spadek | 20 | 10 / 10 | +0.058% | -0,47…+0,59% | 0.21 | 58% | 10 | +12 USD |
-| CFD · wzrost | 17 | 7 / 10 | -0.226% | -0,70…+0,25% | -0.93 | 18% | 7 | -38 USD |
-| kupno · wzrost | 17 | 2 / 15 | -1.118% | -1,60…-0,64% | -4.57 | <1% | 2 | -190 USD |
-| opcja · spadek | 20 | 8 / 12 | -2.015% | -7,90…+3,87% | -0.67 | 25% | 8 | -403 USD |
-| opcja · wzrost | 17 | 7 / 10 | -5.171% | -10,17…-0,17% | -2.03 | 2% | 7 | -879 USD |
+| CFD · spadek | 20 | 10 / 10 | +0.057% | -0,47…+0,59% | 0.21 | 58% | 10 | +12 USD |
+| CFD · wzrost | 18 | 7 / 11 | -0.277% | -0,74…+0,18% | -1.18 | 12% | 7 | -50 USD |
+| kupno · wzrost | 18 | 2 / 16 | -1.169% | -1,63…-0,71% | -4.96 | <1% | 2 | -210 USD |
+| opcja · spadek | 20 | 8 / 12 | -2.032% | -7,91…+3,84% | -0.68 | 25% | 8 | -406 USD |
+| opcja · wzrost | 18 | 7 / 11 | -5.652% | -10,45…-0,85% | -2.31 | 1% | 7 | -1017 USD |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H1 przecięcie średnich · krypto | 6 | 0 / 6 | -9.393% | -16,75…-2,04% | -2.5 | <1% | 0 | -564 USD |
-| H3 wybicie 20 świec · krypto | 14 | 6 / 8 | -1.296% | -3,17…+0,57% | -1.36 | 9% | 6 | -181 USD |
-| H4 kup i sprzedaj naraz · krypto | 56 | 24 / 32 | -1.110% | -3,46…+1,24% | -0.93 | 18% | 24 | -622 USD |
-| H5 powrót do średniej · krypto | 15 | 4 / 11 | -0.882% | -2,59…+0,83% | -1.01 | 16% | 4 | -132 USD |
+| H1 przecięcie średnich · krypto | 9 | 0 / 9 | -8.095% | -13,49…-2,70% | -2.94 | <1% | 0 | -729 USD |
+| H3 wybicie 20 świec · krypto | 14 | 6 / 8 | -1.312% | -3,20…+0,57% | -1.36 | 9% | 6 | -184 USD |
+| H4 kup i sprzedaj naraz · krypto | 56 | 24 / 32 | -1.120% | -3,47…+1,23% | -0.93 | 18% | 24 | -627 USD |
+| H5 powrót do średniej · krypto | 15 | 4 / 11 | -0.886% | -2,59…+0,82% | -1.02 | 15% | 4 | -133 USD |
 
 ### Stan rynku przy wejściu
 | stan rynku | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| panika | 17 | 8 / 9 | -1.875% | -6,19…+2,44% | -0.85 | 20% | 8 | -319 USD |
-| trend spadkowy | 74 | 26 / 48 | -1.595% | -3,33…+0,14% | -1.8 | 4% | 26 | -1180 USD |
+| panika | 20 | 8 / 12 | -2.411% | -6,22…+1,39% | -1.24 | 11% | 8 | -482 USD |
+| trend spadkowy | 74 | 26 / 48 | -1.608% | -3,35…+0,13% | -1.81 | 4% | 26 | -1190 USD |
 
 ### Pomysł w każdym stanie rynku
 | pomysł · stan | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H1 przecięcie średnich · panika | 2 | 0 / 2 | -11.338% | – | – | – | 0 | -227 USD |
-| H1 przecięcie średnich · trend spadkowy | 4 | 0 / 4 | -8.421% | -16,89…+0,05% | -1.95 | 3% | 0 | -337 USD |
-| H3 wybicie 20 świec · panika | 2 | 1 / 1 | -0.998% | – | – | – | 1 | -20 USD |
-| H3 wybicie 20 świec · trend spadkowy | 12 | 5 / 7 | -1.346% | -3,52…+0,83% | -1.21 | 11% | 5 | -161 USD |
-| H4 kup i sprzedaj naraz · panika | 10 | 5 / 5 | -0.991% | -7,24…+5,26% | -0.31 | 38% | 5 | -99 USD |
-| H4 kup i sprzedaj naraz · trend spadkowy | 46 | 19 / 27 | -1.136% | -3,69…+1,42% | -0.87 | 19% | 19 | -523 USD |
-| H5 powrót do średniej · panika | 3 | 2 / 1 | +0.903% | -0,73…+2,53% | 1.09 | 86% | 2 | +27 USD |
+| H1 przecięcie średnich · panika | 5 | 0 / 5 | -7.793% | -15,61…+0,02% | -1.95 | 3% | 0 | -390 USD |
+| H1 przecięcie średnich · trend spadkowy | 4 | 0 / 4 | -8.473% | -17,01…+0,06% | -1.95 | 3% | 0 | -339 USD |
+| H3 wybicie 20 świec · panika | 2 | 1 / 1 | -0.983% | – | – | – | 1 | -20 USD |
+| H3 wybicie 20 świec · trend spadkowy | 12 | 5 / 7 | -1.367% | -3,57…+0,83% | -1.22 | 11% | 5 | -164 USD |
+| H4 kup i sprzedaj naraz · panika | 10 | 5 / 5 | -0.993% | -7,21…+5,22% | -0.31 | 38% | 5 | -99 USD |
+| H4 kup i sprzedaj naraz · trend spadkowy | 46 | 19 / 27 | -1.148% | -3,70…+1,41% | -0.88 | 19% | 19 | -528 USD |
+| H5 powrót do średniej · panika | 3 | 2 / 1 | +0.880% | -0,72…+2,48% | 1.08 | 86% | 2 | +26 USD |
 | H5 powrót do średniej · trend spadkowy | 12 | 2 / 10 | -1.328% | -3,37…+0,72% | -1.27 | 10% | 2 | -159 USD |
 
 ### Przyczyna straty (tylko straty)
 | przyczyna | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| czas | 8 | 0 / 8 | -5.969% | -10,27…-1,67% | -2.72 | <1% | 0 | -478 USD |
-| koszty | 21 | 0 / 21 | -1.677% | -2,65…-0,70% | -3.38 | <1% | 0 | -352 USD |
-| stop | 24 | 0 / 24 | -7.588% | -10,70…-4,48% | -4.78 | <1% | 0 | -1821 USD |
-| sygnał | 4 | 0 / 4 | -8.421% | -16,89…+0,05% | -1.95 | 3% | 0 | -337 USD |
+| czas | 8 | 0 / 8 | -5.944% | -10,21…-1,68% | -2.73 | <1% | 0 | -476 USD |
+| koszty | 21 | 0 / 21 | -1.698% | -2,68…-0,72% | -3.4 | <1% | 0 | -357 USD |
+| stop | 27 | 0 / 27 | -7.349% | -10,21…-4,49% | -5.04 | <1% | 0 | -1984 USD |
+| sygnał | 4 | 0 / 4 | -8.473% | -17,01…+0,06% | -1.95 | 3% | 0 | -339 USD |
 
 ### Pomysł a losowy bliźniak (ta sama transakcja, losowe wejście)
 | pomysł · typ | par | różnica | t | bije losowanie |
 |---|---|---|---|---|
-| H1 przecięcie średnich | CFD | 2 | +0.192 pkt % | 0 | nie |
-| H1 przecięcie średnich | opcja | 2 | +0.609 pkt % | 0 | nie |
-| H3 wybicie 20 świec | CFD | 7 | +0.305 pkt % | 1.46 | nie |
-| H3 wybicie 20 świec | opcja | 7 | +3.357 pkt % | 1.54 | nie |
-| H4 kup i sprzedaj naraz | CFD | 9 | +0.519 pkt % | 0.93 | nie |
-| H4 kup i sprzedaj naraz | kupno | 5 | +0.333 pkt % | 0.47 | nie |
-| H4 kup i sprzedaj naraz | opcja | 9 | +6.576 pkt % | 1.12 | nie |
-| H5 powrót do średniej | CFD | 2 | -0.016 pkt % | 0 | nie |
-| H5 powrót do średniej | kupno | 2 | -0.019 pkt % | 0 | nie |
-| H5 powrót do średniej | opcja | 2 | +0.554 pkt % | 0 | nie |
+| H1 przecięcie średnich | CFD | 2 | +0.172 pkt % | 0 | nie |
+| H1 przecięcie średnich | opcja | 2 | +0.397 pkt % | 0 | nie |
+| H3 wybicie 20 świec | CFD | 7 | +0.301 pkt % | 1.44 | nie |
+| H3 wybicie 20 świec | opcja | 7 | +3.312 pkt % | 1.51 | nie |
+| H4 kup i sprzedaj naraz | CFD | 12 | +0.544 pkt % | 1.21 | nie |
+| H4 kup i sprzedaj naraz | kupno | 8 | +0.439 pkt % | 0.85 | nie |
+| H4 kup i sprzedaj naraz | opcja | 12 | +6.891 pkt % | 1.43 | nie |
+| H5 powrót do średniej | CFD | 1 | -0.214 pkt % | 0 | nie |
+| H5 powrót do średniej | kupno | 1 | -0.213 pkt % | 0 | nie |
+| H5 powrót do średniej | opcja | 1 | -2.775 pkt % | 0 | nie |
 
 ### Werdykt: pomógł / zaszkodził / bez znaczenia (średnio po kosztach, t > 2 lub t < −2); przydatny tylko, gdy też bije losowanie
 - H1 przecięcie średnich | CFD: **zaszkodził**
+- H1 przecięcie średnich | kupno: **bez znaczenia**
 - H1 przecięcie średnich | opcja: **zaszkodził**
 - H3 wybicie 20 świec | CFD: **bez znaczenia**
 - H3 wybicie 20 świec | opcja: **bez znaczenia**
@@ -103,24 +104,24 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pozycje długie (otwarte na starcie, zamykane 29.01.2027)
 | instrument | typ | kierunek | otwarcie | teraz | wynik |
 |---|---|---|---|---|---|
-| BTC-USD | kupno | wzrost | 49860.25 | 49407.6016 | -1.11% (-11 USD) |
-| BTC-USD | CFD | wzrost | 49860.25 | 49407.6016 | -1.23% (-12 USD) |
-| BTC-USD | CFD | spadek | 49860.25 | 49407.6016 | +0.59% (+6 USD) |
-| ETH-USD | kupno | wzrost | 1587.65 | 1578.63 | -0.77% (-8 USD) |
-| ETH-USD | CFD | wzrost | 1587.65 | 1578.63 | -0.89% (-9 USD) |
-| ETH-USD | CFD | spadek | 1587.65 | 1578.63 | +0.25% (+2 USD) |
-| SOL-USD | kupno | wzrost | 61.3 | 60.27 | -1.88% (-19 USD) |
-| SOL-USD | CFD | wzrost | 61.3 | 60.27 | -2.00% (-20 USD) |
-| SOL-USD | CFD | spadek | 61.3 | 60.27 | +1.36% (+14 USD) |
-| XRP-USD | kupno | wzrost | 0.8182 | 0.8065 | -1.63% (-16 USD) |
-| XRP-USD | CFD | wzrost | 0.8182 | 0.8065 | -1.75% (-18 USD) |
-| XRP-USD | CFD | spadek | 0.8182 | 0.8065 | +1.11% (+11 USD) |
-| BNB-USD | kupno | wzrost | 467.44 | 466.75 | -0.35% (-3 USD) |
-| BNB-USD | CFD | wzrost | 467.44 | 466.75 | -0.47% (-5 USD) |
-| BNB-USD | CFD | spadek | 467.44 | 466.75 | -0.17% (-2 USD) |
-| DOGE-USD | kupno | wzrost | 0.0503 | 0.0492 | -2.29% (-23 USD) |
-| DOGE-USD | CFD | wzrost | 0.0503 | 0.0492 | -2.41% (-24 USD) |
-| DOGE-USD | CFD | spadek | 0.0503 | 0.0492 | +1.77% (+18 USD) |
-- Suma długich w USD: -119
+| BTC-USD | kupno | wzrost | 49864.1797 | 49185.0312 | -1.56% (-16 USD) |
+| BTC-USD | CFD | wzrost | 49864.1797 | 49185.0312 | -1.68% (-17 USD) |
+| BTC-USD | CFD | spadek | 49864.1797 | 49185.0312 | +1.04% (+10 USD) |
+| ETH-USD | kupno | wzrost | 1587.8199 | 1572.34 | -1.17% (-12 USD) |
+| ETH-USD | CFD | wzrost | 1587.8199 | 1572.34 | -1.30% (-13 USD) |
+| ETH-USD | CFD | spadek | 1587.8199 | 1572.34 | +0.65% (+7 USD) |
+| SOL-USD | kupno | wzrost | 61.3 | 59.9 | -2.48% (-25 USD) |
+| SOL-USD | CFD | wzrost | 61.3 | 59.9 | -2.61% (-26 USD) |
+| SOL-USD | CFD | spadek | 61.3 | 59.9 | +1.96% (+20 USD) |
+| XRP-USD | kupno | wzrost | 0.8183 | 0.803 | -2.07% (-21 USD) |
+| XRP-USD | CFD | wzrost | 0.8183 | 0.803 | -2.19% (-22 USD) |
+| XRP-USD | CFD | spadek | 0.8183 | 0.803 | +1.55% (+15 USD) |
+| BNB-USD | kupno | wzrost | 467.17 | 465.42 | -0.57% (-6 USD) |
+| BNB-USD | CFD | wzrost | 467.17 | 465.42 | -0.70% (-7 USD) |
+| BNB-USD | CFD | spadek | 467.17 | 465.42 | +0.05% (+1 USD) |
+| DOGE-USD | kupno | wzrost | 0.0503 | 0.0489 | -2.93% (-29 USD) |
+| DOGE-USD | CFD | wzrost | 0.0503 | 0.0489 | -3.05% (-30 USD) |
+| DOGE-USD | CFD | spadek | 0.0503 | 0.0489 | +2.40% (+24 USD) |
+- Suma długich w USD: -147
 
 To nie jest porada inwestycyjna.
