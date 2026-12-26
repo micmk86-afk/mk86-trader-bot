@@ -24,3 +24,17 @@ oszacować** (szansa spadku o 20% w ciągu roku, opis, nie test):
 **Wniosek:** kiedy przyjdzie zysk – nie wiadomo; kiedy ryzyko jest wysokie – widać (nerwowy rynek, cena pod średnią, panika banku centralnego).
 Ale wysoki strach nie oznacza niższego zysku (po VIX > 25 rok dawał średnio +13%), więc nie da się na tym zarobić sprzedażą – tylko zmniejszać wahania.
 ## P4. Zamiana na zarobek – wg reguły nie liczę (żaden czynnik nie przeszedł P3). Zamiast tego test P5 (dopisek w REGULA.md).
+
+## P5. Mniej akcji, gdy rynek nerwowy (cel zmienności 15%, BTC 50%) – ✅ (10 z 10 mniejszy spadek, 7 z 10 lepszy zysk na jednostkę ryzyka)
+| rynek | zysk rocznie: zmienność / trzymanie | największy spadek: zmienność / trzymanie |
+|---|---|---|
+| S&P 500 | 7,6% / 8,8% | −48% / −57% |
+| Nasdaq | 10,7% / 11,7% | **−48% / −78%** |
+| DAX | 5,8% / 7,4% | −56% / −73% |
+| Korea | 5,2% / 7,1% | **−38% / −65%** |
+| Indie | 9,4% / 10,9% | −42% / −61% |
+| Bitcoin | 39,2% / 49,2% | −75% / −83% |
+**Kontrola po fakcie:** zysk w złotówkach (procentach) jest wszędzie niższy o 1–2 pkt rocznie (Brazylia −17 pkt: tam wysoka inflacja i stopy, a gotówkę liczyłem na 0%
+– w rzeczywistości gotówka dostaje odsetki, co zmniejsza tę stratę). Zysk na jednostkę ryzyka lepszy dokładnie na 7 z 10 – na granicy progu.
+**Wniosek – jak „zamienić krach na zarobek”:** nie zarobi się więcej, ale traci się dużo mniej w krachu (o 10–30 pkt), za cenę ok. 1–2 pkt rocznie.
+To samo wyszło wcześniej (godzina/WYNIKI.md, test B: 7 z 7 rynków). W Twoim IKE tę rolę pełni stały podział 25/75 – działa podobnie i prościej.

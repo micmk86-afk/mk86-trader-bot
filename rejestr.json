@@ -763,5 +763,13 @@
   "wynik": "nie (P1, P2, P3)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Po -50% zwykle dalszy spadek 18-42%; po +50% lepiej trzymać; zysku nie da się przewidzieć, ryzyko krachu tak (zmienność, VIX, cena pod SMA200, cięcia stóp)."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P5: udział w rynku = 15%/zmienność 20 dni (BTC 50%), 9 indeksów + BTC od 1990",
+  "prob": 1,
+  "wynik": "tak (10/10 mniejszy spadek, 7/10 lepszy zysk/ryzyko)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Krach mniejszy o 10-30 pkt kosztem 1-2 pkt rocznie; nie podnosi zysku."
  }
 ]

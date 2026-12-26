@@ -1,0 +1,95 @@
+{
+ "^GSPC": {
+  "od": "1990-01-02",
+  "zmienn_rocznie": 7.56,
+  "trzymanie_rocznie": 8.78,
+  "zmienn_spadek": -47.7,
+  "trzymanie_spadek": -56.8,
+  "zmienn_zysk_na_ryzyko": 0.565,
+  "trzymanie_zysk_na_ryzyko": 0.488
+ },
+ "^IXIC": {
+  "od": "1990-01-02",
+  "zmienn_rocznie": 10.67,
+  "trzymanie_rocznie": 11.72,
+  "zmienn_spadek": -48.0,
+  "trzymanie_spadek": -77.9,
+  "zmienn_zysk_na_ryzyko": 0.72,
+  "trzymanie_zysk_na_ryzyko": 0.507
+ },
+ "^GDAXI": {
+  "od": "1990-01-02",
+  "zmienn_rocznie": 5.78,
+  "trzymanie_rocznie": 7.43,
+  "zmienn_spadek": -55.6,
+  "trzymanie_spadek": -72.7,
+  "zmienn_zysk_na_ryzyko": 0.386,
+  "trzymanie_zysk_na_ryzyko": 0.343
+ },
+ "^FTSE": {
+  "od": "1990-01-02",
+  "zmienn_rocznie": 2.96,
+  "trzymanie_rocznie": 4.23,
+  "zmienn_spadek": -50.4,
+  "trzymanie_spadek": -52.6,
+  "zmienn_zysk_na_ryzyko": 0.222,
+  "trzymanie_zysk_na_ryzyko": 0.249
+ },
+ "^N225": {
+  "od": "1990-01-04",
+  "zmienn_rocznie": 0.09,
+  "trzymanie_rocznie": 1.32,
+  "zmienn_spadek": -75.5,
+  "trzymanie_spadek": -81.3,
+  "zmienn_zysk_na_ryzyko": 0.006,
+  "trzymanie_zysk_na_ryzyko": 0.056
+ },
+ "^HSI": {
+  "od": "1990-01-02",
+  "zmienn_rocznie": 5.12,
+  "trzymanie_rocznie": 6.02,
+  "zmienn_spadek": -51.9,
+  "trzymanie_spadek": -65.2,
+  "zmienn_zysk_na_ryzyko": 0.319,
+  "trzymanie_zysk_na_ryzyko": 0.244
+ },
+ "^BVSP": {
+  "od": "1993-04-27",
+  "zmienn_rocznie": 12.29,
+  "trzymanie_rocznie": 29.24,
+  "zmienn_spadek": -49.8,
+  "trzymanie_spadek": -65.0,
+  "zmienn_zysk_na_ryzyko": 0.731,
+  "trzymanie_zysk_na_ryzyko": 0.873
+ },
+ "^KS11": {
+  "od": "1996-12-11",
+  "zmienn_rocznie": 5.2,
+  "trzymanie_rocznie": 7.05,
+  "zmienn_spadek": -38.0,
+  "trzymanie_spadek": -64.7,
+  "zmienn_zysk_na_ryzyko": 0.337,
+  "trzymanie_zysk_na_ryzyko": 0.256
+ },
+ "^BSESN": {
+  "od": "1997-07-01",
+  "zmienn_rocznie": 9.42,
+  "trzymanie_rocznie": 10.9,
+  "zmienn_spadek": -42.0,
+  "trzymanie_spadek": -60.9,
+  "zmienn_zysk_na_ryzyko": 0.622,
+  "trzymanie_zysk_na_ryzyko": 0.488
+ },
+ "BTC-USD": {
+  "od": "2014-09-17",
+  "zmienn_rocznie": 39.16,
+  "trzymanie_rocznie": 49.24,
+  "zmienn_spadek": -74.6,
+  "trzymanie_spadek": -83.4,
+  "zmienn_zysk_na_ryzyko": 0.754,
+  "trzymanie_zysk_na_ryzyko": 0.747
+ },
+ "mniejszy_spadek": 10,
+ "lepszy_zysk_na_ryzyko": 7,
+ "zaliczony": true
+}
