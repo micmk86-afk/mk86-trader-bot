@@ -27,3 +27,10 @@ Potwierdzony wskaźnik: szansa „nerwowo” ≥ 2× „spokojnie” na ≥ 6 z 
 W każdej bessie S&P 500 ≥ 20% od 2003 (szczyt → dno) liczę wynik: złota (GLD), obligacji USA 20+ lat (TLT), 7–10 lat (IEF), dolara w złotych (PLN=X),
 franka w złotych (CHFPLN=X), WIG (gpw miesięcznie – tylko opis). „Bezpieczna przystań” = na plus w ≥ 75% bess i średnio > 0.
 Potem: czy przystań kosztuje w dobrych latach (zysk roczny 2003–2026).
+
+## Dopisek 6 (26.12.2026, przed liczeniem; prośba właściciela): P10. Siatka progów 10–90%: kiedy wejść, ile czekać, kiedy sprzedać
+Te same instrumenty i grupy co P1. Dla każdego progu spadku od szczytu X ∈ {10,20,30,40,50,60,70,90}%: wejście w pierwszym dniu przekroczenia X w danej bessie.
+Mierzę: wynik po 1/3/5 latach a dowolny dzień, dalszy spadek do dna, szansę powrotu do szczytu i medianę czasu powrotu (dni sesyjne), szansę na plus po 1 i 3 latach.
+Wejście X „zaliczone” dla grupy jak w P1 (średnia 3-letnia > dowolny dzień, mediana przewagi > 0, ≥ 60% na plus po 3 latach).
+Sprzedaż: dla tych samych wejść porównuję trzymanie 3 lat z „sprzedaj, gdy zysk od wejścia osiągnie Y” (Y ∈ {10,20,30,50,70,90}%, potem gotówka 0%, a jeśli Y
+nie padnie – trzymaj do 3 lat). Próg Y „lepszy”, gdy średni wynik po 3 latach wyższy niż trzymanie z t (parami) > 2,9 (Bonferroni ~ 6 progów Y).
