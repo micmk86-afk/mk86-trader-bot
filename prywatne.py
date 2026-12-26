@@ -11,7 +11,7 @@ import notify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KAT = os.path.join(HERE, "prywatne")
-PLIKI = ("ike.json", "dyscyplina.json")
+PLIKI = ("ike.json", "dyscyplina.json", "pozycje.json")
 META = os.path.join(KAT, "meta.json")
 
 
