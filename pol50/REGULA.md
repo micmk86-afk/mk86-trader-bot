@@ -34,3 +34,9 @@ Mierzę: wynik po 1/3/5 latach a dowolny dzień, dalszy spadek do dna, szansę p
 Wejście X „zaliczone” dla grupy jak w P1 (średnia 3-letnia > dowolny dzień, mediana przewagi > 0, ≥ 60% na plus po 3 latach).
 Sprzedaż: dla tych samych wejść porównuję trzymanie 3 lat z „sprzedaj, gdy zysk od wejścia osiągnie Y” (Y ∈ {10,20,30,50,70,90}%, potem gotówka 0%, a jeśli Y
 nie padnie – trzymaj do 3 lat). Próg Y „lepszy”, gdy średni wynik po 3 latach wyższy niż trzymanie z t (parami) > 2,9 (Bonferroni ~ 6 progów Y).
+
+## Dopisek 4 (26.12.2026, 13:30 UTC, przed liczeniem): P7. Dokupowanie w spadku przy planie 500 zł/mies.
+Dane miesięczne: S&P 500 (^GSPC od 1927, bez dywidend), WIG (gpw/wig_miesieczny.json), Nikkei (^N225 od 1990). Okna 10-letnie, start co miesiąc.
+A: cała wpłata od razu w indeks. B: 80% wpłaty w indeks, 20% do rezerwy (gotówka 0%); gdy indeks ≤ −20% od dotychczasowego szczytu, cała rezerwa idzie w indeks.
+C: 50% wpłaty w indeks, 50% do rezerwy; w miesiącu ze spadkiem ≥ 20% od szczytu dokładam z rezerwy 1 wpłatę, ≥ 30% – 2 wpłaty, ≥ 40% – 3 wpłaty (ile jest).
+Wynik: wartość końcowa (indeks + rezerwa). Zaliczony, gdy B lub C ma wyższą medianę wartości końcowej niż A na wszystkich 3 rynkach. Ogólny test, nie zmiana IKE.
