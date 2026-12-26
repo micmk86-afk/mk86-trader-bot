@@ -30,3 +30,10 @@ znanych traderów (Donchian, Druckenmiller, John W. Henry), komentarze w stylu �
 
 ## Wyniki testów pomysłów z filmów (youtube/WYNIKI.md): 0 z 6
 Odwrót do średniej najbliżej (20/30 rynków, p = 0,049), „trzy średnie” Groka działają tylko na Nasdaqu, przerwa po 3 stratach szkodzi strategii.
+
+## Rolka „Grok Bot / Signal Room” (Facebook, zrzut od właściciela, 26.12.2026) – ⚠️ nie do użytku
+Oznaczona przez Facebooka „Treści utworzone przez SI”, komentarze wyłączone, w rogu „PAPER SESSION” (czyli to nawet nie są prawdziwe pieniądze).
+Pokazuje memecoiny Solany (PEPECLAUS, MILKY, FIONA, BUST), +88 USD na koncie 327 USD; liczby się nie zgadzają (np. 37,9% przy 1,37×), napisy na wykresie są nieczytelne jak w obrazkach z AI.
+„Grok Bot” to prawdziwa usługa xAI (agenci do pracy biurowej), ale jej oficjalny katalog nie ma żadnego bota handlowego ani kategorii finanse (sprawdzone 26.12.2026);
+filmy „Grok bot trading” prowadzą do skróconych linków i mają komentarze-boty – ten sam wzorzec co 14 filmów oszustw wyżej.
+Nic z tego nie przyda się projektowi poza ostrzeżeniem.
