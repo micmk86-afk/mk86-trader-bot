@@ -707,5 +707,13 @@
   "wynik": "nie (kupno po spadku, CFD na spadek); opis (czasy)",
   "plik": "krach/WYNIKI.md",
   "wniosek": "Po −20% zwykle dalszy spadek; połowa odrobiona po ok. roku (SPY); CFD na spadek tracą; szansa zysku rośnie z czasem (rok 82–91%)."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Bogaci: Berkshire a SPY w dwóch dekadach; 13F Buffett/Dalio/Ackman",
+  "prob": 2,
+  "wynik": "tak (mała przewaga, dobór po fakcie)",
+  "plik": "bogaci/WYNIKI.md",
+  "wniosek": "Buffett +1 pkt rocznie w 30 lat, +0,3 pkt w ostatniej dekadzie; Dalio trzyma głównie ETF S&P 500."
  }
 ]

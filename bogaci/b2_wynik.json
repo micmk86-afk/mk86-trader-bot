@@ -1,0 +1,146 @@
+{
+ "Berkshire Hathaway (Buffett)": {
+  "data_zgloszenia": "2026-11-16",
+  "stan_na": "2026-09-30",
+  "pozycji": 27,
+  "top10": [
+   {
+    "spolka": "APPLE INC",
+    "udzial_proc": 25.0
+   },
+   {
+    "spolka": "AMERICAN EXPRESS CO",
+    "udzial_proc": 15.2
+   },
+   {
+    "spolka": "ALPHABET INC",
+    "udzial_proc": 12.0
+   },
+   {
+    "spolka": "COCA COLA CO",
+    "udzial_proc": 11.3
+   },
+   {
+    "spolka": "BANK OF AMER CORP",
+    "udzial_proc": 8.2
+   },
+   {
+    "spolka": "CHEVRON CORPORATION",
+    "udzial_proc": 5.7
+   },
+   {
+    "spolka": "OCCIDENTAL PETE CORP",
+    "udzial_proc": 4.8
+   },
+   {
+    "spolka": "MOODYS CORP",
+    "udzial_proc": 3.7
+   },
+   {
+    "spolka": "CHUBB LIMITED",
+    "udzial_proc": 3.7
+   },
+   {
+    "spolka": "KRAFT HEINZ CO",
+    "udzial_proc": 2.4
+   }
+  ],
+  "top10_razem_proc": 91.8
+ },
+ "Bridgewater Associates (Dalio)": {
+  "data_zgloszenia": "2026-11-16",
+  "stan_na": "2026-09-30",
+  "pozycji": 965,
+  "top10": [
+   {
+    "spolka": "STATE STR SPDR S&amp;P 500 ETF T",
+    "udzial_proc": 11.3
+   },
+   {
+    "spolka": "ISHARES TR",
+    "udzial_proc": 6.1
+   },
+   {
+    "spolka": "NVIDIA CORPORATION",
+    "udzial_proc": 2.7
+   },
+   {
+    "spolka": "ISHARES INC",
+    "udzial_proc": 2.1
+   },
+   {
+    "spolka": "BROADCOM INC",
+    "udzial_proc": 2.0
+   },
+   {
+    "spolka": "LAM RESEARCH CORP",
+    "udzial_proc": 1.5
+   },
+   {
+    "spolka": "ADVANCED MICRO DEVICES INC",
+    "udzial_proc": 1.3
+   },
+   {
+    "spolka": "APPLIED MATLS INC",
+    "udzial_proc": 1.3
+   },
+   {
+    "spolka": "MICRON TECHNOLOGY INC",
+    "udzial_proc": 1.1
+   },
+   {
+    "spolka": "NEWMONT CORP",
+    "udzial_proc": 1.1
+   }
+  ],
+  "top10_razem_proc": 30.3
+ },
+ "Pershing Square (Ackman)": {
+  "data_zgloszenia": "2026-05-15",
+  "stan_na": "2026-03-31",
+  "pozycji": 10,
+  "top10": [
+   {
+    "spolka": "BROOKFIELD CORP",
+    "udzial_proc": 17.6
+   },
+   {
+    "spolka": "AMAZON COM INC",
+    "udzial_proc": 17.4
+   },
+   {
+    "spolka": "UBER TECHNOLOGIES INC",
+    "udzial_proc": 15.7
+   },
+   {
+    "spolka": "MICROSOFT CORP",
+    "udzial_proc": 15.3
+   },
+   {
+    "spolka": "RESTAURANT BRANDS INTL INC",
+    "udzial_proc": 12.2
+   },
+   {
+    "spolka": "META PLATFORMS INC",
+    "udzial_proc": 11.1
+   },
+   {
+    "spolka": "HOWARD HUGHES HOLDINGS INC",
+    "udzial_proc": 8.7
+   },
+   {
+    "spolka": "SEAPORT ENTMT GROUP INC",
+    "udzial_proc": 0.8
+   },
+   {
+    "spolka": "ALPHABET INC",
+    "udzial_proc": 0.7
+   },
+   {
+    "spolka": "HERTZ GLOBAL HLDGS INC",
+    "udzial_proc": 0.5
+   }
+  ],
+  "top10_razem_proc": 100.0
+ }
+}

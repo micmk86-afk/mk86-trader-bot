@@ -1,0 +1,33 @@
+{
+ "caly": {
+  "BRK-B": {
+   "cagr_proc": 11.11,
+   "najwiekszy_spadek_proc": -53.9
+  },
+  "SPY": {
+   "cagr_proc": 10.11,
+   "najwiekszy_spadek_proc": -55.2
+  }
+ },
+ "2006_2016": {
+  "BRK-B": {
+   "cagr_proc": 8.34,
+   "najwiekszy_spadek_proc": -53.9
+  },
+  "SPY": {
+   "cagr_proc": 7.05,
+   "najwiekszy_spadek_proc": -55.2
+  }
+ },
+ "2016_2026": {
+  "BRK-B": {
+   "cagr_proc": 14.63,
+   "najwiekszy_spadek_proc": -29.6
+  },
+  "SPY": {
+   "cagr_proc": 14.29,
+   "najwiekszy_spadek_proc": -33.7
+  }
+ },
+ "zaliczony": true
+}

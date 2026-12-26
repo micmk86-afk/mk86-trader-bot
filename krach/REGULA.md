@@ -9,3 +9,9 @@ Uwaga z góry: bess jest mało (SPY ok. 3–6 przy danym progu), więc to opis, 
 SMA200; koszt finansowania 5% rocznie od pozycji + 0,1% na stronę. Zaliczony, gdy suma po kosztach > 0 na SPY i na WIG (miesięcznie: SMA10).
 **K4. Czekanie na zysk po otwarciu pozycji (kupno indeksu w dowolnym dniu):** po ilu dniach wynik jest > 0 z prawdopodobieństwem 50/75/90%
 (SPY, ACWI w zł, WIG). Liczby do bota.
+
+## Dopisek (26.12.2026, 08:25 UTC, przed liczeniem): sygnały kupna i sprzedaży w krachu
+**K5. Kupno przy panice (VIX):** kup SPY w pierwszym dniu, gdy VIX zamyka się > 30 (potem przerwa 60 sesji), trzymaj 1 rok. Porównanie z losowym dniem.
+Zaliczony, gdy średnia przewaga > 0 i co najmniej 70% takich kupień na plus po roku.
+**K6. Sprzedaż przed krachem (SMA200):** trzymaj SPY, gdy cena > SMA200, inaczej gotówka (oprocentowanie 0%, koszt 0,1% na zmianę). 1994–2026.
+Zaliczony, gdy największy spadek jest mniejszy niż przy trzymaniu i zysk roczny nie niższy o więcej niż 1 pkt. Osobno 1994–2010 i 2010–2026.
