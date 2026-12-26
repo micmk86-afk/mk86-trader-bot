@@ -146,6 +146,31 @@ def tekst(d, tr, razem, n):
     return "\n".join(lin)
 
 
+START, KONIEC_TESTU = dt.date(2026, 12, 26), dt.date(2027, 3, 25)   # 90-day live check (krypto24/REGULA.md, dopisek)
+
+
+def stan_testu(led, dzien):
+    """Monthly checkpoint (26th) and the final live verdict after 90 days; '' on other days."""
+    d = dt.date.fromisoformat(dzien)
+    if d.day != 25 and d != KONIEC_TESTU:        # the summary of the 25th goes out on the morning of the 26th
+        return ""
+    doby = sorted(k for k in led["doby"] if START.isoformat() <= k <= min(dzien, KONIEC_TESTU.isoformat()))
+    w = [x["wynik_proc"] for k in doby for x in led["doby"][k]["transakcje"]]
+    if len(w) < 2:
+        return ""
+    sr = sum(w) / len(w); sd = (sum((x - sr) ** 2 for x in w) / (len(w) - 1)) ** 0.5; t = sr / (sd / len(w) ** 0.5) if sd else 0
+    h = len(doby) // 2
+    pol = [[x["wynik_proc"] for k in part for x in led["doby"][k]["transakcje"]] for part in (doby[:h], doby[h:])]
+    pol_ok = all(p_ and sum(p_) / len(p_) > 0 for p_ in pol)
+    ok = sr > 0 and t > 2 and pol_ok
+    if d < KONIEC_TESTU:
+        return ("\n📅 <b>Sprawdzian 90 dób – stan po %d dobach</b>: średnio %+.3f%% na transakcję, t = %.1f (%d transakcji). "
+                "Werdykt 26.03.2027." % (len(doby), sr, t, len(w)))
+    return ("\n🏁 <b>Werdykt krypto24 po 90 dobach na żywo: %s</b>\nŚrednio %+.3f%% na transakcję po kosztach, t = %.1f, %d transakcji, obie połowy na plus: %s.%s"
+            % ("ZALICZONY" if ok else "NIEZALICZONY", sr, t, len(w), "tak" if pol_ok else "nie",
+               "" if ok else " Trader przestaje wysyłać podsumowania; dane zostają w paper/krypto24.json."))
+
+
 def live():
     bary = {}
     for s in MONETY:
@@ -169,7 +194,10 @@ def live():
     wczoraj = (teraz.date() - dt.timedelta(days=1)).isoformat()
     if teraz.hour >= 7 and wczoraj in led["doby"] and wczoraj not in led["wyslane"]:   # 8:00 in Poland (winter)
         import notify
-        notify.send(tekst(wczoraj, led["doby"][wczoraj]["transakcje"], led["razem_usd"], led["transakcji_razem"]), html=True)
+        if not led.get("wylaczony"):
+            notify.send(tekst(wczoraj, led["doby"][wczoraj]["transakcje"], led["razem_usd"], led["transakcji_razem"]) + stan_testu(led, wczoraj), html=True)
+        if wczoraj == KONIEC_TESTU.isoformat() and "NIEZALICZONY" in stan_testu(led, wczoraj):
+            led["wylaczony"] = True
         led["wyslane"].append(wczoraj)
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     json.dump(led, open(LEDGER, "w"), ensure_ascii=False, indent=1)

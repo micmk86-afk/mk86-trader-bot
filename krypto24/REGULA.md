@@ -9,3 +9,7 @@ Reguła jak w etf5m (teoria wykresów: trend + średnie + VWAP), na zamkniętych
 **Sprawdzian:** ostatnie ok. 60 dni świec 5-min z Yahoo (najdłużej, ile Yahoo daje). Zaliczona, gdy średni wynik netto na
 transakcję > 0, t-stat > 2 i obie połowy dni mają średnią > 0. Jedna próba.
 Niezależnie od wyniku trader działa na papierze całą dobę (paper/krypto24.json), z jednym podsumowaniem doby na Telegramie rano.
+
+**Dopisek (26.12.2026, po 1. dobie na żywo, przed wnioskami): sprawdzian na żywo.** Trader działa na papierze 90 dób (26.12.2026–25.03.2027).
+Co miesiąc (26. dnia) poranne podsumowanie dostaje stan pośredni; 26.03.2027 – werdykt na żywo: zaliczony, gdy średni wynik na transakcję po kosztach > 0,
+t-stat > 2 i obie połowy dób mają średnią > 0 (te same progi co w historii). Niezaliczony → trader zostaje wyłączony z podsumowań.
