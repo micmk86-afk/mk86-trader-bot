@@ -15,3 +15,8 @@ SMA200; koszt finansowania 5% rocznie od pozycji + 0,1% na stronę. Zaliczony, g
 Zaliczony, gdy średnia przewaga > 0 i co najmniej 70% takich kupień na plus po roku.
 **K6. Sprzedaż przed krachem (SMA200):** trzymaj SPY, gdy cena > SMA200, inaczej gotówka (oprocentowanie 0%, koszt 0,1% na zmianę). 1994–2026.
 Zaliczony, gdy największy spadek jest mniejszy niż przy trzymaniu i zysk roczny nie niższy o więcej niż 1 pkt. Osobno 1994–2010 i 2010–2026.
+
+## Dopisek 2 (26.12.2026, 08:25 UTC, przed liczeniem): czy da się przewidzieć krach?
+**K7. Odwrócona krzywa (rentowność 10-latek USA ^TNX < 13-tygodniowych bonów ^IRX, średnia z 20 sesji):** szansa, że w ciągu 24 miesięcy od pierwszego
+dnia odwrócenia SPY spadnie o ≥ 20% od szczytu, a ta sama szansa liczona od dowolnego dnia. Opis (epizodów jest kilka), nie dowód; przydatny sygnał,
+gdy szansa po odwróceniu ≥ 2× szansa bazowa. Uwaga z góry: nawet trafny sygnał nie mówi, KIEDY w ciągu 2 lat.
