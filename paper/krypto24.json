@@ -199,9 +199,20 @@
      "powod": "przeciecie",
      "wynik_proc": -0.287,
      "wynik_usd": -2.87
+    },
+    {
+     "moneta": "DOGE",
+     "kierunek": "short",
+     "wejscie_czas": "07:50",
+     "wyjscie_czas": "07:55",
+     "wejscie": 0.04916999861598015,
+     "wyjscie": 0.04924,
+     "powod": "przeciecie",
+     "wynik_proc": -0.342,
+     "wynik_usd": -3.42
     }
    ],
-   "wynik_usd": 42.45,
+   "wynik_usd": 39.03,
    "otwarte": {
     "ADA": {
      "kierunek": "short",
@@ -212,6 +223,6 @@
   }
  },
  "wyslane": [],
- "razem_usd": 42.45,
- "transakcji_razem": 18
+ "razem_usd": 39.03,
+ "transakcji_razem": 19
 }
