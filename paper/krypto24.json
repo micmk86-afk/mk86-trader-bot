@@ -188,19 +188,30 @@
      "powod": "cel",
      "wynik_proc": 1.4,
      "wynik_usd": 14.0
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "06:50",
+     "wyjscie_czas": "07:30",
+     "wejscie": 0.8021000027656555,
+     "wyjscie": 0.8028,
+     "powod": "przeciecie",
+     "wynik_proc": -0.287,
+     "wynik_usd": -2.87
     }
    ],
-   "wynik_usd": 45.32,
+   "wynik_usd": 42.45,
    "otwarte": {
-    "XRP": {
+    "ADA": {
      "kierunek": "short",
-     "wejscie": 0.8021000027656555,
-     "czas": "06:50"
+     "wejscie": 0.12770000100135803,
+     "czas": "07:20"
     }
    }
   }
  },
  "wyslane": [],
- "razem_usd": 45.32,
- "transakcji_razem": 17
+ "razem_usd": 42.45,
+ "transakcji_razem": 18
 }
