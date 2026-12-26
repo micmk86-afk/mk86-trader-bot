@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-26 10:15 UTC
+# Laboratorium na papierze: stan na 2026-12-26 10:36 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -9,20 +9,20 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pomysły
 | pomysł | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H3 wybicie 20 świec | 12 | 6 / 6 | -0.571% | -2,04…+0,89% | -0.76 | 22% | 6 | -69 USD |
-| H4 kup i sprzedaj naraz | 26 | 8 / 18 | -1.801% | -6,05…+2,44% | -0.83 | 20% | 8 | -468 USD |
+| H3 wybicie 20 świec | 12 | 6 / 6 | -0.571% | -2,04…+0,90% | -0.76 | 22% | 6 | -68 USD |
+| H4 kup i sprzedaj naraz | 26 | 8 / 18 | -1.801% | -6,05…+2,45% | -0.83 | 20% | 8 | -468 USD |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | CFD | 16 | 8 / 8 | -0.025% | -0,68…+0,63% | -0.07 | 47% | 8 | -4 USD |
 | kupno | 6 | 0 / 6 | -2.326% | -2,43…-2,22% | -44.32 | <1% | 0 | -140 USD |
-| opcja | 16 | 6 / 10 | -2.458% | -9,45…+4,54% | -0.69 | 25% | 6 | -393 USD |
+| opcja | 16 | 6 / 10 | -2.457% | -9,45…+4,54% | -0.69 | 25% | 6 | -393 USD |
 
 ### Rynek
 | rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| krypto | 38 | 14 / 24 | -1.413% | -4,34…+1,51% | -0.95 | 17% | 14 | -537 USD |
+| krypto | 38 | 14 / 24 | -1.412% | -4,34…+1,52% | -0.95 | 17% | 14 | -537 USD |
 
 ### Kierunek
 | typ · kierunek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
@@ -30,41 +30,41 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | CFD · spadek | 10 | 8 / 2 | +0.817% | +0,23…+1,40% | 2.73 | >99% | 8 | +82 USD |
 | CFD · wzrost | 6 | 0 / 6 | -1.428% | -1,53…-1,32% | -27.15 | <1% | 0 | -86 USD |
 | kupno · wzrost | 6 | 0 / 6 | -2.326% | -2,43…-2,22% | -44.32 | <1% | 0 | -140 USD |
-| opcja · spadek | 10 | 6 / 4 | +6.372% | -0,02…+12,77% | 1.95 | 97% | 6 | +637 USD |
-| opcja · wzrost | 6 | 0 / 6 | -17.175% | -18,71…-15,64% | -21.92 | <1% | 0 | -1030 USD |
+| opcja · spadek | 10 | 6 / 4 | +6.376% | -0,02…+12,77% | 1.95 | 97% | 6 | +638 USD |
+| opcja · wzrost | 6 | 0 / 6 | -17.180% | -18,72…-15,64% | -21.91 | <1% | 0 | -1031 USD |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H3 wybicie 20 świec · krypto | 12 | 6 / 6 | -0.571% | -2,04…+0,89% | -0.76 | 22% | 6 | -69 USD |
-| H4 kup i sprzedaj naraz · krypto | 26 | 8 / 18 | -1.801% | -6,05…+2,44% | -0.83 | 20% | 8 | -468 USD |
+| H3 wybicie 20 świec · krypto | 12 | 6 / 6 | -0.571% | -2,04…+0,90% | -0.76 | 22% | 6 | -68 USD |
+| H4 kup i sprzedaj naraz · krypto | 26 | 8 / 18 | -1.801% | -6,05…+2,45% | -0.83 | 20% | 8 | -468 USD |
 
 ### Stan rynku przy wejściu
 | stan rynku | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| panika | 7 | 3 / 4 | -0.333% | -7,68…+7,02% | -0.09 | 46% | 3 | -23 USD |
+| panika | 7 | 3 / 4 | -0.332% | -7,68…+7,02% | -0.09 | 46% | 3 | -23 USD |
 | trend spadkowy | 31 | 11 / 20 | -1.656% | -4,89…+1,58% | -1.0 | 16% | 11 | -513 USD |
 
 ### Pomysł w każdym stanie rynku
 | pomysł · stan | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H3 wybicie 20 świec · panika | 2 | 1 / 1 | -1.000% | – | – | – | 1 | -20 USD |
-| H3 wybicie 20 świec · trend spadkowy | 10 | 5 / 5 | -0.486% | -2,23…+1,26% | -0.55 | 29% | 5 | -49 USD |
-| H4 kup i sprzedaj naraz · panika | 5 | 2 / 3 | -0.066% | -10,68…+10,55% | -0.01 | 50% | 2 | -3 USD |
-| H4 kup i sprzedaj naraz · trend spadkowy | 21 | 6 / 15 | -2.214% | -6,94…+2,51% | -0.92 | 18% | 6 | -465 USD |
+| H3 wybicie 20 świec · panika | 2 | 1 / 1 | -0.999% | – | – | – | 1 | -20 USD |
+| H3 wybicie 20 świec · trend spadkowy | 10 | 5 / 5 | -0.485% | -2,23…+1,26% | -0.55 | 29% | 5 | -48 USD |
+| H4 kup i sprzedaj naraz · panika | 5 | 2 / 3 | -0.065% | -10,69…+10,56% | -0.01 | 50% | 2 | -3 USD |
+| H4 kup i sprzedaj naraz · trend spadkowy | 21 | 6 / 15 | -2.214% | -6,94…+2,52% | -0.92 | 18% | 6 | -465 USD |
 
 ### Przyczyna straty (tylko straty)
 | przyczyna | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | czas | 2 | 0 / 2 | -3.706% | – | – | – | 0 | -74 USD |
-| koszty | 4 | 0 / 4 | -1.392% | -2,82…+0,03% | -1.91 | 3% | 0 | -56 USD |
-| stop | 18 | 0 / 18 | -6.976% | -10,44…-3,51% | -3.94 | <1% | 0 | -1256 USD |
+| koszty | 4 | 0 / 4 | -1.391% | -2,82…+0,04% | -1.91 | 3% | 0 | -56 USD |
+| stop | 18 | 0 / 18 | -6.978% | -10,45…-3,51% | -3.94 | <1% | 0 | -1256 USD |
 
 ### Pomysł a losowy bliźniak (ta sama transakcja, losowe wejście)
 | pomysł · typ | par | różnica | t | bije losowanie |
 |---|---|---|---|---|
 | H3 wybicie 20 świec | CFD | 3 | -1.135 pkt % | -2.0 | nie |
-| H3 wybicie 20 świec | opcja | 3 | -12.536 pkt % | -1.99 | nie |
+| H3 wybicie 20 świec | opcja | 3 | -12.541 pkt % | -1.99 | nie |
 | H4 kup i sprzedaj naraz | CFD | 2 | +0.005 pkt % | 0 | nie |
 | H4 kup i sprzedaj naraz | kupno | 1 | -0.013 pkt % | 0 | nie |
 | H4 kup i sprzedaj naraz | opcja | 2 | -0.347 pkt % | 0 | nie |
