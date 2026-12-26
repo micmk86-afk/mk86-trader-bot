@@ -1,0 +1,306 @@
+{
+ "K1_ile_czekac": {
+  "SPY": {
+   "10": {
+    "bess": 13,
+    "mediana_do_polowy": 27,
+    "najdluzej_do_polowy": 929,
+    "mediana_do_szczytu": 97.5,
+    "najdluzej_do_szczytu": 1642,
+    "jeszcze_nie_odrobione": 1,
+    "sredni_dalszy_spadek_do_dna_proc": -22.0
+   },
+   "20": {
+    "bess": 4,
+    "mediana_do_polowy": 239.0,
+    "najdluzej_do_polowy": 702,
+    "mediana_do_szczytu": 705.5,
+    "najdluzej_do_szczytu": 1415,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -40.2
+   },
+   "30": {
+    "bess": 3,
+    "mediana_do_polowy": 258,
+    "najdluzej_do_polowy": 575,
+    "mediana_do_szczytu": 974,
+    "najdluzej_do_szczytu": 1288,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -45.5
+   },
+   "40": {
+    "bess": 2,
+    "mediana_do_polowy": 310.0,
+    "najdluzej_do_polowy": 365,
+    "mediana_do_szczytu": 1024.5,
+    "najdluzej_do_szczytu": 1078,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -51.4
+   }
+  },
+  "ACWI_zl": {
+   "10": {
+    "bess": 9,
+    "mediana_do_polowy": 35,
+    "najdluzej_do_polowy": 119,
+    "mediana_do_szczytu": 106,
+    "najdluzej_do_szczytu": 443,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -19.5
+   },
+   "20": {
+    "bess": 2,
+    "mediana_do_polowy": 64.5,
+    "najdluzej_do_polowy": 108,
+    "mediana_do_szczytu": 197.5,
+    "najdluzej_do_szczytu": 254,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -31.6
+   },
+   "30": {
+    "bess": 2,
+    "mediana_do_polowy": 30.5,
+    "najdluzej_do_polowy": 45,
+    "mediana_do_szczytu": 163.5,
+    "najdluzej_do_szczytu": 191,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -31.6
+   },
+   "40": {
+    "bess": 0,
+    "mediana_do_polowy": null,
+    "najdluzej_do_polowy": null,
+    "mediana_do_szczytu": null,
+    "najdluzej_do_szczytu": null,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": null
+   }
+  },
+  "WIG_mies": {
+   "10": {
+    "bess": 6,
+    "mediana_do_polowy": 19.0,
+    "najdluzej_do_polowy": 36,
+    "mediana_do_szczytu": 31.5,
+    "najdluzej_do_szczytu": 162,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -43.1
+   },
+   "20": {
+    "bess": 5,
+    "mediana_do_polowy": 27,
+    "najdluzej_do_polowy": 34,
+    "mediana_do_szczytu": 40,
+    "najdluzej_do_szczytu": 160,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -49.6
+   },
+   "30": {
+    "bess": 4,
+    "mediana_do_polowy": 26.5,
+    "najdluzej_do_polowy": 28,
+    "mediana_do_szczytu": 52.0,
+    "najdluzej_do_szczytu": 155,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -54.8
+   },
+   "40": {
+    "bess": 3,
+    "mediana_do_polowy": 24,
+    "najdluzej_do_polowy": 26,
+    "mediana_do_szczytu": 70,
+    "najdluzej_do_szczytu": 152,
+    "jeszcze_nie_odrobione": 0,
+    "sredni_dalszy_spadek_do_dna_proc": -60.5
+   }
+  }
+ },
+ "K2_kupno_po_spadku": {
+  "SPY": {
+   "20": {
+    "1_lat": {
+     "kupien": 4,
+     "po_spadku_proc": 14.1,
+     "losowo_proc": 12.1,
+     "przewaga_pkt": 2.0
+    },
+    "2_lat": {
+     "kupien": 4,
+     "po_spadku_proc": 23.4,
+     "losowo_proc": 25.9,
+     "przewaga_pkt": -2.5
+    },
+    "3_lat": {
+     "kupien": 4,
+     "po_spadku_proc": 36.7,
+     "losowo_proc": 40.6,
+     "przewaga_pkt": -3.9
+    }
+   },
+   "30": {
+    "1_lat": {
+     "kupien": 3,
+     "po_spadku_proc": 21.0,
+     "losowo_proc": 12.1,
+     "przewaga_pkt": 8.9
+    },
+    "2_lat": {
+     "kupien": 3,
+     "po_spadku_proc": 39.3,
+     "losowo_proc": 25.9,
+     "przewaga_pkt": 13.4
+    },
+    "3_lat": {
+     "kupien": 3,
+     "po_spadku_proc": 36.7,
+     "losowo_proc": 40.6,
+     "przewaga_pkt": -3.9
+    }
+   },
+   "40": {
+    "1_lat": {
+     "kupien": 2,
+     "po_spadku_proc": 18.3,
+     "losowo_proc": 12.1,
+     "przewaga_pkt": 6.2
+    },
+    "2_lat": {
+     "kupien": 2,
+     "po_spadku_proc": 33.0,
+     "losowo_proc": 25.9,
+     "przewaga_pkt": 7.1
+    },
+    "3_lat": {
+     "kupien": 2,
+     "po_spadku_proc": 44.2,
+     "losowo_proc": 40.6,
+     "przewaga_pkt": 3.6
+    }
+   }
+  },
+  "WIG_mies": {
+   "20": {
+    "1_lat": {
+     "kupien": 5,
+     "po_spadku_proc": -22.3,
+     "losowo_proc": 36.8,
+     "przewaga_pkt": -59.0
+    },
+    "2_lat": {
+     "kupien": 5,
+     "po_spadku_proc": 147.4,
+     "losowo_proc": 77.7,
+     "przewaga_pkt": 69.7
+    },
+    "3_lat": {
+     "kupien": 5,
+     "po_spadku_proc": 302.1,
+     "losowo_proc": 90.6,
+     "przewaga_pkt": 211.6
+    }
+   },
+   "30": {
+    "1_lat": {
+     "kupien": 4,
+     "po_spadku_proc": -2.0,
+     "losowo_proc": 36.8,
+     "przewaga_pkt": -38.7
+    },
+    "2_lat": {
+     "kupien": 4,
+     "po_spadku_proc": 17.8,
+     "losowo_proc": 77.7,
+     "przewaga_pkt": -59.9
+    },
+    "3_lat": {
+     "kupien": 4,
+     "po_spadku_proc": 59.8,
+     "losowo_proc": 90.6,
+     "przewaga_pkt": -30.8
+    }
+   },
+   "40": {
+    "1_lat": {
+     "kupien": 3,
+     "po_spadku_proc": -5.0,
+     "losowo_proc": 36.8,
+     "przewaga_pkt": -41.8
+    },
+    "2_lat": {
+     "kupien": 3,
+     "po_spadku_proc": 33.5,
+     "losowo_proc": 77.7,
+     "przewaga_pkt": -44.2
+    },
+    "3_lat": {
+     "kupien": 3,
+     "po_spadku_proc": 47.3,
+     "losowo_proc": 90.6,
+     "przewaga_pkt": -43.3
+    }
+   }
+  },
+  "zaliczony_prog": []
+ },
+ "K3_zarabianie_na_spadku": {
+  "SPY": {
+   "transakcji": 20,
+   "na_plus": 3,
+   "suma_proc": -76.8,
+   "srednio_proc": -3.84,
+   "najgorsza_proc": -16.1,
+   "najlepsza_proc": 21.1
+  },
+  "WIG_mies": {
+   "transakcji": 18,
+   "na_plus": 3,
+   "suma_proc": -147.0,
+   "srednio_proc": -8.17,
+   "najgorsza_proc": -37.9,
+   "najlepsza_proc": 38.2
+  },
+  "zaliczony": false
+ },
+ "K4_czekanie_na_zysk": {
+  "SPY": {
+   "jednostka": "dni sesyjnych",
+   "szansa_na_plus_proc_po_n": {
+    "1": 54.0,
+    "5": 58.6,
+    "21": 65.5,
+    "63": 71.7,
+    "126": 76.0,
+    "252": 81.9,
+    "504": 84.4,
+    "756": 83.7,
+    "1260": 84.9
+   }
+  },
+  "ACWI_zl": {
+   "jednostka": "dni sesyjnych",
+   "szansa_na_plus_proc_po_n": {
+    "1": 53.9,
+    "5": 58.1,
+    "21": 64.6,
+    "63": 74.1,
+    "126": 80.5,
+    "252": 91.0,
+    "504": 99.8,
+    "756": 99.9,
+    "1260": 100.0
+   }
+  },
+  "WIG_mies": {
+   "jednostka": "miesięcy",
+   "szansa_na_plus_proc_po_n": {
+    "1": 56.8,
+    "3": 61.3,
+    "6": 66.0,
+    "12": 67.1,
+    "24": 67.9,
+    "36": 78.1,
+    "60": 81.0
+   }
+  }
+ }
+}

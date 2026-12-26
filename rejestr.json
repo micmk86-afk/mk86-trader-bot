@@ -699,5 +699,13 @@
   "wynik": "opis",
   "plik": "godzina/WYNIKI.md",
   "wniosek": "Reguła wybiera obecne 35/40; od 45% obligacji przekroczenia limitu; 25/50 daje większy zapas za ok. 120 zł mediany."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Krach: czas odrabiania, kupno po spadku, CFD na spadek, czekanie na zysk (SPY, WIG, ACWI w zł)",
+  "prob": 12,
+  "wynik": "nie (kupno po spadku, CFD na spadek); opis (czasy)",
+  "plik": "krach/WYNIKI.md",
+  "wniosek": "Po −20% zwykle dalszy spadek; połowa odrobiona po ok. roku (SPY); CFD na spadek tracą; szansa zysku rośnie z czasem (rok 82–91%)."
  }
 ]
