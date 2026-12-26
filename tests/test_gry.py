@@ -19,3 +19,18 @@ assert os.path.exists(plik) and "/c" in podpis
 r = gry.odpowiedz("a"); assert "Najlepszy" in r and gry.wczytaj()["plan"]["wszystkie"] == 1
 assert "Najpierw" in gry.odpowiedz("b")
 print("test_gry: OK")
+
+# live game: fake 15-min bars, guess "higher", settle with a later bar
+t0 = 1798300000
+bary = [(t0 + 900 * k, 100, 101, 99, 100 + k * 0.1) for k in range(80)]
+plik, podpis = gry.live(teraz=t0 + 900 * 80, rnd=random.Random(2), pobierz=lambda s, r, i: bary)
+assert os.path.exists(plik) and "/wyzej" in podpis; os.remove(plik)
+cena0 = gry.wczytaj()["live_pytanie"]["cena"]
+assert "Zapisane" in gry.typ_live(True, teraz=t0 + 900 * 80)
+assert gry.rozlicz_live(teraz=t0 + 900 * 80 + 60) == []                       # hour not over yet
+pozniej = [(t0 + 900 * 80 + 300 * k, cena0 + 1, cena0 + 1, cena0 + 1, cena0 + 1) for k in range(30)]
+w = gry.rozlicz_live(teraz=t0 + 900 * 80 + 3600 + 600, pobierz=lambda s, r, i: pozniej)
+assert len(w) == 1 and "Trafione" in w[0] and gry.wczytaj()["live"]["trafne"] == 1
+assert "Najpierw /live" in gry.typ_live(False)
+assert gry.sesja_usa(1798300000) in (True, False)
+print("test_gry live: OK")

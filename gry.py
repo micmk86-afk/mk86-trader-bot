@@ -99,3 +99,104 @@ def odpowiedz(litera):
     s["pytanie"] = None; zapisz(s)
     return tekst + "\n\nTwój wynik: %d z %d (%.0f%%); %s.\nDalej: /%s" % (
         g["trafne"], g["wszystkie"], 100 * g["trafne"] / g["wszystkie"], baza, q["gra"])
+
+
+# ---- live game (/live): today's real chart, guess higher or lower in 1 hour, settled later with the real price ----
+LIVE_KRYPTO = {"BTC-USD": "bitcoin", "ETH-USD": "ethereum", "SOL-USD": "solana"}
+LIVE_USA = {"SPY": "S&P 500", "QQQ": "Nasdaq 100", "NVDA": "Nvidia", "AAPL": "Apple", "ANT": "Anthropic"}
+LIVE_H = 3600
+
+
+def cena_txt(x):
+    return "{:,.2f}".format(x).replace(",", " ") if x >= 100 else "%.4g" % x
+
+
+def sesja_usa(t):
+    """Regular US session in UTC (winter time 14:30–21:00, Mon–Fri), with an hour of margin before the close."""
+    import datetime as dt
+    d = dt.datetime.utcfromtimestamp(t)
+    m = d.hour * 60 + d.minute
+    return d.weekday() < 5 and 14 * 60 + 30 <= m <= 20 * 60
+
+
+def swiece(sym, rng="5d", interval="5m"):
+    import json as _j, urllib.request
+    u = "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=%s&interval=%s" % (sym, rng, interval)
+    r = _j.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())["chart"]["result"][0]
+    q = r["indicators"]["quote"][0]
+    return [(t, o, h, l, c) for t, o, h, l, c in zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]) if None not in (o, h, l, c)]
+
+
+def rysuj_live(bary, nazwa, plik):
+    import datetime as dt, matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, ax = plt.subplots(figsize=(7, 3.6), dpi=110)
+    for k, (_, o, h, l, c) in enumerate(bary):
+        kol = "#1a9850" if c >= o else "#d73027"
+        ax.vlines(k, l, h, color=kol, lw=0.7)
+        ax.add_patch(plt.Rectangle((k - 0.35, min(o, c)), 0.7, max(abs(c - o), 1e-9), color=kol))
+    ax.axhline(bary[-1][4], color="#555", ls=":", lw=0.8)
+    ax.set_title("%s – świece 15 min na żywo, ostatnia %s UTC. Wyżej czy niżej za godzinę?" % (
+        nazwa, dt.datetime.utcfromtimestamp(bary[-1][0]).strftime("%d.%m %H:%M")), fontsize=9)
+    tk = list(range(0, len(bary), 12)); ax.set_xticks(tk)
+    ax.set_xticklabels([dt.datetime.utcfromtimestamp(bary[j][0]).strftime("%H:%M") for j in tk], fontsize=7)
+    ax.grid(alpha=0.25); fig.tight_layout(); fig.savefig(plik); plt.close(fig)
+
+
+def live(teraz=None, rnd=None, pobierz=None):
+    import time
+    teraz = teraz or time.time(); rnd = rnd or random.Random()
+    rynki = dict(LIVE_KRYPTO, **(LIVE_USA if sesja_usa(teraz) else {}))
+    sym = rnd.choice(sorted(rynki))
+    bary = (pobierz or swiece)(sym, "5d", "15m")[-72:]
+    s = wczytaj(); s.setdefault("live", {"trafne": 0, "wszystkie": 0, "baza": 0, "otwarte": []})
+    s["live_pytanie"] = {"sym": sym, "nazwa": rynki[sym], "cena": bary[-1][4], "t": bary[-1][0]}
+    zapisz(s)
+    plik = os.path.join(HERE, "status", "gry_live.png")
+    rysuj_live(bary, rynki[sym], plik)
+    return plik, ("🔴 <b>Gra na żywo</b> (bez pieniędzy): %s, teraz %s. Za godzinę będzie wyżej czy niżej?\n/wyzej albo /nizej – rozliczę sam prawdziwą ceną."
+                  % (rynki[sym], cena_txt(bary[-1][4])))
+
+
+def typ_live(wyzej, teraz=None):
+    import time
+    teraz = teraz or time.time()
+    s = wczytaj(); q = s.get("live_pytanie"); s.setdefault("live", {"trafne": 0, "wszystkie": 0, "baza": 0, "otwarte": []})
+    if not q:
+        return "Najpierw /live – pokażę wykres na żywo."
+    s["live"]["otwarte"].append(dict(q, wyzej=bool(wyzej), termin=int(teraz) + LIVE_H)); s["live_pytanie"] = None
+    zapisz(s)
+    return "📝 Zapisane: %s %s niż %s. Wynik przyjdzie sam po godzinie (sprawdzam co 10 minut)." % (q["nazwa"], "wyżej" if wyzej else "niżej", cena_txt(q["cena"]))
+
+
+def rozlicz_live(teraz=None, pobierz=None):
+    """Settle guesses whose hour has passed, using the first 5-minute bar at or after the deadline. Returns messages to send."""
+    import time
+    teraz = teraz or time.time()
+    s = wczytaj(); g = s.get("live")
+    if not g or not g["otwarte"]:
+        return []
+    zostaja, wiad = [], []
+    for o in g["otwarte"]:
+        if teraz < o["termin"] + 300:
+            zostaja.append(o); continue
+        try:
+            bary = (pobierz or swiece)(o["sym"], "5d", "5m")
+        except Exception:
+            zostaja.append(o); continue
+        po = next((b for b in bary if b[0] >= o["termin"]), None)
+        if po is None:                       # market closed since then: wait (crypto never closes; stocks settle next session)
+            if teraz - o["termin"] > 4 * 86400:
+                wiad.append("⏹ %s: brak notowań po terminie, typ anulowany." % o["nazwa"])
+            else:
+                zostaja.append(o)
+            continue
+        cena = po[1]; wzrosl = cena > o["cena"]
+        traf = (o["wyzej"] == wzrosl)
+        g["wszystkie"] += 1; g["trafne"] += int(traf); g["baza"] += int(wzrosl)
+        wiad.append("%s <b>%s</b> – %s: %s → %s (%+.2f%%), typ: %s.\nNa żywo: %d z %d (%.0f%%); „zawsze wyżej”: %d z %d. Dalej: /live" % (
+            "✅" if traf else "❌", "Trafione" if traf else "Nietrafione", o["nazwa"], cena_txt(o["cena"]), cena_txt(cena), 100 * (cena / o["cena"] - 1),
+            "wyżej" if o["wyzej"] else "niżej", g["trafne"], g["wszystkie"], 100 * g["trafne"] / g["wszystkie"], g["baza"], g["wszystkie"]))
+    g["otwarte"] = zostaja; zapisz(s)
+    return wiad
