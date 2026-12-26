@@ -40,3 +40,8 @@ Dane miesięczne: S&P 500 (^GSPC od 1927, bez dywidend), WIG (gpw/wig_miesieczny
 A: cała wpłata od razu w indeks. B: 80% wpłaty w indeks, 20% do rezerwy (gotówka 0%); gdy indeks ≤ −20% od dotychczasowego szczytu, cała rezerwa idzie w indeks.
 C: 50% wpłaty w indeks, 50% do rezerwy; w miesiącu ze spadkiem ≥ 20% od szczytu dokładam z rezerwy 1 wpłatę, ≥ 30% – 2 wpłaty, ≥ 40% – 3 wpłaty (ile jest).
 Wynik: wartość końcowa (indeks + rezerwa). Zaliczony, gdy B lub C ma wyższą medianę wartości końcowej niż A na wszystkich 3 rynkach. Ogólny test, nie zmiana IKE.
+
+## Dopisek 5 (26.12.2026, 13:45 UTC, przed liczeniem): P9. Spółki po −50%: z zyskiem czy ze stratą?
+Spółki USA z pol50/test.py. Sygnał jak P1 (pierwszy dzień ≤ −50% od szczytu). Zysk netto z SEC companyfacts (us-gaap NetIncomeLoss, dla spółek zagranicznych
+ifrs-full ProfitLoss): ostatni roczny raport (10-K/20-F, FY) złożony PRZED dniem sygnału. Dane XBRL są od ok. 2009, więc wcześniejsze sygnały odpadają.
+Zaliczony, gdy grupa „z zyskiem” ma ≥ 60% sygnałów na plus po 3 latach i medianę przewagi nad dowolnym dniem > 0, a grupa „ze stratą” wypada gorzej w obu miarach.
