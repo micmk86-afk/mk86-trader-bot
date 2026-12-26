@@ -210,19 +210,24 @@
      "powod": "przeciecie",
      "wynik_proc": -0.342,
      "wynik_usd": -3.42
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "short",
+     "wejscie_czas": "07:20",
+     "wyjscie_czas": "11:05",
+     "wejscie": 0.12770000100135803,
+     "wyjscie": 0.12733,
+     "powod": "przeciecie",
+     "wynik_proc": 0.09,
+     "wynik_usd": 0.9
     }
    ],
-   "wynik_usd": 39.03,
-   "otwarte": {
-    "ADA": {
-     "kierunek": "short",
-     "wejscie": 0.12770000100135803,
-     "czas": "07:20"
-    }
-   }
+   "wynik_usd": 39.93,
+   "otwarte": {}
   }
  },
  "wyslane": [],
- "razem_usd": 39.03,
- "transakcji_razem": 19
+ "razem_usd": 39.93,
+ "transakcji_razem": 20
 }
