@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "komendy"
           git config user.email "komendy@users.noreply.github.com"
-          for f in status/telegram-offset.txt status/cisza.json status/urlop.json status/kolejka.json status/spokojnie.json; do [ -f "$f" ] && git add "$f"; done
+          for f in status/telegram-offset.txt status/cisza.json status/urlop.json status/kolejka.json status/spokojnie.json status/cwiczenie.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --name-only | grep -q '^prywatne/'; then echo "BLOKADA: prywatne pliki nie idą do repozytorium" >&2; exit 1; fi
           for f in status/wyslane-*.txt status/wieczor.txt; do [ -f "$f" ] && git add "$f"; done; true
           git add -A status/do_wyslania.txt 2>/dev/null || true   # the outbox file is removed once sent
