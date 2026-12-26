@@ -22,3 +22,8 @@ koszt 0,1% od obrotu. Porównanie z trzymaniem całości. Zaliczony, gdy najwię
 Na DAX, FTSE, Nikkei, Hang Seng, Bovespa, KOSPI, Sensex (od 1990–1997) i BTC, miesięcznie: szansa spadku ≥ 20% w ciągu 12 mies. w grupie „nerwowo”
 a „spokojnie” dla: zmienności 1 mies. (najwyższy vs najniższy kwintyl) i ceny względem SMA200 (poniżej vs ≥ 5% powyżej).
 Potwierdzony wskaźnik: szansa „nerwowo” ≥ 2× „spokojnie” na ≥ 6 z 8 rynków. Tylko potwierdzone wskaźniki trafią do miernika ryzyka w bocie (/ryzyko).
+
+## Dopisek 3 (26.12.2026, 08:50 UTC, przed liczeniem): P8. Na czym się zarabia, gdy akcje mają krach?
+W każdej bessie S&P 500 ≥ 20% od 2003 (szczyt → dno) liczę wynik: złota (GLD), obligacji USA 20+ lat (TLT), 7–10 lat (IEF), dolara w złotych (PLN=X),
+franka w złotych (CHFPLN=X), WIG (gpw miesięcznie – tylko opis). „Bezpieczna przystań” = na plus w ≥ 75% bess i średnio > 0.
+Potem: czy przystań kosztuje w dobrych latach (zysk roczny 2003–2026).
