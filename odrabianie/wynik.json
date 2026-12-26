@@ -1,0 +1,166 @@
+{
+ "USD_SPY_IEF": {
+  "bessy": [
+   {
+    "szczyt": "2007-10-09",
+    "dno": "2009-03-09",
+    "akcje_proc": -55.2,
+    "A_100_akcji": {
+     "spadek_proc": -55.2,
+     "sesji_do_odrobienia": 1224
+    },
+    "B_60_40_bez": {
+     "spadek_proc": -31.5,
+     "sesji_do_odrobienia": 822
+    },
+    "C_60_40_przywracanie": {
+     "spadek_proc": -31.7,
+     "sesji_do_odrobienia": 753
+    },
+    "D_25_75_przywracanie": {
+     "spadek_proc": -10.8,
+     "sesji_do_odrobienia": 372
+    },
+    "R2_premia_C_minus_B_pkt": 5.3,
+    "R3_A_100_akcji_mies_do_wartosc_ge_wplaty": 24,
+    "R3_D_25_75_przywracanie_mies_do_wartosc_ge_wplaty": 19
+   },
+   {
+    "szczyt": "2020-02-19",
+    "dno": "2020-03-23",
+    "akcje_proc": -33.7,
+    "A_100_akcji": {
+     "spadek_proc": -33.7,
+     "sesji_do_odrobienia": 120
+    },
+    "B_60_40_bez": {
+     "spadek_proc": -24.4,
+     "sesji_do_odrobienia": 107
+    },
+    "C_60_40_przywracanie": {
+     "spadek_proc": -17.8,
+     "sesji_do_odrobienia": 73
+    },
+    "D_25_75_przywracanie": {
+     "spadek_proc": -7.2,
+     "sesji_do_odrobienia": 26
+    },
+    "R2_premia_C_minus_B_pkt": -5.1,
+    "R3_A_100_akcji_mies_do_wartosc_ge_wplaty": 2,
+    "R3_D_25_75_przywracanie_mies_do_wartosc_ge_wplaty": 2
+   },
+   {
+    "szczyt": "2022-01-03",
+    "dno": "2022-10-12",
+    "akcje_proc": -24.5,
+    "A_100_akcji": {
+     "spadek_proc": -24.5,
+     "sesji_do_odrobienia": 489
+    },
+    "B_60_40_bez": {
+     "spadek_proc": -23.0,
+     "sesji_do_odrobienia": 502
+    },
+    "C_60_40_przywracanie": {
+     "spadek_proc": -21.3,
+     "sesji_do_odrobienia": 542
+    },
+    "D_25_75_przywracanie": {
+     "spadek_proc": -19.3,
+     "sesji_do_odrobienia": 868
+    },
+    "R2_premia_C_minus_B_pkt": -8.6,
+    "R3_A_100_akcji_mies_do_wartosc_ge_wplaty": 13,
+    "R3_D_25_75_przywracanie_mies_do_wartosc_ge_wplaty": 23
+   }
+  ],
+  "R2_zaliczony": false,
+  "bootstrap_maks_spadek_5_50_95": {
+   "A": [
+    -58.2,
+    -40.9,
+    -27.1
+   ],
+   "C": [
+    -34.6,
+    -22.9,
+    -16.1
+   ],
+   "D": [
+    -20.9,
+    -13.3,
+    -9.4
+   ]
+  }
+ },
+ "PLN_ACWI_IEF": {
+  "bessy": [
+   {
+    "szczyt": "2008-05-06",
+    "dno": "2008-11-20",
+    "akcje_proc": -32.4,
+    "A_100_akcji": {
+     "spadek_proc": -32.4,
+     "sesji_do_odrobienia": 292
+    },
+    "B_60_40_bez": {
+     "spadek_proc": -10.3,
+     "sesji_do_odrobienia": 28
+    },
+    "C_60_40_przywracanie": {
+     "spadek_proc": -10.4,
+     "sesji_do_odrobienia": 29
+    },
+    "D_25_75_przywracanie": {
+     "spadek_proc": -3.5,
+     "sesji_do_odrobienia": 6
+    },
+    "R2_premia_C_minus_B_pkt": 5.2,
+    "R3_A_100_akcji_mies_do_wartosc_ge_wplaty": 7,
+    "R3_D_25_75_przywracanie_mies_do_wartosc_ge_wplaty": 5
+   },
+   {
+    "szczyt": "2020-02-19",
+    "dno": "2020-03-16",
+    "akcje_proc": -30.8,
+    "A_100_akcji": {
+     "spadek_proc": -30.8,
+     "sesji_do_odrobienia": 154
+    },
+    "B_60_40_bez": {
+     "spadek_proc": -18.3,
+     "sesji_do_odrobienia": 130
+    },
+    "C_60_40_przywracanie": {
+     "spadek_proc": -16.6,
+     "sesji_do_odrobienia": 45
+    },
+    "D_25_75_przywracanie": {
+     "spadek_proc": -6.6,
+     "sesji_do_odrobienia": 20
+    },
+    "R2_premia_C_minus_B_pkt": 2.5,
+    "R3_A_100_akcji_mies_do_wartosc_ge_wplaty": 2,
+    "R3_D_25_75_przywracanie_mies_do_wartosc_ge_wplaty": 2
+   }
+  ],
+  "R2_zaliczony": true,
+  "bootstrap_maks_spadek_5_50_95": {
+   "A": [
+    -44.6,
+    -31.1,
+    -21.5
+   ],
+   "C": [
+    -28.0,
+    -19.8,
+    -15.2
+   ],
+   "D": [
+    -36.5,
+    -23.8,
+    -16.7
+   ]
+  }
+ }
+}

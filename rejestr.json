@@ -795,5 +795,13 @@
   "wynik": "wejście 3/24 (małe próby, przeżywalność – prawdopodobnie przypadek); sprzedaż 0/138",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Brak progu wejścia; czas powrotu rośnie z głębokością (indeks -20%: 1,6 roku; -50%: 4,4 roku); realizacja zysku zawsze gorsza od trzymania."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Odrabianie strat: 100% akcji vs 60/40 vs 25/75 z przywracaniem, wpłaty w krachu, bootstrap spadków (USD i PLN)",
+  "prob": 3,
+  "wynik": "R2 nie w USD / tak w PLN; R1/R3 opis",
+  "plik": "odrabianie/WYNIKI.md",
+  "wniosek": "25/75: krach -11% i 1,5 roku zamiast -55% i 4,9 roku (2008); wyjątek 2022; bezpieczna część musi być w złotych."
  }
 ]
