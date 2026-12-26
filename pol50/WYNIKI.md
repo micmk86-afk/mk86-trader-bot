@@ -97,3 +97,14 @@ Trzymanie gotówki „na krach” było gorsze niż wpłacanie wszystkiego od ra
 ## P9. Spółki USA po −50%: z zyskiem czy ze stratą (26.12.2026, dopisek 5) – ❌
 Z zyskiem netto przed sygnałem: 16 sygnałów, 75% na plus po 3 latach, ale mediana przewagi nad dowolnym dniem **−35,7 pkt** (kupno w dowolnym dniu dawało więcej).
 Ze stratą: tylko 3 sygnały (100% na plus, +130 pkt) – za mało, żeby cokolwiek wnioskować. Zysk spółki nie poprawia kupna po krachu kursu.
+
+## P11. Ochrona po wejściu w spadku (26.12.2026, dopisek 7) – ❌ 0 z 3 wariantów
+Średni wynik 3 lat od wejścia po spadku 20/30/50% (wszystkie progi razem):
+| grupa (wejść) | trzymanie | stop −15% | stop −25% | czekanie na odbicie +10% |
+|---|---|---|---|---|
+| indeksy (154) | +78,9% | +58,1% (t −5,7) | +66,3% (t −5,4) | +69,3% (t −1,8) |
+| krypto (35) | +167% | +132% | +153% | +161% |
+| spółki USA (644) | +116% | +71% (t −8,7) | +85% (t −7,3) | +111% (t −2,9) |
+| spółki GPW (121) | +46,1% | +30,9% | +30,4% | +42,7% |
+Stop-loss po kupnie w spadku wyrzuca z rynku tuż przed odbiciem – kosztował 13–45 pkt w 3 lata. Czekanie na odbicie +10% też nieco gorsze (kupuje się drożej).
+Potwierdza SCHEMAT.md: po wejściu w krachu – trzymać; ochroną jest mniejsza część w akcjach od początku, nie stop.

@@ -875,5 +875,13 @@
   "wynik": "nie (z zyskiem 75% na plus, ale przewaga -35,7 pkt; ze stratą 3 sygnały)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Dodatni zysk netto nie robi z krachu okazji."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "P11: stop -15%/-25% lub czekanie na odbicie +10% po wejściu w spadku 20/30/50% (4 grupy, 954 wejść)",
+  "prob": 3,
+  "wynik": "nie (wszystkie gorsze od trzymania; stopy t od -2 do -8,7)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Po kupnie w spadku stop-loss szkodzi; ochroną jest mniejszy udział akcji."
  }
 ]

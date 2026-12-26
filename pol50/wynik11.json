@@ -1,0 +1,91 @@
+{
+ "indeksy": {
+  "wejsc": 154,
+  "trzymaj_srednio_proc": 78.9,
+  "stop15": {
+   "n": 154,
+   "srednio_proc": 58.1,
+   "t": -5.74,
+   "lepszy": false
+  },
+  "stop25": {
+   "n": 154,
+   "srednio_proc": 66.3,
+   "t": -5.37,
+   "lepszy": false
+  },
+  "odbicie10": {
+   "n": 154,
+   "srednio_proc": 69.3,
+   "t": -1.77,
+   "lepszy": false
+  }
+ },
+ "krypto": {
+  "wejsc": 35,
+  "trzymaj_srednio_proc": 167.0,
+  "stop15": {
+   "n": 35,
+   "srednio_proc": 131.6,
+   "t": -2.02,
+   "lepszy": false
+  },
+  "stop25": {
+   "n": 35,
+   "srednio_proc": 152.9,
+   "t": -1.78,
+   "lepszy": false
+  },
+  "odbicie10": {
+   "n": 35,
+   "srednio_proc": 160.7,
+   "t": -0.82,
+   "lepszy": false
+  }
+ },
+ "spolki USA": {
+  "wejsc": 644,
+  "trzymaj_srednio_proc": 116.3,
+  "stop15": {
+   "n": 644,
+   "srednio_proc": 70.9,
+   "t": -8.67,
+   "lepszy": false
+  },
+  "stop25": {
+   "n": 644,
+   "srednio_proc": 85.4,
+   "t": -7.29,
+   "lepszy": false
+  },
+  "odbicie10": {
+   "n": 643,
+   "srednio_proc": 111.0,
+   "t": -2.86,
+   "lepszy": false
+  }
+ },
+ "spolki GPW": {
+  "wejsc": 121,
+  "trzymaj_srednio_proc": 46.1,
+  "stop15": {
+   "n": 121,
+   "srednio_proc": 30.9,
+   "t": -3.15,
+   "lepszy": false
+  },
+  "stop25": {
+   "n": 121,
+   "srednio_proc": 30.4,
+   "t": -3.42,
+   "lepszy": false
+  },
+  "odbicie10": {
+   "n": 121,
+   "srednio_proc": 42.7,
+   "t": -1.02,
+   "lepszy": false
+  }
+ },
+ "zaliczone": []
+}
