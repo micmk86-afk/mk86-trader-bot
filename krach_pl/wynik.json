@@ -1,0 +1,42 @@
+[
+ {
+  "szczyt": "2000-03-24",
+  "dno": "2002-10-09",
+  "SP500_usd_proc": -49.1,
+  "WIG_proc_miesiecznie": -33.7
+ },
+ {
+  "szczyt": "2007-10-09",
+  "dno": "2009-03-09",
+  "SP500_usd_proc": -56.8,
+  "SP500_w_zl_proc": -38.8,
+  "USDPLN_proc": 41.6,
+  "EURPLN_proc": 26.5,
+  "WIG_proc_miesiecznie": -61.9,
+  "rentownosc_PL10_zmiana_pkt": 0.58
+ },
+ {
+  "szczyt": "2020-02-19",
+  "dno": "2020-03-23",
+  "SP500_usd_proc": -33.9,
+  "SP500_w_zl_proc": -29.6,
+  "USDPLN_proc": 6.5,
+  "EURPLN_proc": 5.5,
+  "WIG_proc_miesiecznie": -15.5,
+  "rentownosc_PL10_zmiana_pkt": -0.29,
+  "akcje_swiata_w_zl_proc": -29.0,
+  "WIG20TR_proc": -33.7
+ },
+ {
+  "szczyt": "2022-01-03",
+  "dno": "2022-10-12",
+  "SP500_usd_proc": -25.4,
+  "SP500_w_zl_proc": -7.8,
+  "USDPLN_proc": 23.7,
+  "EURPLN_proc": 5.5,
+  "WIG_proc_miesiecznie": -25.2,
+  "rentownosc_PL10_zmiana_pkt": 3.82,
+  "akcje_swiata_w_zl_proc": -9.0,
+  "WIG20TR_proc": -38.1
+ }
+]

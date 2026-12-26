@@ -827,5 +827,21 @@
   "wynik": "nie (0/30); najbliżej EUR/PLN 1 dzień z=2,7",
   "plik": "prognozy/WYNIKI.md",
   "wniosek": "Cechy cenowe nie przewidują kierunku lepiej niż 'zawsze w górę'; prognozy idą na żywo z automatyczną oceną."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Krach w złotych: WIG, złoty, rentowność PL 10 lat w 4 bessach S&P 500",
+  "prob": 0,
+  "wynik": "opis",
+  "plik": "krach_pl/WYNIKI.md",
+  "wniosek": "WIG spada tyle samo lub mocniej; zagraniczne akcje w zł i gotówka w zł chronią; długie obligacje PL nie w 2008 i 2022."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "GPW: top 5 wg stopy dywidendy vs równy podział 13 spółek, 2012-2026",
+  "prob": 1,
+  "wynik": "nie (3,1% vs 15,3% rocznie, t=-2,2)",
+  "plik": "dywidendy_gpw/WYNIKI.md",
+  "wniosek": "Wysoka dywidenda na GPW nie dawała przewagi."
  }
 ]
