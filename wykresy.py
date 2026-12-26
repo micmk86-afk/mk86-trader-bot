@@ -1,97 +1,127 @@
-"""Chart reading with honest base rates (lab add-on, 26.12.2026; rule: lab/REGULA.md, ulepszenie 3).
-For each market: today's chart state (price vs SMA200, 12-month change, distance from the peak, 20-day volatility) and how often the market was
-higher a year later in a similar state (same side of SMA200, same sign of the 12-month change) vs always. Forecasts are logged with a date and scored
-after a year (hit rate and Brier score vs the base rate). Information, not investment advice."""
-import datetime as dt, json, math, os, statistics as st, urllib.request
+"""Tygodniowy wykres na Telegram (pomysł 1): krzywa wyniku bota na papierze z obsunięciem i portfel IKE/IKZE.
 
-RYNKI = [("^GSPC", "S&P 500"), ("ACWI", "akcje świata"), ("^GDAXI", "DAX"), ("ETFBW20TR.WA", "WIG20 (ETF)"),
-         ("GLD", "złoto"), ("BTC-USD", "bitcoin"), ("TLT", "obligacje USA 20+ lat"), ("PLN=X", "dolar w złotych")]
+python3 wykresy.py           tworzy status/wykres.png i wysyła go na grupę
+python3 wykresy.py --druk    tylko tworzy plik
+"""
+import datetime as dt, json, os, sys
 
-
-def pobierz(sym):
-    u = "https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=631152000&period2=%d&interval=1d" % (
-        sym.replace("^", "%5E"), int(dt.datetime.now().timestamp()) + 86400)
-    r = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())["chart"]["result"][0]
-    c = r["indicators"].get("adjclose", [{}])[0].get("adjclose") or r["indicators"]["quote"][0]["close"]
-    return [(dt.datetime.utcfromtimestamp(t).date(), x) for t, x in zip(r["timestamp"], c) if x]
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "status", "wykres.png")
 
 
-def stan(c, i, rok):
-    sma = sum(c[i - 199:i + 1]) / 200
-    v = st.pstdev([math.log(c[m] / c[m - 1]) for m in range(i - 20, i + 1)]) * math.sqrt(rok)
-    return c[i] > sma, c[i] > c[i - rok], v
-
-
-def odczyt(dane):
-    """dane: {sym: [(date, price)]} -> list of dicts (one per market)."""
-    out = []
-    for sym, nazwa in RYNKI:
-        if sym not in dane or len(dane[sym]) < 700:
-            continue
-        ks, c = [d for d, _ in dane[sym]], [x for _, x in dane[sym]]
-        rok = 365 if sym.endswith("-USD") else 252
-        i = len(c) - 1
-        nad, plus, v = stan(c, i, rok)
-        zakres = range(rok + 200, len(c) - rok)
-        podobne = [j for j in zakres if stan(c, j, rok)[:2] == (nad, plus)]
-        p_pod = sum(c[j + rok] > c[j] for j in podobne) / len(podobne) if podobne else None
-        p_wsz = sum(c[j + rok] > c[j] for j in zakres) / len(zakres)
-        out.append({"sym": sym, "nazwa": nazwa, "data": ks[-1].isoformat(), "cena": c[-1], "nad_sma200": nad, "zmiana_12m": c[i] / c[i - rok] - 1,
-                    "od_szczytu": c[i] / max(c) - 1, "zmiennosc": v, "p_podobne": p_pod, "n_podobne": len(podobne), "p_zawsze": p_wsz})
+def krzywa(closed, fees=None):
+    """Cumulative net USD per trading day after costs (and after the XTB commission if fees given): [(date, usd)]."""
+    import paper
+    days = {}
+    for t in sorted(closed, key=lambda t: (t["date"], t.get("time", ""))):
+        net = t["usd"] - (t["entry"] + t["exit"]) * paper.COST_SIDE * t["shares"] - (fees or {}).get(id(t), 0)
+        days[t["date"]] = days.get(t["date"], 0) + net
+    out, cum = [], 0.0
+    for d in sorted(days):
+        cum += days[d]
+        out.append((dt.date.fromisoformat(d), cum))
     return out
 
 
-def tekst(wyniki):
-    f = lambda x: ("%+.0f%%" % (100 * x)).replace("-", "−")
-    lin = ["📈 <b>Odczyt wykresów</b> (szansa, że za rok będzie wyżej):", ""]
-    for w in wyniki:
-        lin.append("• <b>%s</b>: %s średnią 200 dni, %s w rok, %s od szczytu → w podobnym stanie <b>%.0f%%</b> (zawsze %.0f%%)" % (
-            w["nazwa"], "nad" if w["nad_sma200"] else "pod", f(w["zmiana_12m"]), f(w["od_szczytu"]), 100 * (w["p_podobne"] or 0), 100 * w["p_zawsze"]))
-    lin += ["", "<i>Wykres zmienia szansę zwykle o 0–5 punktów: to nie jest prognoza „w górę / w dół”, tylko historia. Nie porada inwestycyjna.</i>"]
-    return "\n".join(lin)
+KAPITAL = 5000.0
 
 
-def ocena(log, dane):
-    """Scores forecasts at least a year old: hit rate and Brier score of p_podobne vs p_zawsze."""
-    wyn = []
-    for p in log:
-        ser = dane.get(p["sym"])
-        if not ser:
-            continue
-        d0 = dt.date.fromisoformat(p["data"]); cel = d0 + dt.timedelta(days=365)
-        po = [x for d, x in ser if d >= cel]
-        if not po:
-            continue
-        y = 1.0 if po[0] > p["cena"] else 0.0
-        wyn.append(((p["p_podobne"] - y) ** 2, (p["p_zawsze"] - y) ** 2, y))
-    if not wyn:
-        return None
-    return {"ocenionych": len(wyn), "brier_wykres": round(st.fmean(a for a, _, _ in wyn), 4), "brier_baza": round(st.fmean(b for _, b, _ in wyn), 4),
-            "wyzej_po_roku": round(st.fmean(y for _, _, y in wyn), 3)}
-
-
-def dzienny(kat, teraz):
-    plik = os.path.join(kat, "wykresy_prognozy.json")
-    log = json.load(open(plik)) if os.path.exists(plik) else []
-    dzis = teraz.date().isoformat()
-    if any(p.get("zapisano") == dzis for p in log):
-        return
-    dane = {}
-    for sym, _ in RYNKI:
+def spy_krzywa(dni, kapital=KAPITAL, closes=None):
+    """Idea: the bot against simply holding the S&P 500. Gain in USD of `kapital` bought in SPY at the close of the
+    session before the bot's first trading day, valued at each day's close: [(date, usd)]."""
+    if not dni:
+        return []
+    if closes is None:
+        import time, urllib.request
+        p1 = int(time.mktime((dni[0] - dt.timedelta(days=10)).timetuple()))
+        url = ("https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=%d&period2=%d&interval=1d"
+               % (p1, time.time() + 86400))
         try:
-            dane[sym] = pobierz(sym)
+            d = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}),
+                                                  timeout=20).read())["chart"]["result"][0]
+            closes = {dt.datetime.fromtimestamp(t + 21600, dt.timezone.utc).date(): c
+                      for t, c in zip(d["timestamp"], d["indicators"]["adjclose"][0]["adjclose"]) if c}
         except Exception:
-            pass
-    wyn = odczyt(dane)
-    for w in wyn:
-        log.append({k: (round(v, 6) if isinstance(v, float) else v) for k, v in w.items()} | {"zapisano": dzis})
-    json.dump(log, open(plik, "w"), ensure_ascii=False, indent=0)
-    oc = ocena(log, dane)
-    md = tekst(wyn).replace("<b>", "**").replace("</b>", "**").replace("<i>", "*").replace("</i>", "*")
-    md += "\n\nOcena prognoz sprzed roku: " + (json.dumps(oc, ensure_ascii=False) if oc else "jeszcze brak (pierwsze oceny od 26.12.2027).")
-    open(os.path.join(kat, "WYKRESY.md"), "w").write("# Odczyt wykresów – stan na %s\n\n" % dzis + md + "\n")
+            return []
+    przed = [d for d in closes if d < dni[0]]
+    if not przed:
+        return []
+    c0 = closes[max(przed)]
+    out = []
+    for d in dni:
+        znane = [x for x in closes if x <= d]
+        if znane:
+            out.append((d, kapital * (closes[max(znane)] / c0 - 1)))
+    return out
+
+
+def obsuniecie(curve):
+    peak, worst = 0.0, 0.0
+    for _, v in curve:
+        peak = max(peak, v)
+        worst = min(worst, v - peak)
+    return worst
+
+
+def rysuj(path=OUT):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import paper, ike
+    led = paper.load_ledger()
+    cl = [t for t in led["orb"]["closed"] if t.get("exit") is not None]
+    fees, _ = paper.xtb_prowizje(cl)
+    a, b = krzywa(cl), krzywa(cl, fees)
+    hist = ike.wczytaj()["stan"].get("historia", [])
+    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(8, 7.5), dpi=110)
+    if a:
+        ax1.plot([d for d, _ in a], [v for _, v in a], "-o", color="#1f77b4", label="po kosztach 0,02%")
+        ax1.plot([d for d, _ in b], [v for _, v in b], "-o", color="#d62728", label="z prowizją XTB ponad limit")
+        spy = spy_krzywa([d for d, _ in a])
+        if spy:
+            ax1.plot([d for d, _ in spy], [v for _, v in spy], "--", color="#7f7f7f",
+                     label="5 000 USD w S&P 500 (SPY)")
+        ax1.axhline(0, color="grey", lw=0.8)
+        ax1.fill_between([d for d, _ in a], [v for _, v in a], 0, where=[v < 0 for _, v in a], interpolate=True,
+                         color="#d62728", alpha=0.08)
+        ax1.legend(loc="best", fontsize=8)
+    else:
+        ax1.text(0.5, 0.5, "jeszcze brak zamkniętych transakcji", ha="center", transform=ax1.transAxes)
+    ax1.set_title("Bot ORB na papierze: wynik narastająco (USD)  |  obsunięcie %.0f USD" % obsuniecie(a or [(0, 0)]))
+    ax1.grid(alpha=0.3)
+    if hist:
+        ax2.plot([dt.date.fromisoformat(h[0]) for h in hist], [h[1] for h in hist], color="#2ca02c", label="wartość")
+        ax2.step([dt.date.fromisoformat(h[0]) for h in hist], [h[2] for h in hist], where="post", color="grey",
+                 ls="--", label="wpłaty")
+        ax2.legend(loc="best", fontsize=8)
+    else:
+        ax2.text(0.5, 0.5, "IKE/IKZE: pierwsza wpłata 11.01.2027", ha="center", transform=ax2.transAxes)
+        ax2.set_xticks([]); ax2.set_yticks([])
+    ax2.set_title("Portfel IKE/IKZE (zł)")
+    ax2.grid(alpha=0.3)
+    import matplotlib.dates as mdates
+    for ax in (ax1, ax2):
+        if ax.get_xticks().size and ax.lines:
+            xs = sorted({x for ln in ax.lines for x in ln.get_xdata() if isinstance(x, dt.date)})
+            if len(xs) <= 12:
+                ax.set_xticks(xs)                       # one label per trading day, never several on one day
+            else:
+                ax.xaxis.set_major_locator(mdates.AutoDateLocator(minticks=4, maxticks=10))
+            ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m"))
+            ax.tick_params(axis="x", labelrotation=30)
+    fig.tight_layout()
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    fig.savefig(path)
+    plt.close(fig)
+    return path, a, b, (spy if a else [])
 
 
 if __name__ == "__main__":
-    d = {s: pobierz(s) for s, _ in RYNKI}
-    print(tekst(odczyt(d)).replace("<b>", "").replace("</b>", "").replace("<i>", "").replace("</i>", ""))
+    p, a, b = rysuj()
+    print("wykres:", p)
+    if "--druk" not in sys.argv:
+        import notify
+        cap = "📈 <b>Wykres tygodnia</b>"
+        if a:
+            cap += "\nBot ORB (papier): %+.0f USD po kosztach, %+.0f USD z prowizją XTB" % (a[-1][1], b[-1][1])
+        notify.telegram_file(p, cap)

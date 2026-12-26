@@ -534,7 +534,7 @@ def live():
     open(os.path.join(KAT, "IKE_PAPIER.md"), "w").write(ike_papier(teraz))
     open(os.path.join(KAT, "NASTROJE.md"), "w").write(nastroje())
     try:   # chart reading with logged forecasts, once a day (scored after a year)
-        import wykresy
+        import odczyt_wykresow as wykresy
         wykresy.dzienny(KAT, teraz)
     except Exception as e:
         print("wykresy:", type(e).__name__)

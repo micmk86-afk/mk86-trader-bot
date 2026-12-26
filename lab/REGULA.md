@@ -37,5 +37,5 @@ odświeżane co 15 minut), na koniec lab/PODSUMOWANIE.md 29.01.2027. Pomysł „
 1. **Przedział 95%** przy każdym średnim wyniku w raportach (średnia ± 1,96 × błąd standardowy) – widać, co pewne, a co przypadkowe.
 2. **Przewalutowanie XTB 0,5% na stronę** przy „kupnie” instrumentów w USD i EUR (konto w złotych). CFD bez zmian (przeliczany tylko wynik).
    Od tej chwili wyniki „kupna” na rynkach zagranicznych są niższe o ok. 1 pkt na transakcję – to realny koszt, nie pogorszenie pomysłu.
-3. **Odczyt wykresów z zapisem prognoz** (wykresy.py, raz dziennie): dla 8 rynków stan wykresu i historyczna szansa „wyżej za rok” w podobnym stanie;
+3. **Odczyt wykresów z zapisem prognoz** (odczyt_wykresow.py, raz dziennie): dla 8 rynków stan wykresu i historyczna szansa „wyżej za rok” w podobnym stanie;
    każda prognoza zapisana z datą w lab/wykresy_prognozy.json i oceniana po roku (trafność i wynik Briera wobec samej szansy bazowej).

@@ -103,7 +103,7 @@ def odpowiedz(cmd, args=()):
         notify.send(ike.ikze_tekst(c, args) if cmd == "ikze" else ike.poduszka_tekst(c, args), html=True)
         return True
     if cmd == "wykresy":
-        import wykresy
+        import odczyt_wykresow as wykresy
         dane = {}
         for sym, _ in wykresy.RYNKI:
             try:
