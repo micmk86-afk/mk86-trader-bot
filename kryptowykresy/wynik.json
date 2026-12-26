@@ -1,0 +1,82 @@
+[
+ {
+  "moneta": "BTC-USD",
+  "trend": "spadkowy",
+  "rsi": 49,
+  "hist_trend_proc": 58,
+  "hist_dowolny_proc": 53,
+  "dni": 865
+ },
+ {
+  "moneta": "ETH-USD",
+  "trend": "spadkowy",
+  "rsi": 53,
+  "hist_trend_proc": 50,
+  "hist_dowolny_proc": 52,
+  "dni": 901
+ },
+ {
+  "moneta": "SOL-USD",
+  "trend": "spadkowy",
+  "rsi": 48,
+  "hist_trend_proc": 59,
+  "hist_dowolny_proc": 50,
+  "dni": 613
+ },
+ {
+  "moneta": "XRP-USD",
+  "trend": "spadkowy",
+  "rsi": 50,
+  "hist_trend_proc": 55,
+  "hist_dowolny_proc": 44,
+  "dni": 1022
+ },
+ {
+  "moneta": "BNB-USD",
+  "trend": "spadkowy",
+  "rsi": 47,
+  "hist_trend_proc": 56,
+  "hist_dowolny_proc": 55,
+  "dni": 727
+ },
+ {
+  "moneta": "ADA-USD",
+  "trend": "spadkowy",
+  "rsi": 47,
+  "hist_trend_proc": 43,
+  "hist_dowolny_proc": 44,
+  "dni": 1226
+ },
+ {
+  "moneta": "DOGE-USD",
+  "trend": "spadkowy",
+  "rsi": 49,
+  "hist_trend_proc": 51,
+  "hist_dowolny_proc": 46,
+  "dni": 1106
+ },
+ {
+  "moneta": "LINK-USD",
+  "trend": "spadkowy",
+  "rsi": 50,
+  "hist_trend_proc": 58,
+  "hist_dowolny_proc": 53,
+  "dni": 798
+ },
+ {
+  "moneta": "AVAX-USD",
+  "trend": "spadkowy",
+  "rsi": 47,
+  "hist_trend_proc": 48,
+  "hist_dowolny_proc": 43,
+  "dni": 796
+ },
+ {
+  "moneta": "DOT-USD",
+  "trend": "spadkowy",
+  "rsi": 42,
+  "hist_trend_proc": 40,
+  "hist_dowolny_proc": 36,
+  "dni": 996
+ }
+]
