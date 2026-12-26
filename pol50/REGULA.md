@@ -12,3 +12,8 @@ następnych 12 miesięcy oraz szansę spadku ≥ 20% w 12 miesiącach: (a) wzros
 (e) zmiana stopy 3-mies. (^IRX) w 12 mies., (f) krzywa ^TNX−^IRX, (g) cena / SMA200. Czynnik „działa”, gdy różnica 12-mies. wyniku między
 skrajnymi grupami ma |t| > 2,7 (Bonferroni dla 7 testów, t liczone na niezachodzących latach) i ten sam znak w 1990–2008 i 2008–2026.
 **P4. Zamiana na zarobek:** tylko dla czynników, które przejdą P3: prosta reguła (więcej akcji, gdy czynnik dobry, mniej, gdy zły) a 60/40 stałe, 1990–2026, koszty 0,1%.
+
+## Dopisek (26.12.2026, 08:55 UTC, przed liczeniem): P5. Ryzyko krachu widać – czy zmniejszanie pozycji przy dużej zmienności się opłaca?
+Na każdym z 9 indeksów (od 1990) i BTC: udział w rynku = min(1, 15% / zmienność z 20 dni rocznie) (dla BTC cel 50%), reszta w gotówce 0%, zmiana raz w tygodniu,
+koszt 0,1% od obrotu. Porównanie z trzymaniem całości. Zaliczony, gdy największy spadek mniejszy na ≥ 8 z 10 rynków ORAZ zysk na jednostkę ryzyka
+(zysk roczny / odchylenie roczne) wyższy na ≥ 7 z 10.

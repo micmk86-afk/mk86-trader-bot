@@ -1,0 +1,1118 @@
+{
+ "indeksy": {
+  "zakupow_po_minus50": 24,
+  "nie_wrocilo_do_szczytu": 1,
+  "dalszy_spadek_mediana_proc": -18.1,
+  "1_lata": {
+   "n": 24,
+   "po_minus50_srednio_proc": 29.4,
+   "dowolny_dzien_proc": 32.8,
+   "przewaga_mediana_pkt": -5.7,
+   "na_plus_proc": 88.0
+  },
+  "3_lata": {
+   "n": 24,
+   "po_minus50_srednio_proc": 67.9,
+   "dowolny_dzien_proc": 78.8,
+   "przewaga_mediana_pkt": 11.3,
+   "na_plus_proc": 88.0
+  },
+  "5_lata": {
+   "n": 23,
+   "po_minus50_srednio_proc": 129.0,
+   "dowolny_dzien_proc": 137.9,
+   "przewaga_mediana_pkt": 8.1,
+   "na_plus_proc": 91.0
+  },
+  "P1_zaliczony": false,
+  "P2": {
+   "sygnalow_plus50": 90,
+   "rok_po_srednio_proc": 17.7,
+   "dowolny_rok_proc": 28.6,
+   "na_plus_proc": 73.0
+  },
+  "P2_zaliczony": false,
+  "przyklady": [
+   [
+    "^GSPC",
+    -71.7,
+    true,
+    -36.0
+   ],
+   [
+    "^GSPC",
+    -10.1,
+    true,
+    59.0
+   ],
+   [
+    "^IXIC",
+    -18.4,
+    true,
+    50.0
+   ],
+   [
+    "^IXIC",
+    -55.6,
+    true,
+    -21.0
+   ],
+   [
+    "^GDAXI",
+    -42.2,
+    true,
+    3.0
+   ],
+   [
+    "^GDAXI",
+    -8.7,
+    true,
+    69.0
+   ],
+   [
+    "^FTSE",
+    -4.3,
+    true,
+    72.0
+   ],
+   [
+    "^N225",
+    -63.5,
+    true,
+    -14.0
+   ],
+   [
+    "^HSI",
+    -3.4,
+    true,
+    54.0
+   ],
+   [
+    "^HSI",
+    -18.0,
+    true,
+    98.0
+   ],
+   [
+    "^HSI",
+    -5.9,
+    true,
+    46.0
+   ],
+   [
+    "^HSI",
+    -28.6,
+    true,
+    23.0
+   ],
+   [
+    "^HSI",
+    -10.4,
+    false,
+    64.0
+   ],
+   [
+    "^BVSP",
+    -18.3,
+    true,
+    360.0
+   ],
+   [
+    "^BVSP",
+    -28.0,
+    true,
+    62.0
+   ],
+   [
+    "^BVSP",
+    -9.2,
+    true,
+    188.0
+   ],
+   [
+    "^BVSP",
+    -17.3,
+    true,
+    61.0
+   ],
+   [
+    "^KS11",
+    -28.8,
+    true,
+    42.0
+   ],
+   [
+    "^KS11",
+    -10.6,
+    true,
+    55.0
+   ],
+   [
+    "^KS11",
+    0.0,
+    true,
+    102.0
+   ],
+   [
+    "^BSESN",
+    -8.1,
+    true,
+    95.0
+   ],
+   [
+    "^BSESN",
+    -18.2,
+    true,
+    60.0
+   ],
+   [
+    "WIG",
+    -21.0,
+    true,
+    95.0
+   ],
+   [
+    "WIG",
+    -23.6,
+    true,
+    45.0
+   ]
+  ]
+ },
+ "krypto": {
+  "zakupow_po_minus50": 9,
+  "nie_wrocilo_do_szczytu": 2,
+  "dalszy_spadek_mediana_proc": -41.5,
+  "1_lata": {
+   "n": 8,
+   "po_minus50_srednio_proc": -9.1,
+   "dowolny_dzien_proc": 68.6,
+   "przewaga_mediana_pkt": -90.3,
+   "na_plus_proc": 50.0
+  },
+  "3_lata": {
+   "n": 7,
+   "po_minus50_srednio_proc": 62.6,
+   "dowolny_dzien_proc": 401.6,
+   "przewaga_mediana_pkt": -358.8,
+   "na_plus_proc": 57.0
+  },
+  "5_lata": {
+   "n": 7,
+   "po_minus50_srednio_proc": 510.0,
+   "dowolny_dzien_proc": 630.8,
+   "przewaga_mediana_pkt": -457.0,
+   "na_plus_proc": 100.0
+  },
+  "P1_zaliczony": false,
+  "P2": {
+   "sygnalow_plus50": 31,
+   "rok_po_srednio_proc": 65.5,
+   "dowolny_rok_proc": 68.3,
+   "na_plus_proc": 61.0
+  },
+  "P2_zaliczony": false,
+  "przyklady": [
+   [
+    "BTC-USD",
+    -21.1,
+    true,
+    370.0
+   ],
+   [
+    "BTC-USD",
+    -64.7,
+    true,
+    -4.0
+   ],
+   [
+    "BTC-USD",
+    -5.9,
+    true,
+    -5.0
+   ],
+   [
+    "BTC-USD",
+    -47.9,
+    true,
+    127.0
+   ],
+   [
+    "BTC-USD",
+    -29.4,
+    false,
+    null
+   ],
+   [
+    "ETH-USD",
+    -87.9,
+    true,
+    -67.0
+   ],
+   [
+    "ETH-USD",
+    -5.3,
+    true,
+    1.0
+   ],
+   [
+    "ETH-USD",
+    -58.7,
+    true,
+    16.0
+   ],
+   [
+    "ETH-USD",
+    -41.5,
+    false,
+    null
+   ]
+  ]
+ },
+ "spolki USA": {
+  "zakupow_po_minus50": 104,
+  "nie_wrocilo_do_szczytu": 15,
+  "dalszy_spadek_mediana_proc": -28.9,
+  "1_lata": {
+   "n": 99,
+   "po_minus50_srednio_proc": 39.3,
+   "dowolny_dzien_proc": 31.6,
+   "przewaga_mediana_pkt": -8.1,
+   "na_plus_proc": 61.0
+  },
+  "3_lata": {
+   "n": 96,
+   "po_minus50_srednio_proc": 120.7,
+   "dowolny_dzien_proc": 108.9,
+   "przewaga_mediana_pkt": -34.4,
+   "na_plus_proc": 65.0
+  },
+  "5_lata": {
+   "n": 85,
+   "po_minus50_srednio_proc": 246.0,
+   "dowolny_dzien_proc": 219.7,
+   "przewaga_mediana_pkt": -26.7,
+   "na_plus_proc": 74.0
+  },
+  "P1_zaliczony": false,
+  "P2": {
+   "sygnalow_plus50": 557,
+   "rok_po_srednio_proc": 41.5,
+   "dowolny_rok_proc": 30.7,
+   "na_plus_proc": 69.0
+  },
+  "P2_zaliczony": false,
+  "przyklady": [
+   [
+    "AAPL",
+    -37.6,
+    true,
+    48.0
+   ],
+   [
+    "AAPL",
+    -52.1,
+    true,
+    18.0
+   ],
+   [
+    "AAPL",
+    -8.0,
+    true,
+    14.0
+   ],
+   [
+    "AAPL",
+    -51.4,
+    true,
+    -32.0
+   ],
+   [
+    "AAPL",
+    -49.0,
+    true,
+    -10.0
+   ],
+   [
+    "AAPL",
+    -19.4,
+    true,
+    284.0
+   ],
+   [
+    "MSFT",
+    0.0,
+    true,
+    226.0
+   ],
+   [
+    "MSFT",
+    -38.3,
+    true,
+    -2.0
+   ],
+   [
+    "AMZN",
+    0.0,
+    true,
+    -71.0
+   ],
+   [
+    "AMZN",
+    -7.1,
+    true,
+    -59.0
+   ],
+   [
+    "AMZN",
+    -87.6,
+    true,
+    -47.0
+   ],
+   [
+    "AMZN",
+    -11.2,
+    true,
+    165.0
+   ],
+   [
+    "NVDA",
+    0.0,
+    true,
+    -16.0
+   ],
+   [
+    "NVDA",
+    -31.2,
+    true,
+    2.0
+   ],
+   [
+    "NVDA",
+    0.0,
+    true,
+    -35.0
+   ],
+   [
+    "NVDA",
+    -79.3,
+    true,
+    -38.0
+   ],
+   [
+    "NVDA",
+    -69.8,
+    true,
+    0.0
+   ],
+   [
+    "NVDA",
+    -11.5,
+    true,
+    696.0
+   ],
+   [
+    "NVDA",
+    -32.5,
+    true,
+    715.0
+   ],
+   [
+    "NVDA",
+    0.0,
+    false,
+    null
+   ],
+   [
+    "GOOGL",
+    -25.6,
+    true,
+    49.0
+   ],
+   [
+    "META",
+    -6.9,
+    true,
+    352.0
+   ],
+   [
+    "META",
+    -52.6,
+    true,
+    232.0
+   ],
+   [
+    "TSLA",
+    -6.1,
+    true,
+    1548.0
+   ],
+   [
+    "TSLA",
+    -18.8,
+    true,
+    521.0
+   ],
+   [
+    "TSLA",
+    -45.1,
+    true,
+    118.0
+   ],
+   [
+    "TSLA",
+    -0.1,
+    true,
+    null
+   ],
+   [
+    "NFLX",
+    -35.6,
+    true,
+    558.0
+   ],
+   [
+    "NFLX",
+    -52.6,
+    true,
+    -6.0
+   ],
+   [
+    "NFLX",
+    -5.3,
+    true,
+    308.0
+   ],
+   [
+    "NFLX",
+    -62.6,
+    true,
+    208.0
+   ],
+   [
+    "NFLX",
+    -51.3,
+    true,
+    160.0
+   ],
+   [
+    "NFLX",
+    -12.8,
+    false,
+    null
+   ],
+   [
+    "INTC",
+    -14.4,
+    true,
+    178.0
+   ],
+   [
+    "INTC",
+    -26.1,
+    true,
+    70.0
+   ],
+   [
+    "INTC",
+    0.0,
+    true,
+    96.0
+   ],
+   [
+    "INTC",
+    -62.4,
+    true,
+    -10.0
+   ],
+   [
+    "INTC",
+    -40.9,
+    true,
+    -20.0
+   ],
+   [
+    "INTC",
+    -22.0,
+    false,
+    null
+   ],
+   [
+    "CSCO",
+    -0.6,
+    true,
+    673.0
+   ],
+   [
+    "CSCO",
+    -76.4,
+    true,
+    -33.0
+   ],
+   [
+    "GE",
+    -14.5,
+    true,
+    74.0
+   ],
+   [
+    "GE",
+    -70.8,
+    true,
+    33.0
+   ],
+   [
+    "C",
+    -23.6,
+    true,
+    -8.0
+   ],
+   [
+    "C",
+    -11.2,
+    true,
+    150.0
+   ],
+   [
+    "C",
+    0.0,
+    true,
+    93.0
+   ],
+   [
+    "C",
+    -96.0,
+    false,
+    -80.0
+   ],
+   [
+    "AIG",
+    -29.9,
+    true,
+    30.0
+   ],
+   [
+    "AIG",
+    -99.3,
+    false,
+    21.0
+   ],
+   [
+    "F",
+    -16.0,
+    true,
+    96.0
+   ],
+   [
+    "F",
+    -16.3,
+    true,
+    232.0
+   ],
+   [
+    "F",
+    -90.9,
+    true,
+    -5.0
+   ],
+   [
+    "F",
+    -13.0,
+    false,
+    9.0
+   ],
+   [
+    "BA",
+    0.0,
+    true,
+    -27.0
+   ],
+   [
+    "BA",
+    -76.8,
+    true,
+    -70.0
+   ],
+   [
+    "BA",
+    -23.8,
+    true,
+    201.0
+   ],
+   [
+    "BA",
+    -22.2,
+    true,
+    75.0
+   ],
+   [
+    "BA",
+    -41.7,
+    true,
+    28.0
+   ],
+   [
+    "BA",
+    -49.8,
+    false,
+    8.0
+   ],
+   [
+    "PYPL",
+    -70.5,
+    false,
+    -42.0
+   ],
+   [
+    "BABA",
+    -3.1,
+    true,
+    179.0
+   ],
+   [
+    "BABA",
+    -60.0,
+    false,
+    -44.0
+   ],
+   [
+    "NOK",
+    -8.8,
+    true,
+    538.0
+   ],
+   [
+    "NOK",
+    -91.6,
+    false,
+    -40.0
+   ],
+   [
+    "CCL",
+    -2.9,
+    true,
+    79.0
+   ],
+   [
+    "CCL",
+    -12.0,
+    true,
+    264.0
+   ],
+   [
+    "CCL",
+    -28.5,
+    true,
+    -14.0
+   ],
+   [
+    "CCL",
+    -42.1,
+    true,
+    40.0
+   ],
+   [
+    "CCL",
+    -80.0,
+    false,
+    -67.0
+   ],
+   [
+    "T",
+    -25.4,
+    true,
+    10.0
+   ],
+   [
+    "PFE",
+    -11.1,
+    true,
+    18.0
+   ],
+   [
+    "PFE",
+    -36.5,
+    true,
+    -12.0
+   ],
+   [
+    "PFE",
+    -12.6,
+    false,
+    17.0
+   ],
+   [
+    "XOM",
+    -15.4,
+    true,
+    241.0
+   ],
+   [
+    "JPM",
+    -47.0,
+    true,
+    -33.0
+   ],
+   [
+    "JPM",
+    -46.9,
+    true,
+    46.0
+   ],
+   [
+    "JPM",
+    -31.2,
+    true,
+    34.0
+   ],
+   [
+    "BAC",
+    -67.7,
+    true,
+    -45.0
+   ],
+   [
+    "BAC",
+    -34.6,
+    true,
+    117.0
+   ],
+   [
+    "BAC",
+    -4.4,
+    true,
+    109.0
+   ],
+   [
+    "BAC",
+    -86.8,
+    true,
+    -54.0
+   ],
+   [
+    "DIS",
+    -70.8,
+    true,
+    -27.0
+   ],
+   [
+    "DIS",
+    -27.7,
+    true,
+    26.0
+   ],
+   [
+    "DIS",
+    -20.2,
+    false,
+    20.0
+   ],
+   [
+    "IBM",
+    -12.1,
+    true,
+    71.0
+   ],
+   [
+    "IBM",
+    -37.4,
+    true,
+    48.0
+   ],
+   [
+    "IBM",
+    -18.4,
+    true,
+    12.0
+   ],
+   [
+    "ORCL",
+    0.0,
+    true,
+    989.0
+   ],
+   [
+    "ORCL",
+    0.0,
+    true,
+    49.0
+   ],
+   [
+    "ORCL",
+    -60.2,
+    true,
+    289.0
+   ],
+   [
+    "ORCL",
+    -11.1,
+    true,
+    784.0
+   ],
+   [
+    "ORCL",
+    -67.2,
+    true,
+    -44.0
+   ],
+   [
+    "ORCL",
+    -40.1,
+    false,
+    null
+   ],
+   [
+    "AMD",
+    -29.3,
+    true,
+    333.0
+   ],
+   [
+    "AMD",
+    -81.7,
+    true,
+    -52.0
+   ],
+   [
+    "AMD",
+    -38.1,
+    true,
+    83.0
+   ],
+   [
+    "AMD",
+    -93.1,
+    true,
+    -49.0
+   ],
+   [
+    "AMD",
+    -30.8,
+    true,
+    71.0
+   ],
+   [
+    "AMD",
+    -24.8,
+    true,
+    null
+   ],
+   [
+    "MU",
+    -79.1,
+    true,
+    -10.0
+   ],
+   [
+    "MU",
+    -61.5,
+    true,
+    7.0
+   ],
+   [
+    "MU",
+    -96.4,
+    true,
+    -72.0
+   ],
+   [
+    "MU",
+    -12.9,
+    true,
+    null
+   ],
+   [
+    "MU",
+    0.0,
+    false,
+    null
+   ]
+  ]
+ },
+ "spolki GPW": {
+  "zakupow_po_minus50": 25,
+  "nie_wrocilo_do_szczytu": 5,
+  "dalszy_spadek_mediana_proc": -33.9,
+  "1_lata": {
+   "n": 24,
+   "po_minus50_srednio_proc": 22.9,
+   "dowolny_dzien_proc": 24.0,
+   "przewaga_mediana_pkt": -20.2,
+   "na_plus_proc": 58.0
+  },
+  "3_lata": {
+   "n": 24,
+   "po_minus50_srednio_proc": 44.4,
+   "dowolny_dzien_proc": 79.8,
+   "przewaga_mediana_pkt": -28.7,
+   "na_plus_proc": 67.0
+  },
+  "5_lata": {
+   "n": 21,
+   "po_minus50_srednio_proc": 148.5,
+   "dowolny_dzien_proc": 158.5,
+   "przewaga_mediana_pkt": 0.5,
+   "na_plus_proc": 81.0
+  },
+  "P1_zaliczony": false,
+  "P2": {
+   "sygnalow_plus50": 122,
+   "rok_po_srednio_proc": 30.7,
+   "dowolny_rok_proc": 22.5,
+   "na_plus_proc": 62.0
+  },
+  "P2_zaliczony": false,
+  "przyklady": [
+   [
+    "PKO.WA",
+    -33.9,
+    true,
+    36.0
+   ],
+   [
+    "PKO.WA",
+    -12.1,
+    true,
+    49.0
+   ],
+   [
+    "PKO.WA",
+    -7.3,
+    true,
+    256.0
+   ],
+   [
+    "PKN.WA",
+    -41.4,
+    true,
+    56.0
+   ],
+   [
+    "PKN.WA",
+    -37.0,
+    true,
+    15.0
+   ],
+   [
+    "PZU.WA",
+    0.0,
+    true,
+    186.0
+   ],
+   [
+    "KGH.WA",
+    -35.9,
+    true,
+    65.0
+   ],
+   [
+    "KGH.WA",
+    -66.7,
+    true,
+    225.0
+   ],
+   [
+    "KGH.WA",
+    -30.4,
+    true,
+    34.0
+   ],
+   [
+    "KGH.WA",
+    -15.8,
+    true,
+    37.0
+   ],
+   [
+    "CDR.WA",
+    -15.4,
+    true,
+    -96.0
+   ],
+   [
+    "CDR.WA",
+    -99.1,
+    true,
+    -96.0
+   ],
+   [
+    "CDR.WA",
+    -64.5,
+    false,
+    -52.0
+   ],
+   [
+    "ALE.WA",
+    -60.8,
+    false,
+    -24.0
+   ],
+   [
+    "LPP.WA",
+    0.0,
+    true,
+    136.0
+   ],
+   [
+    "LPP.WA",
+    -28.7,
+    true,
+    55.0
+   ],
+   [
+    "LPP.WA",
+    -23.2,
+    true,
+    64.0
+   ],
+   [
+    "LPP.WA",
+    -4.5,
+    true,
+    126.0
+   ],
+   [
+    "LPP.WA",
+    -11.9,
+    true,
+    135.0
+   ],
+   [
+    "DNP.WA",
+    -0.4,
+    false,
+    null
+   ],
+   [
+    "PEO.WA",
+    -46.7,
+    true,
+    12.0
+   ],
+   [
+    "JSW.WA",
+    -86.1,
+    false,
+    -76.0
+   ],
+   [
+    "OPL.WA",
+    -51.3,
+    true,
+    -17.0
+   ],
+   [
+    "TPE.WA",
+    -69.1,
+    true,
+    -31.0
+   ],
+   [
+    "PGE.WA",
+    -73.0,
+    false,
+    -30.0
+   ]
+  ]
+ }
+}

@@ -755,5 +755,13 @@
   "wynik": "nie (0 z 5)",
   "plik": "odwrot/WYNIKI.md",
   "wniosek": "Okresy gry na spadek tracą 64-89% łącznie; bez kosztów też gorzej niż trzymanie."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "±50%: kupno po -50% od szczytu (indeksy, krypto, spółki USA/GPW), sprzedaż po +50% od dołka; 7 czynników krachu na S&P 500",
+  "prob": 13,
+  "wynik": "nie (P1, P2, P3)",
+  "plik": "pol50/WYNIKI.md",
+  "wniosek": "Po -50% zwykle dalszy spadek 18-42%; po +50% lepiej trzymać; zysku nie da się przewidzieć, ryzyko krachu tak (zmienność, VIX, cena pod SMA200, cięcia stóp)."
  }
 ]
