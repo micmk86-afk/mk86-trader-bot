@@ -1,0 +1,39 @@
+{
+ "od": "1993-01-29",
+ "epizody": [
+  {
+   "data": "2000-08-10",
+   "krach_20_w_24_mies": true
+  },
+  {
+   "data": "2006-08-21",
+   "krach_20_w_24_mies": true
+  },
+  {
+   "data": "2019-06-05",
+   "krach_20_w_24_mies": true
+  },
+  {
+   "data": "2020-03-02",
+   "krach_20_w_24_mies": true
+  },
+  {
+   "data": "2022-11-17",
+   "krach_20_w_24_mies": false
+  }
+ ],
+ "szansa_po_odwroceniu_proc": 80.0,
+ "szansa_bazowa_proc": 51.4,
+ "przydatny": false,
+ "scisle": {
+  "szansa_po_odwroceniu_proc": 80.0,
+  "szansa_bazowa_proc": 31.4,
+  "epizody": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ]
+ }
+}

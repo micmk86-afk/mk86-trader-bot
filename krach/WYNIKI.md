@@ -27,3 +27,10 @@ SPY: 20 transakcji, 3 na plus, suma −77%; WIG: 18 transakcji, 3 na plus, suma 
 2010–2026 ❌ (zysk 9,7% zamiast 14,0% rocznie – fałszywe alarmy kosztowały 4,3 pkt rocznie). Działa w długich bessach, przegrywa w szybkich odbiciach.
 **Razem dla bota:** nie ma wiarygodnego sygnału „teraz krach – sprzedaj / teraz dno – kup”. W planie IKE ochronę przed krachem daje podział
 25% akcji / 75% obligacje i gotówka, a nie zgadywanie momentu. Bot przy krachu mówi: czekaj, nie sprzedawaj w panice, wpłacaj dalej.
+
+## K7. Czy odwrócona krzywa rentowności zapowiada krach? (dopisek 2) – ❌ wg reguły, wskazówka słaba
+Odwrócenia (10-latki USA tańsze niż bony 3-miesięczne): 08.2000, 08.2006, 06.2019, 03.2020, 11.2022. W 4 z 5 w ciągu 2 lat przyszedł spadek SPY ≥ 20% (80%).
+Według reguły szansa bazowa = 51% → przewaga 1,6×, poniżej progu 2× → ❌. **Uczciwa poprawka po fakcie:** baza z reguły liczyła też dni, gdy rynek już był
+w bessie; przy liczeniu tylko nowych spadków baza = 31% (przewaga 2,6×). Ale: 2019 i 2020 to ten sam krach (COVID, którego krzywa nie „przewidziała”),
+a odwrócenie z 2022 nie dało krachu. Realnie 3 trafienia na 4 sygnały i bez daty – krach przychodził po 6–20 miesiącach.
+**Wniosek:** to ostrzeżenie „ryzyko większe niż zwykle”, nie sygnał do sprzedaży. Bot go nie używa do handlu; w IKE ochrona = podział 25/75.

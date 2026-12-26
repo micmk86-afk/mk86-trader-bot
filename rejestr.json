@@ -731,5 +731,13 @@
   "wynik": "nie",
   "plik": "polowiczny/WYNIKI.md",
   "wniosek": "Trafienia 39%->46%, ale średnio gorzej (t=-9); bot zostaje przy pełnej pozycji."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "Krach K7: odwrócona krzywa (TNX<IRX) a spadek SPY>=20% w 24 mies.",
+  "prob": 1,
+  "wynik": "nie wg reguły (1,6x); po fakcie 2,6x przy 4 sygnałach",
+  "plik": "krach/WYNIKI.md",
+  "wniosek": "Ostrzeżenie o podwyższonym ryzyku bez daty; nie do handlu."
  }
 ]
