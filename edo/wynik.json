@@ -1,0 +1,72 @@
+{
+ "okna": {
+  "2008": {
+   "koncowa_zl": 33737,
+   "realnie_proc": 2.6
+  },
+  "2009": {
+   "koncowa_zl": 32969,
+   "realnie_proc": 2.7
+  },
+  "2010": {
+   "koncowa_zl": 32126,
+   "realnie_proc": 2.7
+  },
+  "2011": {
+   "koncowa_zl": 31264,
+   "realnie_proc": 2.9
+  },
+  "2012": {
+   "koncowa_zl": 30705,
+   "realnie_proc": 2.9
+  },
+  "2013": {
+   "koncowa_zl": 31035,
+   "realnie_proc": 2.4
+  },
+  "2014": {
+   "koncowa_zl": 31441,
+   "realnie_proc": 2.5
+  },
+  "2015": {
+   "koncowa_zl": 31969,
+   "realnie_proc": 2.5
+  },
+  "2016": {
+   "koncowa_zl": 32653,
+   "realnie_proc": 2.5
+  },
+  "2017": {
+   "koncowa_zl": 33580,
+   "realnie_proc": 2.5
+  },
+  "2018": {
+   "koncowa_zl": 37027,
+   "realnie_proc": 2.6
+  },
+  "2019": {
+   "koncowa_zl": 39032,
+   "realnie_proc": 2.7
+  },
+  "2020": {
+   "koncowa_zl": 37817,
+   "realnie_proc": 2.8
+  },
+  "2021": {
+   "koncowa_zl": 36430,
+   "realnie_proc": 2.8
+  },
+  "2022": {
+   "koncowa_zl": 35017,
+   "realnie_proc": 2.7
+  }
+ },
+ "mediana_zl": 32969,
+ "najgorsze_zl": 30705,
+ "realnie_mediana_proc": 2.7,
+ "realnie_na_minusie": 0,
+ "najwiekszy_spadek_proc": 0.0,
+ "plan_25_35_40_mediana_zl": 33976,
+ "plan_realnie_mediana_proc": 7.7,
+ "zaliczony": false
+}

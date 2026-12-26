@@ -739,5 +739,13 @@
   "wynik": "nie wg reguły (1,6x); po fakcie 2,6x przy 4 sygnałach",
   "plik": "krach/WYNIKI.md",
   "wniosek": "Ostrzeżenie o podwyższonym ryzyku bez daty; nie do handlu."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "EDO (inflacja+2 pkt) w IKE zamiast planu 25/35/40, okna 5-letnie 2008-2022",
+  "prob": 1,
+  "wynik": "nie wg reguły (mediana -1 000 zł), ale 0% spadku i 0 okien pod inflacją",
+  "plik": "edo/WYNIKI.md",
+  "wniosek": "Opcja pewności do decyzji właściciela; wymaga IKE-Obligacje w PKO BP zamiast IKE w XTB."
  }
 ]
