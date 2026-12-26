@@ -1,0 +1,442 @@
+{
+ "QQQ": {
+  "od": "1999-12-22",
+  "sredni_udzial_akcji": 0.71,
+  "polowy": [
+   {
+    "strategia": [
+     0.8,
+     58.4,
+     0.01
+    ],
+    "trzymanie": [
+     -1.3,
+     83.0,
+     -0.02
+    ],
+    "staly_udzial": [
+     0.7,
+     68.8,
+     0.01
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   },
+   {
+    "strategia": [
+     13.8,
+     17.9,
+     0.77
+    ],
+    "trzymanie": [
+     19.2,
+     35.1,
+     0.55
+    ],
+    "staly_udzial": [
+     14.4,
+     25.3,
+     0.57
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   }
+  ]
+ },
+ "SPY": {
+  "od": "1993-11-12",
+  "sredni_udzial_akcji": 0.74,
+  "polowy": [
+   {
+    "strategia": [
+     4.8,
+     33.9,
+     0.14
+    ],
+    "trzymanie": [
+     7.2,
+     55.2,
+     0.13
+    ],
+    "staly_udzial": [
+     6.2,
+     43.2,
+     0.14
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": false
+   },
+   {
+    "strategia": [
+     7.9,
+     18.5,
+     0.43
+    ],
+    "trzymanie": [
+     14.3,
+     33.7,
+     0.42
+    ],
+    "staly_udzial": [
+     11.3,
+     25.7,
+     0.44
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "IWM": {
+  "od": "2001-03-14",
+  "sredni_udzial_akcji": 0.66,
+  "polowy": [
+   {
+    "strategia": [
+     4.4,
+     31.4,
+     0.14
+    ],
+    "trzymanie": [
+     8.8,
+     58.6,
+     0.15
+    ],
+    "staly_udzial": [
+     7.2,
+     42.0,
+     0.17
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   },
+   {
+    "strategia": [
+     2.8,
+     32.9,
+     0.09
+    ],
+    "trzymanie": [
+     8.6,
+     41.1,
+     0.21
+    ],
+    "staly_udzial": [
+     6.9,
+     29.0,
+     0.24
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "EEM": {
+  "od": "2004-01-29",
+  "sredni_udzial_akcji": 0.63,
+  "polowy": [
+   {
+    "strategia": [
+     4.0,
+     34.5,
+     0.12
+    ],
+    "trzymanie": [
+     8.1,
+     66.4,
+     0.12
+    ],
+    "staly_udzial": [
+     7.1,
+     46.5,
+     0.15
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   },
+   {
+    "strategia": [
+     4.7,
+     24.2,
+     0.19
+    ],
+    "trzymanie": [
+     5.8,
+     39.8,
+     0.15
+    ],
+    "staly_udzial": [
+     5.0,
+     25.8,
+     0.19
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   }
+  ]
+ },
+ "^GDAXI": {
+  "od": "1993-10-18",
+  "sredni_udzial_akcji": 0.68,
+  "polowy": [
+   {
+    "strategia": [
+     8.6,
+     31.7,
+     0.27
+    ],
+    "trzymanie": [
+     6.7,
+     72.7,
+     0.09
+    ],
+    "staly_udzial": [
+     5.8,
+     56.1,
+     0.1
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   },
+   {
+    "strategia": [
+     3.4,
+     27.4,
+     0.12
+    ],
+    "trzymanie": [
+     9.2,
+     38.8,
+     0.24
+    ],
+    "staly_udzial": [
+     7.3,
+     27.9,
+     0.26
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "^N225": {
+  "od": "1993-10-25",
+  "sredni_udzial_akcji": 0.56,
+  "polowy": [
+   {
+    "strategia": [
+     2.2,
+     24.2,
+     0.09
+    ],
+    "trzymanie": [
+     -4.1,
+     68.9,
+     -0.06
+    ],
+    "staly_udzial": [
+     -0.7,
+     40.1,
+     -0.02
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   },
+   {
+    "strategia": [
+     3.8,
+     31.5,
+     0.12
+    ],
+    "trzymanie": [
+     11.4,
+     31.8,
+     0.36
+    ],
+    "staly_udzial": [
+     7.8,
+     18.6,
+     0.42
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "^FTSE": {
+  "od": "1993-10-18",
+  "sredni_udzial_akcji": 0.65,
+  "polowy": [
+   {
+    "strategia": [
+     1.4,
+     38.8,
+     0.04
+    ],
+    "trzymanie": [
+     3.0,
+     52.6,
+     0.06
+    ],
+    "staly_udzial": [
+     3.1,
+     35.6,
+     0.09
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   },
+   {
+    "strategia": [
+     -2.1,
+     44.4,
+     -0.05
+    ],
+    "trzymanie": [
+     4.6,
+     36.6,
+     0.13
+    ],
+    "staly_udzial": [
+     4.0,
+     24.0,
+     0.17
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "^GSPC": {
+  "od": "1993-10-18",
+  "sredni_udzial_akcji": 0.72,
+  "polowy": [
+   {
+    "strategia": [
+     4.3,
+     32.3,
+     0.13
+    ],
+    "trzymanie": [
+     5.5,
+     56.8,
+     0.1
+    ],
+    "staly_udzial": [
+     4.9,
+     43.7,
+     0.11
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   },
+   {
+    "strategia": [
+     5.4,
+     20.9,
+     0.26
+    ],
+    "trzymanie": [
+     12.0,
+     33.9,
+     0.35
+    ],
+    "staly_udzial": [
+     9.4,
+     25.2,
+     0.37
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "EWJ": {
+  "od": "1996-12-31",
+  "sredni_udzial_akcji": 0.58,
+  "polowy": [
+   {
+    "strategia": [
+     0.4,
+     34.9,
+     0.01
+    ],
+    "trzymanie": [
+     -1.3,
+     58.9,
+     -0.02
+    ],
+    "staly_udzial": [
+     1.0,
+     36.9,
+     0.03
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": false
+   },
+   {
+    "strategia": [
+     2.7,
+     28.8,
+     0.09
+    ],
+    "trzymanie": [
+     8.2,
+     33.1,
+     0.25
+    ],
+    "staly_udzial": [
+     5.9,
+     19.6,
+     0.3
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ },
+ "EFA": {
+  "od": "2002-06-19",
+  "sredni_udzial_akcji": 0.68,
+  "polowy": [
+   {
+    "strategia": [
+     7.2,
+     20.4,
+     0.35
+    ],
+    "trzymanie": [
+     7.3,
+     61.0,
+     0.12
+    ],
+    "staly_udzial": [
+     6.3,
+     45.1,
+     0.14
+    ],
+    "lepszy_od_trzymania": true,
+    "lepszy_od_stalego": true
+   },
+   {
+    "strategia": [
+     2.8,
+     19.2,
+     0.15
+    ],
+    "trzymanie": [
+     6.4,
+     34.2,
+     0.19
+    ],
+    "staly_udzial": [
+     5.3,
+     23.9,
+     0.22
+    ],
+    "lepszy_od_trzymania": false,
+    "lepszy_od_stalego": false
+   }
+  ]
+ }
+}

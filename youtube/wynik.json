@@ -1,0 +1,513 @@
+{
+ "F1": {
+  "rynkow": 30,
+  "bije_blizniaka": 20,
+  "p": 0.04936857335269451,
+  "mediana_sharpe": 0.5824000630047435,
+  "mediana_zysk_proc": 12.08667379294428,
+  "ustawienie": [
+   5,
+   20
+  ],
+  "zaliczony": false,
+  "rynki": {
+   "SPY": {
+    "n": 42,
+    "zysk_proc": 26.0,
+    "sharpe": 1.08,
+    "bije": true
+   },
+   "QQQ": {
+    "n": 39,
+    "zysk_proc": 75.6,
+    "sharpe": 2.32,
+    "bije": true
+   },
+   "IWM": {
+    "n": 46,
+    "zysk_proc": 8.0,
+    "sharpe": 0.38,
+    "bije": true
+   },
+   "DIA": {
+    "n": 39,
+    "zysk_proc": 27.1,
+    "sharpe": 1.07,
+    "bije": true
+   },
+   "XLK": {
+    "n": 38,
+    "zysk_proc": 39.3,
+    "sharpe": 1.29,
+    "bije": true
+   },
+   "XLF": {
+    "n": 47,
+    "zysk_proc": 17.1,
+    "sharpe": 0.61,
+    "bije": true
+   },
+   "XLE": {
+    "n": 45,
+    "zysk_proc": -29.2,
+    "sharpe": -0.45,
+    "bije": false
+   },
+   "XLV": {
+    "n": 39,
+    "zysk_proc": 38.2,
+    "sharpe": 1.74,
+    "bije": true
+   },
+   "XLY": {
+    "n": 44,
+    "zysk_proc": 26.5,
+    "sharpe": 0.82,
+    "bije": true
+   },
+   "XLP": {
+    "n": 40,
+    "zysk_proc": 8.7,
+    "sharpe": 0.58,
+    "bije": true
+   },
+   "XLI": {
+    "n": 44,
+    "zysk_proc": 12.3,
+    "sharpe": 0.52,
+    "bije": true
+   },
+   "XLU": {
+    "n": 40,
+    "zysk_proc": -1.6,
+    "sharpe": 0.08,
+    "bije": false
+   },
+   "XLB": {
+    "n": 48,
+    "zysk_proc": -1.5,
+    "sharpe": 0.14,
+    "bije": false
+   },
+   "GLD": {
+    "n": 38,
+    "zysk_proc": 38.9,
+    "sharpe": 1.8,
+    "bije": true
+   },
+   "USO": {
+    "n": 46,
+    "zysk_proc": -22.1,
+    "sharpe": -0.04,
+    "bije": false
+   },
+   "TLT": {
+    "n": 51,
+    "zysk_proc": 11.9,
+    "sharpe": 0.68,
+    "bije": true
+   },
+   "IEF": {
+    "n": 42,
+    "zysk_proc": -10.3,
+    "sharpe": -1.35,
+    "bije": false
+   },
+   "HYG": {
+    "n": 43,
+    "zysk_proc": -8.1,
+    "sharpe": -0.58,
+    "bije": false
+   },
+   "EEM": {
+    "n": 50,
+    "zysk_proc": 28.2,
+    "sharpe": 0.85,
+    "bije": true
+   },
+   "EFA": {
+    "n": 44,
+    "zysk_proc": -3.6,
+    "sharpe": 0.01,
+    "bije": false
+   },
+   "AAPL": {
+    "n": 41,
+    "zysk_proc": 64.7,
+    "sharpe": 1.41,
+    "bije": true
+   },
+   "MSFT": {
+    "n": 37,
+    "zysk_proc": 59.0,
+    "sharpe": 1.74,
+    "bije": true
+   },
+   "NVDA": {
+    "n": 36,
+    "zysk_proc": 169.8,
+    "sharpe": 2.08,
+    "bije": true
+   },
+   "AMZN": {
+    "n": 38,
+    "zysk_proc": 95.9,
+    "sharpe": 1.86,
+    "bije": true
+   },
+   "JPM": {
+    "n": 43,
+    "zysk_proc": 5.1,
+    "sharpe": 0.31,
+    "bije": false
+   },
+   "XOM": {
+    "n": 41,
+    "zysk_proc": -2.1,
+    "sharpe": 0.16,
+    "bije": false
+   },
+   "JNJ": {
+    "n": 40,
+    "zysk_proc": 4.5,
+    "sharpe": 0.32,
+    "bije": true
+   },
+   "BTC-USD": {
+    "n": 67,
+    "zysk_proc": -49.0,
+    "sharpe": -0.02,
+    "bije": false
+   },
+   "ETH-USD": {
+    "n": 75,
+    "zysk_proc": -12.6,
+    "sharpe": 0.42,
+    "bije": true
+   },
+   "^GDAXI": {
+    "n": 46,
+    "zysk_proc": 16.1,
+    "sharpe": 0.58,
+    "bije": true
+   }
+  },
+  "F5_wylacznik": {
+   "poprawia": 10,
+   "z": 30,
+   "p": 0.9786130273714662
+  },
+  "F6_przerwa": {
+   "poprawia": 1,
+   "z": 30,
+   "p": 0.9999999990686774
+  }
+ },
+ "F2": {
+  "rynkow": 30,
+  "bije_blizniaka": 7,
+  "p": 0.9992845468223095,
+  "mediana_sharpe": 0.37563718049628037,
+  "mediana_zysk_proc": 22.781476287534975,
+  "ustawienie": [
+   100
+  ],
+  "zaliczony": false,
+  "rynki": {
+   "SPY": {
+    "n": 11,
+    "zysk_proc": 96.9,
+    "sharpe": 1.0,
+    "bije": false
+   },
+   "QQQ": {
+    "n": 13,
+    "zysk_proc": 82.5,
+    "sharpe": 0.69,
+    "bije": false
+   },
+   "IWM": {
+    "n": 10,
+    "zysk_proc": 35.2,
+    "sharpe": 0.43,
+    "bije": false
+   },
+   "DIA": {
+    "n": 13,
+    "zysk_proc": 21.0,
+    "sharpe": 0.35,
+    "bije": false
+   },
+   "XLK": {
+    "n": 13,
+    "zysk_proc": 83.9,
+    "sharpe": 0.64,
+    "bije": false
+   },
+   "XLF": {
+    "n": 10,
+    "zysk_proc": 24.9,
+    "sharpe": 0.36,
+    "bije": false
+   },
+   "XLE": {
+    "n": 11,
+    "zysk_proc": 42.1,
+    "sharpe": 0.5,
+    "bije": false
+   },
+   "XLV": {
+    "n": 14,
+    "zysk_proc": -9.8,
+    "sharpe": -0.15,
+    "bije": false
+   },
+   "XLY": {
+    "n": 11,
+    "zysk_proc": 27.6,
+    "sharpe": 0.39,
+    "bije": false
+   },
+   "XLP": {
+    "n": 13,
+    "zysk_proc": -8.7,
+    "sharpe": -0.08,
+    "bije": false
+   },
+   "XLI": {
+    "n": 14,
+    "zysk_proc": 9.7,
+    "sharpe": 0.2,
+    "bije": false
+   },
+   "XLU": {
+    "n": 13,
+    "zysk_proc": -7.6,
+    "sharpe": -0.06,
+    "bije": false
+   },
+   "XLB": {
+    "n": 14,
+    "zysk_proc": -15.2,
+    "sharpe": -0.11,
+    "bije": false
+   },
+   "GLD": {
+    "n": 7,
+    "zysk_proc": 162.0,
+    "sharpe": 1.19,
+    "bije": true
+   },
+   "USO": {
+    "n": 12,
+    "zysk_proc": 21.2,
+    "sharpe": 0.34,
+    "bije": true
+   },
+   "TLT": {
+    "n": 11,
+    "zysk_proc": -15.5,
+    "sharpe": -0.31,
+    "bije": false
+   },
+   "IEF": {
+    "n": 9,
+    "zysk_proc": 9.9,
+    "sharpe": 0.43,
+    "bije": true
+   },
+   "HYG": {
+    "n": 11,
+    "zysk_proc": 20.8,
+    "sharpe": 0.67,
+    "bije": false
+   },
+   "EEM": {
+    "n": 10,
+    "zysk_proc": 2.5,
+    "sharpe": 0.13,
+    "bije": false
+   },
+   "EFA": {
+    "n": 12,
+    "zysk_proc": 1.2,
+    "sharpe": 0.09,
+    "bije": false
+   },
+   "AAPL": {
+    "n": 11,
+    "zysk_proc": 196.7,
+    "sharpe": 0.92,
+    "bije": false
+   },
+   "MSFT": {
+    "n": 10,
+    "zysk_proc": 164.6,
+    "sharpe": 0.96,
+    "bije": false
+   },
+   "NVDA": {
+    "n": 11,
+    "zysk_proc": 923.8,
+    "sharpe": 1.25,
+    "bije": true
+   },
+   "AMZN": {
+    "n": 13,
+    "zysk_proc": -29.3,
+    "sharpe": -0.13,
+    "bije": false
+   },
+   "JPM": {
+    "n": 10,
+    "zysk_proc": 120.1,
+    "sharpe": 0.87,
+    "bije": true
+   },
+   "XOM": {
+    "n": 13,
+    "zysk_proc": 24.4,
+    "sharpe": 0.35,
+    "bije": false
+   },
+   "JNJ": {
+    "n": 14,
+    "zysk_proc": -14.0,
+    "sharpe": -0.12,
+    "bije": false
+   },
+   "BTC-USD": {
+    "n": 13,
+    "zysk_proc": 1222.9,
+    "sharpe": 1.26,
+    "bije": true
+   },
+   "ETH-USD": {
+    "n": 11,
+    "zysk_proc": 726.6,
+    "sharpe": 1.04,
+    "bije": true
+   },
+   "^GDAXI": {
+    "n": 14,
+    "zysk_proc": -15.5,
+    "sharpe": -0.14,
+    "bije": false
+   }
+  },
+  "F5_wylacznik": {
+   "poprawia": 9,
+   "z": 30,
+   "p": 0.991937599144876
+  },
+  "F6_przerwa": {
+   "poprawia": 0,
+   "z": 30,
+   "p": 1.0
+  }
+ },
+ "F3": {
+  "rynki": {
+   "QQQ": [
+    {
+     "strategia": [
+      1.3,
+      58.3,
+      0.02
+     ],
+     "trzymanie": [
+      -1.3,
+      83.0,
+      -0.02
+     ],
+     "lepszy": true
+    },
+    {
+     "strategia": [
+      14.3,
+      17.8,
+      0.81
+     ],
+     "trzymanie": [
+      19.2,
+      35.1,
+      0.55
+     ],
+     "lepszy": true
+    }
+   ],
+   "SPY": [
+    {
+     "strategia": [
+      5.4,
+      33.3,
+      0.16
+     ],
+     "trzymanie": [
+      7.2,
+      55.2,
+      0.13
+     ],
+     "lepszy": true
+    },
+    {
+     "strategia": [
+      8.5,
+      17.8,
+      0.48
+     ],
+     "trzymanie": [
+      14.3,
+      33.7,
+      0.42
+     ],
+     "lepszy": true
+    }
+   ]
+  },
+  "uwaga": "[zysk roczny %, najw. spadek %, Calmar]; bez kosztów (ok. 20 zmian/rok po 1/3)",
+  "zaliczony": true
+ },
+ "F4": {
+  "prog": 0.1,
+  "rynki": {
+   "SPY": {
+    "transakcji": 330,
+    "sredni_proc": 0.076,
+    "t": 0.96,
+    "zysk_proc": 24.3,
+    "bije": true,
+    "F5": false,
+    "F6": true
+   },
+   "QQQ": {
+    "transakcji": 334,
+    "sredni_proc": 0.215,
+    "t": 2.2,
+    "zysk_proc": 94.1,
+    "bije": true,
+    "F5": false,
+    "F6": true
+   },
+   "IWM": {
+    "transakcji": 346,
+    "sredni_proc": 0.118,
+    "t": 1.46,
+    "zysk_proc": 44.8,
+    "bije": true,
+    "F5": true,
+    "F6": true
+   },
+   "DIA": {
+    "transakcji": 357,
+    "sredni_proc": 0.019,
+    "t": 0.27,
+    "zysk_proc": 3.7,
+    "bije": true,
+    "F5": false,
+    "F6": true
+   }
+  },
+  "zaliczony": false
+ }
+}
