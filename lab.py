@@ -410,6 +410,10 @@ def raport(rek, dl, tytul):
     if rek:
         lin += [tabela("Pomysły", grupuj(rek, lambda r: r["pomysl"]), "pomysł"), "",
                 tabela("Rodzaj instrumentu", grupuj(rek, lambda r: r["typ"]), "typ"), "",
+                tabela("Kupno w USD/EUR bez przewalutowania (gdyby był rachunek walutowy w XTB; tylko transakcje od 26.12.2026)",
+                       grupuj([dict(r, wynik_proc=r["wynik_proc"] + 200 * KOSZT_WALUTY, wynik=r["wynik"] + NOMINAL * 2 * KOSZT_WALUTY)
+                               for r in rek if r["typ"] == "kupno" and r.get("waluta") != "PLN" and (r.get("od") or "") >= "2026-12-26"],
+                              lambda r: r["rynek"]), "rynek"), "",
                 tabela("Rynek", grupuj(rek, lambda r: r["rynek"]), "rynek"), "",
                 tabela("Kierunek", grupuj(rek, lambda r: (r["typ"], r["kierunek"])), "typ · kierunek"), "",
                 tabela("Pomysł na każdym rynku (czy gdzie indziej pomógł)", grupuj(rek, lambda r: (r["pomysl"], r["rynek"])), "pomysł · rynek"), "",
