@@ -883,5 +883,37 @@
   "wynik": "nie (wszystkie gorsze od trzymania; stopy t od -2 do -8,7)",
   "plik": "pol50/WYNIKI.md",
   "wniosek": "Po kupnie w spadku stop-loss szkodzi; ochroną jest mniejszy udział akcji."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "T1: stop podążający 10/20/30% i stały 10/20/30% vs trzymanie roku, 26 rynków",
+  "prob": 6,
+  "wynik": "nie (wszystkie gorsze, t od -3,1 do -6,5)",
+  "plik": "testy4/WYNIKI.md",
+  "wniosek": "Stop nie podnosi wyniku; ciasny chroni ogon kosztem 10-20 pkt rocznie."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "T2: duże IPO w USA od 25. sesji po debiucie (43 spółki)",
+  "prob": 1,
+  "wynik": "nie (po roku mediana -24,8%, bije S&P 33%)",
+  "plik": "testy4/WYNIKI.md",
+  "wniosek": "Świeże spółki: duża zmienność, słaby drugi półrok; błąd przeżycia zawyża wynik."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "T3: kalendarz (sprzedaj w maju, styczeń, przełom miesiąca) S&P i WIG",
+  "prob": 3,
+  "wynik": "nie (po 2000 r. t<1,1)",
+  "plik": "testy4/WYNIKI.md",
+  "wniosek": "Efekty kalendarzowe zanikły po opisaniu."
+ },
+ {
+  "data": "2026-12-26",
+  "co": "T4: dryf po wynikach kwartalnych, 40 spółek, 1760 raportów (SEC)",
+  "prob": 1,
+  "wynik": "nie (t 1,34, niestabilne między połowami)",
+  "plik": "testy4/WYNIKI.md",
+  "wniosek": "Brak użytecznego dryfu po dacie raportu do SEC."
  }
 ]

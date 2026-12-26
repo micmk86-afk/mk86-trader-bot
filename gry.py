@@ -200,3 +200,25 @@ def rozlicz_live(teraz=None, pobierz=None):
             "wyżej" if o["wyzej"] else "niżej", g["trafne"], g["wszystkie"], 100 * g["trafne"] / g["wszystkie"], g["baza"], g["wszystkie"]))
     g["otwarte"] = zostaja; zapisz(s)
     return wiad
+
+
+def podsumowanie():
+    """Friday summary of all learning games, each against its plain baseline; '' when nothing was played."""
+    s = wczytaj(); lin = []
+    try:
+        import cwiczenie
+        c = cwiczenie.wczytaj()
+        if c["wszystkie"]:
+            lin.append("/zgadnij: %d z %d (%.0f%%), „zawsze w górę” %d z %d" % (c["trafne"], c["wszystkie"], 100 * c["trafne"] / c["wszystkie"], c["zawsze_w_gore_trafne"], c["wszystkie"]))
+    except Exception:
+        pass
+    g = s.get("live")
+    if g and g["wszystkie"]:
+        lin.append("/live: %d z %d (%.0f%%), „zawsze wyżej” %d z %d" % (g["trafne"], g["wszystkie"], 100 * g["trafne"] / g["wszystkie"], g["baza"], g["wszystkie"]))
+    if s["plan"]["wszystkie"]:
+        p = s["plan"]; lin.append("/plan: %d z %d, „zawsze trzymaj” %d z %d" % (p["trafne"], p["wszystkie"], p["baza"], p["wszystkie"]))
+    if s["quiz"]["wszystkie"]:
+        q = s["quiz"]; lin.append("/quiz: %d z %d (%.0f%%, los dałby 25%%)" % (q["trafne"], q["wszystkie"], 100 * q["trafne"] / q["wszystkie"]))
+    if not lin:
+        return ""
+    return "🎮 <b>Twoje gry (od początku)</b>\n" + "\n".join(lin) + "\n<i>Przewaga jest wtedy, gdy po ok. 50 próbach bijesz prosty punkt odniesienia.</i>"

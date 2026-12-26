@@ -1,0 +1,75 @@
+{
+ "rynki": 26,
+ "warianty": {
+  "trzymaj": {
+   "srednio_proc": 23.9,
+   "roznica_vs_trzymaj_pkt": 0.0,
+   "t": null,
+   "lepszy_rynkow": 0,
+   "najgorszy_proc": -79.6,
+   "zly_5proc": -27.2,
+   "na_plus_proc": 74,
+   "zaliczony": false
+  },
+  "podążający 10%": {
+   "srednio_proc": 3.9,
+   "roznica_vs_trzymaj_pkt": -20.2,
+   "t": -5.96,
+   "lepszy_rynkow": 0,
+   "najgorszy_proc": -36.0,
+   "zly_5proc": -13.3,
+   "na_plus_proc": 45,
+   "zaliczony": false
+  },
+  "podążający 20%": {
+   "srednio_proc": 12.6,
+   "roznica_vs_trzymaj_pkt": -11.4,
+   "t": -4.66,
+   "lepszy_rynkow": 1,
+   "najgorszy_proc": -45.5,
+   "zly_5proc": -22.1,
+   "na_plus_proc": 60,
+   "zaliczony": false
+  },
+  "podążający 30%": {
+   "srednio_proc": 17.4,
+   "roznica_vs_trzymaj_pkt": -6.6,
+   "t": -3.14,
+   "lepszy_rynkow": 0,
+   "najgorszy_proc": -51.9,
+   "zly_5proc": -30.3,
+   "na_plus_proc": 67,
+   "zaliczony": false
+  },
+  "stały 10%": {
+   "srednio_proc": 13.9,
+   "roznica_vs_trzymaj_pkt": -10.0,
+   "t": -6.47,
+   "lepszy_rynkow": 0,
+   "najgorszy_proc": -36.0,
+   "zly_5proc": -15.8,
+   "na_plus_proc": 50,
+   "zaliczony": false
+  },
+  "stały 20%": {
+   "srednio_proc": 19.3,
+   "roznica_vs_trzymaj_pkt": -4.6,
+   "t": -5.23,
+   "lepszy_rynkow": 0,
+   "najgorszy_proc": -45.5,
+   "zly_5proc": -24.7,
+   "na_plus_proc": 66,
+   "zaliczony": false
+  },
+  "stały 30%": {
+   "srednio_proc": 21.9,
+   "roznica_vs_trzymaj_pkt": -2.0,
+   "t": -3.41,
+   "lepszy_rynkow": 1,
+   "najgorszy_proc": -51.9,
+   "zly_5proc": -33.0,
+   "na_plus_proc": 72,
+   "zaliczony": false
+  }
+ }
+}

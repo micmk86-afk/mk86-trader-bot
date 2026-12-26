@@ -1,0 +1,77 @@
+{
+ "S&P od 1950": {
+  "sprzedaj_w_maju": {
+   "roznica_pkt": 0.753,
+   "t": 2.75,
+   "n": [
+    461,
+    462
+   ]
+  },
+  "styczen": {
+   "roznica_pkt": 0.357,
+   "t": 0.63,
+   "n": [
+    76,
+    847
+   ]
+  },
+  "przelom_miesiaca": {
+   "roznica_pkt": 0.092,
+   "t": 5.18,
+   "n": [
+    3692,
+    15672
+   ]
+  }
+ },
+ "S&P 2000-2026": {
+  "sprzedaj_w_maju": {
+   "roznica_pkt": 0.377,
+   "t": 0.78,
+   "n": [
+    162,
+    162
+   ]
+  },
+  "styczen": {
+   "roznica_pkt": -0.678,
+   "t": -0.8,
+   "n": [
+    27,
+    297
+   ]
+  },
+  "przelom_miesiaca": {
+   "roznica_pkt": 0.038,
+   "t": 1.06,
+   "n": [
+    1292,
+    5490
+   ]
+  }
+ },
+ "WIG (miesięcznie, 1991–2026)": {
+  "sprzedaj_w_maju": {
+   "roznica_pkt": 0.986,
+   "t": 0.99,
+   "n": [
+    212,
+    216
+   ]
+  },
+  "styczen": {
+   "roznica_pkt": 2.241,
+   "t": 1.18,
+   "n": [
+    35,
+    393
+   ]
+  }
+ },
+ "zaliczone": {
+  "sprzedaj_w_maju": false,
+  "styczen": false,
+  "przelom_miesiaca": false
+ }
+}

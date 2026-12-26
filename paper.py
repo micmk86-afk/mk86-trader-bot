@@ -712,6 +712,13 @@ def summary():
                 "dużo czasu? Odpisz jednym zdaniem, a dopasujemy plan.", html=True)
         except Exception as e:
             print("dyscyplina: %s" % e)
+        try:   # learning games score, only when something was played
+            import gry
+            t = gry.podsumowanie()
+            if t:
+                say(t, html=True)
+        except Exception as e:
+            print("gry: %s" % e)
         try:
             import wykresy
             p, a, b, spy = wykresy.rysuj()

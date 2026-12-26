@@ -34,3 +34,8 @@ assert len(w) == 1 and "Trafione" in w[0] and gry.wczytaj()["live"]["trafne"] ==
 assert "Najpierw /live" in gry.typ_live(False)
 assert gry.sesja_usa(1798300000) in (True, False)
 print("test_gry live: OK")
+assert "/live" in gry.podsumowanie() and "/quiz" in gry.podsumowanie()
+gry.STAN = os.path.join(tempfile.mkdtemp(), "pusty.json")
+import cwiczenie; cwiczenie.STAN = os.path.join(tempfile.mkdtemp(), "c.json")
+assert gry.podsumowanie() == ""
+print("test_gry podsumowanie: OK")
