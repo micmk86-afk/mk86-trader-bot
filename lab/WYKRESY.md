@@ -1,4 +1,4 @@
-# Odczyt wykresów – stan na 2026-12-26
+# Odczyt wykresów – stan na 2026-12-27
 
 📈 **Odczyt wykresów** (szansa, że za rok będzie wyżej):
 
@@ -7,7 +7,7 @@
 • **DAX**: nad średnią 200 dni, +8% w rok, −2% od szczytu → w podobnym stanie **70%** (zawsze 70%)
 • **WIG20 (ETF)**: nad średnią 200 dni, +37% w rok, −4% od szczytu → w podobnym stanie **75%** (zawsze 80%)
 • **złoto**: pod średnią 200 dni, −20% w rok, −33% od szczytu → w podobnym stanie **56%** (zawsze 67%)
-• **bitcoin**: pod średnią 200 dni, −44% w rok, −61% od szczytu → w podobnym stanie **69%** (zawsze 68%)
+• **bitcoin**: pod średnią 200 dni, −43% w rok, −60% od szczytu → w podobnym stanie **69%** (zawsze 68%)
 • **obligacje USA 20+ lat**: pod średnią 200 dni, −5% w rok, −43% od szczytu → w podobnym stanie **63%** (zawsze 62%)
 • **dolar w złotych**: nad średnią 200 dni, +15% w rok, −18% od szczytu → w podobnym stanie **47%** (zawsze 50%)
 

@@ -1,8 +1,8 @@
-# Prognozy na żywo – stan na 2026-12-26
+# Prognozy na żywo – stan na 2026-12-27
 
 Model z prognozy/ (uczenie na całej przeszłości), 10 rynków × 1/5/21 sesji. Żadna para nie przeszła testu historycznego, więc to **nie są sygnały** – to sprawdzian na żywo. Nie porada inwestycyjna.
 
-Jeszcze brak ocenionych prognoz (pierwsze po 1 sesji).
+**Ocenione prognozy: 2** – trafność modelu 100.0%, „zawsze w górę” 100.0%; Brier model 0.2334 vs baza 0.2330 (mniej = lepiej).
 
 | rynek | horyzont | szansa „w górę” (model) | szansa bazowa |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Jeszcze brak ocenionych prognoz (pierwsze po 1 sesji).
 | ETFBW20TR.WA | 1 sesji | 47% | 52% |
 | ETFBW20TR.WA | 5 sesji | 57% | 56% |
 | ETFBW20TR.WA | 21 sesji | 61% | 61% |
-| BTC-USD | 1 sesji | 51% | 52% |
+| BTC-USD | 1 sesji | 50% | 52% |
 | BTC-USD | 5 sesji | 53% | 55% |
 | BTC-USD | 21 sesji | 58% | 56% |
 | ETH-USD | 1 sesji | 52% | 51% |
