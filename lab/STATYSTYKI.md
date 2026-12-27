@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-27 10:12 UTC
+# Laboratorium na papierze: stan na 2026-12-27 10:53 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -10,9 +10,9 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | pomysł | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | H1 przecięcie średnich | 16 | 0 / 16 | -6.813% | -10,34…-3,29% | -3.79 | <1% | 0 | -1090 USD |
-| H3 wybicie 20 świec | 20 | 8 / 12 | -2.136% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
+| H3 wybicie 20 świec | 20 | 8 / 12 | -2.135% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
 | H4 kup i sprzedaj naraz | 69 | 30 / 39 | -1.165% | -3,18…+0,85% | -1.13 | 13% | 27 | -804 USD |
-| H5 powrót do średniej | 24 | 8 / 16 | -0.760% | -2,51…+0,99% | -0.85 | 20% | 8 | -182 USD |
+| H5 powrót do średniej | 24 | 8 / 16 | -0.761% | -2,51…+0,99% | -0.85 | 20% | 8 | -183 USD |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
@@ -37,16 +37,16 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | CFD · spadek | 30 | 13 / 17 | -0.096% | -0,48…+0,29% | -0.49 | 31% | 11 | -29 USD |
 | CFD · wzrost | 23 | 10 / 13 | -0.187% | -0,59…+0,22% | -0.91 | 18% | 10 | -43 USD |
 | kupno · wzrost | 23 | 3 / 20 | -1.080% | -1,49…-0,67% | -5.22 | <1% | 3 | -248 USD |
-| opcja · spadek | 30 | 10 / 20 | -4.018% | -8,24…+0,21% | -1.86 | 3% | 9 | -1206 USD |
+| opcja · spadek | 30 | 10 / 20 | -4.018% | -8,24…+0,21% | -1.86 | 3% | 9 | -1205 USD |
 | opcja · wzrost | 23 | 10 / 13 | -4.251% | -8,64…+0,14% | -1.9 | 3% | 10 | -978 USD |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | H1 przecięcie średnich · krypto | 16 | 0 / 16 | -6.813% | -10,34…-3,29% | -3.79 | <1% | 0 | -1090 USD |
-| H3 wybicie 20 świec · krypto | 20 | 8 / 12 | -2.136% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
+| H3 wybicie 20 świec · krypto | 20 | 8 / 12 | -2.135% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
 | H4 kup i sprzedaj naraz · krypto | 69 | 30 / 39 | -1.165% | -3,18…+0,85% | -1.13 | 13% | 27 | -804 USD |
-| H5 powrót do średniej · krypto | 24 | 8 / 16 | -0.760% | -2,51…+0,99% | -0.85 | 20% | 8 | -182 USD |
+| H5 powrót do średniej · krypto | 24 | 8 / 16 | -0.761% | -2,51…+0,99% | -0.85 | 20% | 8 | -183 USD |
 
 ### Stan rynku przy wejściu
 | stan rynku | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
