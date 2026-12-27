@@ -229,26 +229,48 @@
   "2026-12-27": {
    "transakcje": [
     {
-     "moneta": "BNB",
+     "moneta": "DOGE",
+     "kierunek": "kup",
+     "wejscie_czas": "00:30",
+     "wyjscie_czas": "00:35",
+     "wejscie": 0.0488400012254715,
+     "wyjscie": 0.0488,
+     "powod": "przeciecie",
+     "wynik_proc": -0.282,
+     "wynik_usd": -2.82
+    },
+    {
+     "moneta": "ETH",
      "kierunek": "short",
      "wejscie_czas": "01:15",
-     "wyjscie_czas": "01:35",
-     "wejscie": 466.010009765625,
-     "wyjscie": 466.869995,
+     "wyjscie_czas": "01:20",
+     "wejscie": 1575.6800537109375,
+     "wyjscie": 1578.109985,
      "powod": "przeciecie",
-     "wynik_proc": -0.385,
-     "wynik_usd": -3.85
+     "wynik_proc": -0.354,
+     "wynik_usd": -3.54
+    },
+    {
+     "moneta": "BNB",
+     "kierunek": "short",
+     "wejscie_czas": "01:10",
+     "wyjscie_czas": "01:40",
+     "wejscie": 466.0199890136719,
+     "wyjscie": 466.899994,
+     "powod": "przeciecie",
+     "wynik_proc": -0.389,
+     "wynik_usd": -3.89
     },
     {
      "moneta": "BTC",
      "kierunek": "short",
-     "wejscie_czas": "01:00",
+     "wejscie_czas": "01:05",
      "wyjscie_czas": "02:05",
-     "wejscie": 49194.28125,
+     "wejscie": 49170.01171875,
      "wyjscie": 49338.539062,
      "powod": "przeciecie",
-     "wynik_proc": -0.493,
-     "wynik_usd": -4.93
+     "wynik_proc": -0.543,
+     "wynik_usd": -5.43
     },
     {
      "moneta": "BTC",
@@ -282,10 +304,31 @@
      "powod": "przeciecie",
      "wynik_proc": -0.54,
      "wynik_usd": -5.4
+    },
+    {
+     "moneta": "BNB",
+     "kierunek": "kup",
+     "wejscie_czas": "01:40",
+     "wyjscie_czas": "02:15",
+     "wejscie": 466.8999938964844,
+     "wyjscie": 465.839996,
+     "powod": "przeciecie",
+     "wynik_proc": -0.427,
+     "wynik_usd": -4.27
     }
    ],
-   "wynik_usd": -23.57,
+   "wynik_usd": -34.74,
    "otwarte": {
+    "DOGE": {
+     "kierunek": "short",
+     "wejscie": 0.04879999905824661,
+     "czas": "00:35"
+    },
+    "SOL": {
+     "kierunek": "short",
+     "wejscie": 59.83000183105469,
+     "czas": "00:55"
+    },
     "BTC": {
      "kierunek": "short",
      "wejscie": 49213.62890625,
@@ -315,6 +358,6 @@
   }
  },
  "wyslane": [],
- "razem_usd": 16.36,
- "transakcji_razem": 25
+ "razem_usd": 5.19,
+ "transakcji_razem": 28
 }
