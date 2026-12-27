@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-27 10:53 UTC
+# Laboratorium na papierze: stan na 2026-12-27 11:40 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -10,9 +10,9 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | pomysł | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | H1 przecięcie średnich | 16 | 0 / 16 | -6.813% | -10,34…-3,29% | -3.79 | <1% | 0 | -1090 USD |
-| H3 wybicie 20 świec | 20 | 8 / 12 | -2.135% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
+| H3 wybicie 20 świec | 20 | 8 / 12 | -2.136% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
 | H4 kup i sprzedaj naraz | 69 | 30 / 39 | -1.165% | -3,18…+0,85% | -1.13 | 13% | 27 | -804 USD |
-| H5 powrót do średniej | 24 | 8 / 16 | -0.761% | -2,51…+0,99% | -0.85 | 20% | 8 | -183 USD |
+| H5 powrót do średniej | 24 | 8 / 16 | -0.760% | -2,51…+0,99% | -0.85 | 20% | 8 | -182 USD |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
@@ -44,9 +44,9 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | H1 przecięcie średnich · krypto | 16 | 0 / 16 | -6.813% | -10,34…-3,29% | -3.79 | <1% | 0 | -1090 USD |
-| H3 wybicie 20 świec · krypto | 20 | 8 / 12 | -2.135% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
+| H3 wybicie 20 świec · krypto | 20 | 8 / 12 | -2.136% | -4,30…+0,03% | -1.93 | 3% | 8 | -427 USD |
 | H4 kup i sprzedaj naraz · krypto | 69 | 30 / 39 | -1.165% | -3,18…+0,85% | -1.13 | 13% | 27 | -804 USD |
-| H5 powrót do średniej · krypto | 24 | 8 / 16 | -0.761% | -2,51…+0,99% | -0.85 | 20% | 8 | -183 USD |
+| H5 powrót do średniej · krypto | 24 | 8 / 16 | -0.760% | -2,51…+0,99% | -0.85 | 20% | 8 | -182 USD |
 
 ### Stan rynku przy wejściu
 | stan rynku | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
@@ -82,9 +82,9 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | H1 przecięcie średnich | opcja | 6 | -2.403 pkt % | -0.56 | nie |
 | H3 wybicie 20 świec | CFD | 10 | +0.266 pkt % | 0.67 | nie |
 | H3 wybicie 20 świec | opcja | 10 | +2.224 pkt % | 0.51 | nie |
-| H4 kup i sprzedaj naraz | CFD | 22 | +0.411 pkt % | 1.56 | nie |
-| H4 kup i sprzedaj naraz | kupno | 9 | -0.036 pkt % | -0.09 | nie |
-| H4 kup i sprzedaj naraz | opcja | 22 | +5.195 pkt % | 1.83 | nie |
+| H4 kup i sprzedaj naraz | CFD | 20 | +0.397 pkt % | 1.45 | nie |
+| H4 kup i sprzedaj naraz | kupno | 8 | +0.056 pkt % | 0.13 | nie |
+| H4 kup i sprzedaj naraz | opcja | 20 | +4.869 pkt % | 1.64 | nie |
 | H5 powrót do średniej | CFD | 8 | +0.626 pkt % | 2.5 | tak |
 | H5 powrót do średniej | kupno | 8 | +0.626 pkt % | 2.5 | tak |
 | H5 powrót do średniej | opcja | 8 | +6.936 pkt % | 2.7 | tak |
@@ -105,24 +105,24 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pozycje długie (otwarte na starcie, zamykane 29.01.2027)
 | instrument | typ | kierunek | otwarcie | teraz | wynik |
 |---|---|---|---|---|---|
-| BTC-USD | kupno | wzrost | 49864.1797 | 49637.0508 | -0.66% (-7 USD) |
-| BTC-USD | CFD | wzrost | 49864.1797 | 49637.0508 | -0.79% (-8 USD) |
-| BTC-USD | CFD | spadek | 49864.1797 | 49637.0508 | +0.12% (+1 USD) |
-| ETH-USD | kupno | wzrost | 1587.8199 | 1592.11 | +0.07% (+1 USD) |
-| ETH-USD | CFD | wzrost | 1587.8199 | 1592.11 | -0.06% (-1 USD) |
-| ETH-USD | CFD | spadek | 1587.8199 | 1592.11 | -0.60% (-6 USD) |
-| SOL-USD | kupno | wzrost | 61.3 | 60.26 | -1.90% (-19 USD) |
-| SOL-USD | CFD | wzrost | 61.3 | 60.26 | -2.03% (-20 USD) |
-| SOL-USD | CFD | spadek | 61.3 | 60.26 | +1.36% (+14 USD) |
+| BTC-USD | kupno | wzrost | 49864.1797 | 49758.9805 | -0.41% (-4 USD) |
+| BTC-USD | CFD | wzrost | 49864.1797 | 49758.9805 | -0.55% (-5 USD) |
+| BTC-USD | CFD | spadek | 49864.1797 | 49758.9805 | -0.12% (-1 USD) |
+| ETH-USD | kupno | wzrost | 1587.8199 | 1591.53 | +0.03% (+0 USD) |
+| ETH-USD | CFD | wzrost | 1587.8199 | 1591.53 | -0.10% (-1 USD) |
+| ETH-USD | CFD | spadek | 1587.8199 | 1591.53 | -0.57% (-6 USD) |
+| SOL-USD | kupno | wzrost | 61.3 | 60.25 | -1.91% (-19 USD) |
+| SOL-USD | CFD | wzrost | 61.3 | 60.25 | -2.05% (-20 USD) |
+| SOL-USD | CFD | spadek | 61.3 | 60.25 | +1.38% (+14 USD) |
 | XRP-USD | kupno | wzrost | 0.8183 | 0.805 | -1.83% (-18 USD) |
 | XRP-USD | CFD | wzrost | 0.8183 | 0.805 | -1.96% (-20 USD) |
 | XRP-USD | CFD | spadek | 0.8183 | 0.805 | +1.29% (+13 USD) |
-| BNB-USD | kupno | wzrost | 467.17 | 469.29 | +0.25% (+3 USD) |
-| BNB-USD | CFD | wzrost | 467.17 | 469.29 | +0.12% (+1 USD) |
-| BNB-USD | CFD | spadek | 467.17 | 469.29 | -0.79% (-8 USD) |
-| DOGE-USD | kupno | wzrost | 0.0503 | 0.0487 | -3.24% (-32 USD) |
-| DOGE-USD | CFD | wzrost | 0.0503 | 0.0487 | -3.38% (-34 USD) |
-| DOGE-USD | CFD | spadek | 0.0503 | 0.0487 | +2.71% (+27 USD) |
-- Suma długich w USD: -113
+| BNB-USD | kupno | wzrost | 467.17 | 469.19 | +0.23% (+2 USD) |
+| BNB-USD | CFD | wzrost | 467.17 | 469.19 | +0.10% (+1 USD) |
+| BNB-USD | CFD | spadek | 467.17 | 469.19 | -0.77% (-8 USD) |
+| DOGE-USD | kupno | wzrost | 0.0503 | 0.0487 | -3.26% (-33 USD) |
+| DOGE-USD | CFD | wzrost | 0.0503 | 0.0487 | -3.40% (-34 USD) |
+| DOGE-USD | CFD | spadek | 0.0503 | 0.0487 | +2.73% (+27 USD) |
+- Suma długich w USD: -112
 
 To nie jest porada inwestycyjna.
