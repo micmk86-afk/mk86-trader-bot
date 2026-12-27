@@ -18,11 +18,11 @@
      "kierunek": "kup",
      "wejscie_czas": "00:50",
      "wyjscie_czas": "01:10",
-     "wejscie": 49902.8984375,
-     "wyjscie": 49782.03125,
+     "wejscie": 49903.859375,
+     "wyjscie": 49778.878906,
      "powod": "przeciecie",
-     "wynik_proc": -0.442,
-     "wynik_usd": -4.42
+     "wynik_proc": -0.45,
+     "wynik_usd": -4.5
     },
     {
      "moneta": "XRP",
@@ -40,11 +40,11 @@
      "kierunek": "short",
      "wejscie_czas": "01:10",
      "wyjscie_czas": "01:25",
-     "wejscie": 49782.03125,
-     "wyjscie": 49978.371094,
+     "wejscie": 49778.87890625,
+     "wyjscie": 49976.421875,
      "powod": "przeciecie",
-     "wynik_proc": -0.594,
-     "wynik_usd": -5.94
+     "wynik_proc": -0.597,
+     "wynik_usd": -5.97
     },
     {
      "moneta": "BNB",
@@ -106,11 +106,11 @@
      "kierunek": "kup",
      "wejscie_czas": "01:25",
      "wyjscie_czas": "02:45",
-     "wejscie": 49978.37109375,
-     "wyjscie": 49755.0,
+     "wejscie": 49976.421875,
+     "wyjscie": 49763.28125,
      "powod": "przeciecie",
-     "wynik_proc": -0.647,
-     "wynik_usd": -6.47
+     "wynik_proc": -0.626,
+     "wynik_usd": -6.26
     },
     {
      "moneta": "DOGE",
@@ -172,8 +172,8 @@
      "kierunek": "short",
      "wejscie_czas": "02:45",
      "wyjscie_czas": "04:00",
-     "wejscie": 49755.0,
-     "wyjscie": 48958.92,
+     "wejscie": 49763.28125,
+     "wyjscie": 48967.06875,
      "powod": "cel",
      "wynik_proc": 1.4,
      "wynik_usd": 14.0
@@ -223,7 +223,7 @@
      "wynik_usd": 0.9
     }
    ],
-   "wynik_usd": 39.83,
+   "wynik_usd": 39.93,
    "otwarte": {}
   },
   "2026-12-27": {
@@ -245,10 +245,10 @@
      "wejscie_czas": "01:15",
      "wyjscie_czas": "01:20",
      "wejscie": 1575.6800537109375,
-     "wyjscie": 1578.400024,
+     "wyjscie": 1578.109985,
      "powod": "przeciecie",
-     "wynik_proc": -0.373,
-     "wynik_usd": -3.73
+     "wynik_proc": -0.354,
+     "wynik_usd": -3.54
     },
     {
      "moneta": "BNB",
@@ -266,11 +266,11 @@
      "kierunek": "short",
      "wejscie_czas": "01:05",
      "wyjscie_czas": "02:05",
-     "wejscie": 49172.2890625,
+     "wejscie": 49170.01171875,
      "wyjscie": 49338.539062,
      "powod": "przeciecie",
-     "wynik_proc": -0.538,
-     "wynik_usd": -5.38
+     "wynik_proc": -0.543,
+     "wynik_usd": -5.43
     },
     {
      "moneta": "BTC",
@@ -278,10 +278,10 @@
      "wejscie_czas": "02:05",
      "wyjscie_czas": "02:10",
      "wejscie": 49338.5390625,
-     "wyjscie": 49211.660156,
+     "wyjscie": 49213.628906,
      "powod": "przeciecie",
-     "wynik_proc": -0.457,
-     "wynik_usd": -4.57
+     "wynik_proc": -0.453,
+     "wynik_usd": -4.53
     },
     {
      "moneta": "XRP",
@@ -332,11 +332,11 @@
      "kierunek": "short",
      "wejscie_czas": "02:10",
      "wyjscie_czas": "03:35",
-     "wejscie": 49211.66015625,
-     "wyjscie": 49255.398438,
+     "wejscie": 49213.62890625,
+     "wyjscie": 49255.410156,
      "powod": "przeciecie",
-     "wynik_proc": -0.289,
-     "wynik_usd": -2.89
+     "wynik_proc": -0.285,
+     "wynik_usd": -2.85
     },
     {
      "moneta": "XRP",
@@ -344,10 +344,10 @@
      "wejscie_czas": "02:10",
      "wyjscie_czas": "03:35",
      "wejscie": 0.8011000156402588,
-     "wyjscie": 0.8017,
+     "wyjscie": 0.8016,
      "powod": "przeciecie",
-     "wynik_proc": -0.275,
-     "wynik_usd": -2.75
+     "wynik_proc": -0.262,
+     "wynik_usd": -2.62
     },
     {
      "moneta": "ADA",
@@ -385,24 +385,24 @@
     {
      "moneta": "ETH",
      "kierunek": "short",
-     "wejscie_czas": "02:20",
+     "wejscie_czas": "02:25",
      "wyjscie_czas": "03:40",
-     "wejscie": 1575.0,
-     "wyjscie": 1578.719971,
+     "wejscie": 1576.3699951171875,
+     "wyjscie": 1578.599976,
      "powod": "przeciecie",
-     "wynik_proc": -0.436,
-     "wynik_usd": -4.36
+     "wynik_proc": -0.341,
+     "wynik_usd": -3.41
     },
     {
      "moneta": "ETH",
      "kierunek": "kup",
      "wejscie_czas": "03:40",
      "wyjscie_czas": "04:40",
-     "wejscie": 1578.719970703125,
+     "wejscie": 1578.5999755859375,
      "wyjscie": 1577.300049,
      "powod": "przeciecie",
-     "wynik_proc": -0.29,
-     "wynik_usd": -2.9
+     "wynik_proc": -0.282,
+     "wynik_usd": -2.82
     },
     {
      "moneta": "ADA",
@@ -420,11 +420,11 @@
      "kierunek": "kup",
      "wejscie_czas": "03:35",
      "wyjscie_czas": "05:10",
-     "wejscie": 0.8016999959945679,
+     "wejscie": 0.8015999794006348,
      "wyjscie": 0.8013,
      "powod": "przeciecie",
-     "wynik_proc": -0.25,
-     "wynik_usd": -2.5
+     "wynik_proc": -0.237,
+     "wynik_usd": -2.37
     },
     {
      "moneta": "BNB",
@@ -436,21 +436,26 @@
      "powod": "przeciecie",
      "wynik_proc": 0.372,
      "wynik_usd": 3.72
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "kup",
+     "wejscie_czas": "03:35",
+     "wyjscie_czas": "10:05",
+     "wejscie": 59.779998779296875,
+     "wyjscie": 60.259998,
+     "powod": "przeciecie",
+     "wynik_proc": 0.603,
+     "wynik_usd": 6.03
     }
    ],
-   "wynik_usd": -56.28,
-   "otwarte": {
-    "SOL": {
-     "kierunek": "kup",
-     "wejscie": 59.779998779296875,
-     "czas": "03:35"
-    }
-   }
+   "wynik_usd": -48.74,
+   "otwarte": {}
   }
  },
  "wyslane": [
   "2026-12-26"
  ],
- "razem_usd": -16.45,
- "transakcji_razem": 39
+ "razem_usd": -8.81,
+ "transakcji_razem": 40
 }
