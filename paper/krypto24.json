@@ -238,19 +238,83 @@
      "powod": "przeciecie",
      "wynik_proc": -0.385,
      "wynik_usd": -3.85
+    },
+    {
+     "moneta": "BTC",
+     "kierunek": "short",
+     "wejscie_czas": "01:00",
+     "wyjscie_czas": "02:05",
+     "wejscie": 49194.28125,
+     "wyjscie": 49338.539062,
+     "powod": "przeciecie",
+     "wynik_proc": -0.493,
+     "wynik_usd": -4.93
+    },
+    {
+     "moneta": "BTC",
+     "kierunek": "kup",
+     "wejscie_czas": "02:05",
+     "wyjscie_czas": "02:10",
+     "wejscie": 49338.5390625,
+     "wyjscie": 49213.628906,
+     "powod": "przeciecie",
+     "wynik_proc": -0.453,
+     "wynik_usd": -4.53
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "kup",
+     "wejscie_czas": "02:05",
+     "wyjscie_czas": "02:10",
+     "wejscie": 0.8033999800682068,
+     "wyjscie": 0.8011,
+     "powod": "przeciecie",
+     "wynik_proc": -0.486,
+     "wynik_usd": -4.86
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "kup",
+     "wejscie_czas": "02:05",
+     "wyjscie_czas": "02:10",
+     "wejscie": 0.12664000689983368,
+     "wyjscie": 0.12621,
+     "powod": "przeciecie",
+     "wynik_proc": -0.54,
+     "wynik_usd": -5.4
     }
    ],
-   "wynik_usd": -3.85,
+   "wynik_usd": -23.57,
    "otwarte": {
     "BTC": {
      "kierunek": "short",
-     "wejscie": 49194.28125,
-     "czas": "01:00"
+     "wejscie": 49213.62890625,
+     "czas": "02:10"
+    },
+    "XRP": {
+     "kierunek": "short",
+     "wejscie": 0.8011000156402588,
+     "czas": "02:10"
+    },
+    "ADA": {
+     "kierunek": "short",
+     "wejscie": 0.12621000409126282,
+     "czas": "02:10"
+    },
+    "BNB": {
+     "kierunek": "short",
+     "wejscie": 465.8399963378906,
+     "czas": "02:15"
+    },
+    "ETH": {
+     "kierunek": "short",
+     "wejscie": 1576.3699951171875,
+     "czas": "02:25"
     }
    }
   }
  },
  "wyslane": [],
- "razem_usd": 36.08,
- "transakcji_razem": 21
+ "razem_usd": 16.36,
+ "transakcji_razem": 25
 }
