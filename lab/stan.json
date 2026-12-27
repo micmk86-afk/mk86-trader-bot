@@ -1,5 +1,5 @@
 {
-"aktualizacja": "2026-12-27 05:59 UTC",
+"aktualizacja": "2026-12-27 06:54 UTC",
 "transakcje": [
 {
 "pomysl": "H4 kup i sprzedaj naraz",
@@ -17,7 +17,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -1.482,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -37,7 +37,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -0.594,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -57,7 +57,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -10.609,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -77,7 +77,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -0.031,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -97,7 +97,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -4.874,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -157,7 +157,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -0.122,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -177,7 +177,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -4.003,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1137,7 +1137,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.294,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1157,7 +1157,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -5.654,
+"losowy_proc": null,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1877,7 +1877,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": 0.539,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1897,7 +1897,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": 2.392,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2170,9 +2170,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49159.6719,
-"wynik_proc": -1.61,
-"wynik": -16.05,
+"teraz": 49210.0117,
+"wynik_proc": -1.5,
+"wynik": -15.04,
 "zamknieta": false
 },
 {
@@ -2182,9 +2182,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49159.6719,
-"wynik_proc": -1.73,
-"wynik": -17.34,
+"teraz": 49210.0117,
+"wynik_proc": -1.63,
+"wynik": -16.34,
 "zamknieta": false
 },
 {
@@ -2194,9 +2194,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 49860.25,
-"teraz": 49159.6719,
-"wynik_proc": 1.08,
-"wynik": 10.76,
+"teraz": 49210.0117,
+"wynik_proc": 0.97,
+"wynik": 9.74,
 "zamknieta": false
 },
 {
@@ -2206,9 +2206,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 1587.65,
-"teraz": 1576.38,
-"wynik_proc": -0.91,
-"wynik": -9.1,
+"teraz": 1577.22,
+"wynik_proc": -0.86,
+"wynik": -8.57,
 "zamknieta": false
 },
 {
@@ -2218,9 +2218,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 1587.65,
-"teraz": 1576.38,
-"wynik_proc": -1.04,
-"wynik": -10.39,
+"teraz": 1577.22,
+"wynik_proc": -0.99,
+"wynik": -9.87,
 "zamknieta": false
 },
 {
@@ -2230,9 +2230,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 1587.65,
-"teraz": 1576.38,
-"wynik_proc": 0.38,
-"wynik": 3.81,
+"teraz": 1577.22,
+"wynik_proc": 0.33,
+"wynik": 3.27,
 "zamknieta": false
 },
 {
@@ -2242,9 +2242,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 59.87,
-"wynik_proc": -2.53,
-"wynik": -25.33,
+"teraz": 59.91,
+"wynik_proc": -2.47,
+"wynik": -24.68,
 "zamknieta": false
 },
 {
@@ -2254,9 +2254,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 59.87,
-"wynik_proc": -2.66,
-"wynik": -26.62,
+"teraz": 59.91,
+"wynik_proc": -2.6,
+"wynik": -25.98,
 "zamknieta": false
 },
 {
@@ -2266,9 +2266,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 61.3,
-"teraz": 59.87,
-"wynik_proc": 2.0,
-"wynik": 20.04,
+"teraz": 59.91,
+"wynik_proc": 1.94,
+"wynik": 19.37,
 "zamknieta": false
 },
 {
@@ -2278,9 +2278,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.8182,
-"teraz": 0.8016,
-"wynik_proc": -2.23,
-"wynik": -22.29,
+"teraz": 0.8024,
+"wynik_proc": -2.13,
+"wynik": -21.31,
 "zamknieta": false
 },
 {
@@ -2290,9 +2290,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.8182,
-"teraz": 0.8016,
-"wynik_proc": -2.36,
-"wynik": -23.58,
+"teraz": 0.8024,
+"wynik_proc": -2.26,
+"wynik": -22.61,
 "zamknieta": false
 },
 {
@@ -2302,9 +2302,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.8182,
-"teraz": 0.8016,
-"wynik_proc": 1.7,
-"wynik": 17.0,
+"teraz": 0.8024,
+"wynik_proc": 1.6,
+"wynik": 16.01,
 "zamknieta": false
 },
 {
@@ -2314,9 +2314,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 467.08,
-"wynik_proc": -0.28,
-"wynik": -2.77,
+"teraz": 467.61,
+"wynik_proc": -0.16,
+"wynik": -1.64,
 "zamknieta": false
 },
 {
@@ -2326,9 +2326,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 467.08,
-"wynik_proc": -0.41,
-"wynik": -4.06,
+"teraz": 467.61,
+"wynik_proc": -0.29,
+"wynik": -2.94,
 "zamknieta": false
 },
 {
@@ -2338,9 +2338,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 467.44,
-"teraz": 467.08,
-"wynik_proc": -0.25,
-"wynik": -2.52,
+"teraz": 467.61,
+"wynik_proc": -0.37,
+"wynik": -3.67,
 "zamknieta": false
 },
 {
@@ -2350,9 +2350,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": -3.86,
-"wynik": -38.62,
+"teraz": 0.0485,
+"wynik_proc": -3.78,
+"wynik": -37.82,
 "zamknieta": false
 },
 {
@@ -2362,9 +2362,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": -3.99,
-"wynik": -39.91,
+"teraz": 0.0485,
+"wynik_proc": -3.91,
+"wynik": -39.12,
 "zamknieta": false
 },
 {
@@ -2374,9 +2374,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": 3.33,
-"wynik": 33.33,
+"teraz": 0.0485,
+"wynik_proc": 3.25,
+"wynik": 32.52,
 "zamknieta": false
 }
 ]
