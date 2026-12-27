@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-27 00:17 UTC
+# Laboratorium na papierze: stan na 2026-12-27 01:27 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -105,24 +105,24 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pozycje długie (otwarte na starcie, zamykane 29.01.2027)
 | instrument | typ | kierunek | otwarcie | teraz | wynik |
 |---|---|---|---|---|---|
-| BTC-USD | kupno | wzrost | 49860.25 | 49129.7383 | -1.67% (-17 USD) |
-| BTC-USD | CFD | wzrost | 49860.25 | 49129.7383 | -1.79% (-18 USD) |
-| BTC-USD | CFD | spadek | 49860.25 | 49129.7383 | +1.14% (+11 USD) |
-| ETH-USD | kupno | wzrost | 1587.65 | 1571.02 | -1.25% (-12 USD) |
-| ETH-USD | CFD | wzrost | 1587.65 | 1571.02 | -1.37% (-14 USD) |
-| ETH-USD | CFD | spadek | 1587.65 | 1571.02 | +0.72% (+7 USD) |
-| SOL-USD | kupno | wzrost | 61.3 | 59.84 | -2.58% (-26 USD) |
-| SOL-USD | CFD | wzrost | 61.3 | 59.84 | -2.70% (-27 USD) |
-| SOL-USD | CFD | spadek | 61.3 | 59.84 | +2.06% (+21 USD) |
-| XRP-USD | kupno | wzrost | 0.8182 | 0.8017 | -2.22% (-22 USD) |
-| XRP-USD | CFD | wzrost | 0.8182 | 0.8017 | -2.34% (-23 USD) |
-| XRP-USD | CFD | spadek | 0.8182 | 0.8017 | +1.69% (+17 USD) |
-| BNB-USD | kupno | wzrost | 467.44 | 464.8 | -0.76% (-8 USD) |
-| BNB-USD | CFD | wzrost | 467.44 | 464.8 | -0.89% (-9 USD) |
-| BNB-USD | CFD | spadek | 467.44 | 464.8 | +0.24% (+2 USD) |
-| DOGE-USD | kupno | wzrost | 0.0503 | 0.0489 | -2.95% (-29 USD) |
-| DOGE-USD | CFD | wzrost | 0.0503 | 0.0489 | -3.07% (-31 USD) |
-| DOGE-USD | CFD | spadek | 0.0503 | 0.0489 | +2.42% (+24 USD) |
-- Suma długich w USD: -153
+| BTC-USD | kupno | wzrost | 49860.25 | 49194.2812 | -1.54% (-15 USD) |
+| BTC-USD | CFD | wzrost | 49860.25 | 49194.2812 | -1.66% (-17 USD) |
+| BTC-USD | CFD | spadek | 49860.25 | 49194.2812 | +1.01% (+10 USD) |
+| ETH-USD | kupno | wzrost | 1587.65 | 1575.77 | -0.95% (-9 USD) |
+| ETH-USD | CFD | wzrost | 1587.65 | 1575.77 | -1.07% (-11 USD) |
+| ETH-USD | CFD | spadek | 1587.65 | 1575.77 | +0.42% (+4 USD) |
+| SOL-USD | kupno | wzrost | 61.3 | 59.68 | -2.84% (-28 USD) |
+| SOL-USD | CFD | wzrost | 61.3 | 59.68 | -2.97% (-30 USD) |
+| SOL-USD | CFD | spadek | 61.3 | 59.68 | +2.32% (+23 USD) |
+| XRP-USD | kupno | wzrost | 0.8182 | 0.8003 | -2.39% (-24 USD) |
+| XRP-USD | CFD | wzrost | 0.8182 | 0.8003 | -2.51% (-25 USD) |
+| XRP-USD | CFD | spadek | 0.8182 | 0.8003 | +1.86% (+19 USD) |
+| BNB-USD | kupno | wzrost | 467.44 | 466.06 | -0.50% (-5 USD) |
+| BNB-USD | CFD | wzrost | 467.44 | 466.06 | -0.62% (-6 USD) |
+| BNB-USD | CFD | spadek | 467.44 | 466.06 | -0.03% (-0 USD) |
+| DOGE-USD | kupno | wzrost | 0.0503 | 0.0486 | -3.46% (-35 USD) |
+| DOGE-USD | CFD | wzrost | 0.0503 | 0.0486 | -3.59% (-36 USD) |
+| DOGE-USD | CFD | spadek | 0.0503 | 0.0486 | +2.94% (+29 USD) |
+- Suma długich w USD: -156
 
 To nie jest porada inwestycyjna.
