@@ -1,5 +1,5 @@
 {
-"aktualizacja": "2026-12-27 07:54 UTC",
+"aktualizacja": "2026-12-27 08:45 UTC",
 "transakcje": [
 {
 "pomysl": "H4 kup i sprzedaj naraz",
@@ -17,7 +17,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": -1.482,
+"losowy_proc": -1.526,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -37,7 +37,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": -0.594,
+"losowy_proc": -0.639,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -57,7 +57,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": -10.61,
+"losowy_proc": -11.073,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -77,7 +77,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "panika",
-"losowy_proc": -0.031,
+"losowy_proc": 0.014,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -97,7 +97,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "panika",
-"losowy_proc": -4.873,
+"losowy_proc": -4.435,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -117,7 +117,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": 0.333,
+"losowy_proc": -1.527,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -137,7 +137,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": -4.866,
+"losowy_proc": -19.212,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -157,7 +157,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": -0.122,
+"losowy_proc": -0.753,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -177,7 +177,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": -4.002,
+"losowy_proc": -10.066,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -197,7 +197,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": -1.96,
+"losowy_proc": -0.477,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -217,7 +217,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": -1.062,
+"losowy_proc": 0.411,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -237,7 +237,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": -12.523,
+"losowy_proc": 0.254,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -317,7 +317,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -1.04,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -337,7 +337,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -12.715,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -417,7 +417,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": -0.274,
+"losowy_proc": -1.073,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -437,8 +437,48 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "panika",
-"losowy_proc": -7.263,
+"losowy_proc": -13.314,
 "przyczyna_straty": "koszty",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H1 przecięcie średnich",
+"horyzont": "godzinowe",
+"sym": "BTC-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-26 21:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": -1.102,
+"wynik": -11.02,
+"mae_proc": -0.922,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "panika",
+"losowy_proc": -1.102,
+"przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H1 przecięcie średnich",
+"horyzont": "godzinowe",
+"sym": "BTC-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-26 21:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": -14.479,
+"wynik": -144.79,
+"mae_proc": -0.922,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "panika",
+"losowy_proc": -14.479,
+"przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
 {
@@ -457,7 +497,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.91,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -477,7 +517,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.023,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -497,7 +537,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -4.002,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -517,7 +557,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.602,
+"losowy_proc": -0.969,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -537,7 +577,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -10.909,
+"losowy_proc": -11.732,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -557,7 +597,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.338,
+"losowy_proc": -1.097,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -577,7 +617,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -18.285,
+"losowy_proc": -16.917,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -597,7 +637,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.541,
+"losowy_proc": -1.037,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -617,7 +657,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -8.453,
+"losowy_proc": -13.034,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -637,7 +677,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.003,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -657,7 +697,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.106,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -677,7 +717,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -14.573,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -697,7 +737,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.498,
+"losowy_proc": -0.415,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -717,7 +757,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -19.358,
+"losowy_proc": -8.8,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -737,7 +777,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.1,
+"losowy_proc": -0.549,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -757,7 +797,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.212,
+"losowy_proc": 0.339,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -777,7 +817,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -6.506,
+"losowy_proc": -0.159,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -797,7 +837,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.413,
+"losowy_proc": -0.964,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -817,7 +857,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -8.658,
+"losowy_proc": -14.159,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -837,7 +877,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.791,
+"losowy_proc": -0.775,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -857,7 +897,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -10.681,
+"losowy_proc": -10.528,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -937,7 +977,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.1,
+"losowy_proc": -0.549,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -957,7 +997,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.212,
+"losowy_proc": 0.339,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -977,7 +1017,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -6.506,
+"losowy_proc": -0.159,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -997,7 +1037,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.413,
+"losowy_proc": -0.964,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1017,7 +1057,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -8.658,
+"losowy_proc": -14.159,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1037,7 +1077,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.44,
+"losowy_proc": -0.29,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1057,7 +1097,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -7.162,
+"losowy_proc": -5.629,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1077,7 +1117,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.29,
+"losowy_proc": -0.106,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1091,14 +1131,54 @@
 "kierunek": "spadek",
 "od": "2026-12-27 00:00",
 "do": "2026-12-27 06:00",
-"wynik_proc": -11.692,
-"wynik": -116.92,
+"wynik_proc": -11.686,
+"wynik": -116.86,
 "mae_proc": -0.771,
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -5.629,
+"losowy_proc": -3.735,
 "przyczyna_straty": "czas",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-27 00:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": -1.173,
+"wynik": -11.73,
+"mae_proc": -1.106,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": 0.037,
+"przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-27 00:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": -14.705,
+"wynik": -147.05,
+"mae_proc": -1.106,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -4.0,
+"przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
 {
@@ -1117,7 +1197,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.286,
+"losowy_proc": -2.436,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1137,7 +1217,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.387,
+"losowy_proc": -1.538,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1151,13 +1231,13 @@
 "kierunek": "wzrost",
 "od": "2026-12-27 02:00",
 "do": "2026-12-27 06:00",
-"wynik_proc": 4.917,
-"wynik": 49.17,
+"wynik_proc": 4.907,
+"wynik": 49.07,
 "mae_proc": -0.134,
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -16.068,
+"losowy_proc": -17.929,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1177,7 +1257,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.033,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1197,7 +1277,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.135,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1217,7 +1297,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -14.861,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1277,7 +1357,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 2.05,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1297,7 +1377,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 23.702,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1317,7 +1397,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -0.369,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1337,7 +1417,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -6.529,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1357,7 +1437,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.775,
+"losowy_proc": -2.033,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1377,7 +1457,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": 0.113,
+"losowy_proc": -1.135,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1397,7 +1477,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.145,
+"losowy_proc": -14.861,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1417,7 +1497,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.457,
+"losowy_proc": -1.075,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1437,7 +1517,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.559,
+"losowy_proc": -0.188,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1457,7 +1537,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -19.818,
+"losowy_proc": -6.044,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1477,7 +1557,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -0.549,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1497,7 +1577,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -10.379,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1517,7 +1597,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 1.481,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1531,14 +1611,74 @@
 "kierunek": "spadek",
 "od": "2026-12-27 02:00",
 "do": "2026-12-27 04:00",
-"wynik_proc": -14.69,
-"wynik": -146.9,
+"wynik_proc": -14.684,
+"wynik": -146.84,
 "mae_proc": -0.902,
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 16.719,
 "przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H5 powrót do średniej",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "kupno",
+"kierunek": "wzrost",
+"od": "2026-12-27 02:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": -0.223,
+"wynik": -2.23,
+"mae_proc": -0.138,
+"strata_w_zysk": false,
+"powod": "sygnał",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -0.489,
+"przyczyna_straty": "koszty",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H5 powrót do średniej",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "wzrost",
+"od": "2026-12-27 02:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": 0.672,
+"wynik": 6.72,
+"mae_proc": -0.138,
+"strata_w_zysk": true,
+"powod": "sygnał",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": 0.398,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H5 powrót do średniej",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "wzrost",
+"od": "2026-12-27 02:00",
+"do": "2026-12-27 07:00",
+"wynik_proc": 7.377,
+"wynik": 73.77,
+"mae_proc": -0.138,
+"strata_w_zysk": true,
+"powod": "sygnał",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": 1.638,
+"przyczyna_straty": null,
 "tydzien_wynikow": null
 },
 {
@@ -1557,7 +1697,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.583,
+"losowy_proc": -0.861,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1577,7 +1717,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": 0.304,
+"losowy_proc": 0.027,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1597,7 +1737,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.44,
+"losowy_proc": -3.715,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1617,7 +1757,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.143,
+"losowy_proc": -0.652,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1637,7 +1777,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -15.453,
+"losowy_proc": -11.135,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1657,7 +1797,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.193,
+"losowy_proc": -1.08,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -1677,7 +1817,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -14.473,
+"losowy_proc": -17.243,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -1697,7 +1837,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.71,
+"losowy_proc": -0.925,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1717,7 +1857,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -9.958,
+"losowy_proc": -12.113,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1737,7 +1877,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -0.583,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1757,7 +1897,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 0.304,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1777,7 +1917,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -0.44,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1797,7 +1937,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.957,
+"losowy_proc": null,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -1817,7 +1957,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.07,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1837,7 +1977,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -4.84,
+"losowy_proc": null,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -1857,7 +1997,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.555,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1877,7 +2017,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -10.148,
+"losowy_proc": null,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1897,7 +2037,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.143,
+"losowy_proc": -0.566,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1917,7 +2057,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -15.453,
+"losowy_proc": -10.258,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -1937,7 +2077,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.843,
+"losowy_proc": -2.096,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1957,7 +2097,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": 0.05,
+"losowy_proc": -1.198,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1977,7 +2117,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.673,
+"losowy_proc": -14.539,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -1997,7 +2137,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.106,
+"losowy_proc": -2.01,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2017,7 +2157,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.209,
+"losowy_proc": -1.111,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2037,7 +2177,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -14.031,
+"losowy_proc": -12.49,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2057,7 +2197,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 1.313,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2077,7 +2217,7 @@
 "strata_w_zysk": true,
 "powod": "cel",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 10.224,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2097,7 +2237,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -0.652,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2117,7 +2257,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -9.002,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2137,7 +2277,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.103,
+"losowy_proc": -1.302,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2157,7 +2297,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.208,
+"losowy_proc": -0.415,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2177,7 +2317,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -14.597,
+"losowy_proc": -8.688,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2197,7 +2337,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -2.486,
+"losowy_proc": -1.525,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2217,7 +2357,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.588,
+"losowy_proc": -0.637,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2237,7 +2377,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -17.416,
+"losowy_proc": -10.962,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -2257,7 +2397,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": 0.493,
+"losowy_proc": 0.012,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -2277,7 +2417,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": 0.139,
+"losowy_proc": -4.549,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -2297,7 +2437,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.164,
+"losowy_proc": -0.734,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2317,7 +2457,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -4.457,
+"losowy_proc": -9.755,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2337,7 +2477,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -1.302,
+"losowy_proc": -2.072,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2357,7 +2497,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.415,
+"losowy_proc": -1.175,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2377,7 +2517,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -8.688,
+"losowy_proc": -13.701,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 }
@@ -2390,9 +2530,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49292.1211,
-"wynik_proc": -1.34,
-"wynik": -13.39,
+"teraz": 49567.0898,
+"wynik_proc": -0.79,
+"wynik": -7.88,
 "zamknieta": false
 },
 {
@@ -2402,9 +2542,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 49860.25,
-"teraz": 49292.1211,
-"wynik_proc": -1.47,
-"wynik": -14.71,
+"teraz": 49567.0898,
+"wynik_proc": -0.92,
+"wynik": -9.2,
 "zamknieta": false
 },
 {
@@ -2414,9 +2554,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 49860.25,
-"teraz": 49292.1211,
-"wynik_proc": 0.81,
-"wynik": 8.08,
+"teraz": 49567.0898,
+"wynik_proc": 0.26,
+"wynik": 2.56,
 "zamknieta": false
 },
 {
@@ -2426,9 +2566,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 1587.65,
-"teraz": 1581.2,
-"wynik_proc": -0.61,
-"wynik": -6.06,
+"teraz": 1589.47,
+"wynik_proc": -0.09,
+"wynik": -0.85,
 "zamknieta": false
 },
 {
@@ -2438,9 +2578,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 1587.65,
-"teraz": 1581.2,
-"wynik_proc": -0.74,
-"wynik": -7.38,
+"teraz": 1589.47,
+"wynik_proc": -0.22,
+"wynik": -2.18,
 "zamknieta": false
 },
 {
@@ -2450,9 +2590,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 1587.65,
-"teraz": 1581.2,
-"wynik_proc": 0.08,
-"wynik": 0.75,
+"teraz": 1589.47,
+"wynik_proc": -0.45,
+"wynik": -4.47,
 "zamknieta": false
 },
 {
@@ -2462,9 +2602,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 60.03,
-"wynik_proc": -2.27,
-"wynik": -22.72,
+"teraz": 60.23,
+"wynik_proc": -1.95,
+"wynik": -19.46,
 "zamknieta": false
 },
 {
@@ -2474,9 +2614,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 60.03,
-"wynik_proc": -2.4,
-"wynik": -24.03,
+"teraz": 60.23,
+"wynik_proc": -2.08,
+"wynik": -20.78,
 "zamknieta": false
 },
 {
@@ -2486,9 +2626,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 61.3,
-"teraz": 60.03,
-"wynik_proc": 1.74,
-"wynik": 17.41,
+"teraz": 60.23,
+"wynik_proc": 1.41,
+"wynik": 14.13,
 "zamknieta": false
 },
 {
@@ -2498,9 +2638,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.8182,
-"teraz": 0.8026,
-"wynik_proc": -2.11,
-"wynik": -21.07,
+"teraz": 0.8062,
+"wynik_proc": -1.67,
+"wynik": -16.67,
 "zamknieta": false
 },
 {
@@ -2510,9 +2650,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.8182,
-"teraz": 0.8026,
-"wynik_proc": -2.24,
-"wynik": -22.38,
+"teraz": 0.8062,
+"wynik_proc": -1.8,
+"wynik": -17.99,
 "zamknieta": false
 },
 {
@@ -2522,9 +2662,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.8182,
-"teraz": 0.8026,
-"wynik_proc": 1.58,
-"wynik": 15.75,
+"teraz": 0.8062,
+"wynik_proc": 1.13,
+"wynik": 11.34,
 "zamknieta": false
 },
 {
@@ -2534,9 +2674,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 469.44,
-"wynik_proc": 0.23,
-"wynik": 2.28,
+"teraz": 469.76,
+"wynik_proc": 0.3,
+"wynik": 2.96,
 "zamknieta": false
 },
 {
@@ -2546,9 +2686,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 467.44,
-"teraz": 469.44,
-"wynik_proc": 0.1,
-"wynik": 0.97,
+"teraz": 469.76,
+"wynik_proc": 0.16,
+"wynik": 1.64,
 "zamknieta": false
 },
 {
@@ -2558,9 +2698,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 467.44,
-"teraz": 469.44,
-"wynik_proc": -0.76,
-"wynik": -7.59,
+"teraz": 469.76,
+"wynik_proc": -0.83,
+"wynik": -8.29,
 "zamknieta": false
 },
 {
@@ -2570,9 +2710,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0486,
-"wynik_proc": -3.42,
-"wynik": -34.24,
+"teraz": 0.0488,
+"wynik_proc": -3.09,
+"wynik": -30.86,
 "zamknieta": false
 },
 {
@@ -2582,9 +2722,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0486,
-"wynik_proc": -3.56,
-"wynik": -35.55,
+"teraz": 0.0488,
+"wynik_proc": -3.22,
+"wynik": -32.18,
 "zamknieta": false
 },
 {
@@ -2594,9 +2734,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.0503,
-"teraz": 0.0486,
-"wynik_proc": 2.89,
-"wynik": 28.93,
+"teraz": 0.0488,
+"wynik_proc": 2.55,
+"wynik": 25.53,
 "zamknieta": false
 }
 ]
