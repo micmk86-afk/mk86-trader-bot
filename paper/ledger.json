@@ -112,6 +112,34 @@
     },
     "branza": "Consumer Cyclical",
     "name": "Amazon.com, Inc."
+   },
+   "INTC": {
+    "symbol": "INTC",
+    "date": "2026-12-28",
+    "time": "10:15",
+    "entry": 57.28499984741211,
+    "stop": 56.5,
+    "target": 58.85,
+    "shares": 1,
+    "bar": 8,
+    "bar_ts": "2026-12-28T10:10:00-05:00",
+    "mood": "negatywny",
+    "st_bull": null,
+    "st_bear": null,
+    "news_score": -3,
+    "macro": [],
+    "cena_sygnal": 57.27,
+    "kontekst": {
+     "vix": 16.9,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.57,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.02
+    },
+    "branza": "Technology",
+    "name": "Intel Corporation"
    }
   },
   "closed": [
@@ -1312,7 +1340,7 @@
    "BA": "2026-12-22",
    "DIS": "2026-12-24",
    "UNH": "2026-12-24",
-   "INTC": "2026-12-24",
+   "INTC": "2026-12-28",
    "NVDA": "2026-12-28",
    "AMZN": "2026-12-28",
    "GOOGL": "2026-12-22",
