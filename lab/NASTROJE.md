@@ -2,8 +2,8 @@
 
 | grupa | transakcji | średnio R | na plus |
 |---|---|---|---|
-| nastrój pozytywny | 45 | -0.018 | 21 |
-| pozostałe | 7 | +0.494 | 6 |
+| nastrój pozytywny | 49 | +0.002 | 25 |
+| pozostałe | 10 | +0.457 | 8 |
 
 Za mało transakcji na ocenę (potrzeba co najmniej 100 w każdej grupie).
 
