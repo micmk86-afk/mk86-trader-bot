@@ -168,6 +168,34 @@
     },
     "branza": "Healthcare",
     "name": "Eli Lilly and Company"
+   },
+   "AVGO": {
+    "symbol": "AVGO",
+    "date": "2026-12-28",
+    "time": "13:35",
+    "entry": 400.8699951171875,
+    "stop": 397.06,
+    "target": 408.49,
+    "shares": 0,
+    "bar": 48,
+    "bar_ts": "2026-12-28T13:30:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 0,
+    "news_score": 12,
+    "macro": [],
+    "cena_sygnal": 401.01,
+    "kontekst": {
+     "vix": 15.92,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.37,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.04
+    },
+    "branza": "Technology",
+    "name": "Broadcom Inc."
    }
   },
   "closed": [
@@ -1441,7 +1469,7 @@
    "AMZN": "2026-12-28",
    "GOOGL": "2026-12-28",
    "TSLA": "2026-12-23",
-   "AVGO": "2026-12-24",
+   "AVGO": "2026-12-28",
    "PLTR": "2026-12-28",
    "AMD": "2026-12-24",
    "LLY": "2026-12-28",
