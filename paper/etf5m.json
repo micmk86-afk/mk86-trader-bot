@@ -184,10 +184,10 @@
      "wejscie_czas": "13:10",
      "wyjscie_czas": "14:35",
      "wejscie": 62.255,
-     "wyjscie": 62.308,
+     "wyjscie": 62.285,
      "powod": "przeciecie",
-     "wynik_proc": -0.145,
-     "wynik_usd": -1.45
+     "wynik_proc": -0.108,
+     "wynik_usd": -1.08
     }
    ],
    "otwarte": {
@@ -207,10 +207,10 @@
      "czas": "13:20"
     }
    },
-   "wynik_usd": -29.55
+   "wynik_usd": -29.18
   }
  },
  "wyslane": [],
- "razem_usd": -29.55,
+ "razem_usd": -29.18,
  "transakcji_razem": 17
 }
