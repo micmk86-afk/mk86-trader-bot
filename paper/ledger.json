@@ -196,6 +196,34 @@
     },
     "branza": "Technology",
     "name": "Broadcom Inc."
+   },
+   "AMD": {
+    "symbol": "AMD",
+    "date": "2026-12-28",
+    "time": "14:15",
+    "entry": 476.1600036621094,
+    "stop": 471.72,
+    "target": 485.04,
+    "shares": 0,
+    "bar": 56,
+    "bar_ts": "2026-12-28T14:10:00-05:00",
+    "mood": "neutralny",
+    "st_bull": 6,
+    "st_bear": 3,
+    "news_score": -5,
+    "macro": [],
+    "cena_sygnal": 476.01,
+    "kontekst": {
+     "vix": 15.92,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.37,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.04
+    },
+    "branza": "Technology",
+    "name": "Advanced Micro Devices, Inc."
    }
   },
   "closed": [
@@ -1471,7 +1499,7 @@
    "TSLA": "2026-12-23",
    "AVGO": "2026-12-28",
    "PLTR": "2026-12-28",
-   "AMD": "2026-12-24",
+   "AMD": "2026-12-28",
    "LLY": "2026-12-28",
    "COST": "2026-12-24"
   }
