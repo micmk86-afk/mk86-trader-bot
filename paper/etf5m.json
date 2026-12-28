@@ -166,14 +166,20 @@
      "powod": "przeciecie",
      "wynik_proc": -0.114,
      "wynik_usd": -1.14
+    },
+    {
+     "etf": "SLV",
+     "kierunek": "short",
+     "wejscie_czas": "11:25",
+     "wyjscie_czas": "14:05",
+     "wejscie": 37.645,
+     "wyjscie": 37.695,
+     "powod": "przeciecie",
+     "wynik_proc": -0.193,
+     "wynik_usd": -1.93
     }
    ],
    "otwarte": {
-    "SLV": {
-     "kierunek": "short",
-     "wejscie": 37.64500045776367,
-     "czas": "11:25"
-    },
     "SPY": {
      "kierunek": "kup",
      "wejscie": 736.719970703125,
@@ -195,10 +201,10 @@
      "czas": "13:20"
     }
    },
-   "wynik_usd": -26.04
+   "wynik_usd": -27.97
   }
  },
  "wyslane": [],
- "razem_usd": -26.04,
- "transakcji_razem": 15
+ "razem_usd": -27.97,
+ "transakcji_razem": 16
 }
