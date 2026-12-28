@@ -2,7 +2,13 @@
  "dni": {
   "2026-12-28": {
    "transakcje": [],
-   "otwarte": {},
+   "otwarte": {
+    "XLU": {
+     "kierunek": "kup",
+     "wejscie": 43.744998931884766,
+     "czas": "11:20"
+    }
+   },
    "wynik_usd": 0
   }
  },
