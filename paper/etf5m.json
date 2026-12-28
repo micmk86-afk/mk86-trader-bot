@@ -188,29 +188,46 @@
      "powod": "przeciecie",
      "wynik_proc": -0.108,
      "wynik_usd": -1.08
+    },
+    {
+     "etf": "SPY",
+     "kierunek": "kup",
+     "wejscie_czas": "11:45",
+     "wyjscie_czas": "15:45",
+     "wejscie": 736.72,
+     "wyjscie": 738.03,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.118,
+     "wynik_usd": 1.18
+    },
+    {
+     "etf": "QQQ",
+     "kierunek": "kup",
+     "wejscie_czas": "11:50",
+     "wyjscie_czas": "15:45",
+     "wejscie": 675.99,
+     "wyjscie": 677.57,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.174,
+     "wynik_usd": 1.74
+    },
+    {
+     "etf": "XLK",
+     "kierunek": "kup",
+     "wejscie_czas": "13:20",
+     "wyjscie_czas": "15:45",
+     "wejscie": 166.23,
+     "wyjscie": 166.99,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.397,
+     "wynik_usd": 3.97
     }
    ],
-   "otwarte": {
-    "SPY": {
-     "kierunek": "kup",
-     "wejscie": 736.719970703125,
-     "czas": "11:45"
-    },
-    "QQQ": {
-     "kierunek": "kup",
-     "wejscie": 675.989990234375,
-     "czas": "11:50"
-    },
-    "XLK": {
-     "kierunek": "kup",
-     "wejscie": 166.22999572753906,
-     "czas": "13:20"
-    }
-   },
-   "wynik_usd": -29.18
+   "otwarte": {},
+   "wynik_usd": -22.29
   }
  },
  "wyslane": [],
- "razem_usd": -29.18,
- "transakcji_razem": 17
+ "razem_usd": -22.29,
+ "transakcji_razem": 20
 }
