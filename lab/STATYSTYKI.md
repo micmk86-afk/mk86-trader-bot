@@ -1,61 +1,66 @@
-# Laboratorium na papierze: stan na 2026-12-28 21:25 UTC
+# Laboratorium na papierze: stan na 2026-12-28 22:14 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
 „Pewność zysku” = przybliżona szansa, że pomysł naprawdę zarabia po kosztach (z t). Przy wielu pomysłach kilka wygląda pewnie przypadkiem.
 
-**Transakcji zamkniętych: 466, na zysk: 146, na stratę: 320; pozycji, które były na minusie i zamknęły się na plusie: 134.**
+**Transakcji zamkniętych: 481, na zysk: 148, na stratę: 333; pozycji, które były na minusie i zamknęły się na plusie: 136.**
 
 ### Pomysły
 | pomysł | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| H1 przecięcie średnich | 56 | 17 / 39 | -1.463% | -4,21…+1,28% | -1.05 | 15% | 17 | -626 USD, -193 PLN |
-| H2 RSI odbicie | 27 | 6 / 21 | -8.308% | -15,28…-1,33% | -2.33 | <1% | 6 | -840 USD, -1404 PLN |
-| H3 wybicie 20 świec | 101 | 39 / 62 | +0.507% | -3,17…+4,18% | 0.27 | 61% | 36 | -1566 USD, -172 EUR, +2250 PLN |
+| H1 przecięcie średnich | 58 | 17 / 41 | -1.794% | -4,53…+0,94% | -1.29 | 10% | 17 | -847 USD, -193 PLN |
+| H2 RSI odbicie | 27 | 6 / 21 | -8.307% | -15,28…-1,33% | -2.33 | <1% | 6 | -839 USD, -1404 PLN |
+| H3 wybicie 20 świec | 114 | 41 / 73 | +0.018% | -3,28…+3,32% | 0.01 | 50% | 38 | -2057 USD, -172 EUR, +2250 PLN |
 | H4 kup i sprzedaj naraz | 213 | 69 / 144 | -1.080% | -4,76…+2,60% | -0.57 | 28% | 60 | -4286 USD, +1986 PLN |
-| H5 powrót do średniej | 69 | 15 / 54 | -5.292% | -8,35…-2,23% | -3.39 | <1% | 15 | -2243 USD, -1409 PLN |
+| H5 powrót do średniej | 69 | 15 / 54 | -5.291% | -8,35…-2,23% | -3.39 | <1% | 15 | -2243 USD, -1409 PLN |
 
 ### Rodzaj instrumentu
 | typ | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| CFD | 185 | 70 / 115 | -0.254% | -0,43…-0,08% | -2.83 | <1% | 65 | -368 USD, -2 EUR, -99 PLN |
-| kupno | 96 | 14 / 82 | -1.464% | -1,68…-1,25% | -13.24 | <1% | 11 | -1408 USD, -35 EUR, +37 PLN |
-| opcja | 185 | 62 / 123 | -3.582% | -8,59…+1,43% | -1.4 | 8% | 58 | -7784 USD, -135 EUR, +1292 PLN |
+| CFD | 191 | 71 / 120 | -0.259% | -0,43…-0,09% | -2.97 | <1% | 66 | -394 USD, -2 EUR, -99 PLN |
+| kupno | 99 | 14 / 85 | -1.454% | -1,66…-1,24% | -13.51 | <1% | 11 | -1441 USD, -35 EUR, +37 PLN |
+| opcja | 191 | 63 / 128 | -3.812% | -8,68…+1,05% | -1.54 | 6% | 59 | -8437 USD, -135 EUR, +1292 PLN |
 
 ### Kupno w USD/EUR bez przewalutowania (gdyby był rachunek walutowy w XTB; tylko transakcje od 26.12.2026)
 | rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | ETF Europa | 3 | 0 / 3 | -0.165% | -0,23…-0,10% | -5.39 | <1% | 0 | -5 EUR |
 | ETF USA | 1 | 0 / 1 | -0.592% | – | – | – | 0 | -6 USD |
+| akcje USA | 3 | 1 / 2 | -0.121% | -0,64…+0,39% | -0.46 | 32% | 0 | -4 USD |
 | krypto | 84 | 24 / 60 | -0.657% | -0,86…-0,45% | -6.32 | <1% | 7 | -552 USD |
 
 ### Rynek
 | rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | ETF Europa | 9 | 0 / 9 | -1.911% | -3,36…-0,46% | -2.59 | <1% | 0 | -172 EUR |
-| ETF USA | 3 | 0 / 3 | -8.526% | -23,14…+6,09% | -1.14 | 13% | 0 | -256 USD |
+| ETF USA | 7 | 0 / 7 | -7.950% | -15,53…-0,37% | -2.06 | 2% | 0 | -557 USD |
 | GPW | 52 | 21 / 31 | +2.366% | -14,22…+18,96% | 0.28 | 61% | 12 | +1230 PLN |
+| akcje USA | 11 | 2 / 9 | -3.745% | -9,06…+1,57% | -1.38 | 8% | 2 | -412 USD |
 | krypto | 402 | 125 / 277 | -2.314% | -3,19…-1,43% | -5.15 | <1% | 122 | -9304 USD |
 
 ### Kierunek
 | typ · kierunek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| CFD · spadek | 89 | 43 / 46 | +0.142% | -0,13…+0,42% | 1.01 | 84% | 41 | +278 USD, -152 PLN |
-| CFD · wzrost | 96 | 27 / 69 | -0.621% | -0,82…-0,42% | -6.13 | <1% | 24 | -646 USD, -2 EUR, +53 PLN |
-| kupno · wzrost | 96 | 14 / 82 | -1.464% | -1,68…-1,25% | -13.24 | <1% | 11 | -1408 USD, -35 EUR, +37 PLN |
-| opcja · spadek | 89 | 38 / 51 | -4.426% | -9,04…+0,19% | -1.88 | 3% | 37 | +1326 USD, -5265 PLN |
-| opcja · wzrost | 96 | 24 / 72 | -2.799% | -11,48…+5,88% | -0.63 | 26% | 21 | -9110 USD, -135 EUR, +6558 PLN |
+| CFD · spadek | 92 | 43 / 49 | +0.114% | -0,15…+0,38% | 0.83 | 80% | 41 | +257 USD, -152 PLN |
+| CFD · wzrost | 99 | 28 / 71 | -0.606% | -0,80…-0,41% | -6.13 | <1% | 25 | -650 USD, -2 EUR, +53 PLN |
+| kupno · wzrost | 99 | 14 / 85 | -1.454% | -1,66…-1,24% | -13.51 | <1% | 11 | -1441 USD, -35 EUR, +37 PLN |
+| opcja · spadek | 92 | 38 / 54 | -4.833% | -9,33…-0,34% | -2.11 | 2% | 37 | +819 USD, -5265 PLN |
+| opcja · wzrost | 99 | 25 / 74 | -2.862% | -11,29…+5,57% | -0.67 | 25% | 22 | -9256 USD, -135 EUR, +6558 PLN |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
+| H1 przecięcie średnich · ETF USA | 2 | 0 / 2 | -11.078% | – | – | – | 0 | -222 USD |
 | H1 przecięcie średnich · GPW | 2 | 0 / 2 | -9.662% | – | – | – | 0 | -193 PLN |
 | H1 przecięcie średnich · krypto | 54 | 17 / 37 | -1.159% | -3,94…+1,62% | -0.82 | 21% | 17 | -626 USD |
 | H2 RSI odbicie · GPW | 6 | 0 / 6 | -23.392% | -50,42…+3,64% | -1.7 | 4% | 0 | -1404 PLN |
-| H2 RSI odbicie · krypto | 21 | 6 / 15 | -3.998% | -7,61…-0,38% | -2.17 | 2% | 6 | -840 USD |
+| H2 RSI odbicie · krypto | 21 | 6 / 15 | -3.997% | -7,61…-0,38% | -2.17 | 2% | 6 | -839 USD |
 | H3 wybicie 20 świec · ETF Europa | 9 | 0 / 9 | -1.911% | -3,36…-0,46% | -2.59 | <1% | 0 | -172 EUR |
+| H3 wybicie 20 świec · ETF USA | 2 | 0 / 2 | -3.961% | – | – | – | 0 | -79 USD |
 | H3 wybicie 20 świec · GPW | 15 | 12 / 3 | +15.001% | -7,49…+37,49% | 1.31 | 90% | 9 | +2250 PLN |
-| H3 wybicie 20 świec · krypto | 77 | 27 / 50 | -2.033% | -3,67…-0,40% | -2.43 | <1% | 27 | -1566 USD |
+| H3 wybicie 20 świec · akcje USA | 11 | 2 / 9 | -3.745% | -9,06…+1,57% | -1.38 | 8% | 2 | -412 USD |
+| H3 wybicie 20 świec · krypto | 77 | 27 / 50 | -2.034% | -3,67…-0,40% | -2.43 | <1% | 27 | -1566 USD |
 | H4 kup i sprzedaj naraz · ETF USA | 3 | 0 / 3 | -8.526% | -23,14…+6,09% | -1.14 | 13% | 0 | -256 USD |
 | H4 kup i sprzedaj naraz · GPW | 23 | 9 / 14 | +8.633% | -23,88…+41,15% | 0.52 | 70% | 3 | +1986 PLN |
 | H4 kup i sprzedaj naraz · krypto | 187 | 60 / 127 | -2.155% | -3,54…-0,77% | -3.04 | <1% | 57 | -4030 USD |
@@ -67,54 +72,60 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 |---|---|---|---|---|---|---|---|---|
 | boczny | 12 | 6 / 6 | +22.647% | -48,15…+93,44% | 0.63 | 74% | 3 | +2718 PLN |
 | panika | 80 | 23 / 57 | -2.561% | -4,38…-0,74% | -2.76 | <1% | 22 | -1711 USD, -172 EUR, -166 PLN |
-| trend spadkowy | 372 | 117 / 255 | -2.369% | -3,40…-1,34% | -4.52 | <1% | 109 | -7849 USD, -964 PLN |
-| trend wzrostowy | 2 | 0 / 2 | -17.849% | – | – | – | 0 | -357 PLN |
+| trend spadkowy | 382 | 119 / 263 | -2.395% | -3,41…-1,39% | -4.64 | <1% | 111 | -8186 USD, -964 PLN |
+| trend wzrostowy | 7 | 0 / 7 | -10.466% | -20,25…-0,68% | -2.1 | 2% | 0 | -376 USD, -357 PLN |
 
 ### Pomysł w każdym stanie rynku
 | pomysł · stan | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
 | H1 przecięcie średnich · panika | 12 | 5 / 7 | -1.873% | -7,99…+4,24% | -0.6 | 27% | 5 | -225 USD |
-| H1 przecięcie średnich · trend spadkowy | 44 | 12 / 32 | -1.351% | -4,45…+1,75% | -0.85 | 20% | 12 | -401 USD, -193 PLN |
+| H1 przecięcie średnich · trend spadkowy | 46 | 12 / 34 | -1.774% | -4,86…+1,31% | -1.13 | 13% | 12 | -623 USD, -193 PLN |
 | H2 RSI odbicie · boczny | 2 | 0 / 2 | -44.534% | – | – | – | 0 | -891 PLN |
 | H2 RSI odbicie · panika | 3 | 0 / 3 | -7.707% | -18,77…+3,35% | -1.37 | 9% | 0 | -231 USD |
-| H2 RSI odbicie · trend spadkowy | 22 | 6 / 16 | -5.097% | -9,23…-0,96% | -2.42 | <1% | 6 | -608 USD, -513 PLN |
+| H2 RSI odbicie · trend spadkowy | 22 | 6 / 16 | -5.096% | -9,23…-0,97% | -2.42 | <1% | 6 | -608 USD, -513 PLN |
 | H3 wybicie 20 świec · boczny | 3 | 3 / 0 | +57.030% | -53,96…+168,02% | 1.01 | 84% | 3 | +1711 PLN |
-| H3 wybicie 20 świec · panika | 22 | 3 / 19 | -2.660% | -5,03…-0,29% | -2.2 | 1% | 3 | -247 USD, -172 EUR, -166 PLN |
-| H3 wybicie 20 świec · trend spadkowy | 76 | 33 / 43 | -0.807% | -2,75…+1,14% | -0.81 | 21% | 30 | -1318 USD, +705 PLN |
+| H3 wybicie 20 świec · panika | 22 | 3 / 19 | -2.661% | -5,03…-0,29% | -2.2 | 1% | 3 | -247 USD, -172 EUR, -166 PLN |
+| H3 wybicie 20 świec · trend spadkowy | 84 | 35 / 49 | -0.868% | -2,69…+0,95% | -0.94 | 17% | 32 | -1434 USD, +705 PLN |
+| H3 wybicie 20 świec · trend wzrostowy | 5 | 0 / 5 | -7.513% | -15,73…+0,71% | -1.79 | 4% | 0 | -376 USD |
 | H4 kup i sprzedaj naraz · boczny | 5 | 3 / 2 | +55.762% | -94,99…+206,51% | 0.72 | 76% | 0 | +2788 PLN |
 | H4 kup i sprzedaj naraz · panika | 35 | 13 / 22 | -1.921% | -4,91…+1,07% | -1.26 | 10% | 12 | -672 USD |
 | H4 kup i sprzedaj naraz · trend spadkowy | 171 | 53 / 118 | -2.374% | -4,04…-0,71% | -2.8 | <1% | 48 | -3613 USD, -445 PLN |
 | H4 kup i sprzedaj naraz · trend wzrostowy | 2 | 0 / 2 | -17.849% | – | – | – | 0 | -357 PLN |
 | H5 powrót do średniej · boczny | 2 | 0 / 2 | -44.534% | – | – | – | 0 | -891 PLN |
 | H5 powrót do średniej · panika | 8 | 2 / 6 | -4.192% | -9,35…+0,97% | -1.59 | 6% | 2 | -335 USD |
-| H5 powrót do średniej · trend spadkowy | 59 | 13 / 46 | -4.111% | -6,25…-1,98% | -3.77 | <1% | 13 | -1907 USD, -518 PLN |
+| H5 powrót do średniej · trend spadkowy | 59 | 13 / 46 | -4.110% | -6,25…-1,98% | -3.77 | <1% | 13 | -1907 USD, -518 PLN |
 
 ### Przyczyna straty (tylko straty)
 | przyczyna | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| czas | 30 | 0 / 30 | -5.255% | -7,24…-3,27% | -5.18 | <1% | 0 | -1336 USD, -75 EUR, -166 PLN |
-| koszty | 53 | 0 / 53 | -1.772% | -2,44…-1,11% | -5.21 | <1% | 0 | -842 USD, -97 EUR |
-| stop | 225 | 0 / 225 | -8.675% | -10,25…-7,10% | -10.77 | <1% | 0 | -14296 USD, -5224 PLN |
+| czas | 40 | 0 / 40 | -5.462% | -7,33…-3,60% | -5.74 | <1% | 0 | -1944 USD, -75 EUR, -166 PLN |
+| koszty | 54 | 0 / 54 | -1.750% | -2,40…-1,09% | -5.24 | <1% | 0 | -848 USD, -97 EUR |
+| stop | 227 | 0 / 227 | -8.696% | -10,27…-7,13% | -10.86 | <1% | 0 | -14516 USD, -5224 PLN |
 | sygnał | 12 | 0 / 12 | -5.806% | -9,72…-1,89% | -2.9 | <1% | 0 | -504 USD, -193 PLN |
+
+### Akcje USA: tydzień wyników spółki a reszta
+| okres | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
+|---|---|---|---|---|---|---|---|---|
+| poza wynikami | 11 | 2 / 9 | -3.745% | -9,06…+1,57% | -1.38 | 8% | 2 | -412 USD |
 
 ### Pomysł a losowy bliźniak (ta sama transakcja, losowe wejście)
 | pomysł · typ | par | różnica | t | bije losowanie |
 |---|---|---|---|---|
 | H1 przecięcie średnich | CFD | 19 | +0.039 pkt % | 0.11 | nie |
 | H1 przecięcie średnich | kupno | 9 | +0.363 pkt % | 0.9 | nie |
-| H1 przecięcie średnich | opcja | 19 | +1.028 pkt % | 0.29 | nie |
-| H2 RSI odbicie | CFD | 7 | -0.270 pkt % | -2.85 | nie |
-| H2 RSI odbicie | kupno | 5 | -0.347 pkt % | -3.01 | nie |
-| H2 RSI odbicie | opcja | 7 | -3.783 pkt % | -2.89 | nie |
-| H3 wybicie 20 świec | CFD | 32 | +0.159 pkt % | 0.67 | nie |
-| H3 wybicie 20 świec | kupno | 12 | -0.377 pkt % | -1.82 | nie |
-| H3 wybicie 20 świec | opcja | 32 | +0.655 pkt % | 0.24 | nie |
-| H4 kup i sprzedaj naraz | CFD | 62 | +0.447 pkt % | 2.44 | tak |
-| H4 kup i sprzedaj naraz | kupno | 30 | +0.246 pkt % | 1.02 | nie |
-| H4 kup i sprzedaj naraz | opcja | 62 | +5.525 pkt % | 2.86 | tak |
+| H1 przecięcie średnich | opcja | 19 | +1.029 pkt % | 0.29 | nie |
+| H2 RSI odbicie | CFD | 6 | -0.277 pkt % | -2.47 | nie |
+| H2 RSI odbicie | kupno | 4 | -0.376 pkt % | -2.62 | nie |
+| H2 RSI odbicie | opcja | 6 | -4.096 pkt % | -2.73 | nie |
+| H3 wybicie 20 świec | CFD | 33 | +0.149 pkt % | 0.65 | nie |
+| H3 wybicie 20 świec | kupno | 13 | -0.362 pkt % | -1.9 | nie |
+| H3 wybicie 20 świec | opcja | 33 | +0.477 pkt % | 0.18 | nie |
+| H4 kup i sprzedaj naraz | CFD | 60 | +0.420 pkt % | 2.22 | tak |
+| H4 kup i sprzedaj naraz | kupno | 29 | +0.229 pkt % | 0.89 | nie |
+| H4 kup i sprzedaj naraz | opcja | 60 | +5.304 pkt % | 2.66 | tak |
 | H5 powrót do średniej | CFD | 24 | +0.284 pkt % | 1.09 | nie |
 | H5 powrót do średniej | kupno | 15 | +0.012 pkt % | 0.04 | nie |
-| H5 powrót do średniej | opcja | 24 | +3.173 pkt % | 1.15 | nie |
+| H5 powrót do średniej | opcja | 24 | +3.175 pkt % | 1.15 | nie |
 
 ### Werdykt: pomógł / zaszkodził / bez znaczenia (średnio po kosztach, t > 2 lub t < −2); przydatny tylko, gdy też bije losowanie
 - H1 przecięcie średnich | CFD: **bez znaczenia**
@@ -136,66 +147,66 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 ### Pozycje długie (otwarte na starcie, zamykane 29.01.2027)
 | instrument | typ | kierunek | otwarcie | teraz | wynik |
 |---|---|---|---|---|---|
-| BTC-USD | kupno | wzrost | 49860.25 | 48621.6094 | -2.68% (-27 USD) |
-| BTC-USD | CFD | wzrost | 49860.25 | 48621.6094 | -2.86% (-29 USD) |
-| BTC-USD | CFD | spadek | 49860.25 | 48621.6094 | +2.11% (+21 USD) |
-| ETH-USD | kupno | wzrost | 1587.65 | 1553.51 | -2.35% (-24 USD) |
-| ETH-USD | CFD | wzrost | 1587.65 | 1553.51 | -2.52% (-25 USD) |
-| ETH-USD | CFD | spadek | 1587.65 | 1553.51 | +1.78% (+18 USD) |
-| SOL-USD | kupno | wzrost | 61.3 | 59.2 | -3.63% (-36 USD) |
-| SOL-USD | CFD | wzrost | 61.3 | 59.2 | -3.80% (-38 USD) |
-| SOL-USD | CFD | spadek | 61.3 | 59.2 | +3.05% (+31 USD) |
-| XRP-USD | kupno | wzrost | 0.8182 | 0.7629 | -6.96% (-70 USD) |
-| XRP-USD | CFD | wzrost | 0.8182 | 0.7629 | -7.13% (-71 USD) |
-| XRP-USD | CFD | spadek | 0.8182 | 0.7629 | +6.39% (+64 USD) |
-| BNB-USD | kupno | wzrost | 467.44 | 459.36 | -1.93% (-19 USD) |
-| BNB-USD | CFD | wzrost | 467.44 | 459.36 | -2.10% (-21 USD) |
-| BNB-USD | CFD | spadek | 467.44 | 459.36 | +1.36% (+14 USD) |
+| BTC-USD | kupno | wzrost | 49860.25 | 48588.8008 | -2.75% (-28 USD) |
+| BTC-USD | CFD | wzrost | 49860.25 | 48588.8008 | -2.92% (-29 USD) |
+| BTC-USD | CFD | spadek | 49860.25 | 48588.8008 | +2.18% (+22 USD) |
+| ETH-USD | kupno | wzrost | 1587.65 | 1553.64 | -2.34% (-23 USD) |
+| ETH-USD | CFD | wzrost | 1587.65 | 1553.64 | -2.51% (-25 USD) |
+| ETH-USD | CFD | spadek | 1587.65 | 1553.64 | +1.77% (+18 USD) |
+| SOL-USD | kupno | wzrost | 61.3 | 59.16 | -3.69% (-37 USD) |
+| SOL-USD | CFD | wzrost | 61.3 | 59.16 | -3.86% (-39 USD) |
+| SOL-USD | CFD | spadek | 61.3 | 59.16 | +3.12% (+31 USD) |
+| XRP-USD | kupno | wzrost | 0.8182 | 0.7644 | -6.78% (-68 USD) |
+| XRP-USD | CFD | wzrost | 0.8182 | 0.7644 | -6.95% (-69 USD) |
+| XRP-USD | CFD | spadek | 0.8182 | 0.7644 | +6.20% (+62 USD) |
+| BNB-USD | kupno | wzrost | 467.44 | 459.91 | -1.81% (-18 USD) |
+| BNB-USD | CFD | wzrost | 467.44 | 459.91 | -1.98% (-20 USD) |
+| BNB-USD | CFD | spadek | 467.44 | 459.91 | +1.24% (+12 USD) |
 | DOGE-USD | kupno | wzrost | 0.0503 | 0.0469 | -6.87% (-69 USD) |
 | DOGE-USD | CFD | wzrost | 0.0503 | 0.0469 | -7.04% (-70 USD) |
-| DOGE-USD | CFD | spadek | 0.0503 | 0.0469 | +6.30% (+63 USD) |
-| AAPL | kupno | wzrost | 346.89 | 344.17 | -0.88% (-9 USD) |
-| AAPL | CFD | wzrost | 346.89 | 344.17 | -0.89% (-9 USD) |
-| AAPL | CFD | spadek | 346.89 | 344.17 | +0.68% (+7 USD) |
-| MSFT | kupno | wzrost | 465.9225 | 464.37 | -0.43% (-4 USD) |
-| MSFT | CFD | wzrost | 465.9225 | 464.37 | -0.44% (-4 USD) |
-| MSFT | CFD | spadek | 465.9225 | 464.37 | +0.23% (+2 USD) |
-| NVDA | kupno | wzrost | 137.878 | 141.9 | +2.82% (+28 USD) |
-| NVDA | CFD | wzrost | 137.878 | 141.9 | +2.81% (+28 USD) |
-| NVDA | CFD | spadek | 137.878 | 141.9 | -3.02% (-30 USD) |
-| AMZN | kupno | wzrost | 272.18 | 273.755 | +0.48% (+5 USD) |
-| AMZN | CFD | wzrost | 272.18 | 273.755 | +0.47% (+5 USD) |
-| AMZN | CFD | spadek | 272.18 | 273.755 | -0.68% (-7 USD) |
-| TSLA | kupno | wzrost | 388.907 | 384.42 | -1.25% (-13 USD) |
-| TSLA | CFD | wzrost | 388.907 | 384.42 | -1.26% (-13 USD) |
-| TSLA | CFD | spadek | 388.907 | 384.42 | +1.05% (+10 USD) |
-| META | kupno | wzrost | 726.67 | 729.03 | +0.22% (+2 USD) |
-| META | CFD | wzrost | 726.67 | 729.03 | +0.22% (+2 USD) |
-| META | CFD | spadek | 726.67 | 729.03 | -0.43% (-4 USD) |
-| JPM | kupno | wzrost | 310.37 | 311.49 | +0.26% (+3 USD) |
-| JPM | CFD | wzrost | 310.37 | 311.49 | +0.26% (+3 USD) |
-| JPM | CFD | spadek | 310.37 | 311.49 | -0.47% (-5 USD) |
-| XOM | kupno | wzrost | 161.3 | 161.205 | -0.16% (-2 USD) |
-| XOM | CFD | wzrost | 161.3 | 161.205 | -0.16% (-2 USD) |
-| XOM | CFD | spadek | 161.3 | 161.205 | -0.05% (-0 USD) |
-| SPY | kupno | wzrost | 736.55 | 738.56 | +0.17% (+2 USD) |
-| SPY | CFD | wzrost | 736.55 | 738.56 | +0.21% (+2 USD) |
-| SPY | CFD | spadek | 736.55 | 738.56 | -0.34% (-3 USD) |
-| QQQ | kupno | wzrost | 676.042 | 677.985 | +0.19% (+2 USD) |
-| QQQ | CFD | wzrost | 676.042 | 677.985 | +0.22% (+2 USD) |
-| QQQ | CFD | spadek | 676.042 | 677.985 | -0.35% (-4 USD) |
-| IWM | kupno | wzrost | 267.23 | 267.23 | -0.10% (-1 USD) |
-| IWM | CFD | wzrost | 267.23 | 267.23 | -0.07% (-1 USD) |
-| IWM | CFD | spadek | 267.23 | 267.23 | -0.07% (-1 USD) |
-| GLD | kupno | wzrost | 328.95 | 328.86 | -0.13% (-1 USD) |
-| GLD | CFD | wzrost | 328.95 | 328.86 | -0.09% (-1 USD) |
-| GLD | CFD | spadek | 328.95 | 328.86 | -0.04% (-0 USD) |
+| DOGE-USD | CFD | spadek | 0.0503 | 0.0469 | +6.29% (+63 USD) |
+| AAPL | kupno | wzrost | 346.89 | 343.76 | -1.00% (-10 USD) |
+| AAPL | CFD | wzrost | 346.89 | 343.76 | -1.01% (-10 USD) |
+| AAPL | CFD | spadek | 346.89 | 343.76 | +0.80% (+8 USD) |
+| MSFT | kupno | wzrost | 465.9225 | 463.73 | -0.57% (-6 USD) |
+| MSFT | CFD | wzrost | 465.9225 | 463.73 | -0.58% (-6 USD) |
+| MSFT | CFD | spadek | 465.9225 | 463.73 | +0.36% (+4 USD) |
+| NVDA | kupno | wzrost | 137.878 | 141.85 | +2.78% (+28 USD) |
+| NVDA | CFD | wzrost | 137.878 | 141.85 | +2.77% (+28 USD) |
+| NVDA | CFD | spadek | 137.878 | 141.85 | -2.99% (-30 USD) |
+| AMZN | kupno | wzrost | 272.18 | 274.04 | +0.58% (+6 USD) |
+| AMZN | CFD | wzrost | 272.18 | 274.04 | +0.58% (+6 USD) |
+| AMZN | CFD | spadek | 272.18 | 274.04 | -0.79% (-8 USD) |
+| TSLA | kupno | wzrost | 388.907 | 385.83 | -0.89% (-9 USD) |
+| TSLA | CFD | wzrost | 388.907 | 385.83 | -0.90% (-9 USD) |
+| TSLA | CFD | spadek | 388.907 | 385.83 | +0.68% (+7 USD) |
+| META | kupno | wzrost | 726.67 | 729.11 | +0.24% (+2 USD) |
+| META | CFD | wzrost | 726.67 | 729.11 | +0.23% (+2 USD) |
+| META | CFD | spadek | 726.67 | 729.11 | -0.44% (-4 USD) |
+| JPM | kupno | wzrost | 310.37 | 311.42 | +0.24% (+2 USD) |
+| JPM | CFD | wzrost | 310.37 | 311.42 | +0.23% (+2 USD) |
+| JPM | CFD | spadek | 310.37 | 311.42 | -0.45% (-4 USD) |
+| XOM | kupno | wzrost | 161.3 | 161.4 | -0.04% (-0 USD) |
+| XOM | CFD | wzrost | 161.3 | 161.4 | -0.04% (-0 USD) |
+| XOM | CFD | spadek | 161.3 | 161.4 | -0.17% (-2 USD) |
+| SPY | kupno | wzrost | 736.55 | 738.58 | +0.18% (+2 USD) |
+| SPY | CFD | wzrost | 736.55 | 738.58 | +0.21% (+2 USD) |
+| SPY | CFD | spadek | 736.55 | 738.58 | -0.34% (-3 USD) |
+| QQQ | kupno | wzrost | 676.042 | 678.67 | +0.29% (+3 USD) |
+| QQQ | CFD | wzrost | 676.042 | 678.67 | +0.32% (+3 USD) |
+| QQQ | CFD | spadek | 676.042 | 678.67 | -0.46% (-5 USD) |
+| IWM | kupno | wzrost | 267.23 | 267.21 | -0.11% (-1 USD) |
+| IWM | CFD | wzrost | 267.23 | 267.21 | -0.07% (-1 USD) |
+| IWM | CFD | spadek | 267.23 | 267.21 | -0.06% (-1 USD) |
+| GLD | kupno | wzrost | 328.95 | 329.02 | -0.08% (-1 USD) |
+| GLD | CFD | wzrost | 328.95 | 329.02 | -0.05% (-0 USD) |
+| GLD | CFD | spadek | 328.95 | 329.02 | -0.09% (-1 USD) |
 | TLT | kupno | wzrost | 79.748 | 79.67 | -0.20% (-2 USD) |
 | TLT | CFD | wzrost | 79.748 | 79.67 | -0.16% (-2 USD) |
 | TLT | CFD | spadek | 79.748 | 79.67 | +0.03% (+0 USD) |
-| EEM | kupno | wzrost | 56.26 | 56.665 | +0.62% (+6 USD) |
-| EEM | CFD | wzrost | 56.26 | 56.665 | +0.65% (+7 USD) |
-| EEM | CFD | spadek | 56.26 | 56.665 | -0.79% (-8 USD) |
+| EEM | kupno | wzrost | 56.26 | 56.77 | +0.81% (+8 USD) |
+| EEM | CFD | wzrost | 56.26 | 56.77 | +0.84% (+8 USD) |
+| EEM | CFD | spadek | 56.26 | 56.77 | -0.97% (-10 USD) |
 | VWCE.DE | kupno | wzrost | 171.06 | 171.62 | +0.13% (+1 EUR) |
 | VWCE.DE | CFD | wzrost | 171.06 | 171.62 | +0.22% (+2 EUR) |
 | VWCE.DE | CFD | spadek | 171.06 | 171.62 | -0.44% (-4 EUR) |
@@ -232,7 +243,7 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | ETFBW20TR.WA | kupno | wzrost | 85.63 | 86.47 | +0.58% (+6 PLN) |
 | ETFBW20TR.WA | CFD | wzrost | 85.63 | 86.47 | +0.77% (+8 PLN) |
 | ETFBW20TR.WA | CFD | spadek | 85.63 | 86.47 | -1.19% (-12 PLN) |
-- Suma długich w USD: -297
+- Suma długich w USD: -290
 - Suma długich w EUR: -6
 - Suma długich w PLN: -7
 
