@@ -480,12 +480,12 @@
      "moneta": "DOGE",
      "kierunek": "kup",
      "wejscie_czas": "01:05",
-     "wyjscie_czas": "01:30",
+     "wyjscie_czas": "01:35",
      "wejscie": 0.04830000177025795,
-     "wyjscie": 0.04797,
-     "powod": "przeciecie",
-     "wynik_proc": -0.883,
-     "wynik_usd": -8.83
+     "wyjscie": 0.047914,
+     "powod": "stop",
+     "wynik_proc": -1.0,
+     "wynik_usd": -10.0
     },
     {
      "moneta": "ADA",
@@ -519,9 +519,20 @@
      "powod": "przeciecie",
      "wynik_proc": -0.491,
      "wynik_usd": -4.91
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "short",
+     "wejscie_czas": "02:35",
+     "wyjscie_czas": "05:10",
+     "wejscie": 0.12349999696016312,
+     "wyjscie": 0.12339,
+     "powod": "przeciecie",
+     "wynik_proc": -0.111,
+     "wynik_usd": -1.11
     }
    ],
-   "wynik_usd": -35.62,
+   "wynik_usd": -37.9,
    "otwarte": {
     "SOL": {
      "kierunek": "short",
@@ -535,13 +546,13 @@
     },
     "DOGE": {
      "kierunek": "short",
-     "wejscie": 0.047970000654459,
-     "czas": "01:30"
+     "wejscie": 0.0478999987244606,
+     "czas": "01:35"
     },
     "ADA": {
-     "kierunek": "short",
-     "wejscie": 0.12349999696016312,
-     "czas": "02:35"
+     "kierunek": "kup",
+     "wejscie": 0.12338999658823013,
+     "czas": "05:10"
     }
    }
   }
@@ -549,6 +560,6 @@
  "wyslane": [
   "2026-12-26"
  ],
- "razem_usd": -44.43,
- "transakcji_razem": 46
+ "razem_usd": -46.71,
+ "transakcji_razem": 47
 }
