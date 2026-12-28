@@ -27,6 +27,16 @@
      "kierunek": "kup",
      "wejscie": 736.719970703125,
      "czas": "11:45"
+    },
+    "QQQ": {
+     "kierunek": "kup",
+     "wejscie": 675.989990234375,
+     "czas": "11:50"
+    },
+    "XLK": {
+     "kierunek": "kup",
+     "wejscie": 166.3699951171875,
+     "czas": "11:50"
     }
    },
    "wynik_usd": 0
