@@ -227,7 +227,9 @@
    "wynik_usd": -22.29
   }
  },
- "wyslane": [],
+ "wyslane": [
+  "2026-12-28"
+ ],
  "razem_usd": -22.29,
  "transakcji_razem": 20
 }
