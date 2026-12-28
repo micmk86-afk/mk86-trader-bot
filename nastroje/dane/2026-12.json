@@ -242,5 +242,127 @@
 "wpisy": 7,
 "wzrost": 2
 }
+},
+"2026-12-28": {
+"AAPL": {
+"pelne": true,
+"spadek": 22,
+"wpisy": 144,
+"wzrost": 36
+},
+"AMD": {
+"pelne": false,
+"spadek": 15,
+"wpisy": 165,
+"wzrost": 43
+},
+"AMZN": {
+"pelne": true,
+"spadek": 4,
+"wpisy": 74,
+"wzrost": 20
+},
+"AVGO": {
+"pelne": true,
+"spadek": 5,
+"wpisy": 118,
+"wzrost": 39
+},
+"BA": {
+"pelne": true,
+"spadek": 2,
+"wpisy": 63,
+"wzrost": 11
+},
+"COIN": {
+"pelne": true,
+"spadek": 22,
+"wpisy": 84,
+"wzrost": 17
+},
+"COST": {
+"pelne": true,
+"spadek": 0,
+"wpisy": 14,
+"wzrost": 5
+},
+"DIS": {
+"pelne": true,
+"spadek": 2,
+"wpisy": 73,
+"wzrost": 43
+},
+"GOOGL": {
+"pelne": true,
+"spadek": 3,
+"wpisy": 100,
+"wzrost": 38
+},
+"INTC": {
+"pelne": false,
+"spadek": 11,
+"wpisy": 172,
+"wzrost": 49
+},
+"JPM": {
+"pelne": true,
+"spadek": 0,
+"wpisy": 7,
+"wzrost": 3
+},
+"LLY": {
+"pelne": true,
+"spadek": 0,
+"wpisy": 24,
+"wzrost": 10
+},
+"META": {
+"pelne": true,
+"spadek": 5,
+"wpisy": 103,
+"wzrost": 23
+},
+"MSFT": {
+"pelne": true,
+"spadek": 9,
+"wpisy": 64,
+"wzrost": 11
+},
+"NFLX": {
+"pelne": true,
+"spadek": 4,
+"wpisy": 73,
+"wzrost": 18
+},
+"NVDA": {
+"pelne": false,
+"spadek": 6,
+"wpisy": 168,
+"wzrost": 79
+},
+"PLTR": {
+"pelne": false,
+"spadek": 24,
+"wpisy": 158,
+"wzrost": 38
+},
+"TSLA": {
+"pelne": false,
+"spadek": 18,
+"wpisy": 176,
+"wzrost": 39
+},
+"UNH": {
+"pelne": true,
+"spadek": 0,
+"wpisy": 14,
+"wzrost": 5
+},
+"XOM": {
+"pelne": true,
+"spadek": 0,
+"wpisy": 11,
+"wzrost": 7
+}
 }
 }

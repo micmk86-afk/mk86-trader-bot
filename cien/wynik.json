@@ -1,20 +1,20 @@
 {
  "od": "2026-12-28",
- "sesji": 0,
+ "sesji": 1,
  "warianty": {
   "V0": {
    "nazwa": "baza",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 10,
+   "sredni_R": 0.4331929361805346,
+   "od": 0.4331929361805346,
+   "do": 0.4331929361805346
   },
   "V1": {
    "nazwa": "filtr rynku (S&P 500 nad średnią 20 dni)",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 10,
+   "sredni_R": 0.4331929361805346,
+   "od": 0.4331929361805346,
+   "do": 0.4331929361805346
   },
   "V2": {
    "nazwa": "tylko wybicia 11:00–11:59",
@@ -32,31 +32,31 @@
   },
   "V4": {
    "nazwa": "gra na spadek",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 5,
+   "sredni_R": -0.7576006842555957,
+   "od": -0.7576006842555957,
+   "do": -0.7576006842555957
   },
   "V5": {
    "nazwa": "limit portfela (2 na branżę, stop −3R dziennie)",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 7,
+   "sredni_R": 0.27057988537814237,
+   "od": 0.27057988537814237,
+   "do": 0.27057988537814237
   },
   "V6": {
    "nazwa": "tylko przy 🟢 środowisku",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 10,
+   "sredni_R": 0.4331929361805346,
+   "od": 0.4331929361805346,
+   "do": 0.4331929361805346
   },
   "V7": {
    "nazwa": "połowa na 1R, reszta ze stopem na wejściu",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 10,
+   "sredni_R": 0.3917388591098207,
+   "od": 0.3917388591098207,
+   "do": 0.3917388591098207
   },
   "V8": {
    "nazwa": "tylko przy wysokim obrocie (RVOL ≥ 2)",
@@ -67,10 +67,10 @@
   },
   "V9": {
    "nazwa": "AI odrzuca słabe sygnały (model z 24.12)",
-   "n": 0,
-   "sredni_R": null,
-   "od": null,
-   "do": null
+   "n": 6,
+   "sredni_R": 0.7029108950262897,
+   "od": 0.7029108950262897,
+   "do": 0.7029108950262897
   }
  }
 }
