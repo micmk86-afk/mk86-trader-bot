@@ -1,6 +1,63 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "META": {
+    "symbol": "META",
+    "date": "2026-12-28",
+    "time": "10:00",
+    "entry": 730.469970703125,
+    "stop": 725.45,
+    "target": 740.51,
+    "shares": 6,
+    "bar": 5,
+    "bar_ts": "2026-12-28T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": null,
+    "st_bear": null,
+    "news_score": 11,
+    "macro": [],
+    "cena_sygnal": 729.6,
+    "kontekst": {
+     "vix": 16.9,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.57,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.02
+    },
+    "branza": "Communication Services",
+    "name": "Meta Platforms, Inc."
+   },
+   "PLTR": {
+    "symbol": "PLTR",
+    "date": "2026-12-28",
+    "time": "10:00",
+    "entry": 206.1999969482422,
+    "stop": 204.5,
+    "target": 209.6,
+    "shares": 2,
+    "bar": 5,
+    "bar_ts": "2026-12-28T09:55:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": null,
+    "st_bear": null,
+    "news_score": 8,
+    "macro": [],
+    "cena_sygnal": 206.22,
+    "kontekst": {
+     "vix": 16.9,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.57,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.02
+    },
+    "branza": "Technology",
+    "name": "Palantir Technologies Inc."
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -1194,7 +1251,7 @@
    "COIN": "2026-12-24",
    "AAPL": "2026-12-24",
    "MSFT": "2026-12-22",
-   "META": "2026-12-22",
+   "META": "2026-12-28",
    "JPM": "2026-12-24",
    "BA": "2026-12-22",
    "DIS": "2026-12-24",
@@ -1205,7 +1262,7 @@
    "GOOGL": "2026-12-22",
    "TSLA": "2026-12-23",
    "AVGO": "2026-12-24",
-   "PLTR": "2026-12-24",
+   "PLTR": "2026-12-28",
    "AMD": "2026-12-24",
    "LLY": "2026-12-24",
    "COST": "2026-12-24"
