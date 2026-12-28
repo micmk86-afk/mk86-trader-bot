@@ -81,6 +81,11 @@
      "kierunek": "short",
      "wejscie": 62.224998474121094,
      "czas": "12:40"
+    },
+    "XLY": {
+     "kierunek": "kup",
+     "wejscie": 118.33989715576172,
+     "czas": "12:50"
     }
    },
    "wynik_usd": -5.16

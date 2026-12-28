@@ -140,6 +140,34 @@
     },
     "branza": "Communication Services",
     "name": "Alphabet Inc."
+   },
+   "LLY": {
+    "symbol": "LLY",
+    "date": "2026-12-28",
+    "time": "12:50",
+    "entry": 1352.9200439453125,
+    "stop": 1346.26,
+    "target": 1366.24,
+    "shares": 0,
+    "bar": 39,
+    "bar_ts": "2026-12-28T12:45:00-05:00",
+    "mood": "neutralny",
+    "st_bull": 11,
+    "st_bear": 0,
+    "news_score": -4,
+    "macro": [],
+    "cena_sygnal": 1352.62,
+    "kontekst": {
+     "vix": 15.92,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.37,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.04
+    },
+    "branza": "Healthcare",
+    "name": "Eli Lilly and Company"
    }
   },
   "closed": [
@@ -1416,7 +1444,7 @@
    "AVGO": "2026-12-24",
    "PLTR": "2026-12-28",
    "AMD": "2026-12-24",
-   "LLY": "2026-12-24",
+   "LLY": "2026-12-28",
    "COST": "2026-12-24"
   }
  },
