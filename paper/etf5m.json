@@ -78,6 +78,39 @@
      "powod": "przeciecie",
      "wynik_proc": -0.173,
      "wynik_usd": -1.73
+    },
+    {
+     "etf": "XLP",
+     "kierunek": "kup",
+     "wejscie_czas": "12:30",
+     "wyjscie_czas": "13:15",
+     "wejscie": 89.465,
+     "wyjscie": 89.42,
+     "powod": "przeciecie",
+     "wynik_proc": -0.11,
+     "wynik_usd": -1.1
+    },
+    {
+     "etf": "XLY",
+     "kierunek": "kup",
+     "wejscie_czas": "12:50",
+     "wyjscie_czas": "13:15",
+     "wejscie": 118.35,
+     "wyjscie": 118.2926,
+     "powod": "przeciecie",
+     "wynik_proc": -0.108,
+     "wynik_usd": -1.08
+    },
+    {
+     "etf": "XLK",
+     "kierunek": "short",
+     "wejscie_czas": "13:00",
+     "wyjscie_czas": "13:15",
+     "wejscie": 165.975,
+     "wyjscie": 166.23,
+     "powod": "przeciecie",
+     "wynik_proc": -0.214,
+     "wynik_usd": -2.14
     }
    ],
    "otwarte": {
@@ -106,21 +139,6 @@
      "wejscie": 675.989990234375,
      "czas": "11:50"
     },
-    "XLP": {
-     "kierunek": "kup",
-     "wejscie": 89.46499633789062,
-     "czas": "12:30"
-    },
-    "XLY": {
-     "kierunek": "kup",
-     "wejscie": 118.3499984741211,
-     "czas": "12:50"
-    },
-    "XLK": {
-     "kierunek": "short",
-     "wejscie": 165.97500610351562,
-     "czas": "13:00"
-    },
     "XLI": {
      "kierunek": "short",
      "wejscie": 169.4250030517578,
@@ -135,12 +153,22 @@
      "kierunek": "short",
      "wejscie": 62.255001068115234,
      "czas": "13:10"
+    },
+    "XLK": {
+     "kierunek": "kup",
+     "wejscie": 166.22999572753906,
+     "czas": "13:20"
+    },
+    "XLY": {
+     "kierunek": "short",
+     "wejscie": 118.2926025390625,
+     "czas": "13:20"
     }
    },
-   "wynik_usd": -13.94
+   "wynik_usd": -18.26
   }
  },
  "wyslane": [],
- "razem_usd": -13.94,
- "transakcji_razem": 7
+ "razem_usd": -18.26,
+ "transakcji_razem": 10
 }
