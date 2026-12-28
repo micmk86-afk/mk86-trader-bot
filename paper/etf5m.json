@@ -56,6 +56,17 @@
      "powod": "przeciecie",
      "wynik_proc": -0.221,
      "wynik_usd": -2.21
+    },
+    {
+     "etf": "XLI",
+     "kierunek": "kup",
+     "wejscie_czas": "12:00",
+     "wyjscie_czas": "13:00",
+     "wejscie": 169.62,
+     "wyjscie": 169.425,
+     "powod": "przeciecie",
+     "wynik_proc": -0.175,
+     "wynik_usd": -1.75
     }
    ],
    "otwarte": {
@@ -84,11 +95,6 @@
      "wejscie": 675.989990234375,
      "czas": "11:50"
     },
-    "XLI": {
-     "kierunek": "kup",
-     "wejscie": 169.6199951171875,
-     "czas": "12:00"
-    },
     "XLP": {
      "kierunek": "kup",
      "wejscie": 89.46499633789062,
@@ -96,7 +102,7 @@
     },
     "XLY": {
      "kierunek": "kup",
-     "wejscie": 118.33989715576172,
+     "wejscie": 118.3499984741211,
      "czas": "12:50"
     },
     "XLK": {
@@ -108,12 +114,17 @@
      "kierunek": "kup",
      "wejscie": 62.325199127197266,
      "czas": "13:00"
+    },
+    "XLI": {
+     "kierunek": "short",
+     "wejscie": 169.4250030517578,
+     "czas": "13:05"
     }
    },
-   "wynik_usd": -10.46
+   "wynik_usd": -12.21
   }
  },
  "wyslane": [],
- "razem_usd": -10.46,
- "transakcji_razem": 5
+ "razem_usd": -12.21,
+ "transakcji_razem": 6
 }
