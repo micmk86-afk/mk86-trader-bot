@@ -140,6 +140,34 @@
     },
     "branza": "Technology",
     "name": "Intel Corporation"
+   },
+   "UNH": {
+    "symbol": "UNH",
+    "date": "2026-12-28",
+    "time": "10:25",
+    "entry": 351.739990234375,
+    "stop": 350.72,
+    "target": 353.78,
+    "shares": 0,
+    "bar": 10,
+    "bar_ts": "2026-12-28T10:20:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": null,
+    "st_bear": null,
+    "news_score": 14,
+    "macro": [],
+    "cena_sygnal": 351.69,
+    "kontekst": {
+     "vix": 16.9,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.57,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.02
+    },
+    "branza": "Healthcare",
+    "name": "UnitedHealth Group Incorporated"
    }
   },
   "closed": [
@@ -1339,7 +1367,7 @@
    "JPM": "2026-12-24",
    "BA": "2026-12-22",
    "DIS": "2026-12-24",
-   "UNH": "2026-12-24",
+   "UNH": "2026-12-28",
    "INTC": "2026-12-28",
    "NVDA": "2026-12-28",
    "AMZN": "2026-12-28",
