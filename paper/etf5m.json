@@ -7,6 +7,11 @@
      "kierunek": "kup",
      "wejscie": 43.744998931884766,
      "czas": "11:20"
+    },
+    "SLV": {
+     "kierunek": "short",
+     "wejscie": 37.64500045776367,
+     "czas": "11:25"
     }
    },
    "wynik_usd": 0
