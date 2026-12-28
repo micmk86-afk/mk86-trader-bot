@@ -22,6 +22,11 @@
      "kierunek": "short",
      "wejscie": 328.3500061035156,
      "czas": "11:40"
+    },
+    "SPY": {
+     "kierunek": "kup",
+     "wejscie": 736.719970703125,
+     "czas": "11:45"
     }
    },
    "wynik_usd": 0
