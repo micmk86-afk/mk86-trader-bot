@@ -1,7 +1,19 @@
 {
  "dni": {
   "2026-12-28": {
-   "transakcje": [],
+   "transakcje": [
+    {
+     "etf": "XLE",
+     "kierunek": "kup",
+     "wejscie_czas": "11:40",
+     "wyjscie_czas": "12:20",
+     "wejscie": 62.305,
+     "wyjscie": 62.24,
+     "powod": "przeciecie",
+     "wynik_proc": -0.164,
+     "wynik_usd": -1.64
+    }
+   ],
    "otwarte": {
     "XLU": {
      "kierunek": "kup",
@@ -12,11 +24,6 @@
      "kierunek": "short",
      "wejscie": 37.64500045776367,
      "czas": "11:25"
-    },
-    "XLE": {
-     "kierunek": "kup",
-     "wejscie": 62.30500030517578,
-     "czas": "11:40"
     },
     "GLD": {
      "kierunek": "short",
@@ -42,12 +49,17 @@
      "kierunek": "kup",
      "wejscie": 169.6199951171875,
      "czas": "12:00"
+    },
+    "XLE": {
+     "kierunek": "short",
+     "wejscie": 62.2400016784668,
+     "czas": "12:25"
     }
    },
-   "wynik_usd": 0
+   "wynik_usd": -1.64
   }
  },
  "wyslane": [],
- "razem_usd": 0,
- "transakcji_razem": 0
+ "razem_usd": -1.64,
+ "transakcji_razem": 1
 }
