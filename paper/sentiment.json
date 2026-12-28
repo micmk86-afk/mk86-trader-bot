@@ -1602,5 +1602,326 @@
    "st_bull_pct": 82,
    "mood": "pozytywny"
   }
+ },
+ "2026-12-28": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 20,
+   "news_score": 11,
+   "top_news": [
+    "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
+    "Micron Just Landed Apple\u2014Why 2027 Earnings Power Still Re-Rates It",
+    "IRA Deadline: Sell Apple Stock Or Move The Shares?"
+   ],
+   "st_bull": 5,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 45,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 19,
+   "news_score": -2,
+   "top_news": [
+    "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+    "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+    "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI"
+   ],
+   "st_bull": 5,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 45,
+   "mood": "negatywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 19,
+   "news_score": -3,
+   "top_news": [
+    "If Democrats Cut the Pentagon's Budget in 2027, These Are the 2 Defense Stocks I Think Hold Up Best",
+    "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+    "Nvidia stock price in 2030: What a $1,000 investment could be worth"
+   ],
+   "st_bull": 10,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 77,
+   "mood": "neutralny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 19,
+   "news_score": 7,
+   "top_news": [
+    "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
+    "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI",
+    "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions"
+   ],
+   "st_bull": 5,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 19,
+   "news_score": 11,
+   "top_news": [
+    "In 2027, we'll become bot bosses",
+    "META near-term technical setup: bullish trend, crowded oscillators",
+    "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031."
+   ],
+   "st_bull": 4,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 19,
+   "news_score": 6,
+   "top_news": [
+    "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+    "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
+    "For Apple Stock, Memory Costs Matter More Than Demand"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 16,
+   "news_score": 6,
+   "top_news": [
+    "Europe's EV Market Heating Up: 4 Automakers to Watch in 2027",
+    "Wall Street Expects About 479,600 Tesla Deliveries. Here\u2019s What It Would Take for a Record Year",
+    "Elon Musk\u2019s Optimus has a 50,000-robot problem"
+   ],
+   "st_bull": 4,
+   "st_bear": 8,
+   "st_posts": 30,
+   "st_bull_pct": 33,
+   "mood": "neutralny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 20,
+   "news_score": -1,
+   "top_news": [
+    "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
+    "Advanced Micro Devices, Inc. (AMD) is Attracting Investor Attention: Here is What You Should Know",
+    "AMD's Lisa Su Tops Our Ranking Of Women CEOs"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "neutralny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 3,
+   "news_score": 1,
+   "top_news": [
+    "Netflix fair value and upside: what the models show",
+    "Netflix customers want answers after NFL Christmas mess",
+    "Selling Old Apple Can Cost More Than It Protects"
+   ],
+   "st_bull": 3,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 75,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 20,
+   "news_score": 16,
+   "top_news": [
+    "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+    "Is Broadcom Stock Still A Buy Right Now?",
+    "Michael Burry Sees Broadcom Winning From a Weaker Nvidia"
+   ],
+   "st_bull": 10,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 14,
+   "news_score": 2,
+   "top_news": [
+    "LivaNova to Present at J.P. Morgan Healthcare Conference in January",
+    "Tempus to Present at the 2027 J.P. Morgan Healthcare Conference",
+    "GE HealthCare management to present at the J.P. Morgan 2027 Healthcare Conference"
+   ],
+   "st_bull": 7,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-28 14:54 UTC",
+   "news_count": 4,
+   "news_score": 5,
+   "top_news": [
+    "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
+    "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+    "Here\u2019s How Much Phillips 66 Stock You\u2019d Need to Own to Collect $2,000 a Month in Passive Income"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 5,
+   "news_score": 6,
+   "top_news": [
+    "COST Stock Investors \u2014 And Costco Shoppers \u2014 Get a Surprise From Tariff Refunds",
+    "It arrived months ago, it's easy to forget, and the warehouse club won't bend on the date.",
+    "This Dividend King Has Raised Its Payout for 55 Straight Years but Its Latest Raise Was Less Than 2%"
+   ],
+   "st_bull": 7,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 7,
+   "news_score": -3,
+   "top_news": [
+    "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target",
+    "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead",
+    "What Does Eli Lilly (LLY) See In Its $18 Billion Genetic Medicine Bet?"
+   ],
+   "st_bull": 10,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "neutralny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 4,
+   "news_score": 14,
+   "top_news": [
+    "Surgery Partners Receives Describes UnitedHealth as 'Likely' to be 'Superior' to HealthSpan Offer",
+    "UNH Renews Jefferson Health Deal: Can It Boost Membership Growth?",
+    "Surgery Partners\u2019 Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a \"Superior Proposal\""
+   ],
+   "st_bull": 8,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 89,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 4,
+   "news_score": 0,
+   "top_news": [
+    "The Easy Case For Archer Stock Misses Midnight",
+    "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
+    "GE Aerospace's Best Growth Is In Engines Already Flying"
+   ],
+   "st_bull": 9,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 90,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 2,
+   "news_score": 1,
+   "top_news": [
+    "Disney\u2019s Marvel gamble is paying off in an unexpected way",
+    "Kevin O\u2019Leary Says California \u2018Needs Better Management\u2019 After \u2018Shark Tank\u2019 Left for Atlanta Because Jobs Go Where Conditions Are Right"
+   ],
+   "st_bull": 18,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 95,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 18,
+   "news_score": -1,
+   "top_news": [
+    "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day",
+    "Intel\u2019s New AI Chip Has 2 Million China Orders\u2014Here\u2019s What Actually Matters",
+    "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel"
+   ],
+   "st_bull": 2,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "negatywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 6,
+   "news_score": 3,
+   "top_news": [
+    "AppLovin And Shopify Lead Our Ranking Of Founders",
+    "Is Trending Stock Palantir Technologies Inc. (PLTR) a Buy Now?",
+    "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It"
+   ],
+   "st_bull": 10,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-28 14:55 UTC",
+   "news_count": 15,
+   "news_score": -3,
+   "top_news": [
+    "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency\u2019s Price Lower Today",
+    "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba",
+    "Coinbase Patches Deposit Bug After Theft Estimated at About 1% of Its Corporate Cash"
+   ],
+   "st_bull": 6,
+   "st_bear": 7,
+   "st_posts": 30,
+   "st_bull_pct": 46,
+   "mood": "negatywny"
+  }
  }
 }
