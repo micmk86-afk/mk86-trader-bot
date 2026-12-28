@@ -1,5 +1,5 @@
 {
-"aktualizacja": "2026-12-28 00:07 UTC",
+"aktualizacja": "2026-12-28 01:36 UTC",
 "transakcje": [
 {
 "pomysl": "H4 kup i sprzedaj naraz",
@@ -197,7 +197,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -2.123,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -217,7 +217,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -1.231,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -237,7 +237,7 @@
 "strata_w_zysk": true,
 "powod": "sygnał",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -15.965,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -777,7 +777,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": 1.518,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -797,7 +797,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": 13.006,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -877,7 +877,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -2.15,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -897,7 +897,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -1.261,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -917,8 +917,48 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "panika",
-"losowy_proc": null,
+"losowy_proc": -17.144,
 "przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "BTC-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 1.518,
+"wynik": 15.18,
+"mae_proc": -0.207,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "panika",
+"losowy_proc": -1.251,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "BTC-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 13.006,
+"wynik": 130.06,
+"mae_proc": -0.207,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "panika",
+"losowy_proc": -13.196,
+"przyczyna_straty": null,
 "tydzien_wynikow": null
 },
 {
@@ -1644,6 +1684,46 @@
 {
 "pomysl": "H4 kup i sprzedaj naraz",
 "horyzont": "godzinowe",
+"sym": "ETH-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 1.809,
+"wynik": 18.09,
+"mae_proc": -0.235,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -1.09,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "ETH-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 20.449,
+"wynik": 204.49,
+"mae_proc": -0.235,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -14.768,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
 "sym": "SOL-USD",
 "rynek": "krypto",
 "waluta": "USD",
@@ -1997,7 +2077,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -0.106,
+"losowy_proc": null,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -2017,7 +2097,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": -3.735,
+"losowy_proc": null,
 "przyczyna_straty": "czas",
 "tydzien_wynikow": null
 },
@@ -2197,7 +2277,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.284,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2217,7 +2297,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.387,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2237,7 +2317,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -16.642,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2504,6 +2584,46 @@
 {
 "pomysl": "H4 kup i sprzedaj naraz",
 "horyzont": "godzinowe",
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 1.883,
+"wynik": 18.83,
+"mae_proc": -0.327,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -1.206,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "SOL-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 18.454,
+"wynik": 184.54,
+"mae_proc": -0.327,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -14.14,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
 "sym": "XRP-USD",
 "rynek": "krypto",
 "waluta": "USD",
@@ -2517,7 +2637,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.28,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2537,7 +2657,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.391,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2557,7 +2677,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -20.172,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -2577,7 +2697,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 1.851,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -2597,7 +2717,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": 20.637,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -3077,7 +3197,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.235,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -3097,7 +3217,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.344,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -3117,7 +3237,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -19.339,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -3179,6 +3299,46 @@
 "stan_rynku": "trend spadkowy",
 "losowy_proc": -1.957,
 "przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "spadek",
+"od": "2026-12-27 12:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 1.354,
+"wynik": 13.54,
+"mae_proc": -0.497,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -0.001,
+"przyczyna_straty": null,
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "spadek",
+"od": "2026-12-27 12:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": 13.299,
+"wynik": 132.99,
+"mae_proc": -0.497,
+"strata_w_zysk": true,
+"powod": "cel",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -3.932,
+"przyczyna_straty": null,
 "tydzien_wynikow": null
 },
 {
@@ -3278,6 +3438,66 @@
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
 "losowy_proc": -19.932,
+"przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "kupno",
+"kierunek": "wzrost",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": -2.24,
+"wynik": -22.4,
+"mae_proc": -2.545,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -2.035,
+"przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "CFD",
+"kierunek": "wzrost",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": -1.346,
+"wynik": -13.46,
+"mae_proc": -2.545,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -1.14,
+"przyczyna_straty": "stop",
+"tydzien_wynikow": null
+},
+{
+"pomysl": "H4 kup i sprzedaj naraz",
+"horyzont": "godzinowe",
+"sym": "XRP-USD",
+"rynek": "krypto",
+"waluta": "USD",
+"typ": "opcja",
+"kierunek": "wzrost",
+"od": "2026-12-27 18:00",
+"do": "2026-12-28 00:00",
+"wynik_proc": -18.491,
+"wynik": -184.91,
+"mae_proc": -2.545,
+"strata_w_zysk": false,
+"powod": "stop",
+"stan_rynku": "trend spadkowy",
+"losowy_proc": -15.778,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -3677,7 +3897,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.058,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -3697,7 +3917,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.169,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -3717,7 +3937,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -16.536,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -3737,7 +3957,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.058,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -3757,7 +3977,7 @@
 "strata_w_zysk": true,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.169,
 "przyczyna_straty": null,
 "tydzien_wynikow": null
 },
@@ -3777,7 +3997,7 @@
 "strata_w_zysk": false,
 "powod": "czas",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -16.536,
 "przyczyna_straty": "koszty",
 "tydzien_wynikow": null
 },
@@ -3997,7 +4217,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.058,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -4017,7 +4237,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.169,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -4037,7 +4257,7 @@
 "strata_w_zysk": false,
 "powod": "stop",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -16.536,
 "przyczyna_straty": "stop",
 "tydzien_wynikow": null
 },
@@ -4777,7 +4997,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -2.159,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -4797,7 +5017,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -1.281,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 },
@@ -4817,7 +5037,7 @@
 "strata_w_zysk": false,
 "powod": "sygnał",
 "stan_rynku": "trend spadkowy",
-"losowy_proc": null,
+"losowy_proc": -20.063,
 "przyczyna_straty": "sygnał",
 "tydzien_wynikow": null
 }
@@ -4830,9 +5050,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 49864.1797,
-"teraz": 49703.9492,
-"wynik_proc": -0.52,
-"wynik": -5.21,
+"teraz": 49176.6992,
+"wynik_proc": -1.58,
+"wynik": -15.79,
 "zamknieta": false
 },
 {
@@ -4842,9 +5062,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 49864.1797,
-"teraz": 49703.9492,
-"wynik_proc": -0.67,
-"wynik": -6.68,
+"teraz": 49176.6992,
+"wynik_proc": -1.73,
+"wynik": -17.29,
 "zamknieta": false
 },
 {
@@ -4854,9 +5074,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 49864.1797,
-"teraz": 49703.9492,
-"wynik_proc": -0.03,
-"wynik": -0.26,
+"teraz": 49176.6992,
+"wynik_proc": 1.03,
+"wynik": 10.29,
 "zamknieta": false
 },
 {
@@ -4866,9 +5086,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 1587.8199,
-"teraz": 1585.86,
-"wynik_proc": -0.32,
-"wynik": -3.23,
+"teraz": 1575.0,
+"wynik_proc": -1.01,
+"wynik": -10.07,
 "zamknieta": false
 },
 {
@@ -4878,9 +5098,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 1587.8199,
-"teraz": 1585.86,
-"wynik_proc": -0.47,
-"wynik": -4.7,
+"teraz": 1575.0,
+"wynik_proc": -1.16,
+"wynik": -11.57,
 "zamknieta": false
 },
 {
@@ -4890,9 +5110,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 1587.8199,
-"teraz": 1585.86,
-"wynik_proc": -0.22,
-"wynik": -2.23,
+"teraz": 1575.0,
+"wynik_proc": 0.46,
+"wynik": 4.57,
 "zamknieta": false
 },
 {
@@ -4902,9 +5122,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 60.33,
-"wynik_proc": -1.78,
-"wynik": -17.82,
+"teraz": 59.75,
+"wynik_proc": -2.73,
+"wynik": -27.29,
 "zamknieta": false
 },
 {
@@ -4914,9 +5134,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 61.3,
-"teraz": 60.33,
-"wynik_proc": -1.93,
-"wynik": -19.29,
+"teraz": 59.75,
+"wynik_proc": -2.88,
+"wynik": -28.79,
 "zamknieta": false
 },
 {
@@ -4926,9 +5146,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 61.3,
-"teraz": 60.33,
-"wynik_proc": 1.24,
-"wynik": 12.36,
+"teraz": 59.75,
+"wynik_proc": 2.18,
+"wynik": 21.79,
 "zamknieta": false
 },
 {
@@ -4938,9 +5158,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.8183,
-"teraz": 0.7985,
-"wynik_proc": -2.62,
-"wynik": -26.2,
+"teraz": 0.7893,
+"wynik_proc": -3.74,
+"wynik": -37.44,
 "zamknieta": false
 },
 {
@@ -4950,9 +5170,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.8183,
-"teraz": 0.7985,
-"wynik_proc": -2.77,
-"wynik": -27.67,
+"teraz": 0.7893,
+"wynik_proc": -3.89,
+"wynik": -38.94,
 "zamknieta": false
 },
 {
@@ -4962,9 +5182,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.8183,
-"teraz": 0.7985,
-"wynik_proc": 2.07,
-"wynik": 20.73,
+"teraz": 0.7893,
+"wynik_proc": 3.19,
+"wynik": 31.94,
 "zamknieta": false
 },
 {
@@ -4974,9 +5194,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 467.17,
-"teraz": 467.6,
-"wynik_proc": -0.11,
-"wynik": -1.08,
+"teraz": 464.67,
+"wynik_proc": -0.74,
+"wynik": -7.35,
 "zamknieta": false
 },
 {
@@ -4986,9 +5206,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 467.17,
-"teraz": 467.6,
-"wynik_proc": -0.25,
-"wynik": -2.55,
+"teraz": 464.67,
+"wynik_proc": -0.89,
+"wynik": -8.85,
 "zamknieta": false
 },
 {
@@ -4998,9 +5218,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 467.17,
-"teraz": 467.6,
-"wynik_proc": -0.44,
-"wynik": -4.39,
+"teraz": 464.67,
+"wynik_proc": 0.19,
+"wynik": 1.85,
 "zamknieta": false
 },
 {
@@ -5010,9 +5230,9 @@
 "typ": "kupno",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": -3.88,
-"wynik": -38.82,
+"teraz": 0.0481,
+"wynik_proc": -4.48,
+"wynik": -44.79,
 "zamknieta": false
 },
 {
@@ -5022,9 +5242,9 @@
 "typ": "CFD",
 "kierunek": "wzrost",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": -4.03,
-"wynik": -40.28,
+"teraz": 0.0481,
+"wynik_proc": -4.63,
+"wynik": -46.29,
 "zamknieta": false
 },
 {
@@ -5034,9 +5254,9 @@
 "typ": "CFD",
 "kierunek": "spadek",
 "otwarcie": 0.0503,
-"teraz": 0.0484,
-"wynik_proc": 3.33,
-"wynik": 33.35,
+"teraz": 0.0481,
+"wynik_proc": 3.93,
+"wynik": 39.29,
 "zamknieta": false
 }
 ]
