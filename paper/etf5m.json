@@ -12,6 +12,16 @@
      "kierunek": "short",
      "wejscie": 37.64500045776367,
      "czas": "11:25"
+    },
+    "XLE": {
+     "kierunek": "kup",
+     "wejscie": 62.29999923706055,
+     "czas": "11:40"
+    },
+    "GLD": {
+     "kierunek": "short",
+     "wejscie": 328.3500061035156,
+     "czas": "11:40"
     }
    },
    "wynik_usd": 0
