@@ -637,6 +637,21 @@
      "kierunek": "kup",
      "wejscie": 0.12318000197410583,
      "czas": "09:25"
+    },
+    "SOL": {
+     "kierunek": "short",
+     "wejscie": 58.529998779296875,
+     "czas": "10:35"
+    },
+    "ETH": {
+     "kierunek": "short",
+     "wejscie": 1531.6600341796875,
+     "czas": "10:40"
+    },
+    "XRP": {
+     "kierunek": "short",
+     "wejscie": 0.7666000127792358,
+     "czas": "10:40"
     }
    }
   }
