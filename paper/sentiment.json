@@ -1923,5 +1923,327 @@
    "st_bull_pct": 46,
    "mood": "negatywny"
   }
+ },
+ "2026-12-29": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 19,
+   "news_score": 16,
+   "top_news": [
+    "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+    "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
+    "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 20,
+   "news_score": 24,
+   "top_news": [
+    "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
+    "Deutsche Bank Sees Anthropic Reaching Half of Microsoft\u2019s Share of Global IT Spending by 2028. That\u2019s a Big Problem for Microsoft",
+    "Google Cloud Is \u201cSet to Overtake Azure\u201d Next Quarter. Microsoft Holders Should Worry"
+   ],
+   "st_bull": 7,
+   "st_bear": 7,
+   "st_posts": 30,
+   "st_bull_pct": 50,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 20,
+   "news_score": 13,
+   "top_news": [
+    "Musk pushes back on report of special treatment from Nvidia",
+    "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
+    "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+   ],
+   "st_bull": 11,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 65,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 19,
+   "news_score": 14,
+   "top_news": [
+    "Amazon's Anthropic Stake Could Lose $110 Billion",
+    "FCL-X Closes a Transformational 2026 and Thanks Its Customers, Partners and Shareholders",
+    "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 20,
+   "news_score": 10,
+   "top_news": [
+    "Meta\u2019s 2026 Legal Bill Could Reach $45.8 Billion",
+    "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
+    "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays"
+   ],
+   "st_bull": 10,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 91,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 20,
+   "news_score": 18,
+   "top_news": [
+    "Google says hacker stole code from 2 Gemini AI models",
+    "1 Stock That Could Deliver Monster Returns in 2027",
+    "How to protect your portfolio from AI trade 'whiplash'"
+   ],
+   "st_bull": 3,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 50,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-29 14:51 UTC",
+   "news_count": 20,
+   "news_score": -9,
+   "top_news": [
+    "Some of the wildest stuff tech CEOs said in 2026",
+    "US dramatically expands Tesla door handle investigation to include all 5 models",
+    "Tesla, SpaceX Will Likely \u2018Come Back To The Table\u2019 Within 3 To 6 Months, Says ARK\u2019s Chief Futurist"
+   ],
+   "st_bull": 2,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 25,
+   "mood": "negatywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 18,
+   "news_score": 4,
+   "top_news": [
+    "The biggest stock winners of 2026",
+    "Is AMD Stock a Buy for 2027?",
+    "OpenAI Could Own $77 Billion of AMD for Almost Nothing"
+   ],
+   "st_bull": 4,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 80,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 13,
+   "news_score": 9,
+   "top_news": [
+    "Netflix Fell 31% Because They \u201cJust Don\u2019t Have the Shows,\u201d per Josh Brown. Time to Buy?",
+    "Bill Ackman Dumped Netflix at $22.62 in 2022. It\u2019s $64.60 Now, and Cheap Again",
+    "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 20,
+   "news_score": 10,
+   "top_news": [
+    "Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It?",
+    "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
+    "Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 18,
+   "news_score": 2,
+   "top_news": [
+    "Veracyte to Participate in the J.P. Morgan\u00a02027 Healthcare Conference",
+    "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+    "Natera to Participate in the 45th Annual J.P. Morgan Healthcare Conference"
+   ],
+   "st_bull": 7,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 3,
+   "news_score": 1,
+   "top_news": [
+    "What Will Decide ExxonMobil Stock Over The Next Six Months?",
+    "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
+    "Is ExxonMobil Stock A Good Long-Term Investment?"
+   ],
+   "st_bull": 13,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 72,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 10,
+   "news_score": 12,
+   "top_news": [
+    "Costco Stock Is Facing a Crucial Year Ahead. Here\u2019s Where It Could Be by the End of 2027",
+    "Investors Heavily Search Costco Wholesale Corporation (COST): Here is What You Need to Know",
+    "CASY Rises 29% in 3 Months: Is Hold Still the Best Option?"
+   ],
+   "st_bull": 8,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 10,
+   "news_score": 1,
+   "top_news": [
+    "Great News for Eli Lilly Investors Heading Into 2027",
+    "Eli Lilly Is Probably \u201cthe Most Important Non-AI Stock.\u201d Only About 10% of Eligible Americans Get Obesity Care, CEO Says",
+    "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance"
+   ],
+   "st_bull": 15,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 9,
+   "news_score": 16,
+   "top_news": [
+    "UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?",
+    "AI Is Raising UnitedHealth\u2019s Costs: Provider Bills Climb \u201cas AI Tools Layer On More Codes,\u201d Says Its CFO",
+    "UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News"
+   ],
+   "st_bull": 10,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 9,
+   "news_score": 3,
+   "top_news": [
+    "Archer Aviation Now Owns 3 Former Boeing Businesses. Here's the 1 That Could Be Worth More Than Its Air Taxi.",
+    "Boeing's Cheap P/E Leans On One $8 Billion Quarter",
+    "BA vs. NOC: Which Stock Is the Better Investment Pick Right Now?"
+   ],
+   "st_bull": 8,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 16,
+   "news_score": 5,
+   "top_news": [
+    "The Walt Disney Company (DIS) Is a Trending Stock: Facts to Know Before Betting on It",
+    "Avengers: Doomsday Fell 68% in Its Second Weekend. That\u2019s a Warning for Disney\u2019s Studio Profits",
+    "Morgan Stanley Says Disney Is Safe From AI. Why DIS Stock Just Hit a 52-Week High."
+   ],
+   "st_bull": 20,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 95,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 20,
+   "news_score": -6,
+   "top_news": [
+    "Intel's Cash Can Outlast A Year-Long PC Slump",
+    "Warning for Intel Holders: 2027 Estimates Are \u201cProbably Too High,\u201d per Dan Niles",
+    "A $37 Billion Fund Bought These 3 Stocks Last Quarter"
+   ],
+   "st_bull": 5,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "negatywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 11,
+   "news_score": 7,
+   "top_news": [
+    "Stutland\u2019s One Stock Pick For The AI Revolution Is Palantir",
+    "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
+    "Up 83% in Six Months, Why Palantir Stock Is Poised for another Big Run in 2027"
+   ],
+   "st_bull": 11,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-29 14:52 UTC",
+   "news_count": 13,
+   "news_score": -1,
+   "top_news": [
+    "Quantum Means \u201ca Weakening of Elliptic Curve Cryptography,\u201d Not a Break. Coinbase Still Has Time to Upgrade",
+    "COIN Stock Heads For Fourth Straight Monthly Decline As BTIG Cuts Coinbase Price Target \u2014 What Investors Need To Know",
+    "Coinbase\u2019s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says"
+   ],
+   "st_bull": 5,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "negatywny"
+  }
  }
 }
