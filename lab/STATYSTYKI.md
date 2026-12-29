@@ -1,4 +1,4 @@
-# Laboratorium na papierze: stan na 2026-12-29 22:20 UTC
+# Laboratorium na papierze: stan na 2026-12-29 22:55 UTC
 
 Tylko papier, bez prawdziwych pieniędzy. Każda transakcja = 1000 jednostek swojej waluty (USD, EUR albo PLN); od 26.12.2026 „kupno” w USD/EUR płaci przewalutowanie XTB 0,5% na stronę. Przedział 95% = gdzie z dużą szansą leży prawdziwa średnia.
 Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo prawdziwe kursy opcji nie są dostępne bez logowania.
@@ -11,7 +11,7 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 |---|---|---|---|---|---|---|---|---|
 | D3 RSI(2) skrajny | 2 | 0 / 2 | -2.731% | – | – | – | 0 | -55 PLN |
 | H1 przecięcie średnich | 82 | 22 / 60 | -2.852% | -5,32…-0,38% | -2.26 | 1% | 22 | -2422 USD, +83 PLN |
-| H2 RSI odbicie | 48 | 7 / 41 | -9.585% | -14,18…-4,99% | -4.09 | <1% | 7 | -1575 USD, -732 EUR, -2293 PLN |
+| H2 RSI odbicie | 48 | 7 / 41 | -9.584% | -14,18…-4,99% | -4.09 | <1% | 7 | -1575 USD, -732 EUR, -2293 PLN |
 | H3 wybicie 20 świec | 179 | 73 / 106 | +0.870% | -1,45…+3,19% | 0.74 | 77% | 70 | -2265 USD, -235 EUR, +4058 PLN |
 | H4 kup i sprzedaj naraz | 401 | 130 / 271 | -2.266% | -4,45…-0,08% | -2.04 | 2% | 118 | -9224 USD, -897 EUR, +1036 PLN |
 | H5 powrót do średniej | 101 | 24 / 77 | -6.185% | -8,73…-3,64% | -4.76 | <1% | 24 | -2667 USD, -732 EUR, -2848 PLN |
@@ -46,8 +46,8 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | CFD · spadek | 162 | 68 / 94 | -0.058% | -0,24…+0,12% | -0.64 | 26% | 66 | +267 USD, -43 EUR, -319 PLN |
 | CFD · wzrost | 163 | 55 / 108 | -0.421% | -0,58…-0,26% | -5.05 | <1% | 51 | -870 USD, +2 EUR, +183 PLN |
 | kupno · wzrost | 163 | 30 / 133 | -1.237% | -1,42…-1,05% | -13.19 | <1% | 26 | -2061 USD, -96 EUR, +140 PLN |
-| opcja · spadek | 162 | 56 / 106 | -8.051% | -11,18…-4,92% | -5.04 | <1% | 55 | -1175 USD, -2154 EUR, -9713 PLN |
-| opcja · wzrost | 163 | 47 / 116 | -3.023% | -8,62…+2,57% | -1.06 | 14% | 43 | -14313 USD, -305 EUR, +9691 PLN |
+| opcja · spadek | 162 | 56 / 106 | -8.052% | -11,18…-4,92% | -5.04 | <1% | 55 | -1177 USD, -2154 EUR, -9713 PLN |
+| opcja · wzrost | 163 | 47 / 116 | -3.023% | -8,62…+2,57% | -1.06 | 14% | 43 | -14312 USD, -305 EUR, +9691 PLN |
 
 ### Pomysł na każdym rynku (czy gdzie indziej pomógł)
 | pomysł · rynek | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
@@ -56,7 +56,7 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | H1 przecięcie średnich · ETF USA | 5 | 0 / 5 | -9.155% | -19,80…+1,49% | -1.69 | 5% | 0 | -458 USD |
 | H1 przecięcie średnich · GPW | 5 | 3 / 2 | +1.659% | -11,63…+14,94% | 0.24 | 59% | 3 | +83 PLN |
 | H1 przecięcie średnich · akcje USA | 2 | 0 / 2 | -17.717% | – | – | – | 0 | -354 USD |
-| H1 przecięcie średnich · krypto | 70 | 19 / 51 | -2.299% | -4,79…+0,19% | -1.81 | 4% | 19 | -1610 USD |
+| H1 przecięcie średnich · krypto | 70 | 19 / 51 | -2.300% | -4,79…+0,18% | -1.81 | 4% | 19 | -1610 USD |
 | H2 RSI odbicie · ETF Europa | 6 | 0 / 6 | -12.208% | -23,02…-1,40% | -2.21 | 1% | 0 | -732 EUR |
 | H2 RSI odbicie · GPW | 12 | 0 / 12 | -19.112% | -33,47…-4,75% | -2.61 | <1% | 0 | -2293 PLN |
 | H2 RSI odbicie · akcje USA | 6 | 1 / 5 | -8.641% | -19,83…+2,55% | -1.51 | 7% | 1 | -518 USD |
@@ -65,7 +65,7 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | H3 wybicie 20 świec · ETF USA | 6 | 2 / 4 | +0.503% | -6,91…+7,91% | 0.13 | 55% | 2 | +30 USD |
 | H3 wybicie 20 świec · GPW | 38 | 30 / 8 | +10.679% | +1,06…+20,30% | 2.18 | 99% | 27 | +4058 PLN |
 | H3 wybicie 20 świec · akcje USA | 14 | 2 / 12 | -3.775% | -8,06…+0,51% | -1.72 | 4% | 2 | -528 USD |
-| H3 wybicie 20 świec · krypto | 103 | 37 / 66 | -1.715% | -3,01…-0,42% | -2.6 | <1% | 37 | -1767 USD |
+| H3 wybicie 20 świec · krypto | 103 | 37 / 66 | -1.716% | -3,01…-0,42% | -2.6 | <1% | 37 | -1767 USD |
 | H4 kup i sprzedaj naraz · ETF Europa | 15 | 3 / 12 | -5.982% | -11,01…-0,96% | -2.33 | <1% | 3 | -897 EUR |
 | H4 kup i sprzedaj naraz · ETF USA | 30 | 9 / 21 | -4.043% | -9,00…+0,91% | -1.6 | 5% | 9 | -1213 USD |
 | H4 kup i sprzedaj naraz · GPW | 60 | 26 / 34 | +1.727% | -11,38…+14,83% | 0.26 | 60% | 17 | +1036 PLN |
@@ -89,7 +89,7 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 |---|---|---|---|---|---|---|---|---|
 | D3 RSI(2) skrajny · boczny | 2 | 0 / 2 | -2.731% | – | – | – | 0 | -55 PLN |
 | H1 przecięcie średnich · panika | 15 | 5 / 10 | -2.910% | -8,14…+2,32% | -1.09 | 14% | 5 | -437 USD |
-| H1 przecięcie średnich · trend spadkowy | 65 | 17 / 48 | -2.381% | -5,11…+0,35% | -1.71 | 4% | 17 | -1631 USD, +83 PLN |
+| H1 przecięcie średnich · trend spadkowy | 65 | 17 / 48 | -2.382% | -5,11…+0,35% | -1.71 | 4% | 17 | -1631 USD, +83 PLN |
 | H1 przecięcie średnich · trend wzrostowy | 2 | 0 / 2 | -17.717% | – | – | – | 0 | -354 USD |
 | H2 RSI odbicie · boczny | 2 | 0 / 2 | -44.534% | – | – | – | 0 | -891 PLN |
 | H2 RSI odbicie · panika | 9 | 0 / 9 | -10.703% | -18,52…-2,89% | -2.69 | <1% | 0 | -231 USD, -732 EUR |
@@ -105,15 +105,15 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | H4 kup i sprzedaj naraz · trend wzrostowy | 27 | 6 / 21 | -9.483% | -15,43…-3,54% | -3.12 | <1% | 6 | -1026 USD, -1534 PLN |
 | H5 powrót do średniej · boczny | 4 | 0 / 4 | -29.052% | -69,35…+11,25% | -1.41 | 8% | 0 | -1162 PLN |
 | H5 powrót do średniej · panika | 16 | 4 / 12 | -6.379% | -11,60…-1,16% | -2.4 | <1% | 4 | -288 USD, -732 EUR |
-| H5 powrót do średniej · trend spadkowy | 78 | 19 / 59 | -5.182% | -7,44…-2,92% | -4.49 | <1% | 19 | -2356 USD, -1686 PLN |
+| H5 powrót do średniej · trend spadkowy | 78 | 19 / 59 | -5.183% | -7,44…-2,92% | -4.49 | <1% | 19 | -2356 USD, -1686 PLN |
 | H5 powrót do średniej · trend wzrostowy | 3 | 1 / 2 | -0.736% | -2,40…+0,93% | -0.87 | 19% | 1 | -22 USD |
 
 ### Przyczyna straty (tylko straty)
 | przyczyna | transakcji | zysk / strata | średnio | przedział 95% | t | pewność zysku | strata→zysk | suma |
 |---|---|---|---|---|---|---|---|---|
-| czas | 79 | 0 / 79 | -5.810% | -7,36…-4,26% | -7.37 | <1% | 0 | -3518 USD, -643 EUR, -428 PLN |
+| czas | 79 | 0 / 79 | -5.809% | -7,36…-4,26% | -7.37 | <1% | 0 | -3518 USD, -643 EUR, -428 PLN |
 | koszty | 105 | 0 / 105 | -2.209% | -2,77…-1,65% | -7.71 | <1% | 0 | -1931 USD, -334 EUR, -55 PLN |
-| stop | 356 | 0 / 356 | -9.781% | -11,08…-8,48% | -14.75 | <1% | 0 | -22577 USD, -1700 EUR, -10542 PLN |
+| stop | 356 | 0 / 356 | -9.780% | -11,08…-8,48% | -14.75 | <1% | 0 | -22576 USD, -1700 EUR, -10542 PLN |
 | sygnał | 17 | 0 / 17 | -6.370% | -9,63…-3,11% | -3.83 | <1% | 0 | -890 USD, -193 PLN |
 
 ### Akcje USA: tydzień wyników spółki a reszta
@@ -131,16 +131,16 @@ Opcje wyceniane teoretycznie (Black-Scholes z historycznej zmienności), bo praw
 | H1 przecięcie średnich | opcja | 27 | +1.254 pkt % | 0.32 | nie |
 | H2 RSI odbicie | CFD | 13 | -0.236 pkt % | -1.89 | nie |
 | H2 RSI odbicie | kupno | 7 | -0.429 pkt % | -2.1 | nie |
-| H2 RSI odbicie | opcja | 13 | -2.495 pkt % | -1.56 | nie |
+| H2 RSI odbicie | opcja | 13 | -2.496 pkt % | -1.56 | nie |
 | H3 wybicie 20 świec | CFD | 58 | +0.026 pkt % | 0.18 | nie |
 | H3 wybicie 20 świec | kupno | 26 | -0.246 pkt % | -1.5 | nie |
-| H3 wybicie 20 świec | opcja | 58 | -0.646 pkt % | -0.28 | nie |
+| H3 wybicie 20 świec | opcja | 58 | -0.645 pkt % | -0.28 | nie |
 | H4 kup i sprzedaj naraz | CFD | 118 | +0.231 pkt % | 1.87 | nie |
 | H4 kup i sprzedaj naraz | kupno | 63 | +0.193 pkt % | 1.24 | nie |
 | H4 kup i sprzedaj naraz | opcja | 118 | +3.515 pkt % | 2.37 | tak |
 | H5 powrót do średniej | CFD | 35 | +0.020 pkt % | 0.08 | nie |
 | H5 powrót do średniej | kupno | 16 | -0.289 pkt % | -0.78 | nie |
-| H5 powrót do średniej | opcja | 35 | +0.735 pkt % | 0.28 | nie |
+| H5 powrót do średniej | opcja | 35 | +0.737 pkt % | 0.28 | nie |
 
 ### Werdykt: pomógł / zaszkodził / bez znaczenia (średnio po kosztach, t > 2 lub t < −2); przydatny tylko, gdy też bije losowanie
 - D3 RSI(2) skrajny | CFD: **bez znaczenia**
