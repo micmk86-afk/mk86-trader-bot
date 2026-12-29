@@ -256,10 +256,10 @@
      "wejscie_czas": "11:20",
      "wyjscie_czas": "15:45",
      "wejscie": 88.97,
-     "wyjscie": 89.16,
+     "wyjscie": 89.15,
      "powod": "koniec sesji",
-     "wynik_proc": 0.154,
-     "wynik_usd": 1.54
+     "wynik_proc": 0.142,
+     "wynik_usd": 1.42
     },
     {
      "etf": "XLE",
@@ -289,19 +289,20 @@
      "wejscie_czas": "15:25",
      "wyjscie_czas": "15:45",
      "wejscie": 76.265,
-     "wyjscie": 76.255,
+     "wyjscie": 76.26,
      "powod": "koniec sesji",
-     "wynik_proc": -0.073,
-     "wynik_usd": -0.73
+     "wynik_proc": -0.067,
+     "wynik_usd": -0.67
     }
    ],
    "otwarte": {},
-   "wynik_usd": 7.29
+   "wynik_usd": 7.23
   }
  },
  "wyslane": [
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
- "razem_usd": -15.0,
+ "razem_usd": -15.06,
  "transakcji_razem": 26
 }
