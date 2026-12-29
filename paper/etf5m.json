@@ -238,6 +238,17 @@
      "powod": "przeciecie",
      "wynik_proc": -0.088,
      "wynik_usd": -0.88
+    },
+    {
+     "etf": "HYG",
+     "kierunek": "short",
+     "wejscie_czas": "13:05",
+     "wyjscie_czas": "15:20",
+     "wejscie": 76.255,
+     "wyjscie": 76.265,
+     "powod": "przeciecie",
+     "wynik_proc": -0.073,
+     "wynik_usd": -0.73
     }
    ],
    "otwarte": {
@@ -257,17 +268,17 @@
      "czas": "12:05"
     },
     "HYG": {
-     "kierunek": "short",
-     "wejscie": 76.25499725341797,
-     "czas": "13:05"
+     "kierunek": "kup",
+     "wejscie": 76.26499938964844,
+     "czas": "15:25"
     }
    },
-   "wynik_usd": -0.88
+   "wynik_usd": -1.61
   }
  },
  "wyslane": [
   "2026-12-28"
  ],
- "razem_usd": -23.17,
- "transakcji_razem": 21
+ "razem_usd": -23.9,
+ "transakcji_razem": 22
 }
