@@ -248,6 +248,11 @@
      "kierunek": "short",
      "wejscie": 76.25499725341797,
      "czas": "13:05"
+    },
+    "DIA": {
+     "kierunek": "short",
+     "wejscie": 503.239990234375,
+     "czas": "14:35"
     }
    },
    "wynik_usd": 0
