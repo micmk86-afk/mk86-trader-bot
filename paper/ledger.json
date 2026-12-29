@@ -1,6 +1,35 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "DIS": {
+    "symbol": "DIS",
+    "date": "2026-12-29",
+    "time": "09:50",
+    "entry": 135.63999938964844,
+    "stop": 135.12,
+    "target": 136.68,
+    "shares": 36,
+    "bar": 3,
+    "bar_ts": "2026-12-29T09:45:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 20,
+    "st_bear": 1,
+    "news_score": 5,
+    "macro": [],
+    "cena_sygnal": 135.63,
+    "kontekst": {
+     "vix": 15.54,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.11,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.07
+    },
+    "branza": "Communication Services",
+    "name": "The Walt Disney Company"
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -1537,7 +1566,7 @@
    "META": "2026-12-28",
    "JPM": "2026-12-24",
    "BA": "2026-12-22",
-   "DIS": "2026-12-24",
+   "DIS": "2026-12-29",
    "UNH": "2026-12-28",
    "INTC": "2026-12-28",
    "NVDA": "2026-12-28",
