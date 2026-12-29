@@ -243,6 +243,11 @@
      "kierunek": "kup",
      "wejscie": 43.435001373291016,
      "czas": "12:05"
+    },
+    "HYG": {
+     "kierunek": "short",
+     "wejscie": 76.25499725341797,
+     "czas": "13:05"
     }
    },
    "wynik_usd": 0
