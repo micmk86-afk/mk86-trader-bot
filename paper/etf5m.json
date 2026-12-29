@@ -233,6 +233,11 @@
      "kierunek": "kup",
      "wejscie": 88.97000122070312,
      "czas": "11:20"
+    },
+    "XLE": {
+     "kierunek": "kup",
+     "wejscie": 62.834999084472656,
+     "czas": "11:25"
     }
    },
    "wynik_usd": 0
