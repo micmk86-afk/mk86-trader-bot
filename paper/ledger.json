@@ -28,6 +28,34 @@
     },
     "branza": "Technology",
     "name": "Palantir Technologies Inc."
+   },
+   "COST": {
+    "symbol": "COST",
+    "date": "2026-12-29",
+    "time": "11:10",
+    "entry": 1054.5,
+    "stop": 1052.13,
+    "target": 1059.24,
+    "shares": 4,
+    "bar": 19,
+    "bar_ts": "2026-12-29T11:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 7,
+    "st_bear": 0,
+    "news_score": 12,
+    "macro": [],
+    "cena_sygnal": 1054.67,
+    "kontekst": {
+     "vix": 15.54,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.11,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.07
+    },
+    "branza": "Consumer Defensive",
+    "name": "Costco Wholesale Corporation"
    }
   },
   "closed": [
@@ -1747,7 +1775,7 @@
    "PLTR": "2026-12-29",
    "AMD": "2026-12-28",
    "LLY": "2026-12-28",
-   "COST": "2026-12-24"
+   "COST": "2026-12-29"
   }
  },
  "rotation": {
