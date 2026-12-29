@@ -250,5 +250,128 @@
 }
 ],
 "dzien": "2026-12-28"
+},
+"2026-12-29": {
+"artykulow": 19,
+"poz": 8,
+"neg": 6,
+"nastroj": 0.143,
+"naglowki": [
+{
+"tytul": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+"data": "Tue, 29 Dec 2026 18:08:40 +0000",
+"poz": 0,
+"neg": 2
+},
+{
+"tytul": "7 ETF Investment Themes Likely to Prevail in 2027",
+"data": "Tue, 29 Dec 2026 13:00:00 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Cathie Wood’s Forgotten Fund Is Crushing the Nasdaq",
+"data": "Tue, 29 Dec 2026 14:33:37 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+"data": "Tue, 29 Dec 2026 13:41:09 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
+"data": "Tue, 29 Dec 2026 21:32:32 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+"data": "Tue, 29 Dec 2026 19:28:18 +0000",
+"poz": 1,
+"neg": 0
+},
+{
+"tytul": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+"data": "Tue, 29 Dec 2026 18:47:02 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+"data": "Tue, 29 Dec 2026 18:37:20 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+"data": "Tue, 29 Dec 2026 16:42:27 +0000",
+"poz": 1,
+"neg": 1
+},
+{
+"tytul": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
+"data": "Tue, 29 Dec 2026 16:35:06 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying",
+"data": "Tue, 29 Dec 2026 16:12:33 +0000",
+"poz": 1,
+"neg": 0
+},
+{
+"tytul": "Case-Shiller Moderates, and Notes on Export Controls Act",
+"data": "Tue, 29 Dec 2026 14:33:00 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+"data": "Tue, 29 Dec 2026 14:28:57 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors Before the Opening Bell",
+"data": "Tue, 29 Dec 2026 14:25:09 +0000",
+"poz": 0,
+"neg": 2
+},
+{
+"tytul": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"data": "Tue, 29 Dec 2026 14:18:57 +0000",
+"poz": 0,
+"neg": 1
+},
+{
+"tytul": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+"data": "Tue, 29 Dec 2026 13:05:12 +0000",
+"poz": 1,
+"neg": 0
+},
+{
+"tytul": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+"data": "Tue, 29 Dec 2026 12:25:26 +0000",
+"poz": 2,
+"neg": 0
+},
+{
+"tytul": "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
+"data": "Tue, 29 Dec 2026 12:05:41 +0000",
+"poz": 2,
+"neg": 0
+},
+{
+"tytul": "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
+"data": "Tue, 29 Dec 2026 12:02:29 +0000",
+"poz": 0,
+"neg": 0
+}
+],
+"dzien": "2026-12-29"
 }
 }
