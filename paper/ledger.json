@@ -1,34 +1,6 @@
 {
  "orb": {
   "open": {
-   "PLTR": {
-    "symbol": "PLTR",
-    "date": "2026-12-29",
-    "time": "10:30",
-    "entry": 209.32000732421875,
-    "stop": 207.96,
-    "target": 212.04,
-    "shares": 0,
-    "bar": 11,
-    "bar_ts": "2026-12-29T10:25:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 12,
-    "st_bear": 0,
-    "news_score": 7,
-    "macro": [],
-    "cena_sygnal": 209.27,
-    "kontekst": {
-     "vix": 15.54,
-     "spx_nad_20": true,
-     "spx_nad_50": true,
-     "spx_nad_200": true,
-     "spx_1d": -0.11,
-     "szerokosc_20": 0.82,
-     "rentownosc_10l": 5.07
-    },
-    "branza": "Technology",
-    "name": "Palantir Technologies Inc."
-   },
    "COST": {
     "symbol": "COST",
     "date": "2026-12-29",
@@ -1752,6 +1724,40 @@
     "R": -1.0,
     "usd": -0.0,
     "usdpln": 4.1588,
+    "usdpln_nbp": 4.1433
+   },
+   {
+    "symbol": "PLTR",
+    "date": "2026-12-29",
+    "time": "10:30",
+    "entry": 209.32000732421875,
+    "stop": 207.96,
+    "target": 212.04,
+    "shares": 0,
+    "bar": 11,
+    "bar_ts": "2026-12-29T10:25:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 0,
+    "news_score": 7,
+    "macro": [],
+    "cena_sygnal": 209.27,
+    "kontekst": {
+     "vix": 15.54,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": true,
+     "spx_1d": -0.11,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.07
+    },
+    "branza": "Technology",
+    "name": "Palantir Technologies Inc.",
+    "exit": 207.96,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -0.0,
+    "usdpln": 4.1681,
     "usdpln_nbp": 4.1433
    }
   ],
