@@ -227,7 +227,19 @@
    "wynik_usd": -22.29
   },
   "2026-12-29": {
-   "transakcje": [],
+   "transakcje": [
+    {
+     "etf": "DIA",
+     "kierunek": "short",
+     "wejscie_czas": "14:35",
+     "wyjscie_czas": "14:35",
+     "wejscie": 503.24,
+     "wyjscie": 503.38,
+     "powod": "przeciecie",
+     "wynik_proc": -0.088,
+     "wynik_usd": -0.88
+    }
+   ],
    "otwarte": {
     "XLP": {
      "kierunek": "kup",
@@ -248,19 +260,14 @@
      "kierunek": "short",
      "wejscie": 76.25499725341797,
      "czas": "13:05"
-    },
-    "DIA": {
-     "kierunek": "short",
-     "wejscie": 503.239990234375,
-     "czas": "14:35"
     }
    },
-   "wynik_usd": 0
+   "wynik_usd": -0.88
   }
  },
  "wyslane": [
   "2026-12-28"
  ],
- "razem_usd": -22.29,
- "transakcji_razem": 20
+ "razem_usd": -23.17,
+ "transakcji_razem": 21
 }
