@@ -249,36 +249,59 @@
      "powod": "przeciecie",
      "wynik_proc": -0.073,
      "wynik_usd": -0.73
+    },
+    {
+     "etf": "XLP",
+     "kierunek": "kup",
+     "wejscie_czas": "11:20",
+     "wyjscie_czas": "15:45",
+     "wejscie": 88.97,
+     "wyjscie": 89.16,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.154,
+     "wynik_usd": 1.54
+    },
+    {
+     "etf": "XLE",
+     "kierunek": "kup",
+     "wejscie_czas": "11:25",
+     "wyjscie_czas": "15:45",
+     "wejscie": 62.82,
+     "wyjscie": 63.135,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.441,
+     "wynik_usd": 4.41
+    },
+    {
+     "etf": "XLU",
+     "kierunek": "kup",
+     "wejscie_czas": "12:05",
+     "wyjscie_czas": "15:45",
+     "wejscie": 43.435,
+     "wyjscie": 43.6208,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.368,
+     "wynik_usd": 3.68
+    },
+    {
+     "etf": "HYG",
+     "kierunek": "kup",
+     "wejscie_czas": "15:25",
+     "wyjscie_czas": "15:45",
+     "wejscie": 76.265,
+     "wyjscie": 76.255,
+     "powod": "koniec sesji",
+     "wynik_proc": -0.073,
+     "wynik_usd": -0.73
     }
    ],
-   "otwarte": {
-    "XLP": {
-     "kierunek": "kup",
-     "wejscie": 88.97000122070312,
-     "czas": "11:20"
-    },
-    "XLE": {
-     "kierunek": "kup",
-     "wejscie": 62.81999969482422,
-     "czas": "11:25"
-    },
-    "XLU": {
-     "kierunek": "kup",
-     "wejscie": 43.435001373291016,
-     "czas": "12:05"
-    },
-    "HYG": {
-     "kierunek": "kup",
-     "wejscie": 76.26499938964844,
-     "czas": "15:25"
-    }
-   },
-   "wynik_usd": -1.61
+   "otwarte": {},
+   "wynik_usd": 7.29
   }
  },
  "wyslane": [
   "2026-12-28"
  ],
- "razem_usd": -23.9,
- "transakcji_razem": 22
+ "razem_usd": -15.0,
+ "transakcji_razem": 26
 }
