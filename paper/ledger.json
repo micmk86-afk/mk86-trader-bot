@@ -1,35 +1,6 @@
 {
  "orb": {
-  "open": {
-   "MSFT": {
-    "symbol": "MSFT",
-    "date": "2026-12-30",
-    "time": "09:55",
-    "entry": 465.0,
-    "stop": 461.56,
-    "target": 471.88,
-    "shares": 2,
-    "bar": 4,
-    "bar_ts": "2026-12-30T09:50:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 5,
-    "st_bear": 1,
-    "news_score": 7,
-    "macro": [],
-    "cena_sygnal": 464.94,
-    "kontekst": {
-     "vix": 15.68,
-     "spx_nad_20": true,
-     "spx_nad_50": true,
-     "spx_nad_200": false,
-     "spx_1d": 0.04,
-     "szerokosc_20": 0.82,
-     "rentownosc_10l": 5.06
-    },
-    "branza": "Technology",
-    "name": "Microsoft Corporation"
-   }
-  },
+  "open": {},
   "closed": [
    {
     "symbol": "META",
@@ -1963,6 +1934,40 @@
     "R": -1.0,
     "usd": -49.639875488281405,
     "usdpln": 4.1922,
+    "usdpln_nbp": 4.1538
+   },
+   {
+    "symbol": "MSFT",
+    "date": "2026-12-30",
+    "time": "09:55",
+    "entry": 465.0,
+    "stop": 461.56,
+    "target": 471.88,
+    "shares": 2,
+    "bar": 4,
+    "bar_ts": "2026-12-30T09:50:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 5,
+    "st_bear": 1,
+    "news_score": 7,
+    "macro": [],
+    "cena_sygnal": 464.94,
+    "kontekst": {
+     "vix": 15.68,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": false,
+     "spx_1d": 0.04,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.06
+    },
+    "branza": "Technology",
+    "name": "Microsoft Corporation",
+    "exit": 461.56,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -6.8799999999999955,
+    "usdpln": 4.1902,
     "usdpln_nbp": 4.1538
    }
   ],
