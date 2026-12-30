@@ -112,6 +112,34 @@
     },
     "branza": "Energy",
     "name": "ExxonMobil Holdings Corporation"
+   },
+   "AMZN": {
+    "symbol": "AMZN",
+    "date": "2026-12-30",
+    "time": "10:25",
+    "entry": 275.2650146484375,
+    "stop": 274.09,
+    "target": 277.62,
+    "shares": 0,
+    "bar": 10,
+    "bar_ts": "2026-12-30T10:20:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 6,
+    "st_bear": 0,
+    "news_score": 16,
+    "macro": [],
+    "cena_sygnal": 275.015,
+    "kontekst": {
+     "vix": 15.68,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": false,
+     "spx_1d": 0.04,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.06
+    },
+    "branza": "Consumer Cyclical",
+    "name": "Amazon.com, Inc."
    }
   },
   "closed": [
@@ -1927,7 +1955,7 @@
    "UNH": "2026-12-28",
    "INTC": "2026-12-28",
    "NVDA": "2026-12-28",
-   "AMZN": "2026-12-28",
+   "AMZN": "2026-12-30",
    "GOOGL": "2026-12-28",
    "TSLA": "2026-12-23",
    "AVGO": "2026-12-28",
