@@ -56,6 +56,34 @@
     },
     "branza": "Technology",
     "name": "Microsoft Corporation"
+   },
+   "BA": {
+    "symbol": "BA",
+    "date": "2026-12-30",
+    "time": "10:10",
+    "entry": 161.44000244140625,
+    "stop": 160.89,
+    "target": 162.54,
+    "shares": 2,
+    "bar": 7,
+    "bar_ts": "2026-12-30T10:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 4,
+    "st_bear": 0,
+    "news_score": 2,
+    "macro": [],
+    "cena_sygnal": 161.35,
+    "kontekst": {
+     "vix": 15.68,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": false,
+     "spx_1d": 0.04,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.06
+    },
+    "branza": "Industrials",
+    "name": "The Boeing Company"
    }
   },
   "closed": [
@@ -1866,7 +1894,7 @@
    "MSFT": "2026-12-30",
    "META": "2026-12-29",
    "JPM": "2026-12-29",
-   "BA": "2026-12-29",
+   "BA": "2026-12-30",
    "DIS": "2026-12-29",
    "UNH": "2026-12-28",
    "INTC": "2026-12-28",
