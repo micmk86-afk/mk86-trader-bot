@@ -300,7 +300,18 @@
   },
   "2026-12-30": {
    "transakcje": [],
-   "otwarte": {},
+   "otwarte": {
+    "GLD": {
+     "kierunek": "short",
+     "wejscie": 322.24200439453125,
+     "czas": "15:00"
+    },
+    "SLV": {
+     "kierunek": "short",
+     "wejscie": 36.39970016479492,
+     "czas": "15:00"
+    }
+   },
    "wynik_usd": 0
   }
  },
