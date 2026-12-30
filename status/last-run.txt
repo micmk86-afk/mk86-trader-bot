@@ -1,2 +1,2 @@
-2026-12-29 22:13 UTC  job=rotation
+2026-12-30 09:22 UTC  job=ike
 wyslane: nic
