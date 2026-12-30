@@ -1,6 +1,35 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "PLTR": {
+    "symbol": "PLTR",
+    "date": "2026-12-30",
+    "time": "09:50",
+    "entry": 214.67999267578125,
+    "stop": 211.76,
+    "target": 220.52,
+    "shares": 17,
+    "bar": 3,
+    "bar_ts": "2026-12-30T09:45:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 10,
+    "st_bear": 4,
+    "news_score": 1,
+    "macro": [],
+    "cena_sygnal": 214.701,
+    "kontekst": {
+     "vix": 15.68,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": false,
+     "spx_1d": 0.04,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.06
+    },
+    "branza": "Technology",
+    "name": "Palantir Technologies Inc."
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -1818,7 +1847,7 @@
    "GOOGL": "2026-12-28",
    "TSLA": "2026-12-23",
    "AVGO": "2026-12-28",
-   "PLTR": "2026-12-29",
+   "PLTR": "2026-12-30",
    "AMD": "2026-12-28",
    "LLY": "2026-12-29",
    "COST": "2026-12-29"
