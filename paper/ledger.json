@@ -56,34 +56,6 @@
     },
     "branza": "Technology",
     "name": "Microsoft Corporation"
-   },
-   "XOM": {
-    "symbol": "XOM",
-    "date": "2026-12-30",
-    "time": "10:20",
-    "entry": 162.52000427246094,
-    "stop": 161.97,
-    "target": 163.62,
-    "shares": 0,
-    "bar": 9,
-    "bar_ts": "2026-12-30T10:15:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 13,
-    "st_bear": 7,
-    "news_score": 6,
-    "macro": [],
-    "cena_sygnal": 162.36,
-    "kontekst": {
-     "vix": 15.68,
-     "spx_nad_20": true,
-     "spx_nad_50": true,
-     "spx_nad_200": false,
-     "spx_1d": 0.04,
-     "szerokosc_20": 0.82,
-     "rentownosc_10l": 5.06
-    },
-    "branza": "Energy",
-    "name": "ExxonMobil Holdings Corporation"
    }
   },
   "closed": [
@@ -1951,6 +1923,40 @@
     "R": -1.0,
     "usd": -0.0,
     "usdpln": 4.182,
+    "usdpln_nbp": 4.1538
+   },
+   {
+    "symbol": "XOM",
+    "date": "2026-12-30",
+    "time": "10:20",
+    "entry": 162.52000427246094,
+    "stop": 161.97,
+    "target": 163.62,
+    "shares": 0,
+    "bar": 9,
+    "bar_ts": "2026-12-30T10:15:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 13,
+    "st_bear": 7,
+    "news_score": 6,
+    "macro": [],
+    "cena_sygnal": 162.36,
+    "kontekst": {
+     "vix": 15.68,
+     "spx_nad_20": true,
+     "spx_nad_50": true,
+     "spx_nad_200": false,
+     "spx_1d": 0.04,
+     "szerokosc_20": 0.82,
+     "rentownosc_10l": 5.06
+    },
+    "branza": "Energy",
+    "name": "ExxonMobil Holdings Corporation",
+    "exit": 161.97,
+    "why": "stop-loss",
+    "R": -1.0,
+    "usd": -0.0,
+    "usdpln": 4.1829,
     "usdpln_nbp": 4.1538
    }
   ],
