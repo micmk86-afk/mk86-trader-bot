@@ -1103,21 +1103,32 @@
      "powod": "przeciecie",
      "wynik_proc": -0.482,
      "wynik_usd": -4.82
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "short",
+     "wejscie_czas": "02:00",
+     "wyjscie_czas": "04:55",
+     "wejscie": 0.12249000370502472,
+     "wyjscie": 0.12233,
+     "powod": "przeciecie",
+     "wynik_proc": -0.069,
+     "wynik_usd": -0.69
+    },
+    {
+     "moneta": "DOGE",
+     "kierunek": "short",
+     "wejscie_czas": "02:00",
+     "wyjscie_czas": "05:05",
+     "wejscie": 0.04613000154495239,
+     "wyjscie": 0.0461,
+     "powod": "przeciecie",
+     "wynik_proc": -0.135,
+     "wynik_usd": -1.35
     }
    ],
-   "wynik_usd": -107.81,
-   "otwarte": {
-    "ADA": {
-     "kierunek": "short",
-     "wejscie": 0.12249000370502472,
-     "czas": "02:00"
-    },
-    "DOGE": {
-     "kierunek": "short",
-     "wejscie": 0.04613000154495239,
-     "czas": "02:00"
-    }
-   }
+   "wynik_usd": -109.85,
+   "otwarte": {}
   }
  },
  "wyslane": [
@@ -1125,6 +1136,6 @@
   "2026-12-27",
   "2026-12-28"
  ],
- "razem_usd": -215.94,
- "transakcji_razem": 98
+ "razem_usd": -217.98,
+ "transakcji_razem": 100
 }
