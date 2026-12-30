@@ -373,5 +373,134 @@
 }
 ],
 "dzien": "2026-12-29"
+},
+"2026-12-30": {
+"artykulow": 20,
+"poz": 10,
+"neg": 10,
+"nastroj": 0.0,
+"naglowki": [
+{
+"tytul": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+"data": "Wed, 30 Dec 2026 18:09:16 +0000",
+"poz": 0,
+"neg": 2
+},
+{
+"tytul": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+"data": "Wed, 30 Dec 2026 18:17:39 +0000",
+"poz": 0,
+"neg": 1
+},
+{
+"tytul": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+"data": "Wed, 30 Dec 2026 16:56:49 +0000",
+"poz": 1,
+"neg": 1
+},
+{
+"tytul": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+"data": "Wed, 30 Dec 2026 16:08:08 +0000",
+"poz": 3,
+"neg": 1
+},
+{
+"tytul": "Nasdaq Composite Today: What Investors Need to Know at the Opening Bell",
+"data": "Wed, 30 Dec 2026 14:56:10 +0000",
+"poz": 2,
+"neg": 0
+},
+{
+"tytul": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
+"data": "Wed, 30 Dec 2026 14:15:45 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
+"data": "Wed, 30 Dec 2026 13:41:19 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+"data": "Wed, 30 Dec 2026 21:32:35 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+"data": "Wed, 30 Dec 2026 20:35:03 +0000",
+"poz": 3,
+"neg": 0
+},
+{
+"tytul": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+"data": "Wed, 30 Dec 2026 20:32:27 +0000",
+"poz": 0,
+"neg": 1
+},
+{
+"tytul": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+"data": "Wed, 30 Dec 2026 20:30:55 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
+"data": "Wed, 30 Dec 2026 18:02:07 +0000",
+"poz": 1,
+"neg": 0
+},
+{
+"tytul": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
+"data": "Wed, 30 Dec 2026 16:30:42 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
+"data": "Wed, 30 Dec 2026 15:42:41 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+"data": "Wed, 30 Dec 2026 14:50:40 +0000",
+"poz": 0,
+"neg": 1
+},
+{
+"tytul": "Should You Wait For The Fed Before Buying Stocks? A Month’s Wait Cost $1,460 Per $100,000",
+"data": "Wed, 30 Dec 2026 14:45:27 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "Trainers Earn $47,160. NFL Stars Earn Millions. Will AI Split Office Pay Too?",
+"data": "Wed, 30 Dec 2026 14:40:07 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "3 Ways AI Could Change Our Minds By 2040. Which Is Likely?",
+"data": "Wed, 30 Dec 2026 14:35:32 +0000",
+"poz": 0,
+"neg": 0
+},
+{
+"tytul": "$500,000 In The S&P 500: All At Once Or Over 12 Months?",
+"data": "Wed, 30 Dec 2026 14:15:39 +0000",
+"poz": 0,
+"neg": 2
+},
+{
+"tytul": "$1 Million In SPY Since 2003: Held, $11.8M. Sold After Weak Januaries, $4.3M",
+"data": "Wed, 30 Dec 2026 14:05:21 +0000",
+"poz": 0,
+"neg": 1
+}
+],
+"dzien": "2026-12-30"
 }
 }
