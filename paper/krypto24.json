@@ -916,19 +916,46 @@
      "powod": "przeciecie",
      "wynik_proc": -0.526,
      "wynik_usd": -5.26
+    },
+    {
+     "moneta": "DOGE",
+     "kierunek": "kup",
+     "wejscie_czas": "01:20",
+     "wyjscie_czas": "02:05",
+     "wejscie": 0.046220000833272934,
+     "wyjscie": 0.04613,
+     "powod": "przeciecie",
+     "wynik_proc": -0.395,
+     "wynik_usd": -3.95
+    },
+    {
+     "moneta": "BNB",
+     "kierunek": "kup",
+     "wejscie_czas": "01:40",
+     "wyjscie_czas": "02:15",
+     "wejscie": 457.19000244140625,
+     "wyjscie": 456.359985,
+     "powod": "przeciecie",
+     "wynik_proc": -0.382,
+     "wynik_usd": -3.82
     }
    ],
-   "wynik_usd": -5.26,
+   "wynik_usd": -13.03,
    "otwarte": {
+    "ADA": {
+     "kierunek": "short",
+     "wejscie": 0.12249000370502472,
+     "czas": "02:00"
+    },
     "DOGE": {
-     "kierunek": "kup",
-     "wejscie": 0.046220000833272934,
-     "czas": "01:20"
+     "kierunek": "short",
+     "wejscie": 0.04613000154495239,
+     "czas": "02:05"
     },
     "BNB": {
-     "kierunek": "kup",
-     "wejscie": 457.19000244140625,
-     "czas": "01:40"
+     "kierunek": "short",
+     "wejscie": 456.3599853515625,
+     "czas": "02:15"
     }
    }
   }
@@ -938,6 +965,6 @@
   "2026-12-27",
   "2026-12-28"
  ],
- "razem_usd": -113.39,
- "transakcji_razem": 81
+ "razem_usd": -121.16,
+ "transakcji_razem": 83
 }
