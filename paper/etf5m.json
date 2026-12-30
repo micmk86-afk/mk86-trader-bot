@@ -306,10 +306,10 @@
      "wejscie_czas": "15:00",
      "wyjscie_czas": "15:35",
      "wejscie": 322.22,
-     "wyjscie": 322.92,
+     "wyjscie": 322.93,
      "powod": "przeciecie",
-     "wynik_proc": -0.277,
-     "wynik_usd": -2.77
+     "wynik_proc": -0.28,
+     "wynik_usd": -2.8
     },
     {
      "etf": "SLV",
@@ -324,13 +324,13 @@
     }
    ],
    "otwarte": {},
-   "wynik_usd": -7.37
+   "wynik_usd": -7.4
   }
  },
  "wyslane": [
   "2026-12-28",
   "2026-12-29"
  ],
- "razem_usd": -22.43,
+ "razem_usd": -22.46,
  "transakcji_razem": 28
 }
