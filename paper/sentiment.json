@@ -2245,5 +2245,327 @@
    "st_bull_pct": 62,
    "mood": "negatywny"
   }
+ },
+ "2026-12-30": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 19,
+   "news_score": 5,
+   "top_news": [
+    "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
+    "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
+    "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income"
+   ],
+   "st_bull": 9,
+   "st_bear": 7,
+   "st_posts": 30,
+   "st_bull_pct": 56,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 20,
+   "news_score": 7,
+   "top_news": [
+    "Microsoft's AI chief makes 15 bold predictions for 2027",
+    "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
+    "Oracle vs Microsoft: comparing AI valuations and investment cases"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 19,
+   "news_score": 16,
+   "top_news": [
+    "In a record year for inflows, who were 2026's biggest ETF winners?",
+    "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+    "This Key Market Metric Just Flipped Green"
+   ],
+   "st_bull": 10,
+   "st_bear": 8,
+   "st_posts": 30,
+   "st_bull_pct": 56,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 18,
+   "news_score": 8,
+   "top_news": [
+    "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
+    "ASE Technology vs. Amazon: Which AI Infrastructure Stock Has the Edge?",
+    "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 18,
+   "news_score": -3,
+   "top_news": [
+    "'Humans are so stupid': Meta's AI chief on the future of business",
+    "Meta\u2019s S&P Warning vs. Oracle\u2019s Downgrade Risk: Which AI Spender Hits the Credit Wall First?",
+    "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together"
+   ],
+   "st_bull": 2,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 40,
+   "mood": "negatywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 19,
+   "news_score": 8,
+   "top_news": [
+    "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?",
+    "Can AWS Growth Keep Driving Amazon Stock as AI Demand Climbs?",
+    "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027"
+   ],
+   "st_bull": 5,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 83,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 19,
+   "news_score": -3,
+   "top_news": [
+    "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+    "Tesla is on the cusp of record annual sales after 2 years of declines",
+    "Cathie Wood\u2019s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts"
+   ],
+   "st_bull": 1,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 25,
+   "mood": "negatywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 20,
+   "news_score": 10,
+   "top_news": [
+    "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
+    "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+    "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years"
+   ],
+   "st_bull": 12,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 8,
+   "news_score": 2,
+   "top_news": [
+    "Netflix, Disney Now Trade At Nearly Identical Forward Earnings Multiples After 2026 Role Reversal",
+    "Breakfast News: The Mega Potential of Microcaps",
+    "Will Netflix Stock Recover Before You Need The Money?"
+   ],
+   "st_bull": 5,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 45,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 19,
+   "news_score": 1,
+   "top_news": [
+    "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+    "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+    "Broadcom Stock Could Have Another 50% Rally Ahead. Here\u2019s My Price Prediction"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 14,
+   "news_score": 6,
+   "top_news": [
+    "Mobia Medical to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+    "Adaptive Biotechnologies to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "Guardant Health to Participate in the 45th Annual J.P. Morgan Healthcare Conference"
+   ],
+   "st_bull": 7,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 70,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 7,
+   "news_score": 11,
+   "top_news": [
+    "Unusual ExxonMobil Call Option Activity Today - Investors Bullish on XOM",
+    "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
+    "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out."
+   ],
+   "st_bull": 13,
+   "st_bear": 7,
+   "st_posts": 30,
+   "st_bull_pct": 65,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 7,
+   "news_score": 10,
+   "top_news": [
+    "Costco's best perk is costing some members money",
+    "Costco Stock Is About to Beat Walmart for the First Time Since 2023",
+    "3 Unstoppable Consumer Stocks to Hold Through 2030"
+   ],
+   "st_bull": 9,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 90,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 7,
+   "news_score": 0,
+   "top_news": [
+    "Novo Nordisk Lost Its Crown, Launched a Pill, and Everyone Left\u2014I Can\u2019t Stop Buying",
+    "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+    "Own Eli Lilly? Its Supply Quiet Is Good News"
+   ],
+   "st_bull": 10,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 8,
+   "news_score": 18,
+   "top_news": [
+    "Why UnitedHealth's Calmer Year Could Still Set New Lows",
+    "Jim Cramer makes striking call on beaten-down health stock down 44%",
+    "Mark Cuban: \u201cWhere You at, FTC?\u201d as He Criticizes UnitedHealth Surgery Partners Bid"
+   ],
+   "st_bull": 9,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 13,
+   "news_score": 2,
+   "top_news": [
+    "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+    "Archer Aviation Is Down 11% in a Month. What Will It Take to Get ACHR Stock Back to $3?",
+    "Should You Buy Boeing Stock Now Or Wait?"
+   ],
+   "st_bull": 4,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 11,
+   "news_score": 7,
+   "top_news": [
+    "Can Disney's Strong Cash Flow Fuel Its Next Phase of Expansion?",
+    "Netflix, Disney Now Trade At Nearly Identical Forward Earnings Multiples After 2026 Role Reversal",
+    "Disney's Avengers Blockbuster Comes With a Surprising Catch"
+   ],
+   "st_bull": 19,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 95,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 15,
+   "news_score": 9,
+   "top_news": [
+    "Which Dates Could Move Intel Stock The Most?",
+    "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+    "Should You Buy Intel Stock Before Jan. 28?"
+   ],
+   "st_bull": 15,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 16,
+   "news_score": 1,
+   "top_news": [
+    "Palantir Is Up 17% in 2026 After an \u201cOtherworldly\u201d Quarter: Take Profits, or Buy More?",
+    "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
+    "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again"
+   ],
+   "st_bull": 12,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 80,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-30 14:53 UTC",
+   "news_count": 20,
+   "news_score": 1,
+   "top_news": [
+    "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
+    "The Q-day threat became real this year. It might get even more real in 2027.",
+    "Could Coinbase Actually Climb 76%? Or Is BTIG Totally Wrong?"
+   ],
+   "st_bull": 4,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  }
  }
 }
