@@ -325,6 +325,139 @@
    ],
    "otwarte": {},
    "wynik_usd": -7.4
+  },
+  "2026-12-31": {
+   "transakcje": [
+    {
+     "etf": "GLD",
+     "kierunek": "kup",
+     "wejscie_czas": "12:10",
+     "wyjscie_czas": "12:15",
+     "wejscie": 327.92,
+     "wyjscie": 327.26,
+     "powod": "przeciecie",
+     "wynik_proc": -0.261,
+     "wynik_usd": -2.61
+    },
+    {
+     "etf": "GLD",
+     "kierunek": "short",
+     "wejscie_czas": "12:20",
+     "wyjscie_czas": "13:05",
+     "wejscie": 327.26,
+     "wyjscie": 327.95,
+     "powod": "przeciecie",
+     "wynik_proc": -0.271,
+     "wynik_usd": -2.71
+    },
+    {
+     "etf": "XLE",
+     "kierunek": "short",
+     "wejscie_czas": "14:05",
+     "wyjscie_czas": "14:05",
+     "wejscie": 62.6003,
+     "wyjscie": 62.6197,
+     "powod": "przeciecie",
+     "wynik_proc": -0.091,
+     "wynik_usd": -0.91
+    },
+    {
+     "etf": "SLV",
+     "kierunek": "short",
+     "wejscie_czas": "14:00",
+     "wyjscie_czas": "14:10",
+     "wejscie": 38.185,
+     "wyjscie": 38.265,
+     "powod": "przeciecie",
+     "wynik_proc": -0.27,
+     "wynik_usd": -2.7
+    },
+    {
+     "etf": "XLE",
+     "kierunek": "short",
+     "wejscie_czas": "14:15",
+     "wyjscie_czas": "14:15",
+     "wejscie": 62.59,
+     "wyjscie": 62.655,
+     "powod": "przeciecie",
+     "wynik_proc": -0.164,
+     "wynik_usd": -1.64
+    },
+    {
+     "etf": "GLD",
+     "kierunek": "kup",
+     "wejscie_czas": "13:10",
+     "wyjscie_czas": "14:20",
+     "wejscie": 327.95,
+     "wyjscie": 327.45,
+     "powod": "przeciecie",
+     "wynik_proc": -0.212,
+     "wynik_usd": -2.12
+    },
+    {
+     "etf": "XLK",
+     "kierunek": "short",
+     "wejscie_czas": "14:40",
+     "wyjscie_czas": "14:50",
+     "wejscie": 162.27,
+     "wyjscie": 162.6599,
+     "powod": "przeciecie",
+     "wynik_proc": -0.3,
+     "wynik_usd": -3.0
+    },
+    {
+     "etf": "XLV",
+     "kierunek": "short",
+     "wejscie_czas": "14:45",
+     "wyjscie_czas": "14:50",
+     "wejscie": 179.135,
+     "wyjscie": 179.285,
+     "powod": "przeciecie",
+     "wynik_proc": -0.144,
+     "wynik_usd": -1.44
+    },
+    {
+     "etf": "XLI",
+     "kierunek": "short",
+     "wejscie_czas": "14:45",
+     "wyjscie_czas": "14:50",
+     "wejscie": 164.91,
+     "wyjscie": 165.14,
+     "powod": "przeciecie",
+     "wynik_proc": -0.199,
+     "wynik_usd": -1.99
+    },
+    {
+     "etf": "XLU",
+     "kierunek": "short",
+     "wejscie_czas": "15:00",
+     "wyjscie_czas": "15:00",
+     "wejscie": 42.575,
+     "wyjscie": 42.5861,
+     "powod": "przeciecie",
+     "wynik_proc": -0.086,
+     "wynik_usd": -0.86
+    },
+    {
+     "etf": "SLV",
+     "kierunek": "short",
+     "wejscie_czas": "14:25",
+     "wyjscie_czas": "15:15",
+     "wejscie": 38.215,
+     "wyjscie": 38.251,
+     "powod": "przeciecie",
+     "wynik_proc": -0.154,
+     "wynik_usd": -1.54
+    }
+   ],
+   "otwarte": {
+    "GLD": {
+     "kierunek": "short",
+     "wejscie": 327.45001220703125,
+     "czas": "14:25"
+    }
+   },
+   "wynik_usd": -21.52
   }
  },
  "wyslane": [
@@ -332,6 +465,6 @@
   "2026-12-29",
   "2026-12-30"
  ],
- "razem_usd": -22.46,
- "transakcji_razem": 28
+ "razem_usd": -43.98,
+ "transakcji_razem": 39
 }

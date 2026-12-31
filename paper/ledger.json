@@ -1,6 +1,35 @@
 {
  "orb": {
-  "open": {},
+  "open": {
+   "NFLX": {
+    "symbol": "NFLX",
+    "date": "2026-12-31",
+    "time": "15:10",
+    "entry": 62.26499938964844,
+    "stop": 62.02,
+    "target": 62.75,
+    "shares": 80,
+    "bar": 67,
+    "bar_ts": "2026-12-31T15:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 2,
+    "news_score": 12,
+    "macro": [],
+    "cena_sygnal": 62.29,
+    "kontekst": {
+     "vix": 18.11,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.93,
+     "szerokosc_20": 0.27,
+     "rentownosc_10l": 5.2
+    },
+    "branza": "Communication Services",
+    "name": "Netflix, Inc."
+   }
+  },
   "closed": [
    {
     "symbol": "META",
@@ -1972,7 +2001,7 @@
    }
   ],
   "done": {
-   "NFLX": "2026-12-24",
+   "NFLX": "2026-12-31",
    "XOM": "2026-12-30",
    "COIN": "2026-12-24",
    "AAPL": "2026-12-24",
