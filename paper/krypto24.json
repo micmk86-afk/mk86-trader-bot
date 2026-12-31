@@ -1135,47 +1135,235 @@
     {
      "moneta": "BTC",
      "kierunek": "short",
-     "wejscie_czas": "03:20",
-     "wyjscie_czas": "03:35",
-     "wejscie": 50793.83984375,
-     "wyjscie": 50870.46875,
+     "wejscie_czas": "03:15",
+     "wyjscie_czas": "03:40",
+     "wejscie": 50708.76171875,
+     "wyjscie": 50992.449219,
      "powod": "przeciecie",
-     "wynik_proc": -0.351,
-     "wynik_usd": -3.51
+     "wynik_proc": -0.759,
+     "wynik_usd": -7.59
     },
     {
      "moneta": "XRP",
      "kierunek": "short",
-     "wejscie_czas": "03:25",
+     "wejscie_czas": "03:20",
      "wyjscie_czas": "03:40",
-     "wejscie": 0.7660999894142151,
+     "wejscie": 0.7663999795913696,
      "wyjscie": 0.7681,
      "powod": "przeciecie",
-     "wynik_proc": -0.461,
-     "wynik_usd": -4.61
+     "wynik_proc": -0.422,
+     "wynik_usd": -4.22
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "short",
+     "wejscie_czas": "04:00",
+     "wyjscie_czas": "04:05",
+     "wejscie": 61.119998931884766,
+     "wyjscie": 61.240002,
+     "powod": "przeciecie",
+     "wynik_proc": -0.396,
+     "wynik_usd": -3.96
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "kup",
+     "wejscie_czas": "04:05",
+     "wyjscie_czas": "04:25",
+     "wejscie": 61.2400016784668,
+     "wyjscie": 61.119999,
+     "powod": "przeciecie",
+     "wynik_proc": -0.396,
+     "wynik_usd": -3.96
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "short",
+     "wejscie_czas": "04:25",
+     "wyjscie_czas": "04:55",
+     "wejscie": 61.119998931884766,
+     "wyjscie": 61.369999,
+     "powod": "przeciecie",
+     "wynik_proc": -0.609,
+     "wynik_usd": -6.09
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "kup",
+     "wejscie_czas": "03:40",
+     "wyjscie_czas": "05:20",
+     "wejscie": 0.7681000232696533,
+     "wyjscie": 0.767,
+     "powod": "przeciecie",
+     "wynik_proc": -0.343,
+     "wynik_usd": -3.43
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "kup",
+     "wejscie_czas": "04:55",
+     "wyjscie_czas": "05:20",
+     "wejscie": 0.12958000600337982,
+     "wyjscie": 0.12912,
+     "powod": "przeciecie",
+     "wynik_proc": -0.555,
+     "wynik_usd": -5.55
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "kup",
+     "wejscie_czas": "04:55",
+     "wyjscie_czas": "05:30",
+     "wejscie": 61.369998931884766,
+     "wyjscie": 61.049999,
+     "powod": "przeciecie",
+     "wynik_proc": -0.721,
+     "wynik_usd": -7.21
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "short",
+     "wejscie_czas": "05:30",
+     "wyjscie_czas": "06:05",
+     "wejscie": 61.04999923706055,
+     "wyjscie": 61.299999,
+     "powod": "przeciecie",
+     "wynik_proc": -0.61,
+     "wynik_usd": -6.1
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "05:20",
+     "wyjscie_czas": "06:15",
+     "wejscie": 0.7670000195503235,
+     "wyjscie": 0.7679,
+     "powod": "przeciecie",
+     "wynik_proc": -0.317,
+     "wynik_usd": -3.17
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "kup",
+     "wejscie_czas": "06:15",
+     "wyjscie_czas": "06:20",
+     "wejscie": 0.7678999900817871,
+     "wyjscie": 0.7663,
+     "powod": "przeciecie",
+     "wynik_proc": -0.408,
+     "wynik_usd": -4.08
+    },
+    {
+     "moneta": "BTC",
+     "kierunek": "kup",
+     "wejscie_czas": "03:40",
+     "wyjscie_czas": "06:35",
+     "wejscie": 50992.44921875,
+     "wyjscie": 51160.011719,
+     "powod": "przeciecie",
+     "wynik_proc": 0.129,
+     "wynik_usd": 1.29
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "short",
+     "wejscie_czas": "05:20",
+     "wyjscie_czas": "06:40",
+     "wejscie": 0.12912000715732574,
+     "wyjscie": 0.12967,
+     "powod": "przeciecie",
+     "wynik_proc": -0.626,
+     "wynik_usd": -6.26
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "06:20",
+     "wyjscie_czas": "06:40",
+     "wejscie": 0.7663000226020813,
+     "wyjscie": 0.7681,
+     "powod": "przeciecie",
+     "wynik_proc": -0.435,
+     "wynik_usd": -4.35
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "kup",
+     "wejscie_czas": "06:40",
+     "wyjscie_czas": "06:50",
+     "wejscie": 0.7681000232696533,
+     "wyjscie": 0.7664,
+     "powod": "przeciecie",
+     "wynik_proc": -0.421,
+     "wynik_usd": -4.21
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "kup",
+     "wejscie_czas": "06:05",
+     "wyjscie_czas": "06:55",
+     "wejscie": 61.29999923706055,
+     "wyjscie": 61.080002,
+     "powod": "przeciecie",
+     "wynik_proc": -0.559,
+     "wynik_usd": -5.59
+    },
+    {
+     "moneta": "DOGE",
+     "kierunek": "kup",
+     "wejscie_czas": "05:55",
+     "wyjscie_czas": "07:05",
+     "wejscie": 0.0481100007891655,
+     "wyjscie": 0.04798,
+     "powod": "przeciecie",
+     "wynik_proc": -0.47,
+     "wynik_usd": -4.7
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "06:50",
+     "wyjscie_czas": "07:55",
+     "wejscie": 0.7663999795913696,
+     "wyjscie": 0.7664,
+     "powod": "przeciecie",
+     "wynik_proc": -0.2,
+     "wynik_usd": -2.0
+    },
+    {
+     "moneta": "ADA",
+     "kierunek": "kup",
+     "wejscie_czas": "06:40",
+     "wyjscie_czas": "08:20",
+     "wejscie": 0.12966999411582947,
+     "wyjscie": 0.12916,
+     "powod": "przeciecie",
+     "wynik_proc": -0.593,
+     "wynik_usd": -5.93
+    },
+    {
+     "moneta": "SOL",
+     "kierunek": "short",
+     "wejscie_czas": "06:55",
+     "wyjscie_czas": "10:45",
+     "wejscie": 61.08000183105469,
+     "wyjscie": 60.77,
+     "powod": "przeciecie",
+     "wynik_proc": 0.308,
+     "wynik_usd": 3.08
     }
    ],
-   "wynik_usd": -8.12,
-   "otwarte": {
-    "BTC": {
-     "kierunek": "kup",
-     "wejscie": 50870.46875,
-     "czas": "03:35"
-    },
-    "XRP": {
-     "kierunek": "kup",
-     "wejscie": 0.7681000232696533,
-     "czas": "03:40"
-    }
-   }
+   "wynik_usd": -84.03,
+   "otwarte": {}
   }
  },
  "wyslane": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
- "razem_usd": -226.1,
- "transakcji_razem": 102
+ "razem_usd": -302.01,
+ "transakcji_razem": 120
 }
