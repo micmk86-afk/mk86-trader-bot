@@ -1,0 +1,4 @@
+✅ <b>Test: bot działa</b> (31.12, sprawdzone ręcznie)
+Wszystkie automaty dziś przeszły bez błędów.
+Mało wiadomości, bo włączony jest <b>tryb spokojny</b>: bez pojedynczych sygnałów KUP/SPRZEDAJ, poranek tylko w poniedziałki, podsumowanie dnia tylko w piątki.
+Brak sygnału = <b>CZEKAJ</b>. Więcej wiadomości: wpisz /spokojnie. Stan bota: /status.
