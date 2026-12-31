@@ -448,16 +448,21 @@
      "powod": "przeciecie",
      "wynik_proc": -0.154,
      "wynik_usd": -1.54
+    },
+    {
+     "etf": "GLD",
+     "kierunek": "short",
+     "wejscie_czas": "14:25",
+     "wyjscie_czas": "15:45",
+     "wejscie": 327.45,
+     "wyjscie": 327.095,
+     "powod": "koniec sesji",
+     "wynik_proc": 0.048,
+     "wynik_usd": 0.48
     }
    ],
-   "otwarte": {
-    "GLD": {
-     "kierunek": "short",
-     "wejscie": 327.45001220703125,
-     "czas": "14:25"
-    }
-   },
-   "wynik_usd": -21.52
+   "otwarte": {},
+   "wynik_usd": -21.04
   }
  },
  "wyslane": [
@@ -465,6 +470,6 @@
   "2026-12-29",
   "2026-12-30"
  ],
- "razem_usd": -43.98,
- "transakcji_razem": 39
+ "razem_usd": -43.5,
+ "transakcji_razem": 40
 }
