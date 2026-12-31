@@ -369,23 +369,42 @@ def skrzynka():
     return bool(tekst)
 
 
-def wieczor(teraz=None):
-    """After 20:00 (Warsaw): if no workflow sent anything today, say so: quiet day, the bot works, what is tomorrow."""
+def rynki_dnia(pobierz=None):
+    """One line: today's move of S&P 500, bitcoin and gold (Yahoo), or '' when there is no data."""
+    import ochrona
+    pobierz = pobierz or (lambda sym: ochrona.yahoo(sym, "5d", "1d"))
+    L = []
+    for sym, nazwa in (("SPY", "S&P 500"), ("BTC-USD", "bitcoin"), ("GLD", "złoto")):
+        try:
+            z = [x for x in pobierz(sym)["indicators"]["quote"][0]["close"] if x]
+            L.append("%s %+.1f%%" % (nazwa, 100 * (z[-1] / z[-2] - 1)))
+        except Exception:
+            pass
+    return ", ".join(L)
+
+
+def wieczor(teraz=None, pobierz=None):
+    """Every evening after 20:00 (Warsaw), once: a short day card in the signal format, always with a decision.
+    Without a tested edge the decision is CZEKAJ, and there is no made-up probability (AI Analyzer rule: uncalibrated -> none)."""
     from zoneinfo import ZoneInfo
     import glob
     teraz = teraz or dt.datetime.now(ZoneInfo("Europe/Warsaw"))
     dzis = teraz.date().isoformat()
     if teraz.hour < 20 or (os.path.exists(WIECZOR) and open(WIECZOR).read().strip() == dzis):
         return False
-    # replies to the user's own commands (wyslane-komendy) do not make the day "not quiet"
     byly = any(open(f).read().strip() == dzis for f in glob.glob(os.path.join(HERE, "status", "wyslane-*.txt"))
                if not f.endswith("wyslane-komendy.txt"))
     os.makedirs(os.path.dirname(WIECZOR), exist_ok=True)
     open(WIECZOR, "w").write(dzis)
-    if byly:
-        return False
-    notify.send("🌙 <b>Dziś cisza</b>: nic ważnego się nie działo, bot działa ✅\nJutro: %s." % jutro_tekst(teraz.date()),
-                html=True)
+    rynki = rynki_dnia(pobierz)
+    notify.send("\n".join(x for x in (
+        "🌙 <b>Karta dnia %s</b>" % teraz.strftime("%d.%m"),
+        "📈 Rynki dziś: %s" % rynki if rynki else "",
+        "⏸ <b>Decyzja: CZEKAJ</b> – dziś żadna strategia nie ma sprawdzonej przewagi po kosztach.",
+        "🎯 Szansa: brak liczby – nie zgaduję procentów bez sprawdzenia na historii.",
+        "📨 %s" % ("Inne wiadomości bota poszły dziś osobno." if byly else "Dziś cisza: nic ważnego się nie działo."),
+        "✅ Bot działa. Jutro: %s." % jutro_tekst(teraz.date()),
+        "IKE: bez zmian, plan 25/35/40.") if x), html=True)
     return True
 
 

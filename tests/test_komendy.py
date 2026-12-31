@@ -108,14 +108,15 @@ komendy.WIECZOR = os.path.join(tempfile.mkdtemp(), "w.txt")
 _stary_here = komendy.HERE; komendy.HERE = tempfile.mkdtemp()
 out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
 assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 18, 0, tzinfo=_Z("Europe/Warsaw")))   # before 20:00: nothing
-assert komendy.wieczor(_dt.datetime(2027, 1, 7, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and "Dziś cisza" in out[-1]
+_f = lambda sym: {"indicators": {"quote": [{"close": [100.0, 101.0]}]}}
+assert komendy.wieczor(_dt.datetime(2027, 1, 7, 20, 5, tzinfo=_Z("Europe/Warsaw")), _f) and "Dziś cisza" in out[-1] and "CZEKAJ" in out[-1] and "S&P 500 +1.0%" in out[-1], out[-1]
 assert "piątkowe" in out[-1]   # 8.01.2027 is a Friday
 assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 21, 0, tzinfo=_Z("Europe/Warsaw")))   # once a day
 os.makedirs(os.path.join(komendy.HERE, "status"))
 open(os.path.join(komendy.HERE, "status", "wyslane-x.txt"), "w").write("2027-01-08")
 open(os.path.join(komendy.HERE, "status", "wyslane-komendy.txt"), "w").write("2027-01-09")
-out.clear(); assert komendy.wieczor(_dt.datetime(2027, 1, 9, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and out   # only replies to commands: still sent
-out.clear(); assert not komendy.wieczor(_dt.datetime(2027, 1, 8, 20, 5, tzinfo=_Z("Europe/Warsaw"))) and not out   # a message went out: silent
+out.clear(); assert komendy.wieczor(_dt.datetime(2027, 1, 9, 20, 5, tzinfo=_Z("Europe/Warsaw")), _f) and "Dziś cisza" in out[-1]   # only replies to commands
+out.clear(); assert komendy.wieczor(_dt.datetime(2027, 1, 8, 20, 5, tzinfo=_Z("Europe/Warsaw")), _f) and "osobno" in out[-1]   # other messages went out: card still comes
 komendy.SKRZYNKA = os.path.join(komendy.HERE, "status", "do_wyslania.txt")
 assert not komendy.skrzynka()
 open(komendy.SKRZYNKA, "w").write("<b>Podsumowanie</b> test")
