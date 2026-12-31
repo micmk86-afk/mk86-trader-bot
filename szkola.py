@@ -63,6 +63,23 @@ LEKCJE = [
      "Przy inflacji 4% rocznie 10 000 zł po 10 latach kupi tyle, co dziś ok. 6 760 zł."),
     ("Prognoza a pewność", "Nikt nie zna przyszłości. Uczciwa prognoza to szansa w %, a nie „na pewno wzrośnie”.",
      "Nasz model prognoz: 0 z 30 par rynek/okres z przewagą po korekcie – najbliżej EUR/PLN na 1 dzień."),
+    # Lessons from books (Bogle, Housel, Iwuć) checked against our own tests
+    ("Bogle: kup cały rynek", "„Nie szukaj igły w stogu siana – kup cały stóg”. Fundusz indeksowy ma cały rynek, więc nie musisz zgadywać zwycięzców.",
+     "W naszych testach ponad 40 strategii wyboru spółek i momentów nie pobiło zwykłego trzymania szerokiego ETF-u po kosztach."),
+    ("Bogle: koszty są pewne", "Zysk rynku jest niepewny, koszty są pewne. Każdy procent opłat co roku odbiera część procentu składanego.",
+     "Koszt 1,73% za transakcję: kupno na dzień traciło średnio −1,7%, na rok zarabiało (test horyzontów 31.12)."),
+    ("Housel: czas to składnik", "Procent składany potrzebuje lat i tego, żeby nie wyjść w złym momencie.",
+     "S&P 500: szansa na plus po dniu 54%, po roku 82%, po 5 latach 85% (test krachu K4)."),
+    ("Housel: margines błędu", "Plan ma przetrwać rzeczy, których się nie spodziewasz. Margines bezpieczeństwa jest ważniejszy niż maksymalny zysk.",
+     "Plan IKE ma 75% w obligacjach i gotówce, żeby spadek całości nie przekroczył ok. 10%."),
+    ("Housel: wystarczająco", "Największe straty biorą się z chęci „więcej”. Wiedz, ile ci wystarczy, i nie ryzykuj tego, co już masz.",
+     "Dźwignia CFD i opcje w naszym laboratorium: średnio −0,1% i −3,8% na transakcję po kosztach."),
+    ("Iwuć: najpierw poduszka", "Forteca finansowa zaczyna się od rezerwy na 3–6 miesięcy wydatków, a dopiero potem inwestycje.",
+     "Komenda /poduszka 3000 9000 liczy, na ile miesięcy starczy twoja rezerwa."),
+    ("Iwuć: IKE i IKZE to tarcza", "Konta IKE i IKZE chronią zysk przed podatkiem Belki (19%) – przy długim oszczędzaniu to duża różnica.",
+     "Dlatego plan 500 zł miesięcznie jest w IKE w XTB, a nie na zwykłym rachunku."),
+    ("Horyzont a koszty", "Im krócej trzymasz, tym większą część ruchu zjadają koszty. Godzina i dzień prawie zawsze przegrywają.",
+     "Test 31.12: na plus po kosztach 0–8% transakcji godzinnych i dziennych na SPY, QQQ i złocie."),
 ]
 
 
