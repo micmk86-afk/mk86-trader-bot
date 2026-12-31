@@ -1129,6 +1129,45 @@
    ],
    "wynik_usd": -109.85,
    "otwarte": {}
+  },
+  "2026-12-31": {
+   "transakcje": [
+    {
+     "moneta": "BTC",
+     "kierunek": "short",
+     "wejscie_czas": "03:20",
+     "wyjscie_czas": "03:35",
+     "wejscie": 50793.83984375,
+     "wyjscie": 50870.46875,
+     "powod": "przeciecie",
+     "wynik_proc": -0.351,
+     "wynik_usd": -3.51
+    },
+    {
+     "moneta": "XRP",
+     "kierunek": "short",
+     "wejscie_czas": "03:25",
+     "wyjscie_czas": "03:40",
+     "wejscie": 0.7660999894142151,
+     "wyjscie": 0.7681,
+     "powod": "przeciecie",
+     "wynik_proc": -0.461,
+     "wynik_usd": -4.61
+    }
+   ],
+   "wynik_usd": -8.12,
+   "otwarte": {
+    "BTC": {
+     "kierunek": "kup",
+     "wejscie": 50870.46875,
+     "czas": "03:35"
+    },
+    "XRP": {
+     "kierunek": "kup",
+     "wejscie": 0.7681000232696533,
+     "czas": "03:40"
+    }
+   }
   }
  },
  "wyslane": [
@@ -1137,6 +1176,6 @@
   "2026-12-28",
   "2026-12-29"
  ],
- "razem_usd": -217.98,
- "transakcji_razem": 100
+ "razem_usd": -226.1,
+ "transakcji_razem": 102
 }
