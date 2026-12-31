@@ -2567,5 +2567,327 @@
    "st_bull_pct": 67,
    "mood": "pozytywny"
   }
+ },
+ "2026-12-31": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 9,
+   "top_news": [
+    "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
+    "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+    "These 2 ETFs Offer Very Different Ways to Play Apple in 2027"
+   ],
+   "st_bull": 5,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 19,
+   "news_score": 5,
+   "top_news": [
+    "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+    "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+    "Dan Ives Sees Up to 51% Upside in Microsoft From Here"
+   ],
+   "st_bull": 5,
+   "st_bear": 2,
+   "st_posts": 29,
+   "st_bull_pct": 71,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 18,
+   "top_news": [
+    "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+    "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+    "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher."
+   ],
+   "st_bull": 7,
+   "st_bear": 10,
+   "st_posts": 30,
+   "st_bull_pct": 41,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 15,
+   "top_news": [
+    "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+    "Amazon Is Sitting on a $297 Billion Anthropic Jackpot",
+    "Why Should Amazon Stock Holders Watch This Number?"
+   ],
+   "st_bull": 7,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 64,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 19,
+   "news_score": 1,
+   "top_news": [
+    "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+    "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
+    "Claude \u201cFeels Pretty Clunky\u201d Next to Meta\u2019s Muse, per SaaStr\u2019s Jason Lemkin. That\u2019s Great News for Meta"
+   ],
+   "st_bull": 2,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 29,
+   "mood": "neutralny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 7,
+   "top_news": [
+    "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+    "Why the NSA's public warning on encryption is so out of the ordinary",
+    "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days\u2019 Notice"
+   ],
+   "st_bull": 5,
+   "st_bear": 8,
+   "st_posts": 30,
+   "st_bull_pct": 38,
+   "mood": "neutralny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 18,
+   "news_score": -8,
+   "top_news": [
+    "Musk: \u201cSolid State Transformers Are the Future.\u201d Tesla\u2019s Powercore Wants a Piece of the AI Data Center Build",
+    "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+    "Top EV and AV Bets to Turbocharge Your Portfolio in 2027"
+   ],
+   "st_bull": 4,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 40,
+   "mood": "negatywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 5,
+   "top_news": [
+    "\u2018AMD Venice Will Blow the Rest of the Market Out of the Water,\u2019 Says SemiAnalysis\u2019 Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
+    "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+    "Is AMD Worth 12 Times Hewlett Packard Enterprise?"
+   ],
+   "st_bull": 9,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 82,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 9,
+   "news_score": 10,
+   "top_news": [
+    "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble",
+    "Michael Burry Warns Netflix Despite Record 36 Million NFL Viewers",
+    "Netflix Stock Fell A Third, Its Business Did Not"
+   ],
+   "st_bull": 3,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 43,
+   "mood": "pozytywny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 19,
+   "news_score": 12,
+   "top_news": [
+    "3 AI Stocks That Could Double by 2028",
+    "Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy?",
+    "One Mystery Customer Accounts for 68% of What Broadcom Is Owed"
+   ],
+   "st_bull": 14,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 20,
+   "news_score": 20,
+   "top_news": [
+    "Visa Or JPMorgan Stock: Which Should You Buy?",
+    "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027?",
+    "Should JPMorgan Diversified Return U.S. Mid Cap Equity ETF (JPME) Be on Your Investing Radar?"
+   ],
+   "st_bull": 5,
+   "st_bear": 4,
+   "st_posts": 30,
+   "st_bull_pct": 56,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 7,
+   "news_score": 11,
+   "top_news": [
+    "How Exxon and Chevron Could Rewrite Iraq\u2019s Oil Future",
+    "Exxon Mobil\u2019s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest",
+    "ExxonMobil Holdings (XOM) Approves Final Investment Decision For Papua LNG"
+   ],
+   "st_bull": 7,
+   "st_bear": 11,
+   "st_posts": 30,
+   "st_bull_pct": 39,
+   "mood": "neutralny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 10,
+   "news_score": 7,
+   "top_news": [
+    "Costco to Pay $15M in Class Action Labor Settlement",
+    "Costco Got A $489 Million Refund. Who Keeps It?",
+    "New Year\u2019s Day 2027: What\u2019s open & what\u2019s closed?"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 11,
+   "news_score": 4,
+   "top_news": [
+    "This New Year, Lilly introduces new Zepbound (tirzepatide) savings offer to support healthy weight resolutions",
+    "Could Viking Therapeutics Be the Next Eli Lilly? Here's What Has to Go Right in 2027.",
+    "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 4,
+   "news_score": 10,
+   "top_news": [
+    "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
+    "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
+    "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?"
+   ],
+   "st_bull": 6,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 67,
+   "mood": "pozytywny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 4,
+   "news_score": 2,
+   "top_news": [
+    "Boeing vs Airbus: valuation risks and 2027 outlook compared",
+    "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap?",
+    "3 Defense Stocks Investors Are Watching As Taiwan Strait Risks Rise"
+   ],
+   "st_bull": 8,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "pozytywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 5,
+   "news_score": 6,
+   "top_news": [
+    "Walt Disney Has Modest Upside Left After Its Run",
+    "Wolfe Research Names Its Top Stock Buyback Candidates for 2027. These Are the Top Picks.",
+    "Netflix Stock Fell A Third, Its Business Did Not"
+   ],
+   "st_bull": 15,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 17,
+   "news_score": -6,
+   "top_news": [
+    "Server Supply, Not PCs, Could Lift Intel Stock",
+    "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
+    "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?"
+   ],
+   "st_bull": 7,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "neutralny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 19,
+   "news_score": 17,
+   "top_news": [
+    "Palantir stock hits record high as its biggest Pentagon contract surges",
+    "CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple\u2014One Stock Is About to Get Re-Rated",
+    "Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?"
+   ],
+   "st_bull": 8,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 62,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2026-12-31 14:53 UTC",
+   "news_count": 16,
+   "news_score": -5,
+   "top_news": [
+    "How Much More Could You Lose In Coinbase Stock?",
+    "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
+    "Coinbase CEO Sees Bitcoin At $400,000 By 2030 \u2014 Now His Own Strategist Warns The Rally Could Take Years"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "neutralny"
+  }
  }
 }
