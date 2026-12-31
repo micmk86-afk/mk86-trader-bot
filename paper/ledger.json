@@ -1,35 +1,6 @@
 {
  "orb": {
-  "open": {
-   "NFLX": {
-    "symbol": "NFLX",
-    "date": "2026-12-31",
-    "time": "15:10",
-    "entry": 62.26499938964844,
-    "stop": 62.02,
-    "target": 62.75,
-    "shares": 80,
-    "bar": 67,
-    "bar_ts": "2026-12-31T15:05:00-05:00",
-    "mood": "pozytywny",
-    "st_bull": 12,
-    "st_bear": 2,
-    "news_score": 12,
-    "macro": [],
-    "cena_sygnal": 62.29,
-    "kontekst": {
-     "vix": 18.11,
-     "spx_nad_20": true,
-     "spx_nad_50": false,
-     "spx_nad_200": false,
-     "spx_1d": -0.93,
-     "szerokosc_20": 0.27,
-     "rentownosc_10l": 5.2
-    },
-    "branza": "Communication Services",
-    "name": "Netflix, Inc."
-   }
-  },
+  "open": {},
   "closed": [
    {
     "symbol": "META",
@@ -1998,6 +1969,40 @@
     "usd": -6.8799999999999955,
     "usdpln": 4.1902,
     "usdpln_nbp": 4.1538
+   },
+   {
+    "symbol": "NFLX",
+    "date": "2026-12-31",
+    "time": "15:10",
+    "entry": 62.26499938964844,
+    "stop": 62.02,
+    "target": 62.75,
+    "shares": 80,
+    "bar": 67,
+    "bar_ts": "2026-12-31T15:05:00-05:00",
+    "mood": "pozytywny",
+    "st_bull": 12,
+    "st_bear": 2,
+    "news_score": 12,
+    "macro": [],
+    "cena_sygnal": 62.29,
+    "kontekst": {
+     "vix": 18.11,
+     "spx_nad_20": true,
+     "spx_nad_50": false,
+     "spx_nad_200": false,
+     "spx_1d": -0.93,
+     "szerokosc_20": 0.27,
+     "rentownosc_10l": 5.2
+    },
+    "branza": "Communication Services",
+    "name": "Netflix, Inc.",
+    "exit": 62.310001373291016,
+    "why": "zamkni\u0119cie przed ko\u0144cem sesji",
+    "R": 0.183682023482403,
+    "usd": 3.60015869140625,
+    "usdpln": 4.2072,
+    "usdpln_nbp": 4.1821
    }
   ],
   "done": {
