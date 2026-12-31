@@ -915,5 +915,13 @@
   "wynik": "nie (t 1,34, niestabilne między połowami)",
   "plik": "testy4/WYNIKI.md",
   "wniosek": "Brak użytecznego dryfu po dacie raportu do SEC."
+ },
+ {
+  "data": "2026-12-31",
+  "co": "Horyzonty: kupno na 1 h/dzień/weekend/miesiąc/rok (5 rynków, koszt 1,73%) i KO/Nestle/Nike w dni spadku Nasdaq",
+  "prob": 28,
+  "wynik": "tylko QQQ 1 rok (zwykłe trzymanie); krótkie horyzonty i ochrona – nie",
+  "plik": "horyzonty/WYNIKI.md",
+  "wniosek": "Krótkie trzymanie przegrywa z kosztami prawie zawsze; spółki defensywne tylko łagodzą spadki."
  }
 ]

@@ -1,0 +1,245 @@
+{
+ "h1": {
+  "SPY": {
+   "1 godzina": {
+    "n": 5085,
+    "srednio_proc": -1.72,
+    "na_plus_proc": 0,
+    "t": -327.58,
+    "dziala": false
+   },
+   "1 dzień": {
+    "n": 5029,
+    "srednio_proc": -1.69,
+    "na_plus_proc": 5,
+    "t": -96.94,
+    "dziala": false
+   },
+   "weekend": {
+    "n": 908,
+    "srednio_proc": -1.68,
+    "na_plus_proc": 4,
+    "t": -36.31,
+    "dziala": false
+   },
+   "1 miesiąc": {
+    "n": 239,
+    "srednio_proc": -0.96,
+    "na_plus_proc": 49,
+    "t": -3.16,
+    "dziala": false
+   },
+   "1 rok": {
+    "n": 19,
+    "srednio_proc": 8.33,
+    "na_plus_proc": 74,
+    "t": 2.24,
+    "dziala": false
+   }
+  },
+  "QQQ": {
+   "1 godzina": {
+    "n": 5085,
+    "srednio_proc": -1.72,
+    "na_plus_proc": 1,
+    "t": -240.16,
+    "dziala": false
+   },
+   "1 dzień": {
+    "n": 5029,
+    "srednio_proc": -1.67,
+    "na_plus_proc": 8,
+    "t": -83.78,
+    "dziala": false
+   },
+   "weekend": {
+    "n": 908,
+    "srednio_proc": -1.66,
+    "na_plus_proc": 7,
+    "t": -33.29,
+    "dziala": false
+   },
+   "1 miesiąc": {
+    "n": 239,
+    "srednio_proc": -0.45,
+    "na_plus_proc": 51,
+    "t": -1.26,
+    "dziala": false
+   },
+   "1 rok": {
+    "n": 19,
+    "srednio_proc": 15.94,
+    "na_plus_proc": 84,
+    "t": 2.97,
+    "dziala": true
+   }
+  },
+  "GLD": {
+   "1 godzina": {
+    "n": 5076,
+    "srednio_proc": -1.72,
+    "na_plus_proc": 1,
+    "t": -229.37,
+    "dziala": false
+   },
+   "1 dzień": {
+    "n": 5029,
+    "srednio_proc": -1.69,
+    "na_plus_proc": 6,
+    "t": -103.9,
+    "dziala": false
+   },
+   "weekend": {
+    "n": 908,
+    "srednio_proc": -1.73,
+    "na_plus_proc": 6,
+    "t": -45.84,
+    "dziala": false
+   },
+   "1 miesiąc": {
+    "n": 239,
+    "srednio_proc": -0.9,
+    "na_plus_proc": 41,
+    "t": -2.89,
+    "dziala": false
+   },
+   "1 rok": {
+    "n": 19,
+    "srednio_proc": 10.76,
+    "na_plus_proc": 68,
+    "t": 2.17,
+    "dziala": false
+   }
+  },
+  "BTC-USD": {
+   "1 godzina": {
+    "n": 17473,
+    "srednio_proc": -1.73,
+    "na_plus_proc": 1,
+    "t": -465.62,
+    "dziala": false
+   },
+   "1 dzień": {
+    "n": 4488,
+    "srednio_proc": -1.56,
+    "na_plus_proc": 23,
+    "t": -30.35,
+    "dziala": false
+   },
+   "weekend": {
+    "n": 641,
+    "srednio_proc": -1.02,
+    "na_plus_proc": 35,
+    "t": -5.04,
+    "dziala": false
+   },
+   "1 miesiąc": {
+    "n": 149,
+    "srednio_proc": 3.66,
+    "na_plus_proc": 49,
+    "t": 2.0,
+    "dziala": false
+   },
+   "1 rok": {
+    "n": 12,
+    "srednio_proc": 103.42,
+    "na_plus_proc": 75,
+    "t": 2.16,
+    "dziala": false
+   }
+  },
+  "EURUSD=X": {
+   "1 godzina": {
+    "n": 17235,
+    "srednio_proc": -1.73,
+    "na_plus_proc": 0,
+    "t": -2610.09,
+    "dziala": false
+   },
+   "1 dzień": {
+    "n": 5185,
+    "srednio_proc": -1.73,
+    "na_plus_proc": 1,
+    "t": -177.34,
+    "dziala": false
+   },
+   "weekend": {
+    "n": 411,
+    "srednio_proc": -1.76,
+    "na_plus_proc": 1,
+    "t": -32.3,
+    "dziala": false
+   },
+   "1 miesiąc": {
+    "n": 246,
+    "srednio_proc": -1.77,
+    "na_plus_proc": 20,
+    "t": -10.0,
+    "dziala": false
+   },
+   "1 rok": {
+    "n": 20,
+    "srednio_proc": -2.19,
+    "na_plus_proc": 35,
+    "t": -1.46,
+    "dziala": false
+   }
+  }
+ },
+ "h2": {
+  "dni_spadku_qqq": 236,
+  "KO": {
+   "w_dni_spadku_proc": -0.87,
+   "beta": 0.3,
+   "chroni": false,
+   "od_2023_proc": 49
+  },
+  "NSRGY": {
+   "w_dni_spadku_proc": -0.76,
+   "beta": 0.29,
+   "chroni": false,
+   "od_2023_proc": -15
+  },
+  "NKE": {
+   "w_dni_spadku_proc": -2.21,
+   "beta": 0.72,
+   "chroni": false,
+   "od_2023_proc": -73
+  },
+  "NVDA": {
+   "w_dni_spadku_proc": -4.91,
+   "beta": 1.58,
+   "chroni": false,
+   "od_2023_proc": 855
+  },
+  "okresy": {
+   "2020 (covid)": {
+    "od": "2020-02-19",
+    "do": "2020-03-16",
+    "QQQ": -28.6,
+    "NVDA": -37.6,
+    "KO": -24.3,
+    "NSRGY": -16.9,
+    "NKE": -34.8
+   },
+   "2022 (stopy)": {
+    "od": "2021-11-19",
+    "do": "2022-12-28",
+    "QQQ": -35.6,
+    "NVDA": -57.4,
+    "KO": 15.3,
+    "NSRGY": -12.3,
+    "NKE": -34.3
+   },
+   "największy spadek po 2023": {
+    "od": "2025-02-19",
+    "do": "2025-04-08",
+    "QQQ": -22.9,
+    "NVDA": -30.8,
+    "KO": -2.4,
+    "NSRGY": 7.4,
+    "NKE": -30.6
+   }
+  }
+ }
+}
