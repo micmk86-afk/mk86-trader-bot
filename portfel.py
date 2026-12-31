@@ -11,7 +11,7 @@ import datetime as dt, json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 PLIK = os.path.join(HERE, "status", "portfel_niby.json")
 START = 10000.0
-KOSZT = 0.005 + 0.001      # jedna strona: przewalutowanie XTB 0,5% + spread około 0,1%
+KOSZT = __import__("koszty").STRONA_AKCJE_USD   # jedna strona: przewalutowanie XTB 0,5% + spread ok. 0,1% (koszty.py)
 
 
 def cena(sym):

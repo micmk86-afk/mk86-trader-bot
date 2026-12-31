@@ -374,7 +374,7 @@ def skrzynka():
 
 KARTY = os.path.join(HERE, "status", "karty.json")      # journal of evening cards (decision + S&P 500 close)
 P5 = os.path.join(HERE, "status", "p5_niby.json")        # P5 volatility target, paper only, monthly
-KOSZT_TR = 0.0173                                         # round trip at XTB, as in the lab
+KOSZT_TR = __import__("koszty").RUNDA_CFD_USD           # round trip at XTB (koszty.py), as in the lab
 
 
 def _wykres(pobierz, sym, rng="5d"):
@@ -432,7 +432,12 @@ def p5_miesiac(dzis, pobierz=None):
     mies = dzis.strftime("%Y-%m")
     if st.get("miesiac") == mies:
         return ""
-    z = _zamkniecia(pobierz, "SPY", "3mo")
+    import dane_kontrola
+    wyk = _wykres(pobierz, "SPY", "3mo")
+    problemy = dane_kontrola.z_wykresu(wyk, "etf")
+    if problemy:   # wrong data must not move the paper result; the month is retried on the next card
+        return "🧪 P5 na niby: pominięte w tym miesiącu – błędne dane S&P 500 (%s)." % problemy[0]
+    z = [x for x in wyk["indicators"]["quote"][0]["close"] if x]
     r = [b / a - 1 for a, b in zip(z[-21:], z[-20:])]
     zm = (sum((x - sum(r) / len(r)) ** 2 for x in r) / (len(r) - 1)) ** 0.5 * 252 ** 0.5
     udzial = min(1.0, 0.15 / zm) if zm else 1.0

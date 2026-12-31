@@ -1,9 +1,9 @@
 """Holding-horizon test (H1) and defensive stocks on AI selloff days (H2). Rules: REGULA.md. Not investment advice."""
 import datetime as dt, json, math, os, statistics as st, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-import ochrona
+import ochrona, koszty
 
-KOSZT = 0.0173
+KOSZT = koszty.RUNDA_CFD_USD   # 1.73%, the same as when the test was run
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 

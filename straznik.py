@@ -96,8 +96,29 @@ def dziwne_swiece(prog=0.4):
     return out
 
 
+# 31.12.2026: prices of what the bot uses live (IKE ETFs, card of the day, P5, krypto24) – one-day jumps, gaps, staleness
+CENY_NA_ZYWO = [("VWCE.DE", "etf"), ("ETFBTBSP.WA", "etf"), ("ETFBCASH.WA", "etf"), ("SPY", "etf"), ("QQQ", "etf"),
+                ("GLD", "etf"), ("BTC-USD", "krypto"), ("USDPLN=X", "waluta"), ("EURPLN=X", "waluta")]
+
+
+def ceny_na_zywo(pobierz=None):
+    """[(symbol, problems)] for the live symbols; problems [] = fine."""
+    import dane_kontrola, ochrona
+    pobierz = pobierz or (lambda s: ochrona.yahoo(s, "1y", "1d"))
+    out = []
+    for sym, rodzaj in CENY_NA_ZYWO:
+        try:
+            out.append((sym, dane_kontrola.z_wykresu(pobierz(sym), rodzaj)))
+        except Exception as e:
+            out.append((sym, ["brak danych (%s)" % type(e).__name__]))
+    return out
+
+
 def main():
     bledy = 0
+    for sym, problemy in ceny_na_zywo():
+        bledy += bool(problemy)
+        print("%s %-32s %s" % ("BŁĄD" if problemy else "OK ", "ceny " + sym, "; ".join(problemy) or "bez skoków, dziur i opóźnień"))
     dz = dziwne_swiece()
     print("%s %-32s %s" % ("INFO", "dziwne świece > 40% dziennie", ", ".join(dz[:10]) if dz else "brak"))
     for nazwa, f, typ, lat in sprawdzenia():

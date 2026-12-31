@@ -34,7 +34,7 @@ RYNKI = {
 KOSZTY = {"krypto": (0.001, 0.0015), "akcje USA": (0.0005, 0.0005), "ETF USA": (0.0005, 0.0003),
           "ETF Europa": (0.001, 0.0005), "GPW": (0.002, 0.001)}
 FIN_DZIEN = 0.00025
-KOSZT_WALUTY = 0.005        # XTB currency conversion per side, buying USD/EUR instruments from a PLN account (since 26.12.2026)
+KOSZT_WALUTY = __import__("koszty").PRZEWALUTOWANIE   # XTB currency conversion per side, PLN account (koszty.py)
 KOSZT_OPCJI = 0.04          # round trip, share of the premium
 NOMINAL = 1000.0
 
