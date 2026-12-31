@@ -354,6 +354,25 @@ def grupuj(rek, klucz):
     return out
 
 
+def wylaczenia(rek, n=30, prog=-2.0):
+    """Retirement rule (lab/REGULA.md): after the first n trades of an idea x instrument pair, a mean below 0 with t < prog
+    retires the pair; its later trades are marked po_wylaczeniu. Returns (active trades, {pair: date of retirement})."""
+    pary = {}
+    for r in sorted(rek, key=lambda r: r["od"]):
+        pary.setdefault((r["pomysl"], r["typ"]), []).append(r)
+    wyl, aktywne = {}, []
+    for k, xs in pary.items():
+        pierwsze = [x["wynik_proc"] for x in xs[:n]]
+        if len(pierwsze) == n and st.stdev(pierwsze) > 0:
+            t = st.fmean(pierwsze) / (st.stdev(pierwsze) / math.sqrt(n))
+            if st.fmean(pierwsze) < 0 and t < prog:
+                wyl["%s | %s" % k] = xs[n - 1]["od"]
+                for x in xs[n:]:
+                    x["po_wylaczeniu"] = True
+        aktywne += [x for x in xs if not x.get("po_wylaczeniu")]
+    return aktywne, wyl
+
+
 def ocena_pomyslow(rek):
     """Helped / hurt: an idea helped where its average after costs is above zero with t > 2; hurt where below with t < -2."""
     po = grupuj(rek, lambda r: (r["pomysl"], r["typ"]))
@@ -399,6 +418,9 @@ def tabela(tytul, g, nazwa_klucza):
 
 
 def raport(rek, dl, tytul):
+    wszystkie = rek
+    rek, wyl = wylaczenia(rek) if rek else ([], {})
+    po = [r for r in wszystkie if r.get("po_wylaczeniu")]
     werdykt, _ = ocena_pomyslow(rek) if rek else ({}, {})
     zysk = sum(r["wynik"] > 0 for r in rek)
     lin = ["# " + tytul, "",
@@ -407,6 +429,11 @@ def raport(rek, dl, tytul):
            "„Pewność zysku” = przybliżona szansa, że pomysł naprawdę zarabia po kosztach (z t). Przy wielu pomysłach kilka wygląda pewnie przypadkiem.", "",
            "**Transakcji zamkniętych: %d, na zysk: %d, na stratę: %d; pozycji, które były na minusie i zamknęły się na plusie: %d.**"
            % (len(rek), zysk, len(rek) - zysk, sum(r["strata_w_zysk"] for r in rek)), ""]
+    if wyl:
+        lin += ["**Wyłączone pomysły** (zasada: po 30 transakcjach średnio < 0 i t < −2; ich dalsze transakcje poniżej osobno, poza głównymi tabelami): "
+                + ", ".join("%s (od %s)" % (k, v[:10]) for k, v in sorted(wyl.items())), ""]
+        if po:
+            lin += [tabela("Wyłączone – co by było dalej", grupuj(po, lambda r: "%s | %s" % (r["pomysl"], r["typ"])), "pomysł | typ"), ""]
     if rek:
         lin += [tabela("Pomysły", grupuj(rek, lambda r: r["pomysl"]), "pomysł"), "",
                 tabela("Rodzaj instrumentu", grupuj(rek, lambda r: r["typ"]), "typ"), "",

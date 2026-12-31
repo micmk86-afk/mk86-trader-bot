@@ -39,3 +39,9 @@ odświeżane co 15 minut), na koniec lab/PODSUMOWANIE.md 29.01.2027. Pomysł „
    Od tej chwili wyniki „kupna” na rynkach zagranicznych są niższe o ok. 1 pkt na transakcję – to realny koszt, nie pogorszenie pomysłu.
 3. **Odczyt wykresów z zapisem prognoz** (odczyt_wykresow.py, raz dziennie): dla 8 rynków stan wykresu i historyczna szansa „wyżej za rok” w podobnym stanie;
    każda prognoza zapisana z datą w lab/wykresy_prognozy.json i oceniana po roku (trafność i wynik Briera wobec samej szansy bazowej).
+
+## Zasada wyłączania (26.12.2026, zapisana przed wdrożeniem)
+Dla każdej pary pomysł × rodzaj instrumentu (np. „H1 przecięcie średnich | opcja”) liczę transakcje w kolejności czasu. Po 30. transakcji:
+jeśli średni wynik tych 30 po kosztach < 0 i t < −2, para zostaje **wyłączona**: jej kolejne transakcje nadal są zapisywane, ale nie wchodzą
+do głównych tabel (tabela „Wyłączone” pokazuje je osobno, żeby było widać, czy wyłączenie było słuszne). Zasada działa tylko w jedną stronę
+(nie włączamy z powrotem) i nie zmienia bota – to porządek w raporcie.
