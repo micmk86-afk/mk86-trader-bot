@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OFFSET = os.path.join(HERE, "status", "telegram-offset.txt")
 POMOC = ("<b>Komendy bota</b>\n/stan – papierowy ORB: podsumowanie\n/wynik – statystyki i wynik po kosztach\n"
          "/szanse – rachunek prawdopodobieństwa bota\n/rynki – rynki świata teraz\n/dziennik – plik CSV z transakcjami (Excel)\n"
-         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/ikze – co dałoby IKZE (zwrot podatku) i haczyk\n/poduszka 3000 9000 – czy masz zapas poza IKE\n/spokojnie – mniej wiadomości (domyślnie włączone)\n/pierwsza – ściąga do pierwszej wpłaty krok po kroku\n/test – jak plan wypadłby w latach 2008–2026\n/szansa – szansa na zysk zależnie od czasu i sygnały dziś\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/straty – co naprawdę chroni pieniądze (wnioski z testów)\n/wykresy – odczyt wykresów 8 rynków i uczciwa szansa „wyżej za rok”\n/zgadnij – ćwiczenie: wykres bez końcówki, Ty zgadujesz (/gora, /dol)\n/oszustwo link lub opis – czy „bot” wygląda na naciąganie\n/szkola – lekcja dnia (pojęcie z giełdy z przykładem); /szkola 7 – wybrana\n/quiz – gra: pytanie o pojęcie z giełdy (/a /b /c /d)\n/plan – gra: stop i cel na prawdziwym wykresie z przeszłości (/a /b /c)\n/sprawdz NVDA – karta ryzyka przed zakupem\n/pozycja NVDA 100 – obserwuj pozycję (próg zera; tylko informacja)\n/kup NVDA 1000 – portfel na niby (/sprzedaj NVDA, /portfolio)\n/live – gra na żywo: wykres z ostatnich godzin, typ /wyzej albo /nizej za godzinę (bez pieniędzy)\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/xtb VWCE 0,16 … – porównaj stan z kontem XTB\n/etf – ranking tanich ETF-ów na świat\n/przerwa 3 – co kosztuje przerwa we wpłatach\n/emerytura 1986 – IKE do 60. urodzin\n\n<b>Handel i dyscyplina</b>\n/przed – lista przed transakcją\n/transakcja AAPL -1 kliknąłem – dziennik (w R)\n/dyscyplina – ocena tygodnia\n/dzwignia 5 – co robi dźwignia\n/koszty – ile XTB bierze za trzymanie CFD przez noc\n/seria – normalna seria strat\n/emocje – ile kosztuje panika\n/status – czy bot działa\n/kopia – prywatna kopia stanu IKE na ten czat\n/slepe – co już nie działa (ślepe uliczki)\n/pomysl … – dopisz pomysł do testu\n/urlop 14 – tylko ważne wiadomości przez 14 dni\n/menu – przyciski\n/pomoc – ta lista\n\n"
+         "/ike – portfel IKE/IKZE\n/toppicks – rekomendacje biur kontra WIG\n/dywidendy – kalendarz dywidend spółek z GPW\n/nastroje – komentarze StockTwits a kurs\n/katalizatory – decyzje banków centralnych w 30 dni\n/wiedza – jeden test i wniosek z rejestru\n/podzial 20 80 – symulacja dowolnego podziału IKE\n/cisza – mniej wiadomości (włącz/wyłącz)\n/cel 40000 – ile wpłacać, żeby dojść do celu\n/ikze – co dałoby IKZE (zwrot podatku) i haczyk\n/poduszka 3000 9000 – czy masz zapas poza IKE\n/spokojnie – mniej wiadomości (domyślnie włączone)\n/pierwsza – ściąga do pierwszej wpłaty krok po kroku\n/test – jak plan wypadłby w latach 2008–2026\n/szansa – szansa na zysk zależnie od czasu i sygnały dziś\n/kupione – potwierdź zakup (albo kwoty, np. VWCE 120@755,10)\n/kwota 300 – jednorazowo inna wpłata\n/historia – wpłaty i wartość do Excela\n/kryzys – Twój plan na spadki\n/straty – co naprawdę chroni pieniądze (wnioski z testów)\n/wykresy – odczyt wykresów 8 rynków i uczciwa szansa „wyżej za rok”\n/zgadnij – ćwiczenie: wykres bez końcówki, Ty zgadujesz (/gora, /dol)\n/oszustwo link lub opis – czy „bot” wygląda na naciąganie\n/szkola – lekcja dnia (pojęcie z giełdy z przykładem); /szkola 7 – wybrana\n/quiz – gra: pytanie o pojęcie z giełdy (/a /b /c /d)\n/plan – gra: stop i cel na prawdziwym wykresie z przeszłości (/a /b /c)\n/sprawdz NVDA – karta ryzyka przed zakupem\n/pozycja NVDA 100 – obserwuj pozycję (próg zera; tylko informacja)\n/kup NVDA 1000 – portfel na niby (/sprzedaj NVDA, /portfolio)\n/live – gra na żywo: wykres z ostatnich godzin, typ /wyzej albo /nizej za godzinę (bez pieniędzy)\n/kalendarz – terminy wpłat do telefonu\n/horyzont – plan na 10, 20 i 30 lat\n/xtb VWCE 0,16 … – porównaj stan z kontem XTB\n/etf – ranking tanich ETF-ów na świat\n/przerwa 3 – co kosztuje przerwa we wpłatach\n/emerytura 1986 – IKE do 60. urodzin\n\n<b>Handel i dyscyplina</b>\n/przed – lista przed transakcją\n/transakcja AAPL -1 kliknąłem – dziennik (w R)\n/dyscyplina – ocena tygodnia\n/dzwignia 5 – co robi dźwignia\n/koszty – ile XTB bierze za trzymanie CFD przez noc\n/seria – normalna seria strat\n/emocje – ile kosztuje panika\n/status – czy bot działa\n/wyniki – wszystkie testy na jednej stronie\n/kopia – prywatna kopia stanu IKE na ten czat\n/slepe – co już nie działa (ślepe uliczki)\n/pomysl … – dopisz pomysł do testu\n/urlop 14 – tylko ważne wiadomości przez 14 dni\n/menu – przyciski\n/pomoc – ta lista\n\n"
          "<b>Kolory</b>\n🟢 KUP / dobry dzień · 🔴 SPRZEDAJ / słaby dzień · 🟡 bez zmian\n🔵 cena · 🛑 stop-loss · 🎯 cel\n"
          "🩷 powód sprzedaży · 🟣 nastroje · 🟩/🟧 zysk/strata w historii\n✅ nic nie trzeba robić · 💰 dzień wpłaty IKE · "
          "⚠️/⛔ spadek portfela 5%/10%")
@@ -44,7 +44,7 @@ POMOC_KROTKA = ("<b>Najważniejsze komendy</b>\n\n"
                 "<b>🎓 Nauka i gry</b>\n/szkola – lekcja dnia\n/quiz – pytanie\n/live – zgadnij: wyżej czy niżej za godzinę\n"
                 "/kup NVDA 1000 – portfel na niby (/portfolio, /sprzedaj NVDA)\n\n"
                 "<b>🛡 Ryzyko</b>\n/sprawdz NVDA – karta ryzyka\n/przed – lista przed transakcją\n/oszustwo opis – czy to naciąganie\n\n"
-                "<b>📊 Wyniki bota</b>\n/status – czy bot działa\n/stan – papierowe wyniki\n/spokojnie – mniej/więcej wiadomości\n\n"
+                "<b>📊 Wyniki bota</b>\n/status – czy bot działa\n/wyniki – wszystkie testy\n/stan – papierowe wyniki\n/spokojnie – mniej/więcej wiadomości\n\n"
                 "Pełna lista: /pomoc wszystko")
 
 # 6.5: plain-language questions mapped to commands
@@ -52,7 +52,7 @@ PYTANIA = [(("przed transakcj", "czy kupić", "kliknąć", "kliknac"), "przed"),
            (("rynek", "rynki", "giełda dziś"), "rynki"), (("ograniczyć strat", "nie tracić", "chronić", "ochron"), "straty"), (("kiedy zysk", "kiedy strat", "zgadnąć", "przewidzieć"), "szansa"), (("kryzys", "spad", "panik"), "kryzys"),
            (("wydarzen", "fed", "stopy"), "katalizatory"),
            (("lekcj", "szkoł", "szkola", "naucz mnie", "co to jest"), "szkola"),
-           (("pomoc", "co umiesz", "komend"), "pomoc")]
+           (("pomoc", "co umiesz", "komend"), "pomoc"), (("wyniki test", "wszystkie testy"), "wyniki")]
 
 
 def z_pytania(text):
@@ -300,6 +300,9 @@ def odpowiedz(cmd, args=()):
                     "Alarmy i IKE bez zmian. /cisza wyłącza." if on else
                     "🔔 Tryb cichy wyłączony: sygnały KUP/SPRZEDAJ znowu od razu.", html=True)
         return True
+    if cmd == "wyniki":
+        notify.send(wyniki_tekst(), html=True)
+        return True
     if cmd in ("pomoc", "start", "help"):
         pelna = bool(args) and args[0].lower() in ("wszystko", "all", "więcej", "wiecej")
         notify.send(POMOC if pelna else POMOC_KROTKA, html=True, przyciski=None if pelna else MENU)
@@ -369,23 +372,106 @@ def skrzynka():
     return bool(tekst)
 
 
+KARTY = os.path.join(HERE, "status", "karty.json")      # journal of evening cards (decision + S&P 500 close)
+P5 = os.path.join(HERE, "status", "p5_niby.json")        # P5 volatility target, paper only, monthly
+KOSZT_TR = 0.0173                                         # round trip at XTB, as in the lab
+
+
+def _wykres(pobierz, sym, rng="5d"):
+    import ochrona
+    return (pobierz or (lambda s, r="5d": ochrona.yahoo(s, r, "1d")))(sym, rng)
+
+
+def _zamkniecia(pobierz, sym, rng="5d"):
+    return [x for x in _wykres(pobierz, sym, rng)["indicators"]["quote"][0]["close"] if x]
+
+
 def rynki_dnia(pobierz=None):
     """One line: today's move of S&P 500, bitcoin and gold (Yahoo), or '' when there is no data."""
-    import ochrona
-    pobierz = pobierz or (lambda sym: ochrona.yahoo(sym, "5d", "1d"))
     L = []
     for sym, nazwa in (("SPY", "S&P 500"), ("BTC-USD", "bitcoin"), ("GLD", "złoto")):
         try:
-            z = [x for x in pobierz(sym)["indicators"]["quote"][0]["close"] if x]
+            z = _zamkniecia(pobierz, sym)
             L.append("%s %+.1f%%" % (nazwa, 100 * (z[-1] / z[-2] - 1)))
         except Exception:
             pass
     return ", ".join(L)
 
 
+def _wczytaj(sciezka, domyslnie):
+    try:
+        return json.load(open(sciezka, encoding="utf-8"))
+    except (OSError, ValueError):
+        return domyslnie
+
+
+def _zapisz(sciezka, dane):
+    os.makedirs(os.path.dirname(sciezka), exist_ok=True)
+    json.dump(dane, open(sciezka, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+MIESIACE = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień", "październik", "listopad", "grudzień"]
+
+
+def rozlicz_karty(karty, miesiac):
+    """5: how the CZEKAJ decisions of a month looked: would buying S&P 500 for one day (cost 1.73%) have lost?"""
+    k = [x for x in karty if x["data"][:7] == miesiac and x.get("spy")]
+    wyn = [b["spy"] / a["spy"] - 1 - KOSZT_TR for a, b in zip(k, k[1:]) if a["decyzja"] == "CZEKAJ" and b["spy"] != a["spy"]]
+    if not wyn:
+        return ""
+    strat = sum(w < 0 for w in wyn)
+    return ("📒 <b>Rozliczenie kart: %s</b> – %d decyzji CZEKAJ. Kupno S&P 500 na 1 dzień straciłoby po kosztach %d z %d razy "
+            "(średnio %+.1f%%). %s" % (MIESIACE[int(miesiac[5:]) - 1], len(wyn), strat, len(wyn), 100 * sum(wyn) / len(wyn),
+                                         "CZEKAJ się obroniło." if strat * 2 > len(wyn) else "Tym razem CZEKAJ kosztowało okazje."))
+
+
+def p5_miesiac(dzis, pobierz=None):
+    """4: P5 (share of stocks = 15% / 20-day volatility, max 100%) on S&P 500, paper only, rebalanced monthly.
+    Returns a report line on the first card of a new month, else ''. Cash earns 0% (simplification, says so)."""
+    st = _wczytaj(P5, {})
+    mies = dzis.strftime("%Y-%m")
+    if st.get("miesiac") == mies:
+        return ""
+    z = _zamkniecia(pobierz, "SPY", "3mo")
+    r = [b / a - 1 for a, b in zip(z[-21:], z[-20:])]
+    zm = (sum((x - sum(r) / len(r)) ** 2 for x in r) / (len(r) - 1)) ** 0.5 * 252 ** 0.5
+    udzial = min(1.0, 0.15 / zm) if zm else 1.0
+    cena = z[-1]
+    linia = ""
+    if st:
+        zw = cena / st["cena"] - 1
+        st["p5"] *= 1 + st["udzial"] * zw; st["spy"] *= 1 + zw
+        for k in ("p5", "spy"):
+            st["szczyt_" + k] = max(st["szczyt_" + k], st[k]); st["spadek_" + k] = min(st["spadek_" + k], st[k] / st["szczyt_" + k] - 1)
+        linia = ("🧪 <b>P5 na niby</b> (od %s, 10 000 zł): %s zł, największy spadek %.0f%% · samo S&P 500: %s zł, spadek %.0f%%. "
+                 "Udział akcji na ten miesiąc: %.0f%% (gotówka bez odsetek). Tylko obserwacja, IKE bez zmian." % (
+                     st["start"], format(round(st["p5"]), ",").replace(",", " "), 100 * st["spadek_p5"],
+                     format(round(st["spy"]), ",").replace(",", " "), 100 * st["spadek_spy"], 100 * udzial))
+    else:
+        st = {"start": dzis.isoformat(), "p5": 10000.0, "spy": 10000.0, "szczyt_p5": 10000.0, "szczyt_spy": 10000.0,
+              "spadek_p5": 0.0, "spadek_spy": 0.0}
+        linia = "🧪 <b>P5 na niby</b> startuje dziś: udział akcji %.0f%% (zmienność %.0f%% rocznie). Raport co miesiąc." % (100 * udzial, 100 * zm)
+    st.update(miesiac=mies, cena=cena, udzial=udzial)
+    _zapisz(P5, st)
+    return linia
+
+
+def ike_niepotwierdzone(dzis):
+    """2: on the deposit day, a reminder in the evening card if the purchase is not confirmed yet."""
+    try:
+        import ike
+        op = ike.wczytaj()["stan"].get("ostatni_plan") or {}
+    except Exception:
+        return ""
+    if op.get("miesiac") == dzis.strftime("%Y-%m") and not op.get("kupione"):
+        return "💰 Dziś był plan zakupu IKE. Kupione? Odpisz /kupione (albo inne kwoty: /kupione VWCE 120 TBSP 180 CASH 200)."
+    return ""
+
+
 def wieczor(teraz=None, pobierz=None):
     """Every evening after 20:00 (Warsaw), once: a short day card in the signal format, always with a decision.
-    Without a tested edge the decision is CZEKAJ, and there is no made-up probability (AI Analyzer rule: uncalibrated -> none)."""
+    Without a tested edge the decision is CZEKAJ, and there is no made-up probability (AI Analyzer rule: uncalibrated -> none).
+    Also: journal of cards, monthly accounting, P5 paper report, IKE purchase reminder. Sent from komendy and wieczor workflows."""
     from zoneinfo import ZoneInfo
     import glob
     teraz = teraz or dt.datetime.now(ZoneInfo("Europe/Warsaw"))
@@ -393,19 +479,48 @@ def wieczor(teraz=None, pobierz=None):
     if teraz.hour < 20 or (os.path.exists(WIECZOR) and open(WIECZOR).read().strip() == dzis):
         return False
     byly = any(open(f).read().strip() == dzis for f in glob.glob(os.path.join(HERE, "status", "wyslane-*.txt"))
-               if not f.endswith("wyslane-komendy.txt"))
+               if not f.endswith(("wyslane-komendy.txt", "wyslane-wieczor.txt")))
     os.makedirs(os.path.dirname(WIECZOR), exist_ok=True)
     open(WIECZOR, "w").write(dzis)
     rynki = rynki_dnia(pobierz)
-    notify.send("\n".join(x for x in (
+    karty = _wczytaj(KARTY, [])
+    try:
+        spy = _zamkniecia(pobierz, "SPY")[-1]
+    except Exception:
+        spy = None
+    extra = []
+    if karty and karty[-1]["data"][:7] != dzis[:7]:
+        extra.append(rozlicz_karty(karty, karty[-1]["data"][:7]))
+    try:
+        extra.append(p5_miesiac(teraz.date(), pobierz))
+    except Exception:
+        pass
+    karty = [x for x in karty if x["data"] != dzis] + [{"data": dzis, "decyzja": "CZEKAJ", "spy": spy}]
+    _zapisz(KARTY, karty[-400:])
+    notify.send("\n".join(x for x in [
         "🌙 <b>Karta dnia %s</b>" % teraz.strftime("%d.%m"),
         "📈 Rynki dziś: %s" % rynki if rynki else "",
         "⏸ <b>Decyzja: CZEKAJ</b> – dziś żadna strategia nie ma sprawdzonej przewagi po kosztach.",
         "🎯 Szansa: brak liczby – nie zgaduję procentów bez sprawdzenia na historii.",
         "📨 %s" % ("Inne wiadomości bota poszły dziś osobno." if byly else "Dziś cisza: nic ważnego się nie działo."),
+        ike_niepotwierdzone(teraz.date()),
         "✅ Bot działa. Jutro: %s." % jutro_tekst(teraz.date()),
-        "IKE: bez zmian, plan 25/35/40.") if x), html=True)
+        "IKE: bez zmian, plan 25/35/40."] + extra if x), html=True)
     return True
+
+
+def wyniki_tekst():
+    """3: one page of all registered tests (rejestr.json)."""
+    r = _wczytaj(os.path.join(HERE, "rejestr.json"), [])
+    tak = [x for x in r if str(x.get("wynik", "")).startswith(("tak", "częściowo", "tylko"))]
+    nie = [x for x in r if str(x.get("wynik", "")).startswith("nie")]
+    L = ["📊 <b>Wszystkie testy: %d badań, %d wariantów</b>" % (len(r), sum(int(x.get("prob", 1)) for x in r)),
+         "❌ bez przewagi: %d · ✅/🟡 coś przeszło: %d · opisowe: %d" % (len(nie), len(tak), len(r) - len(nie) - len(tak)), "",
+         "<b>Co przeszło (choć częściowo):</b>"]
+    L += ["• %s – %s" % (x["co"][:70], str(x["wynik"])[:90]) for x in tak[-8:]]
+    L += ["", "<b>Najnowsze:</b>"] + ["• %s %s – %s" % (x["data"][5:], x["co"][:60], str(x["wynik"])[:60]) for x in r[-3:]]
+    L += ["", "<i>Wniosek z całości: krótki handel przegrywa z kosztami; działa tanie, szerokie i długie trzymanie (plan IKE).</i>"]
+    return "\n".join(L)
 
 
 def obsluz():

@@ -1,0 +1,46 @@
+name: wieczor
+
+# Zapas: karta dnia (po 20:00 w Polsce) i strażnik, gdy GitHub opóźnia zadanie komendy. Ta sama kolejka co komendy,
+# więc karta nie pójdzie dwa razy (oba zadania czytają status/wieczor.txt).
+on:
+  schedule:
+    - cron: "37 7,11,15,19,20,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: komendy
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strażnik i karta dnia
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 czuwanie.py
+          python3 -c "import komendy; komendy.wieczor()"
+      - name: Zapisz
+        run: |
+          git config user.name "wieczor"
+          git config user.email "wieczor@users.noreply.github.com"
+          for f in status/wieczor.txt status/czuwanie.txt status/karty.json status/p5_niby.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done; true
+          git diff --cached --quiet && exit 0
+          git commit -qm "wieczor: karta dnia"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1

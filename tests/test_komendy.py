@@ -108,7 +108,9 @@ komendy.WIECZOR = os.path.join(tempfile.mkdtemp(), "w.txt")
 _stary_here = komendy.HERE; komendy.HERE = tempfile.mkdtemp()
 out = []; komendy.notify.send = lambda t, html=False, **k: out.append(t)
 assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 18, 0, tzinfo=_Z("Europe/Warsaw")))   # before 20:00: nothing
-_f = lambda sym: {"indicators": {"quote": [{"close": [100.0, 101.0]}]}}
+_f = lambda sym, rng="5d": {"indicators": {"quote": [{"close": [100.0 + (k % 3) for k in range(40)] + [100.0, 101.0]}]}}
+komendy.KARTY = os.path.join(komendy.HERE, "karty.json"); komendy.P5 = os.path.join(komendy.HERE, "p5.json")
+komendy.ike_niepotwierdzone = lambda d: ""
 assert komendy.wieczor(_dt.datetime(2027, 1, 7, 20, 5, tzinfo=_Z("Europe/Warsaw")), _f) and "Dziś cisza" in out[-1] and "CZEKAJ" in out[-1] and "S&P 500 +1.0%" in out[-1], out[-1]
 assert "piątkowe" in out[-1]   # 8.01.2027 is a Friday
 assert not komendy.wieczor(_dt.datetime(2027, 1, 7, 21, 0, tzinfo=_Z("Europe/Warsaw")))   # once a day
@@ -123,3 +125,21 @@ open(komendy.SKRZYNKA, "w").write("<b>Podsumowanie</b> test")
 out.clear(); assert komendy.skrzynka() and "Podsumowanie" in out[-1] and not os.path.exists(komendy.SKRZYNKA)
 komendy.HERE = _stary_here
 print("test_komendy (wieczór, skrzynka): OK")
+# Evening card extras: journal, monthly accounting, P5 paper, /wyniki, watchdog
+import json as _json
+k = _json.load(open(komendy.KARTY)); assert k[-1]["decyzja"] == "CZEKAJ" and k[-1]["spy"] == 101.0, k
+assert "P5 na niby" in out[-1] or _json.load(open(komendy.P5))["miesiac"] == "2027-01"
+r = komendy.rozlicz_karty([{"data": "2027-01-0%d" % d, "decyzja": "CZEKAJ", "spy": 100.0 + d * 0.1} for d in range(1, 6)], "2027-01")
+assert "4 decyzji CZEKAJ" in r and "4 z 4" in r, r     # +0.1% a day minus 1.73% cost: every one-day buy loses
+p = komendy.p5_miesiac(_dt.date(2027, 2, 1), _f); assert "10 000 zł" in p and "Udział akcji" in p, p
+assert komendy.p5_miesiac(_dt.date(2027, 2, 15), _f) == ""   # once a month
+assert "Wszystkie testy" in komendy.wyniki_tekst() and len(komendy.wyniki_tekst()) < 4000
+import czuwanie
+czuwanie.STAN = os.path.join(tempfile.mkdtemp(), "cz.txt")
+_t = _dt.datetime(2027, 1, 7, 12, 0, tzinfo=_dt.timezone.utc)
+assert not czuwanie.sprawdz(_t, _t - _dt.timedelta(hours=1))
+out.clear(); czuwanie.notify.send = lambda t, html=False, **k: out.append(t)
+assert czuwanie.sprawdz(_t, _t - _dt.timedelta(hours=5)) and "spóźnia" in out[-1]
+assert not czuwanie.sprawdz(_t, _t - _dt.timedelta(hours=6))   # once a day
+assert not czuwanie.sprawdz(_t.replace(hour=2), _t - _dt.timedelta(hours=9))   # night: quiet
+print("test_komendy (karty, P5, wyniki, czuwanie): OK")
