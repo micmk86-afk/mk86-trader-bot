@@ -1247,7 +1247,8 @@
 "cena": 736.27001953125,
 "p_w_gore": 0.5545,
 "baza": 0.5417,
-"sygnal": false
+"sygnal": false,
+"wynik": 0
 },
 {
 "zapisano": "2026-12-30",
@@ -1277,7 +1278,8 @@
 "cena": 674.719970703125,
 "p_w_gore": 0.5399,
 "baza": 0.5437,
-"sygnal": false
+"sygnal": false,
+"wynik": 0
 },
 {
 "zapisano": "2026-12-30",
@@ -1307,7 +1309,8 @@
 "cena": 150.89999389648438,
 "p_w_gore": 0.5469,
 "baza": 0.5417,
-"sygnal": false
+"sygnal": false,
+"wynik": 0
 },
 {
 "zapisano": "2026-12-30",
@@ -1337,7 +1340,8 @@
 "cena": 26454.580078125,
 "p_w_gore": 0.5243,
 "baza": 0.534,
-"sygnal": false
+"sygnal": false,
+"wynik": 1
 },
 {
 "zapisano": "2026-12-30",
@@ -1367,7 +1371,8 @@
 "cena": 88.01000213623047,
 "p_w_gore": 0.4991,
 "baza": 0.5185,
-"sygnal": false
+"sygnal": false,
+"wynik": 0
 },
 {
 "zapisano": "2026-12-30",
@@ -1397,7 +1402,8 @@
 "cena": 48063.578125,
 "p_w_gore": 0.5094,
 "baza": 0.5244,
-"sygnal": false
+"sygnal": false,
+"wynik": 1
 },
 {
 "zapisano": "2026-12-30",
@@ -1427,7 +1433,8 @@
 "cena": 1539.18994140625,
 "p_w_gore": 0.4635,
 "baza": 0.5096,
-"sygnal": false
+"sygnal": false,
+"wynik": 1
 },
 {
 "zapisano": "2026-12-30",
@@ -1457,7 +1464,8 @@
 "cena": 324.239990234375,
 "p_w_gore": 0.5168,
 "baza": 0.5299,
-"sygnal": false
+"sygnal": false,
+"wynik": 0
 },
 {
 "zapisano": "2026-12-30",
@@ -1487,7 +1495,8 @@
 "cena": 4.43179988861084,
 "p_w_gore": 0.4711,
 "baza": 0.4815,
-"sygnal": false
+"sygnal": false,
+"wynik": 1
 },
 {
 "zapisano": "2026-12-30",
@@ -1517,7 +1526,8 @@
 "cena": 4.1705498695373535,
 "p_w_gore": 0.4883,
 "baza": 0.4907,
-"sygnal": false
+"sygnal": false,
+"wynik": 1
 },
 {
 "zapisano": "2026-12-30",
@@ -1537,6 +1547,306 @@
 "cena": 4.1705498695373535,
 "p_w_gore": 0.4747,
 "baza": 0.4907,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "SPY",
+"h": 1,
+"data_ceny": "2026-12-30",
+"cena": 729.6099853515625,
+"p_w_gore": 0.5479,
+"baza": 0.5416,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "SPY",
+"h": 5,
+"data_ceny": "2026-12-30",
+"cena": 729.6099853515625,
+"p_w_gore": 0.6149,
+"baza": 0.5859,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "SPY",
+"h": 21,
+"data_ceny": "2026-12-30",
+"cena": 729.6099853515625,
+"p_w_gore": 0.6147,
+"baza": 0.6545,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "QQQ",
+"h": 1,
+"data_ceny": "2026-12-30",
+"cena": 669.6300048828125,
+"p_w_gore": 0.5228,
+"baza": 0.5436,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "QQQ",
+"h": 5,
+"data_ceny": "2026-12-30",
+"cena": 669.6300048828125,
+"p_w_gore": 0.5699,
+"baza": 0.5711,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "QQQ",
+"h": 21,
+"data_ceny": "2026-12-30",
+"cena": 669.6300048828125,
+"p_w_gore": 0.5774,
+"baza": 0.6216,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ACWI",
+"h": 1,
+"data_ceny": "2026-12-30",
+"cena": 149.8800048828125,
+"p_w_gore": 0.5482,
+"baza": 0.5416,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ACWI",
+"h": 5,
+"data_ceny": "2026-12-30",
+"cena": 149.8800048828125,
+"p_w_gore": 0.6075,
+"baza": 0.5901,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ACWI",
+"h": 21,
+"data_ceny": "2026-12-30",
+"cena": 149.8800048828125,
+"p_w_gore": 0.6147,
+"baza": 0.6574,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "^GDAXI",
+"h": 1,
+"data_ceny": "2026-12-29",
+"cena": 26493.640625,
+"p_w_gore": 0.5161,
+"baza": 0.534,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "^GDAXI",
+"h": 5,
+"data_ceny": "2026-12-29",
+"cena": 26493.640625,
+"p_w_gore": 0.5489,
+"baza": 0.5643,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "^GDAXI",
+"h": 21,
+"data_ceny": "2026-12-29",
+"cena": 26493.640625,
+"p_w_gore": 0.6079,
+"baza": 0.6047,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETFBW20TR.WA",
+"h": 1,
+"data_ceny": "2026-12-30",
+"cena": 87.77999877929688,
+"p_w_gore": 0.5048,
+"baza": 0.5182,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETFBW20TR.WA",
+"h": 5,
+"data_ceny": "2026-12-30",
+"cena": 87.77999877929688,
+"p_w_gore": 0.5818,
+"baza": 0.5586,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETFBW20TR.WA",
+"h": 21,
+"data_ceny": "2026-12-30",
+"cena": 87.77999877929688,
+"p_w_gore": 0.6477,
+"baza": 0.6134,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "BTC-USD",
+"h": 1,
+"data_ceny": "2026-12-31",
+"cena": 49962.2109375,
+"p_w_gore": 0.5258,
+"baza": 0.5245,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "BTC-USD",
+"h": 5,
+"data_ceny": "2026-12-31",
+"cena": 49962.2109375,
+"p_w_gore": 0.5786,
+"baza": 0.5458,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "BTC-USD",
+"h": 21,
+"data_ceny": "2026-12-31",
+"cena": 49962.2109375,
+"p_w_gore": 0.6357,
+"baza": 0.5576,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETH-USD",
+"h": 1,
+"data_ceny": "2026-12-31",
+"cena": 1596.0699462890625,
+"p_w_gore": 0.5088,
+"baza": 0.5097,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETH-USD",
+"h": 5,
+"data_ceny": "2026-12-31",
+"cena": 1596.0699462890625,
+"p_w_gore": 0.5585,
+"baza": 0.5153,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "ETH-USD",
+"h": 21,
+"data_ceny": "2026-12-31",
+"cena": 1596.0699462890625,
+"p_w_gore": 0.5651,
+"baza": 0.5,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "GLD",
+"h": 1,
+"data_ceny": "2026-12-30",
+"cena": 322.2300109863281,
+"p_w_gore": 0.4588,
+"baza": 0.5298,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "GLD",
+"h": 5,
+"data_ceny": "2026-12-30",
+"cena": 322.2300109863281,
+"p_w_gore": 0.4636,
+"baza": 0.5495,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "GLD",
+"h": 21,
+"data_ceny": "2026-12-30",
+"cena": 322.2300109863281,
+"p_w_gore": 0.5067,
+"baza": 0.5557,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "EURPLN=X",
+"h": 1,
+"data_ceny": "2026-12-31",
+"cena": 4.442299842834473,
+"p_w_gore": 0.4456,
+"baza": 0.4814,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "EURPLN=X",
+"h": 5,
+"data_ceny": "2026-12-31",
+"cena": 4.442299842834473,
+"p_w_gore": 0.4674,
+"baza": 0.4788,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "EURPLN=X",
+"h": 21,
+"data_ceny": "2026-12-31",
+"cena": 4.442299842834473,
+"p_w_gore": 0.457,
+"baza": 0.4748,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "PLN=X",
+"h": 1,
+"data_ceny": "2026-12-31",
+"cena": 4.191549777984619,
+"p_w_gore": 0.4748,
+"baza": 0.4908,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "PLN=X",
+"h": 5,
+"data_ceny": "2026-12-31",
+"cena": 4.191549777984619,
+"p_w_gore": 0.4866,
+"baza": 0.4816,
+"sygnal": false
+},
+{
+"zapisano": "2026-12-31",
+"sym": "PLN=X",
+"h": 21,
+"data_ceny": "2026-12-31",
+"cena": 4.191549777984619,
+"p_w_gore": 0.4618,
+"baza": 0.4908,
 "sygnal": false
 }
 ]
