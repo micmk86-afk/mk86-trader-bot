@@ -32,6 +32,8 @@ def miesieczne(sym):
         if x:
             # Yahoo stamps a month at local midnight; +12 h keeps summer-time months (e.g. October) in their month
             ym = dt.datetime.fromtimestamp(t + 43200, dt.timezone.utc).strftime("%Y-%m")
+            if abs(t - d["meta"].get("regularMarketTime", 0)) < 86400:   # the running bar is stamped "now", not at midnight:
+                ym = dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m")   # on the 31st, +12 h made it next month
             px[ym] = x   # the last point of a month wins
     px.pop(TERAZ, None)  # the running month is not finished
     ks = sorted(px)
