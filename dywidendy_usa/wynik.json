@@ -1,0 +1,242 @@
+{
+ "D1": {
+  "SPY": {
+   "od": "2002-01-02",
+   "historia_rocznie_proc": 9.7,
+   "sejf_rocznie_proc": 16.6,
+   "sejf_po_podatku_proc": 16.4,
+   "stopa_dywidendy_proc": 1.19,
+   "max_spadek_historia_proc": -55,
+   "max_spadek_sejf_proc": -19
+  },
+  "SCHD": {
+   "od": "2011-10-20",
+   "historia_rocznie_proc": 13.0,
+   "sejf_rocznie_proc": 14.6,
+   "sejf_po_podatku_proc": 13.9,
+   "stopa_dywidendy_proc": 3.6,
+   "max_spadek_historia_proc": -33,
+   "max_spadek_sejf_proc": -16
+  },
+  "VYM": {
+   "od": "2006-11-16",
+   "historia_rocznie_proc": 8.1,
+   "sejf_rocznie_proc": 15.0,
+   "sejf_po_podatku_proc": 14.5,
+   "stopa_dywidendy_proc": 2.4,
+   "max_spadek_historia_proc": -57,
+   "max_spadek_sejf_proc": -14
+  },
+  "HDV": {
+   "od": "2011-03-31",
+   "historia_rocznie_proc": 9.4,
+   "sejf_rocznie_proc": 17.2,
+   "sejf_po_podatku_proc": 16.6,
+   "stopa_dywidendy_proc": 3.41,
+   "max_spadek_historia_proc": -37,
+   "max_spadek_sejf_proc": -10
+  },
+  "SDY": {
+   "od": "2005-11-15",
+   "historia_rocznie_proc": 8.6,
+   "sejf_rocznie_proc": 10.6,
+   "sejf_po_podatku_proc": 10.2,
+   "stopa_dywidendy_proc": 2.59,
+   "max_spadek_historia_proc": -55,
+   "max_spadek_sejf_proc": -14
+  },
+  "DVY": {
+   "od": "2003-11-07",
+   "historia_rocznie_proc": 7.4,
+   "sejf_rocznie_proc": 12.7,
+   "sejf_po_podatku_proc": 12.0,
+   "stopa_dywidendy_proc": 3.75,
+   "max_spadek_historia_proc": -63,
+   "max_spadek_sejf_proc": -16
+  },
+  "VIG": {
+   "od": "2006-05-02",
+   "historia_rocznie_proc": 9.4,
+   "sejf_rocznie_proc": 14.3,
+   "sejf_po_podatku_proc": 14.0,
+   "stopa_dywidendy_proc": 1.73,
+   "max_spadek_historia_proc": -47,
+   "max_spadek_sejf_proc": -15
+  },
+  "SPYD": {
+   "od": "2015-10-22",
+   "historia_rocznie_proc": 8.0,
+   "sejf_rocznie_proc": 10.6,
+   "sejf_po_podatku_proc": 9.8,
+   "stopa_dywidendy_proc": 4.51,
+   "max_spadek_historia_proc": -46,
+   "max_spadek_sejf_proc": -16
+  },
+  "NOBL": {
+   "od": "2013-10-10",
+   "historia_rocznie_proc": 10.9,
+   "sejf_rocznie_proc": 9.0,
+   "sejf_po_podatku_proc": 8.6,
+   "stopa_dywidendy_proc": 2.16,
+   "max_spadek_historia_proc": -35,
+   "max_spadek_sejf_proc": -15
+  }
+ },
+ "D2": {
+  "A": {
+   "historia": {
+    "transakcji": 2355,
+    "srednio_proc": -1.44,
+    "na_plusie_proc": 10,
+    "t": -47.99
+   },
+   "sejf": {
+    "transakcji": 415,
+    "srednio_proc": -1.395,
+    "na_plusie_proc": 13,
+    "t": -19.35
+   }
+  },
+  "B": {
+   "historia": {
+    "transakcji": 2355,
+    "srednio_proc": -1.43,
+    "na_plusie_proc": 30,
+    "t": -20.11
+   },
+   "sejf": {
+    "transakcji": 415,
+    "srednio_proc": -1.277,
+    "na_plusie_proc": 33,
+    "t": -7.88
+   }
+  }
+ },
+ "D3": {
+  "koszyk": [
+   "O",
+   "MAIN",
+   "HDV",
+   "KO",
+   "PEP",
+   "JNJ",
+   "PG",
+   "XOM",
+   "CVX",
+   "VZ",
+   "T",
+   "MO"
+  ],
+  "miesiace_wyplat": {
+   "O": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "MAIN": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "HDV": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "KO": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "PEP": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "JNJ": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "PG": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "XOM": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "CVX": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "VZ": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "T": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "MO": [
+    3,
+    6,
+    9,
+    12
+   ]
+  },
+  "wplywy_zl_na_10000_2026": [
+   30,
+   21,
+   37,
+   30,
+   21,
+   37,
+   32,
+   24,
+   35,
+   33,
+   23,
+   37
+  ],
+  "rocznie_zl": 361,
+  "koszyk_sejf_rocznie_proc": 16.0,
+  "spy_sejf_rocznie_proc": 16.6
+ }
+}

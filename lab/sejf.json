@@ -43,5 +43,10 @@
   "pomysl": "sezon_grupy3: budowa, szkoła, sklepy i technologia, kwiaciarnie",
   "regula": "sezon_grupy3/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "dywidendy_usa: ETF-y dywidendowe, łapanie dywidendy, pensja co miesiąc",
+  "regula": "dywidendy_usa/REGULA.md",
+  "data": "2027-01-01"
  }
 ]

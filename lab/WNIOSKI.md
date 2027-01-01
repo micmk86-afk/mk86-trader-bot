@@ -50,3 +50,5 @@ Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.
 - Rok 2027 na żywo (rok2027/): KUP vs SPRZEDAJ na wszystkich instrumentach sezonowych, wynik 1.01.2028.
 - Cz. 3 (budowa, szkoła, sklepy i technologia, kwiaciarnie, 29 instrumentów): reguła kup/sprzedaj 2024–2026 −0,4%, 39% vs S&P +7,3%.
   Jedyny istotny miesiąc z całej serii: Sherwin-Williams w listopadzie (t 5,2; w sejfie 2 z 3 lat lepiej od S&P) – tylko obserwacja.
+- Dywidendy USA: ETF-y dywidendowe ≈ S&P 500 po podatku (mniejsze spadki); łapanie dywidendy −1,4% na transakcję (t −19); 10 000 zł daje ok. 30 zł/mies.
+- Decyzja 1.01.2027: nowych badań sezonowych nie dokładamy; czekamy na wynik na żywo (rok2027/, sezon_zywnosc, krypto_wybicie). Plan IKE bez zmian.

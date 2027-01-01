@@ -1011,5 +1011,13 @@
   "wynik": "1/356 po Holmie (Sherwin-Williams w listopadzie, 2/3 lat w sejfie lepiej od S&P); reguła kup/sprzedaj w sejfie −0,4%, 39% vs S&P +7,3%",
   "plik": "sezon_grupy3/WYNIKI.md",
   "wniosek": "Brak przydatnej reguły; listopad w Sherwin-Williams tylko do obserwacji."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Dywidendy USA: 8 ETF-ów dywidendowych vs SPY, łapanie dywidendy (30 spółek), pensja co miesiąc",
+  "prob": 3,
+  "wynik": "ETF-y po podatku nie bija SPY (HDV remis); łapanie dywidendy −1,4%/transakcję, 13% na plusie (t −19 w sejfie); koszyk 12: 361 zł/rok z 10 000 zł, zwrot 16,0% vs SPY 16,6%",
+  "plik": "dywidendy_usa/WYNIKI.md",
+  "wniosek": "Dywidendy to nie dodatkowy zysk; łapanie dywidendy to pewna strata."
  }
 ]
