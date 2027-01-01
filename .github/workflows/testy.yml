@@ -49,6 +49,18 @@ jobs:
           python3 tests/test_bez_przyszlosci.py
           python3 tests/porownaj_papier.py
           python3 tests/test_dodatki.py
+          python3 tests/test_cwiczenie.py
+          python3 tests/test_gry.py
+          python3 tests/test_krypto24_werdykt.py
+          python3 tests/test_lab_wylaczenia.py
+          python3 tests/test_metody.py
+          python3 tests/test_ochrona.py
+          python3 tests/test_odczyt_wykresow.py
+          python3 tests/test_oszustwa.py
+          python3 tests/test_portfel.py
+          python3 tests/test_prognozy.py
+          python3 tests/test_przerwa_3_straty.py
+          python3 tests/test_szkola.py
           python3 kopia.py --sprawdz
           python3 straznik.py
       - name: Kurs NBP (sprawdzenie połączenia, bez wpływu na wynik testów)
