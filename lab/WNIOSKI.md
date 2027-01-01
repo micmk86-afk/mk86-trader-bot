@@ -46,3 +46,5 @@ Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.
 - Wiadomości SEC: emisje akcji (t −2,98), ostrzeżenia giełdy (t −3,63) i scalenia akcji (t −3,09) przewidują gorszy wynik debiutów –
   ostrzeżenia w /wiadomosci i /sprawdz. Lock-up i zakupy zarządu – bez przewagi. Żaden sygnał nie wskazuje zysków.
 - W bocie na niby: sezon_zywnosc (co miesiąc, hamulec po 24 mies.), /sezon i karta 1. dnia miesiąca.
+- Rozszerzenie (ubrania i buty, medycyna, owoce i warzywa, 31 instrumentów): 0/400 istotnych; 2024–2026 +2,3%, 55% vs S&P +6,6%, 71%.
+- Rok 2027 na żywo (rok2027/): KUP vs SPRZEDAJ na wszystkich instrumentach sezonowych, wynik 1.01.2028.

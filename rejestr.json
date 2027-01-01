@@ -995,5 +995,13 @@
   "wynik": "0/396 po Holmie; sejf 2024–2026: 77 transakcji, −2,0%, 52% zyskownych vs S&P +6,1% w tych miesiącach; żadna grupa nie spełnia kryterium",
   "plik": "sezon_grupy/WYNIKI.md",
   "wniosek": "Sezonowe „kup w dołku, sprzedaj na górce” nie działa na nowych danych w żadnej z 6 grup."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Sezonowe okazje – rozszerzenie: ubrania i buty, medycyna, owoce i warzywa (31 instrumentów)",
+  "prob": 400,
+  "wynik": "0/400 po Holmie; sejf 2024–2026: 80 transakcji, +2,3%, 55% vs S&P +6,6% (71%) w tych miesiącach",
+  "plik": "sezon_grupy2/WYNIKI.md",
+  "wniosek": "Rozszerzenie potwierdza: sezonowe kup/sprzedaj gorsze od S&P 500."
  }
 ]

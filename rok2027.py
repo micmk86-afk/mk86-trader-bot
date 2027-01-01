@@ -13,7 +13,7 @@ SKR = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "si
 def plan():
     """{symbol: (name, Z, D)} frozen from the studies."""
     out = {}
-    for f in ("zywnosc/wynik4.json", "mieso/wynik.json", "sezon_grupy/wynik.json"):
+    for f in ("zywnosc/wynik4.json", "mieso/wynik.json", "sezon_grupy/wynik.json", "sezon_grupy2/wynik.json"):
         p = os.path.join(HERE, f)
         if not os.path.exists(p):
             continue

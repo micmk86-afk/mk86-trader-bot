@@ -1,0 +1,6039 @@
+{
+ "instrumenty": {
+  "LULU": "Lululemon",
+  "RL": "Ralph Lauren",
+  "PVH": "PVH (Calvin Klein, Tommy)",
+  "TPR": "Tapestry (torebki)",
+  "UAA": "Under Armour",
+  "VFC": "VF Corp (The North Face)",
+  "PUM.DE": "Puma",
+  "LEVI": "Levi's",
+  "COLM": "Columbia",
+  "BRBY.L": "Burberry",
+  "ABF.L": "Primark (ABF)",
+  "CT=F": "bawełna",
+  "LLY": "Eli Lilly",
+  "MRK": "Merck",
+  "ABBV": "AbbVie",
+  "NVO": "Novo Nordisk",
+  "AZN": "AstraZeneca",
+  "NVS": "Novartis",
+  "ROG.SW": "Roche",
+  "BMY": "Bristol-Myers",
+  "AMGN": "Amgen",
+  "GSK": "GSK",
+  "SNY": "Sanofi",
+  "MCK": "McKesson",
+  "BDX": "Becton Dickinson",
+  "MMM": "3M (opatrunki)",
+  "NEU.WA": "Neuca",
+  "LMNR": "Limoneira (cytryny)",
+  "ALCO": "Alico (pomarańcze)",
+  "SENEA": "Seneca (warzywa w puszkach)",
+  "BON.PA": "Bonduelle",
+  "GREEN.BR": "Greenyard",
+  "HAIN": "Hain Celestial",
+  "CAG": "Conagra",
+  "CPB": "Campbell's",
+  "SJM": "J.M. Smucker (dżemy)"
+ },
+ "testow": 400,
+ "istotne_po_holmie": [],
+ "tabela": {
+  "LULU": {
+   "1": {
+    "n": 16,
+    "sr_proc": -0.28,
+    "na_plusie_proc": 44,
+    "t": -0.07
+   },
+   "2": {
+    "n": 16,
+    "sr_proc": -1.24,
+    "na_plusie_proc": 56,
+    "t": -0.57
+   },
+   "3": {
+    "n": 16,
+    "sr_proc": 8.94,
+    "na_plusie_proc": 69,
+    "t": 1.92
+   },
+   "4": {
+    "n": 16,
+    "sr_proc": 7.9,
+    "na_plusie_proc": 62,
+    "t": 1.86
+   },
+   "5": {
+    "n": 16,
+    "sr_proc": -1.48,
+    "na_plusie_proc": 31,
+    "t": -0.51
+   },
+   "6": {
+    "n": 16,
+    "sr_proc": 3.96,
+    "na_plusie_proc": 62,
+    "t": 1.16
+   },
+   "7": {
+    "n": 16,
+    "sr_proc": 3.92,
+    "na_plusie_proc": 69,
+    "t": 1.27
+   },
+   "8": {
+    "n": 16,
+    "sr_proc": 1.46,
+    "na_plusie_proc": 50,
+    "t": 0.48
+   },
+   "9": {
+    "n": 17,
+    "sr_proc": 3.64,
+    "na_plusie_proc": 71,
+    "t": 0.99
+   },
+   "10": {
+    "n": 17,
+    "sr_proc": 0.86,
+    "na_plusie_proc": 41,
+    "t": 0.24
+   },
+   "11": {
+    "n": 17,
+    "sr_proc": 1.48,
+    "na_plusie_proc": 59,
+    "t": 0.4
+   },
+   "12": {
+    "n": 17,
+    "sr_proc": 3.97,
+    "na_plusie_proc": 59,
+    "t": 1.05
+   }
+  },
+  "RL": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.06,
+    "na_plusie_proc": 50,
+    "t": 0.54
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.45,
+    "na_plusie_proc": 56,
+    "t": 0.16
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": -0.18,
+    "na_plusie_proc": 61,
+    "t": -0.07
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.12,
+    "na_plusie_proc": 61,
+    "t": 1.68
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.26,
+    "na_plusie_proc": 33,
+    "t": -0.97
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.96,
+    "na_plusie_proc": 39,
+    "t": -0.51
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.19,
+    "na_plusie_proc": 61,
+    "t": 1.3
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.1,
+    "na_plusie_proc": 50,
+    "t": 0.04
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.69,
+    "na_plusie_proc": 50,
+    "t": 0.91
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.25,
+    "na_plusie_proc": 56,
+    "t": 0.1
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 5.94,
+    "na_plusie_proc": 78,
+    "t": 2.23
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.88,
+    "na_plusie_proc": 56,
+    "t": 0.43
+   }
+  },
+  "PVH": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.94,
+    "na_plusie_proc": 50,
+    "t": 0.66
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.14,
+    "na_plusie_proc": 50,
+    "t": -0.06
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.63,
+    "na_plusie_proc": 78,
+    "t": 1.02
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 5.4,
+    "na_plusie_proc": 61,
+    "t": 2.23
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -3.01,
+    "na_plusie_proc": 50,
+    "t": -1.28
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -2.03,
+    "na_plusie_proc": 39,
+    "t": -0.88
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.44,
+    "na_plusie_proc": 67,
+    "t": 1.22
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.71,
+    "na_plusie_proc": 61,
+    "t": 0.77
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.44,
+    "na_plusie_proc": 50,
+    "t": 0.15
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.53,
+    "na_plusie_proc": 44,
+    "t": -0.16
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 5.43,
+    "na_plusie_proc": 61,
+    "t": 1.43
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.56,
+    "na_plusie_proc": 61,
+    "t": 0.2
+   }
+  },
+  "TPR": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.41,
+    "na_plusie_proc": 56,
+    "t": 0.5
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.91,
+    "na_plusie_proc": 61,
+    "t": 1.21
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 50,
+    "t": -0.23
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 4.69,
+    "na_plusie_proc": 50,
+    "t": 1.37
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.45,
+    "na_plusie_proc": 33,
+    "t": -1.2
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -2.51,
+    "na_plusie_proc": 44,
+    "t": -1.2
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -1.46,
+    "na_plusie_proc": 50,
+    "t": -0.91
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -2.52,
+    "na_plusie_proc": 39,
+    "t": -0.84
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.19,
+    "na_plusie_proc": 39,
+    "t": 0.41
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.91,
+    "na_plusie_proc": 56,
+    "t": 0.79
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 5.72,
+    "na_plusie_proc": 83,
+    "t": 2.51
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.3,
+    "na_plusie_proc": 56,
+    "t": 0.64
+   }
+  },
+  "UAA": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.24,
+    "na_plusie_proc": 61,
+    "t": 0.39
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -2.41,
+    "na_plusie_proc": 44,
+    "t": -0.65
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 0.99,
+    "na_plusie_proc": 61,
+    "t": 0.37
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 5.29,
+    "na_plusie_proc": 67,
+    "t": 1.72
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -3.7,
+    "na_plusie_proc": 39,
+    "t": -1.37
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.71,
+    "na_plusie_proc": 56,
+    "t": 0.55
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 6.44,
+    "na_plusie_proc": 61,
+    "t": 2.27
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.8,
+    "na_plusie_proc": 44,
+    "t": -0.77
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.49,
+    "na_plusie_proc": 56,
+    "t": 0.53
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.45,
+    "na_plusie_proc": 56,
+    "t": 0.45
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.86,
+    "na_plusie_proc": 50,
+    "t": 1.19
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -1.55,
+    "na_plusie_proc": 50,
+    "t": -0.65
+   }
+  },
+  "VFC": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.63,
+    "na_plusie_proc": 44,
+    "t": -0.29
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.53,
+    "na_plusie_proc": 61,
+    "t": 0.24
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 0.9,
+    "na_plusie_proc": 78,
+    "t": 0.51
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.02,
+    "na_plusie_proc": 67,
+    "t": 2.38
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -3.34,
+    "na_plusie_proc": 33,
+    "t": -1.9
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.81,
+    "na_plusie_proc": 56,
+    "t": 1.14
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.22,
+    "na_plusie_proc": 72,
+    "t": 2.77
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.52,
+    "na_plusie_proc": 50,
+    "t": -0.37
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.19,
+    "na_plusie_proc": 67,
+    "t": 0.08
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -1.37,
+    "na_plusie_proc": 44,
+    "t": -0.56
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.78,
+    "na_plusie_proc": 67,
+    "t": 1.81
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 61,
+    "t": 0.21
+   }
+  },
+  "PUM.DE": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.04,
+    "na_plusie_proc": 50,
+    "t": -0.02
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.31,
+    "na_plusie_proc": 44,
+    "t": -0.18
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 6.67,
+    "na_plusie_proc": 72,
+    "t": 2.31
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 39,
+    "t": -0.27
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.22,
+    "na_plusie_proc": 28,
+    "t": -0.1
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.37,
+    "na_plusie_proc": 56,
+    "t": 0.63
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.46,
+    "na_plusie_proc": 72,
+    "t": 1.91
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.16,
+    "na_plusie_proc": 44,
+    "t": -0.53
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.28,
+    "na_plusie_proc": 39,
+    "t": -0.51
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.49,
+    "na_plusie_proc": 61,
+    "t": 1.83
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.41,
+    "na_plusie_proc": 61,
+    "t": 0.84
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -2.93,
+    "na_plusie_proc": 39,
+    "t": -1.21
+   }
+  },
+  "LEVI": {
+   "5": {
+    "n": 5,
+    "sr_proc": -4.54,
+    "na_plusie_proc": 40,
+    "t": -1.41
+   },
+   "6": {
+    "n": 5,
+    "sr_proc": 1.88,
+    "na_plusie_proc": 60,
+    "t": 0.54
+   },
+   "7": {
+    "n": 5,
+    "sr_proc": 0.54,
+    "na_plusie_proc": 40,
+    "t": 0.11
+   },
+   "8": {
+    "n": 5,
+    "sr_proc": -6.68,
+    "na_plusie_proc": 20,
+    "t": -2.89
+   },
+   "9": {
+    "n": 5,
+    "sr_proc": -0.15,
+    "na_plusie_proc": 40,
+    "t": -0.03
+   },
+   "10": {
+    "n": 5,
+    "sr_proc": 4.83,
+    "na_plusie_proc": 80,
+    "t": 1.25
+   },
+   "11": {
+    "n": 5,
+    "sr_proc": 6.62,
+    "na_plusie_proc": 60,
+    "t": 1.48
+   },
+   "12": {
+    "n": 5,
+    "sr_proc": 4.54,
+    "na_plusie_proc": 60,
+    "t": 1.19
+   }
+  },
+  "COLM": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 50,
+    "t": 0.31
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 4.6,
+    "na_plusie_proc": 61,
+    "t": 1.8
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.24,
+    "na_plusie_proc": 67,
+    "t": 1.44
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 56,
+    "t": 0.44
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.21,
+    "na_plusie_proc": 39,
+    "t": -1.49
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.85,
+    "na_plusie_proc": 50,
+    "t": 0.48
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.34,
+    "na_plusie_proc": 61,
+    "t": 0.72
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.44,
+    "na_plusie_proc": 39,
+    "t": -0.78
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.86,
+    "na_plusie_proc": 67,
+    "t": 0.91
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.76,
+    "na_plusie_proc": 44,
+    "t": -0.36
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.11,
+    "na_plusie_proc": 72,
+    "t": 1.41
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.1,
+    "na_plusie_proc": 56,
+    "t": 0.67
+   }
+  },
+  "BRBY.L": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.45,
+    "na_plusie_proc": 61,
+    "t": 0.58
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.63,
+    "na_plusie_proc": 78,
+    "t": 1.76
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.85,
+    "na_plusie_proc": 61,
+    "t": 1.22
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.19,
+    "na_plusie_proc": 56,
+    "t": -0.09
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.63,
+    "na_plusie_proc": 44,
+    "t": 0.38
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 3.3,
+    "na_plusie_proc": 61,
+    "t": 1.43
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -0.16,
+    "na_plusie_proc": 50,
+    "t": -0.1
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.66,
+    "na_plusie_proc": 56,
+    "t": -0.25
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.0,
+    "na_plusie_proc": 50,
+    "t": -0.38
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.32,
+    "na_plusie_proc": 50,
+    "t": 1.02
+   }
+  },
+  "ABF.L": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.52,
+    "na_plusie_proc": 39,
+    "t": 0.24
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.08,
+    "na_plusie_proc": 61,
+    "t": 1.22
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": -0.17,
+    "na_plusie_proc": 56,
+    "t": -0.08
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.42,
+    "na_plusie_proc": 44,
+    "t": -0.39
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.7,
+    "na_plusie_proc": 50,
+    "t": -0.51
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.1,
+    "na_plusie_proc": 44,
+    "t": 0.06
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.93,
+    "na_plusie_proc": 50,
+    "t": 1.12
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -3.27,
+    "na_plusie_proc": 44,
+    "t": -2.05
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.98,
+    "na_plusie_proc": 50,
+    "t": 1.18
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.38,
+    "na_plusie_proc": 56,
+    "t": 0.93
+   }
+  },
+  "CT=F": {
+   "1": {
+    "n": 18,
+    "sr_proc": 2.26,
+    "na_plusie_proc": 61,
+    "t": 1.54
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.55,
+    "na_plusie_proc": 61,
+    "t": 1.11
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": -0.33,
+    "na_plusie_proc": 44,
+    "t": -0.18
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.77,
+    "na_plusie_proc": 56,
+    "t": 0.93
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -3.09,
+    "na_plusie_proc": 33,
+    "t": -1.76
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.95,
+    "na_plusie_proc": 50,
+    "t": -0.47
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -0.49,
+    "na_plusie_proc": 61,
+    "t": -0.17
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.72,
+    "na_plusie_proc": 50,
+    "t": 0.44
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -2.05,
+    "na_plusie_proc": 44,
+    "t": -0.88
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.59,
+    "na_plusie_proc": 67,
+    "t": 0.24
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 0.86,
+    "na_plusie_proc": 56,
+    "t": 0.53
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 4.97,
+    "na_plusie_proc": 78,
+    "t": 3.23
+   }
+  },
+  "LLY": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.84,
+    "na_plusie_proc": 50,
+    "t": 0.45
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.57,
+    "na_plusie_proc": 33,
+    "t": -0.94
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.63,
+    "na_plusie_proc": 83,
+    "t": 2.73
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.28,
+    "na_plusie_proc": 50,
+    "t": 0.84
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.45,
+    "na_plusie_proc": 61,
+    "t": 2.18
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.45,
+    "na_plusie_proc": 72,
+    "t": 1.83
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.05,
+    "na_plusie_proc": 72,
+    "t": 1.65
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.48,
+    "na_plusie_proc": 39,
+    "t": 0.92
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.62,
+    "na_plusie_proc": 50,
+    "t": 0.57
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -1.36,
+    "na_plusie_proc": 50,
+    "t": -0.73
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.44,
+    "na_plusie_proc": 72,
+    "t": 2.0
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 4.26,
+    "na_plusie_proc": 67,
+    "t": 2.69
+   }
+  },
+  "MRK": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.27,
+    "na_plusie_proc": 56,
+    "t": -0.15
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -2.14,
+    "na_plusie_proc": 22,
+    "t": -1.5
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.08,
+    "na_plusie_proc": 83,
+    "t": 1.66
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.44,
+    "na_plusie_proc": 67,
+    "t": 1.6
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.24,
+    "na_plusie_proc": 67,
+    "t": 1.28
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.05,
+    "na_plusie_proc": 61,
+    "t": 1.72
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 0.74,
+    "na_plusie_proc": 44,
+    "t": 0.55
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.65,
+    "na_plusie_proc": 61,
+    "t": 1.49
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.13,
+    "na_plusie_proc": 50,
+    "t": -0.13
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.08,
+    "na_plusie_proc": 50,
+    "t": 1.01
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.34,
+    "na_plusie_proc": 61,
+    "t": 0.72
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.83,
+    "na_plusie_proc": 67,
+    "t": 1.5
+   }
+  },
+  "ABBV": {
+   "1": {
+    "n": 10,
+    "sr_proc": -3.19,
+    "na_plusie_proc": 20,
+    "t": -1.26
+   },
+   "2": {
+    "n": 10,
+    "sr_proc": 2.93,
+    "na_plusie_proc": 80,
+    "t": 3.1
+   },
+   "3": {
+    "n": 11,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 73,
+    "t": 0.15
+   },
+   "4": {
+    "n": 11,
+    "sr_proc": 3.76,
+    "na_plusie_proc": 73,
+    "t": 1.86
+   },
+   "5": {
+    "n": 11,
+    "sr_proc": 0.75,
+    "na_plusie_proc": 73,
+    "t": 0.43
+   },
+   "6": {
+    "n": 11,
+    "sr_proc": 0.48,
+    "na_plusie_proc": 45,
+    "t": 0.32
+   },
+   "7": {
+    "n": 11,
+    "sr_proc": 1.57,
+    "na_plusie_proc": 55,
+    "t": 0.75
+   },
+   "8": {
+    "n": 11,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 45,
+    "t": -0.4
+   },
+   "9": {
+    "n": 11,
+    "sr_proc": 0.8,
+    "na_plusie_proc": 45,
+    "t": 0.27
+   },
+   "10": {
+    "n": 11,
+    "sr_proc": 2.15,
+    "na_plusie_proc": 64,
+    "t": 0.76
+   },
+   "11": {
+    "n": 11,
+    "sr_proc": 8.08,
+    "na_plusie_proc": 82,
+    "t": 3.24
+   },
+   "12": {
+    "n": 11,
+    "sr_proc": 3.27,
+    "na_plusie_proc": 73,
+    "t": 1.71
+   }
+  },
+  "NVO": {
+   "1": {
+    "n": 18,
+    "sr_proc": 2.0,
+    "na_plusie_proc": 72,
+    "t": 1.68
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.86,
+    "na_plusie_proc": 61,
+    "t": 1.46
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.93,
+    "na_plusie_proc": 72,
+    "t": 2.77
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.68,
+    "na_plusie_proc": 72,
+    "t": 3.1
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.68,
+    "na_plusie_proc": 44,
+    "t": -0.49
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.04,
+    "na_plusie_proc": 67,
+    "t": 2.02
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.43,
+    "na_plusie_proc": 50,
+    "t": 1.95
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.3,
+    "na_plusie_proc": 50,
+    "t": 0.54
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.29,
+    "na_plusie_proc": 50,
+    "t": -0.2
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.27,
+    "na_plusie_proc": 61,
+    "t": 0.75
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.78,
+    "na_plusie_proc": 72,
+    "t": 2.24
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 3.17,
+    "na_plusie_proc": 83,
+    "t": 2.9
+   }
+  },
+  "AZN": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.1,
+    "na_plusie_proc": 50,
+    "t": 0.12
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.05,
+    "na_plusie_proc": 39,
+    "t": -0.03
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.45,
+    "na_plusie_proc": 61,
+    "t": 1.9
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 4.2,
+    "na_plusie_proc": 72,
+    "t": 2.47
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.66,
+    "na_plusie_proc": 50,
+    "t": 1.01
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.66,
+    "na_plusie_proc": 50,
+    "t": 1.08
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 3.21,
+    "na_plusie_proc": 72,
+    "t": 2.06
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.07,
+    "na_plusie_proc": 50,
+    "t": 0.08
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.64,
+    "na_plusie_proc": 50,
+    "t": -0.46
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.6,
+    "na_plusie_proc": 44,
+    "t": -0.42
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -0.43,
+    "na_plusie_proc": 44,
+    "t": -0.26
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.35,
+    "na_plusie_proc": 50,
+    "t": 0.28
+   }
+  },
+  "NVS": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.28,
+    "na_plusie_proc": 39,
+    "t": -0.89
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.5,
+    "na_plusie_proc": 50,
+    "t": -0.36
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.93,
+    "na_plusie_proc": 83,
+    "t": 3.15
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.84,
+    "na_plusie_proc": 67,
+    "t": 1.69
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.7,
+    "na_plusie_proc": 61,
+    "t": 0.55
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.28,
+    "na_plusie_proc": 61,
+    "t": 1.27
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.44,
+    "na_plusie_proc": 83,
+    "t": 2.19
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.95,
+    "na_plusie_proc": 39,
+    "t": -0.99
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.63,
+    "na_plusie_proc": 67,
+    "t": 0.48
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -1.3,
+    "na_plusie_proc": 50,
+    "t": -1.2
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.74,
+    "na_plusie_proc": 61,
+    "t": 1.12
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.84,
+    "na_plusie_proc": 67,
+    "t": 1.67
+   }
+  },
+  "BMY": {
+   "1": {
+    "n": 18,
+    "sr_proc": -2.09,
+    "na_plusie_proc": 39,
+    "t": -1.22
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.6,
+    "na_plusie_proc": 56,
+    "t": 0.39
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.84,
+    "na_plusie_proc": 67,
+    "t": 1.71
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.25,
+    "na_plusie_proc": 44,
+    "t": 0.15
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.79,
+    "na_plusie_proc": 50,
+    "t": 0.65
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.74,
+    "na_plusie_proc": 67,
+    "t": 1.7
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 0.3,
+    "na_plusie_proc": 44,
+    "t": 0.29
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.46,
+    "na_plusie_proc": 56,
+    "t": -0.8
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.81,
+    "na_plusie_proc": 67,
+    "t": 1.24
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.52,
+    "na_plusie_proc": 50,
+    "t": 0.73
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.6,
+    "na_plusie_proc": 61,
+    "t": 1.16
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.85,
+    "na_plusie_proc": 72,
+    "t": 1.68
+   }
+  },
+  "AMGN": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.26,
+    "na_plusie_proc": 56,
+    "t": -0.21
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.2,
+    "na_plusie_proc": 44,
+    "t": -0.79
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 0.73,
+    "na_plusie_proc": 56,
+    "t": 0.47
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.86,
+    "na_plusie_proc": 44,
+    "t": 0.52
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.77,
+    "na_plusie_proc": 39,
+    "t": -0.56
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.66,
+    "na_plusie_proc": 61,
+    "t": 1.46
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 7.21,
+    "na_plusie_proc": 83,
+    "t": 3.4
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.3,
+    "na_plusie_proc": 56,
+    "t": 0.19
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.45,
+    "na_plusie_proc": 61,
+    "t": 0.33
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.26,
+    "na_plusie_proc": 61,
+    "t": 0.53
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.27,
+    "na_plusie_proc": 67,
+    "t": 0.98
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.32,
+    "na_plusie_proc": 56,
+    "t": 0.2
+   }
+  },
+  "GSK": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.26,
+    "na_plusie_proc": 61,
+    "t": -0.27
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.67,
+    "na_plusie_proc": 44,
+    "t": -0.41
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.68,
+    "na_plusie_proc": 67,
+    "t": 1.77
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.93,
+    "na_plusie_proc": 78,
+    "t": 3.53
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.57,
+    "na_plusie_proc": 50,
+    "t": -0.46
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.37,
+    "na_plusie_proc": 50,
+    "t": 0.51
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.08,
+    "na_plusie_proc": 61,
+    "t": 1.0
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.49,
+    "na_plusie_proc": 61,
+    "t": -0.35
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -2.02,
+    "na_plusie_proc": 39,
+    "t": -1.96
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 50,
+    "t": 0.34
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 0.54,
+    "na_plusie_proc": 61,
+    "t": 0.45
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.73,
+    "na_plusie_proc": 72,
+    "t": 0.72
+   }
+  },
+  "SNY": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.44,
+    "na_plusie_proc": 56,
+    "t": -1.14
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -2.54,
+    "na_plusie_proc": 28,
+    "t": -2.12
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.13,
+    "na_plusie_proc": 89,
+    "t": 3.45
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.69,
+    "na_plusie_proc": 67,
+    "t": 2.26
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.26,
+    "na_plusie_proc": 78,
+    "t": 2.02
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.29,
+    "na_plusie_proc": 56,
+    "t": -0.19
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.64,
+    "na_plusie_proc": 44,
+    "t": 1.48
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -2.54,
+    "na_plusie_proc": 39,
+    "t": -1.87
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.12,
+    "na_plusie_proc": 56,
+    "t": 0.71
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.27,
+    "na_plusie_proc": 56,
+    "t": -0.14
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -0.28,
+    "na_plusie_proc": 61,
+    "t": -0.18
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.36,
+    "na_plusie_proc": 67,
+    "t": 1.71
+   }
+  },
+  "MCK": {
+   "1": {
+    "n": 18,
+    "sr_proc": 3.35,
+    "na_plusie_proc": 78,
+    "t": 1.8
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.19,
+    "na_plusie_proc": 56,
+    "t": -0.15
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 0.2,
+    "na_plusie_proc": 44,
+    "t": 0.11
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.89,
+    "na_plusie_proc": 56,
+    "t": 0.79
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 6.31,
+    "na_plusie_proc": 89,
+    "t": 4.27
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.12,
+    "na_plusie_proc": 39,
+    "t": 0.1
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.05,
+    "na_plusie_proc": 50,
+    "t": 0.75
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.2,
+    "na_plusie_proc": 50,
+    "t": -0.16
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 44,
+    "t": -0.55
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.27,
+    "na_plusie_proc": 50,
+    "t": 0.09
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.1,
+    "na_plusie_proc": 72,
+    "t": 2.71
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.92,
+    "na_plusie_proc": 44,
+    "t": 0.62
+   }
+  },
+  "BDX": {
+   "1": {
+    "n": 18,
+    "sr_proc": 3.45,
+    "na_plusie_proc": 67,
+    "t": 2.69
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.35,
+    "na_plusie_proc": 44,
+    "t": -0.85
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.2,
+    "na_plusie_proc": 67,
+    "t": 1.3
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.32,
+    "na_plusie_proc": 61,
+    "t": 1.08
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.95,
+    "na_plusie_proc": 39,
+    "t": -0.78
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.61,
+    "na_plusie_proc": 67,
+    "t": 1.6
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 3.11,
+    "na_plusie_proc": 78,
+    "t": 2.44
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.36,
+    "na_plusie_proc": 61,
+    "t": -0.31
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.31,
+    "na_plusie_proc": 39,
+    "t": -1.0
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.32,
+    "na_plusie_proc": 50,
+    "t": 0.2
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.19,
+    "na_plusie_proc": 72,
+    "t": 1.7
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.16,
+    "na_plusie_proc": 72,
+    "t": 1.85
+   }
+  },
+  "MMM": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.64,
+    "na_plusie_proc": 39,
+    "t": -1.27
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.0,
+    "na_plusie_proc": 67,
+    "t": -0.0
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.45,
+    "na_plusie_proc": 78,
+    "t": 1.31
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.91,
+    "na_plusie_proc": 67,
+    "t": 1.13
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.23,
+    "na_plusie_proc": 61,
+    "t": -0.15
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.07,
+    "na_plusie_proc": 44,
+    "t": -0.06
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.18,
+    "na_plusie_proc": 61,
+    "t": 1.26
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.79,
+    "na_plusie_proc": 56,
+    "t": -0.66
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.56,
+    "na_plusie_proc": 39,
+    "t": -1.02
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.43,
+    "na_plusie_proc": 50,
+    "t": 0.84
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.04,
+    "na_plusie_proc": 89,
+    "t": 4.3
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 67,
+    "t": 0.27
+   }
+  },
+  "NEU.WA": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.76,
+    "na_plusie_proc": 50,
+    "t": 0.91
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 5.29,
+    "na_plusie_proc": 61,
+    "t": 1.56
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.83,
+    "na_plusie_proc": 67,
+    "t": 1.18
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 5.96,
+    "na_plusie_proc": 67,
+    "t": 1.77
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.8,
+    "na_plusie_proc": 56,
+    "t": 1.38
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.08,
+    "na_plusie_proc": 67,
+    "t": 0.6
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.6,
+    "na_plusie_proc": 50,
+    "t": 0.66
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.75,
+    "na_plusie_proc": 61,
+    "t": 1.09
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.05,
+    "na_plusie_proc": 50,
+    "t": -0.02
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.54,
+    "na_plusie_proc": 50,
+    "t": 0.68
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.36,
+    "na_plusie_proc": 50,
+    "t": 0.99
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 56,
+    "t": -0.28
+   }
+  },
+  "LMNR": {
+   "1": {
+    "n": 18,
+    "sr_proc": -3.48,
+    "na_plusie_proc": 33,
+    "t": -1.14
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 1.1,
+    "na_plusie_proc": 56,
+    "t": 0.51
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.55,
+    "na_plusie_proc": 67,
+    "t": 1.49
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.04,
+    "na_plusie_proc": 56,
+    "t": 0.85
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.4,
+    "na_plusie_proc": 44,
+    "t": -0.66
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 4.28,
+    "na_plusie_proc": 61,
+    "t": 2.04
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -0.77,
+    "na_plusie_proc": 50,
+    "t": -0.41
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -2.24,
+    "na_plusie_proc": 28,
+    "t": -1.17
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.25,
+    "na_plusie_proc": 44,
+    "t": -0.1
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.8,
+    "na_plusie_proc": 61,
+    "t": 0.3
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 0.41,
+    "na_plusie_proc": 50,
+    "t": 0.22
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.68,
+    "na_plusie_proc": 50,
+    "t": 0.7
+   }
+  },
+  "ALCO": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.86,
+    "na_plusie_proc": 44,
+    "t": -0.28
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -3.35,
+    "na_plusie_proc": 33,
+    "t": -2.25
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.31,
+    "na_plusie_proc": 61,
+    "t": 1.62
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.46,
+    "na_plusie_proc": 56,
+    "t": 0.74
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.6,
+    "na_plusie_proc": 56,
+    "t": 1.96
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.91,
+    "na_plusie_proc": 61,
+    "t": 0.71
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.26,
+    "na_plusie_proc": 50,
+    "t": 0.59
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -2.1,
+    "na_plusie_proc": 44,
+    "t": -1.13
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.57,
+    "na_plusie_proc": 44,
+    "t": -0.28
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.37,
+    "na_plusie_proc": 50,
+    "t": 0.79
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -2.19,
+    "na_plusie_proc": 33,
+    "t": -1.08
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.51,
+    "na_plusie_proc": 61,
+    "t": 0.45
+   }
+  },
+  "SENEA": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.82,
+    "na_plusie_proc": 39,
+    "t": -0.55
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 3.25,
+    "na_plusie_proc": 67,
+    "t": 0.95
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.18,
+    "na_plusie_proc": 67,
+    "t": 0.6
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.85,
+    "na_plusie_proc": 39,
+    "t": -0.47
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.75,
+    "na_plusie_proc": 39,
+    "t": -0.47
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.45,
+    "na_plusie_proc": 44,
+    "t": 0.78
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.52,
+    "na_plusie_proc": 67,
+    "t": 1.04
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.19,
+    "na_plusie_proc": 50,
+    "t": -0.06
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.33,
+    "na_plusie_proc": 50,
+    "t": -0.14
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.17,
+    "na_plusie_proc": 56,
+    "t": 0.5
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.53,
+    "na_plusie_proc": 67,
+    "t": 0.97
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.7,
+    "na_plusie_proc": 56,
+    "t": 0.79
+   }
+  },
+  "BON.PA": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.32,
+    "na_plusie_proc": 44,
+    "t": -0.16
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.09,
+    "na_plusie_proc": 50,
+    "t": -0.06
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.51,
+    "na_plusie_proc": 50,
+    "t": 1.52
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.24,
+    "na_plusie_proc": 50,
+    "t": -0.17
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.8,
+    "na_plusie_proc": 17,
+    "t": -2.77
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.67,
+    "na_plusie_proc": 39,
+    "t": -0.86
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 0.1,
+    "na_plusie_proc": 50,
+    "t": 0.07
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.23,
+    "na_plusie_proc": 44,
+    "t": -0.78
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 2.4,
+    "na_plusie_proc": 56,
+    "t": 1.39
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.52,
+    "na_plusie_proc": 61,
+    "t": 0.96
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.98,
+    "na_plusie_proc": 50,
+    "t": 1.28
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.07,
+    "na_plusie_proc": 44,
+    "t": 0.71
+   }
+  },
+  "HAIN": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.7,
+    "na_plusie_proc": 44,
+    "t": -0.61
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.25,
+    "na_plusie_proc": 39,
+    "t": -0.13
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 5.38,
+    "na_plusie_proc": 83,
+    "t": 3.46
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.45,
+    "na_plusie_proc": 44,
+    "t": 0.23
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.87,
+    "na_plusie_proc": 56,
+    "t": 0.26
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.09,
+    "na_plusie_proc": 44,
+    "t": -0.57
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.01,
+    "na_plusie_proc": 56,
+    "t": 1.16
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.8,
+    "na_plusie_proc": 39,
+    "t": -0.59
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.64,
+    "na_plusie_proc": 56,
+    "t": 0.7
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.77,
+    "na_plusie_proc": 61,
+    "t": 0.36
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -0.09,
+    "na_plusie_proc": 56,
+    "t": -0.03
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.23,
+    "na_plusie_proc": 56,
+    "t": 0.1
+   }
+  },
+  "CAG": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.18,
+    "na_plusie_proc": 39,
+    "t": -0.17
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.12,
+    "na_plusie_proc": 50,
+    "t": -0.68
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.97,
+    "na_plusie_proc": 83,
+    "t": 3.7
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.32,
+    "na_plusie_proc": 50,
+    "t": 2.04
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.09,
+    "na_plusie_proc": 50,
+    "t": -0.08
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 50,
+    "t": -0.43
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.16,
+    "na_plusie_proc": 56,
+    "t": 0.93
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.73,
+    "na_plusie_proc": 44,
+    "t": -0.59
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.59,
+    "na_plusie_proc": 56,
+    "t": -0.41
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.87,
+    "na_plusie_proc": 61,
+    "t": 0.6
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.14,
+    "na_plusie_proc": 61,
+    "t": 0.75
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.02,
+    "na_plusie_proc": 72,
+    "t": 0.81
+   }
+  },
+  "CPB": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.15,
+    "na_plusie_proc": 50,
+    "t": -0.12
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.77,
+    "na_plusie_proc": 67,
+    "t": 0.53
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.79,
+    "na_plusie_proc": 72,
+    "t": 2.83
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 61,
+    "t": 0.68
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.75,
+    "na_plusie_proc": 56,
+    "t": -0.48
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.67,
+    "na_plusie_proc": 50,
+    "t": 0.96
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 0.69,
+    "na_plusie_proc": 67,
+    "t": 0.64
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.23,
+    "na_plusie_proc": 56,
+    "t": -0.17
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.74,
+    "na_plusie_proc": 39,
+    "t": -1.56
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.63,
+    "na_plusie_proc": 61,
+    "t": 1.83
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 67,
+    "t": 0.43
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.92,
+    "na_plusie_proc": 56,
+    "t": 0.61
+   }
+  },
+  "SJM": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.4,
+    "na_plusie_proc": 56,
+    "t": 0.34
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 1.11,
+    "na_plusie_proc": 56,
+    "t": 0.64
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.88,
+    "na_plusie_proc": 78,
+    "t": 2.38
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.77,
+    "na_plusie_proc": 56,
+    "t": 0.88
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.57,
+    "na_plusie_proc": 56,
+    "t": 0.49
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.88,
+    "na_plusie_proc": 50,
+    "t": 0.36
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.97,
+    "na_plusie_proc": 78,
+    "t": 1.31
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.45,
+    "na_plusie_proc": 44,
+    "t": 0.25
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.44,
+    "na_plusie_proc": 39,
+    "t": -1.4
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.88,
+    "na_plusie_proc": 61,
+    "t": 0.69
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.12,
+    "na_plusie_proc": 50,
+    "t": 0.9
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.68,
+    "na_plusie_proc": 61,
+    "t": 1.31
+   }
+  }
+ },
+ "sejf_powtarzalnosc": {
+  "LULU": 41,
+  "RL": 52,
+  "PVH": 56,
+  "TPR": 74,
+  "UAA": 52,
+  "VFC": 44,
+  "PUM.DE": 67,
+  "COLM": 52,
+  "CT=F": 67,
+  "LLY": 30,
+  "MRK": 30,
+  "ABBV": 26,
+  "NVO": 48,
+  "AZN": 44,
+  "NVS": 26,
+  "BMY": 41,
+  "AMGN": 44,
+  "GSK": 19,
+  "SNY": 30,
+  "MCK": 59,
+  "BDX": 67,
+  "MMM": 67,
+  "NEU.WA": 56,
+  "LMNR": 26,
+  "ALCO": 52,
+  "SENEA": 78,
+  "BON.PA": 67,
+  "HAIN": 56,
+  "CAG": 44,
+  "CPB": 44,
+  "SJM": 48
+ },
+ "sejf_razem_dobry_lepszy_proc": 49,
+ "okna": {
+  "LULU": {
+   "nazwa": "Lululemon",
+   "kup_po": "maj",
+   "sprzedaj_po": "mar",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2008,
+     -73.3,
+     -41.9
+    ],
+    [
+     2009,
+     224.5,
+     29.0
+    ],
+    [
+     2010,
+     115.3,
+     23.6
+    ],
+    [
+     2011,
+     62.6,
+     6.6
+    ],
+    [
+     2012,
+     -15.2,
+     21.8
+    ],
+    [
+     2013,
+     -33.2,
+     16.7
+    ],
+    [
+     2014,
+     41.7,
+     9.2
+    ],
+    [
+     2015,
+     11.9,
+     -0.6
+    ],
+    [
+     2016,
+     -21.2,
+     14.7
+    ],
+    [
+     2017,
+     82.4,
+     11.1
+    ],
+    [
+     2018,
+     54.1,
+     6.3
+    ],
+    [
+     2019,
+     13.1,
+     -4.5
+    ],
+    [
+     2020,
+     1.0,
+     32.3
+    ],
+    [
+     2021,
+     11.7,
+     8.9
+    ],
+    [
+     2022,
+     22.9,
+     0.8
+    ],
+    [
+     2023,
+     16.3,
+     27.0
+    ],
+    [
+     2024,
+     -10.4,
+     7.4
+    ],
+    [
+     2025,
+     -52.2,
+     11.6
+    ]
+   ]
+  },
+  "RL": {
+   "nazwa": "Ralph Lauren",
+   "kup_po": "maj",
+   "sprzedaj_po": "lis",
+   "miesiecy": 6,
+   "lata": [
+    [
+     2006,
+     37.0,
+     11.2
+    ],
+    [
+     2007,
+     -30.0,
+     -2.2
+    ],
+    [
+     2008,
+     -38.8,
+     -35.1
+    ],
+    [
+     2009,
+     41.3,
+     20.1
+    ],
+    [
+     2010,
+     24.6,
+     9.4
+    ],
+    [
+     2011,
+     10.9,
+     -6.4
+    ],
+    [
+     2012,
+     4.9,
+     9.3
+    ],
+    [
+     2013,
+     -0.4,
+     11.9
+    ],
+    [
+     2014,
+     19.7,
+     8.6
+    ],
+    [
+     2015,
+     -5.1,
+     -0.2
+    ],
+    [
+     2016,
+     10.8,
+     6.1
+    ],
+    [
+     2017,
+     40.4,
+     10.8
+    ],
+    [
+     2018,
+     -17.4,
+     2.7
+    ],
+    [
+     2019,
+     2.2,
+     15.3
+    ],
+    [
+     2020,
+     12.2,
+     20.0
+    ],
+    [
+     2021,
+     -6.5,
+     9.2
+    ],
+    [
+     2022,
+     12.4,
+     -0.4
+    ],
+    [
+     2023,
+     21.8,
+     10.0
+    ],
+    [
+     2024,
+     23.4,
+     15.0
+    ],
+    [
+     2025,
+     32.0,
+     16.6
+    ],
+    [
+     2026,
+     9.7,
+     -2.6
+    ]
+   ]
+  },
+  "PVH": {
+   "nazwa": "PVH (Calvin Klein, Tommy)",
+   "kup_po": "maj",
+   "sprzedaj_po": "lis",
+   "miesiecy": 6,
+   "lata": [
+    [
+     2006,
+     37.7,
+     11.2
+    ],
+    [
+     2007,
+     -31.3,
+     -2.2
+    ],
+    [
+     2008,
+     -62.0,
+     -35.1
+    ],
+    [
+     2009,
+     34.4,
+     20.1
+    ],
+    [
+     2010,
+     22.6,
+     9.4
+    ],
+    [
+     2011,
+     1.8,
+     -6.4
+    ],
+    [
+     2012,
+     39.9,
+     9.3
+    ],
+    [
+     2013,
+     14.9,
+     11.9
+    ],
+    [
+     2014,
+     -4.5,
+     8.6
+    ],
+    [
+     2015,
+     -13.7,
+     -0.2
+    ],
+    [
+     2016,
+     11.7,
+     6.1
+    ],
+    [
+     2017,
+     25.5,
+     10.8
+    ],
+    [
+     2018,
+     -31.7,
+     2.7
+    ],
+    [
+     2019,
+     12.6,
+     15.3
+    ],
+    [
+     2020,
+     72.7,
+     20.0
+    ],
+    [
+     2021,
+     -8.1,
+     9.2
+    ],
+    [
+     2022,
+     -6.2,
+     -0.4
+    ],
+    [
+     2023,
+     12.5,
+     10.0
+    ],
+    [
+     2024,
+     -10.7,
+     15.0
+    ],
+    [
+     2025,
+     0.1,
+     16.6
+    ],
+    [
+     2026,
+     2.1,
+     -2.6
+    ]
+   ]
+  },
+  "TPR": {
+   "nazwa": "Tapestry (torebki)",
+   "kup_po": "sie",
+   "sprzedaj_po": "lis",
+   "miesiecy": 3,
+   "lata": [
+    [
+     2006,
+     41.4,
+     8.0
+    ],
+    [
+     2007,
+     -17.6,
+     1.2
+    ],
+    [
+     2008,
+     -39.0,
+     -29.6
+    ],
+    [
+     2009,
+     21.7,
+     7.8
+    ],
+    [
+     2010,
+     56.5,
+     13.1
+    ],
+    [
+     2011,
+     10.4,
+     2.8
+    ],
+    [
+     2012,
+     -1.2,
+     1.2
+    ],
+    [
+     2013,
+     9.0,
+     11.1
+    ],
+    [
+     2014,
+     0.5,
+     3.7
+    ],
+    [
+     2015,
+     5.0,
+     6.1
+    ],
+    [
+     2016,
+     -5.0,
+     1.9
+    ],
+    [
+     2017,
+     -0.4,
+     7.6
+    ],
+    [
+     2018,
+     -23.6,
+     -4.6
+    ],
+    [
+     2019,
+     30.7,
+     8.0
+    ],
+    [
+     2020,
+     90.0,
+     4.1
+    ],
+    [
+     2021,
+     -1.1,
+     1.2
+    ],
+    [
+     2022,
+     8.4,
+     3.6
+    ],
+    [
+     2023,
+     -5.1,
+     1.7
+    ],
+    [
+     2024,
+     51.5,
+     7.2
+    ],
+    [
+     2025,
+     6.4,
+     6.2
+    ],
+    [
+     2026,
+     4.7,
+     -4.2
+    ]
+   ]
+  },
+  "UAA": {
+   "nazwa": "Under Armour",
+   "kup_po": "maj",
+   "sprzedaj_po": "lip",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     11.1,
+     0.7
+    ],
+    [
+     2007,
+     26.9,
+     -4.5
+    ],
+    [
+     2008,
+     -19.5,
+     -9.2
+    ],
+    [
+     2009,
+     -2.2,
+     7.4
+    ],
+    [
+     2010,
+     10.2,
+     1.3
+    ],
+    [
+     2011,
+     11.3,
+     -3.7
+    ],
+    [
+     2012,
+     6.8,
+     5.3
+    ],
+    [
+     2013,
+     7.0,
+     3.8
+    ],
+    [
+     2014,
+     29.9,
+     0.7
+    ],
+    [
+     2015,
+     25.2,
+     0.2
+    ],
+    [
+     2016,
+     3.3,
+     4.0
+    ],
+    [
+     2017,
+     3.2,
+     2.7
+    ],
+    [
+     2018,
+     -5.6,
+     4.3
+    ],
+    [
+     2019,
+     -0.0,
+     8.6
+    ],
+    [
+     2020,
+     18.8,
+     7.8
+    ],
+    [
+     2021,
+     -10.5,
+     4.7
+    ],
+    [
+     2022,
+     -13.5,
+     0.2
+    ],
+    [
+     2023,
+     10.5,
+     10.0
+    ],
+    [
+     2024,
+     -4.2,
+     4.8
+    ],
+    [
+     2025,
+     -2.2,
+     7.6
+    ],
+    [
+     2026,
+     11.9,
+     -1.0
+    ]
+   ]
+  },
+  "VFC": {
+   "nazwa": "VF Corp (The North Face)",
+   "kup_po": "maj",
+   "sprzedaj_po": "lip",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     7.4,
+     0.7
+    ],
+    [
+     2007,
+     -9.1,
+     -4.5
+    ],
+    [
+     2008,
+     -5.8,
+     -9.2
+    ],
+    [
+     2009,
+     13.6,
+     7.4
+    ],
+    [
+     2010,
+     2.1,
+     1.3
+    ],
+    [
+     2011,
+     16.6,
+     -3.7
+    ],
+    [
+     2012,
+     5.1,
+     5.3
+    ],
+    [
+     2013,
+     6.4,
+     3.8
+    ],
+    [
+     2014,
+     -3.5,
+     0.7
+    ],
+    [
+     2015,
+     8.6,
+     0.2
+    ],
+    [
+     2016,
+     -0.4,
+     4.0
+    ],
+    [
+     2017,
+     15.1,
+     2.7
+    ],
+    [
+     2018,
+     12.7,
+     4.3
+    ],
+    [
+     2019,
+     6.1,
+     8.6
+    ],
+    [
+     2020,
+     7.1,
+     7.8
+    ],
+    [
+     2021,
+     0.0,
+     4.7
+    ],
+    [
+     2022,
+     -11.6,
+     0.2
+    ],
+    [
+     2023,
+     15.4,
+     10.0
+    ],
+    [
+     2024,
+     27.0,
+     4.8
+    ],
+    [
+     2025,
+     -6.4,
+     7.6
+    ],
+    [
+     2026,
+     -17.2,
+     -1.0
+    ]
+   ]
+  },
+  "PUM.DE": {
+   "nazwa": "Puma",
+   "kup_po": "gru",
+   "sprzedaj_po": "mar",
+   "miesiecy": 3,
+   "lata": [
+    [
+     2007,
+     19.6,
+     0.7
+    ],
+    [
+     2008,
+     -4.8,
+     -9.3
+    ],
+    [
+     2009,
+     13.5,
+     -11.2
+    ],
+    [
+     2010,
+     14.1,
+     5.4
+    ],
+    [
+     2011,
+     -1.8,
+     5.9
+    ],
+    [
+     2012,
+     10.3,
+     12.7
+    ],
+    [
+     2013,
+     -0.2,
+     10.5
+    ],
+    [
+     2014,
+     -0.3,
+     1.7
+    ],
+    [
+     2015,
+     6.4,
+     0.9
+    ],
+    [
+     2016,
+     5.6,
+     1.3
+    ],
+    [
+     2017,
+     26.1,
+     5.9
+    ],
+    [
+     2018,
+     21.4,
+     -1.0
+    ],
+    [
+     2019,
+     12.7,
+     13.5
+    ],
+    [
+     2020,
+     -21.7,
+     -19.4
+    ],
+    [
+     2021,
+     7.3,
+     6.4
+    ],
+    [
+     2022,
+     -25.9,
+     -4.6
+    ],
+    [
+     2023,
+     -16.1,
+     7.5
+    ],
+    [
+     2024,
+     14.4,
+     10.4
+    ],
+    [
+     2025,
+     -26.7,
+     -4.3
+    ],
+    [
+     2026,
+     18.6,
+     -4.4
+    ]
+   ]
+  },
+  "COLM": {
+   "nazwa": "Columbia",
+   "kup_po": "maj",
+   "sprzedaj_po": "lut",
+   "miesiecy": 9,
+   "lata": [
+    [
+     2006,
+     33.3,
+     12.1
+    ],
+    [
+     2007,
+     -40.9,
+     -11.5
+    ],
+    [
+     2008,
+     -38.0,
+     -46.3
+    ],
+    [
+     2009,
+     44.7,
+     21.6
+    ],
+    [
+     2010,
+     26.0,
+     23.6
+    ],
+    [
+     2011,
+     -23.8,
+     3.3
+    ],
+    [
+     2012,
+     15.5,
+     17.4
+    ],
+    [
+     2013,
+     37.3,
+     15.8
+    ],
+    [
+     2014,
+     33.1,
+     11.0
+    ],
+    [
+     2015,
+     5.5,
+     -6.9
+    ],
+    [
+     2016,
+     2.7,
+     14.5
+    ],
+    [
+     2017,
+     38.4,
+     14.2
+    ],
+    [
+     2018,
+     17.4,
+     4.4
+    ],
+    [
+     2019,
+     -13.9,
+     9.2
+    ],
+    [
+     2020,
+     39.4,
+     26.6
+    ],
+    [
+     2021,
+     -10.4,
+     5.0
+    ],
+    [
+     2022,
+     11.6,
+     -2.8
+    ],
+    [
+     2023,
+     11.5,
+     23.0
+    ],
+    [
+     2024,
+     1.0,
+     13.8
+    ],
+    [
+     2025,
+     -2.9,
+     17.4
+    ]
+   ]
+  },
+  "CT=F": {
+   "nazwa": "bawełna",
+   "kup_po": "maj",
+   "sprzedaj_po": "gru",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     9.0,
+     12.7
+    ],
+    [
+     2007,
+     31.6,
+     -3.3
+    ],
+    [
+     2008,
+     -26.3,
+     -34.5
+    ],
+    [
+     2009,
+     31.1,
+     22.3
+    ],
+    [
+     2010,
+     78.7,
+     16.8
+    ],
+    [
+     2011,
+     -42.8,
+     -5.4
+    ],
+    [
+     2012,
+     3.8,
+     10.2
+    ],
+    [
+     2013,
+     5.4,
+     14.8
+    ],
+    [
+     2014,
+     -31.0,
+     8.3
+    ],
+    [
+     2015,
+     -2.8,
+     -1.9
+    ],
+    [
+     2016,
+     9.2,
+     8.3
+    ],
+    [
+     2017,
+     0.9,
+     12.2
+    ],
+    [
+     2018,
+     -23.4,
+     -6.4
+    ],
+    [
+     2019,
+     0.2,
+     18.6
+    ],
+    [
+     2020,
+     34.0,
+     24.4
+    ],
+    [
+     2021,
+     35.5,
+     14.2
+    ],
+    [
+     2022,
+     -40.7,
+     -6.2
+    ],
+    [
+     2023,
+     -4.1,
+     15.0
+    ],
+    [
+     2024,
+     -11.3,
+     12.2
+    ],
+    [
+     2025,
+     -2.4,
+     16.7
+    ],
+    [
+     2026,
+     9.4,
+     -3.6
+    ]
+   ]
+  },
+  "LLY": {
+   "nazwa": "Eli Lilly",
+   "kup_po": "lut",
+   "sprzedaj_po": "gru",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     -5.4,
+     12.5
+    ],
+    [
+     2007,
+     2.6,
+     5.7
+    ],
+    [
+     2008,
+     -17.8,
+     -30.9
+    ],
+    [
+     2009,
+     25.3,
+     54.2
+    ],
+    [
+     2010,
+     5.0,
+     15.8
+    ],
+    [
+     2011,
+     23.7,
+     -3.8
+    ],
+    [
+     2012,
+     28.4,
+     6.2
+    ],
+    [
+     2013,
+     -5.2,
+     24.3
+    ],
+    [
+     2014,
+     17.1,
+     12.5
+    ],
+    [
+     2015,
+     20.9,
+     -1.2
+    ],
+    [
+     2016,
+     2.9,
+     18.0
+    ],
+    [
+     2017,
+     2.7,
+     15.0
+    ],
+    [
+     2018,
+     51.1,
+     -6.3
+    ],
+    [
+     2019,
+     4.6,
+     17.7
+    ],
+    [
+     2020,
+     34.2,
+     28.6
+    ],
+    [
+     2021,
+     34.7,
+     26.5
+    ],
+    [
+     2022,
+     46.0,
+     -11.0
+    ],
+    [
+     2023,
+     86.3,
+     21.8
+    ],
+    [
+     2024,
+     1.7,
+     16.8
+    ],
+    [
+     2025,
+     16.0,
+     16.1
+    ],
+    [
+     2026,
+     25.2,
+     6.6
+    ]
+   ]
+  },
+  "MRK": {
+   "nazwa": "Merck",
+   "kup_po": "lut",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     -1.4,
+     2.9
+    ],
+    [
+     2007,
+     16.1,
+     5.6
+    ],
+    [
+     2008,
+     -14.4,
+     3.8
+    ],
+    [
+     2009,
+     0.6,
+     19.1
+    ],
+    [
+     2010,
+     -5.1,
+     7.7
+    ],
+    [
+     2011,
+     10.3,
+     2.9
+    ],
+    [
+     2012,
+     2.7,
+     2.5
+    ],
+    [
+     2013,
+     9.7,
+     5.8
+    ],
+    [
+     2014,
+     2.3,
+     1.5
+    ],
+    [
+     2015,
+     1.3,
+     -0.6
+    ],
+    [
+     2016,
+     8.9,
+     7.1
+    ],
+    [
+     2017,
+     -5.8,
+     1.1
+    ],
+    [
+     2018,
+     8.2,
+     -2.2
+    ],
+    [
+     2019,
+     -3.7,
+     6.0
+    ],
+    [
+     2020,
+     3.2,
+     -1.4
+    ],
+    [
+     2021,
+     2.3,
+     10.1
+    ],
+    [
+     2022,
+     15.4,
+     -5.3
+    ],
+    [
+     2023,
+     8.1,
+     5.4
+    ],
+    [
+     2024,
+     1.0,
+     -0.9
+    ],
+    [
+     2025,
+     -8.0,
+     -6.4
+    ],
+    [
+     2026,
+     -12.2,
+     5.0
+    ]
+   ]
+  },
+  "ABBV": {
+   "nazwa": "AbbVie",
+   "kup_po": "sty",
+   "sprzedaj_po": "lis",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2014,
+     42.2,
+     17.9
+    ],
+    [
+     2015,
+     -2.4,
+     6.2
+    ],
+    [
+     2016,
+     12.5,
+     15.5
+    ],
+    [
+     2017,
+     60.8,
+     18.1
+    ],
+    [
+     2018,
+     -14.4,
+     -0.9
+    ],
+    [
+     2019,
+     12.7,
+     18.1
+    ],
+    [
+     2020,
+     32.8,
+     14.2
+    ],
+    [
+     2021,
+     15.1,
+     24.3
+    ],
+    [
+     2022,
+     19.6,
+     -8.3
+    ],
+    [
+     2023,
+     -1.9,
+     13.5
+    ],
+    [
+     2024,
+     12.9,
+     26.0
+    ],
+    [
+     2025,
+     25.4,
+     14.5
+    ],
+    [
+     2026,
+     31.8,
+     6.7
+    ]
+   ]
+  },
+  "NVO": {
+   "nazwa": "Novo Nordisk",
+   "kup_po": "maj",
+   "sprzedaj_po": "mar",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     46.0,
+     13.4
+    ],
+    [
+     2007,
+     31.7,
+     -12.3
+    ],
+    [
+     2008,
+     -25.8,
+     -41.9
+    ],
+    [
+     2009,
+     49.0,
+     29.0
+    ],
+    [
+     2010,
+     63.5,
+     23.6
+    ],
+    [
+     2011,
+     10.7,
+     6.6
+    ],
+    [
+     2012,
+     21.6,
+     21.8
+    ],
+    [
+     2013,
+     42.6,
+     16.7
+    ],
+    [
+     2014,
+     26.7,
+     9.2
+    ],
+    [
+     2015,
+     -3.5,
+     -0.6
+    ],
+    [
+     2016,
+     -37.8,
+     14.7
+    ],
+    [
+     2017,
+     17.6,
+     11.1
+    ],
+    [
+     2018,
+     11.5,
+     6.3
+    ],
+    [
+     2019,
+     28.9,
+     -4.5
+    ],
+    [
+     2020,
+     3.3,
+     32.3
+    ],
+    [
+     2021,
+     41.2,
+     8.9
+    ],
+    [
+     2022,
+     44.3,
+     0.8
+    ],
+    [
+     2023,
+     60.0,
+     27.0
+    ],
+    [
+     2024,
+     -48.3,
+     7.4
+    ],
+    [
+     2025,
+     -46.8,
+     11.6
+    ]
+   ]
+  },
+  "AZN": {
+   "nazwa": "AstraZeneca",
+   "kup_po": "wrz",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     -12.3,
+     12.1
+    ],
+    [
+     2007,
+     -14.4,
+     -8.5
+    ],
+    [
+     2008,
+     -18.2,
+     -23.5
+    ],
+    [
+     2009,
+     0.9,
+     13.6
+    ],
+    [
+     2010,
+     0.9,
+     20.7
+    ],
+    [
+     2011,
+     2.0,
+     24.9
+    ],
+    [
+     2012,
+     11.7,
+     12.2
+    ],
+    [
+     2013,
+     54.7,
+     13.2
+    ],
+    [
+     2014,
+     -2.6,
+     6.9
+    ],
+    [
+     2015,
+     -7.2,
+     8.9
+    ],
+    [
+     2016,
+     -6.0,
+     11.2
+    ],
+    [
+     2017,
+     6.6,
+     6.2
+    ],
+    [
+     2018,
+     -3.8,
+     2.2
+    ],
+    [
+     2019,
+     18.3,
+     -1.1
+    ],
+    [
+     2020,
+     -2.5,
+     25.5
+    ],
+    [
+     2021,
+     11.0,
+     -3.4
+    ],
+    [
+     2022,
+     33.8,
+     17.4
+    ],
+    [
+     2023,
+     12.4,
+     18.3
+    ],
+    [
+     2024,
+     -7.7,
+     -2.7
+    ],
+    [
+     2025,
+     21.9,
+     8.5
+    ]
+   ]
+  },
+  "NVS": {
+   "nazwa": "Novartis",
+   "kup_po": "paź",
+   "sprzedaj_po": "mar",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2006,
+     -9.3,
+     4.0
+    ],
+    [
+     2007,
+     -1.9,
+     -13.8
+    ],
+    [
+     2008,
+     -23.4,
+     -16.6
+    ],
+    [
+     2009,
+     6.7,
+     14.1
+    ],
+    [
+     2010,
+     -3.4,
+     13.0
+    ],
+    [
+     2011,
+     1.3,
+     13.4
+    ],
+    [
+     2012,
+     20.8,
+     12.1
+    ],
+    [
+     2013,
+     12.0,
+     7.4
+    ],
+    [
+     2014,
+     8.1,
+     3.4
+    ],
+    [
+     2015,
+     -17.8,
+     -0.1
+    ],
+    [
+     2016,
+     7.1,
+     12.0
+    ],
+    [
+     2017,
+     0.3,
+     3.3
+    ],
+    [
+     2018,
+     12.1,
+     5.5
+    ],
+    [
+     2019,
+     -3.5,
+     -14.1
+    ],
+    [
+     2020,
+     12.5,
+     22.3
+    ],
+    [
+     2021,
+     9.1,
+     -1.0
+    ],
+    [
+     2022,
+     16.9,
+     6.9
+    ],
+    [
+     2023,
+     6.0,
+     26.0
+    ],
+    [
+     2024,
+     5.4,
+     -1.0
+    ],
+    [
+     2025,
+     25.6,
+     -4.1
+    ]
+   ]
+  },
+  "BMY": {
+   "nazwa": "Bristol-Myers",
+   "kup_po": "sty",
+   "sprzedaj_po": "gru",
+   "miesiecy": 11,
+   "lata": [
+    [
+     2006,
+     18.0,
+     13.1
+    ],
+    [
+     2007,
+     -6.3,
+     3.6
+    ],
+    [
+     2008,
+     5.7,
+     -32.7
+    ],
+    [
+     2009,
+     23.2,
+     37.7
+    ],
+    [
+     2010,
+     11.4,
+     19.4
+    ],
+    [
+     2011,
+     43.1,
+     -0.4
+    ],
+    [
+     2012,
+     2.9,
+     10.8
+    ],
+    [
+     2013,
+     49.8,
+     25.9
+    ],
+    [
+     2014,
+     20.0,
+     17.6
+    ],
+    [
+     2015,
+     15.4,
+     4.3
+    ],
+    [
+     2016,
+     -5.4,
+     17.9
+    ],
+    [
+     2017,
+     25.7,
+     19.6
+    ],
+    [
+     2018,
+     -16.3,
+     -9.7
+    ],
+    [
+     2019,
+     31.8,
+     21.5
+    ],
+    [
+     2020,
+     0.5,
+     18.4
+    ],
+    [
+     2021,
+     2.6,
+     30.1
+    ],
+    [
+     2022,
+     12.0,
+     -13.6
+    ],
+    [
+     2023,
+     -28.3,
+     18.7
+    ],
+    [
+     2024,
+     18.8,
+     22.9
+    ],
+    [
+     2025,
+     -6.1,
+     14.6
+    ],
+    [
+     2026,
+     3.6,
+     5.7
+    ]
+   ]
+  },
+  "AMGN": {
+   "nazwa": "Amgen",
+   "kup_po": "lut",
+   "sprzedaj_po": "lip",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2006,
+     -8.7,
+     0.5
+    ],
+    [
+     2007,
+     -17.4,
+     4.3
+    ],
+    [
+     2008,
+     35.9,
+     -4.3
+    ],
+    [
+     2009,
+     25.8,
+     35.4
+    ],
+    [
+     2010,
+     -4.8,
+     0.5
+    ],
+    [
+     2011,
+     5.3,
+     -2.0
+    ],
+    [
+     2012,
+     20.6,
+     1.5
+    ],
+    [
+     2013,
+     17.4,
+     12.4
+    ],
+    [
+     2014,
+     2.0,
+     4.6
+    ],
+    [
+     2015,
+     11.2,
+     0.9
+    ],
+    [
+     2016,
+     20.2,
+     13.3
+    ],
+    [
+     2017,
+     -1.6,
+     5.3
+    ],
+    [
+     2018,
+     6.5,
+     4.4
+    ],
+    [
+     2019,
+     -2.2,
+     7.7
+    ],
+    [
+     2020,
+     21.9,
+     11.3
+    ],
+    [
+     2021,
+     6.9,
+     16.0
+    ],
+    [
+     2022,
+     8.8,
+     -4.9
+    ],
+    [
+     2023,
+     0.8,
+     16.4
+    ],
+    [
+     2024,
+     20.8,
+     9.1
+    ],
+    [
+     2025,
+     -4.5,
+     7.0
+    ],
+    [
+     2026,
+     -1.2,
+     9.5
+    ]
+   ]
+  },
+  "GSK": {
+   "nazwa": "GSK",
+   "kup_po": "wrz",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     9.2,
+     12.1
+    ],
+    [
+     2007,
+     -15.0,
+     -8.5
+    ],
+    [
+     2008,
+     -27.2,
+     -23.5
+    ],
+    [
+     2009,
+     -4.2,
+     13.6
+    ],
+    [
+     2010,
+     12.3,
+     20.7
+    ],
+    [
+     2011,
+     14.1,
+     24.9
+    ],
+    [
+     2012,
+     13.6,
+     12.2
+    ],
+    [
+     2013,
+     11.8,
+     13.2
+    ],
+    [
+     2014,
+     2.0,
+     6.9
+    ],
+    [
+     2015,
+     15.4,
+     8.9
+    ],
+    [
+     2016,
+     -3.9,
+     11.2
+    ],
+    [
+     2017,
+     0.7,
+     6.2
+    ],
+    [
+     2018,
+     3.9,
+     2.2
+    ],
+    [
+     2019,
+     -0.2,
+     -1.1
+    ],
+    [
+     2020,
+     1.0,
+     25.5
+    ],
+    [
+     2021,
+     20.3,
+     -3.4
+    ],
+    [
+     2022,
+     23.3,
+     17.4
+    ],
+    [
+     2023,
+     15.2,
+     18.3
+    ],
+    [
+     2024,
+     -1.5,
+     -2.7
+    ],
+    [
+     2025,
+     21.8,
+     8.5
+    ]
+   ]
+  },
+  "SNY": {
+   "nazwa": "Sanofi",
+   "kup_po": "sie",
+   "sprzedaj_po": "mar",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     -4.4,
+     10.2
+    ],
+    [
+     2007,
+     -9.4,
+     -9.2
+    ],
+    [
+     2008,
+     -22.2,
+     -36.9
+    ],
+    [
+     2009,
+     8.3,
+     15.8
+    ],
+    [
+     2010,
+     21.6,
+     27.8
+    ],
+    [
+     2011,
+     4.7,
+     17.1
+    ],
+    [
+     2012,
+     23.2,
+     12.9
+    ],
+    [
+     2013,
+     8.1,
+     16.0
+    ],
+    [
+     2014,
+     -10.7,
+     4.4
+    ],
+    [
+     2015,
+     -18.9,
+     5.7
+    ],
+    [
+     2016,
+     16.2,
+     10.1
+    ],
+    [
+     2017,
+     -18.9,
+     7.8
+    ],
+    [
+     2018,
+     2.1,
+     -1.3
+    ],
+    [
+     2019,
+     0.6,
+     -10.5
+    ],
+    [
+     2020,
+     -3.4,
+     14.8
+    ],
+    [
+     2021,
+     -2.0,
+     1.0
+    ],
+    [
+     2022,
+     31.0,
+     4.9
+    ],
+    [
+     2023,
+     -9.7,
+     17.4
+    ],
+    [
+     2024,
+     -2.6,
+     0.2
+    ],
+    [
+     2025,
+     -3.8,
+     1.7
+    ]
+   ]
+  },
+  "MCK": {
+   "nazwa": "McKesson",
+   "kup_po": "wrz",
+   "sprzedaj_po": "maj",
+   "miesiecy": 8,
+   "lata": [
+    [
+     2006,
+     18.6,
+     15.9
+    ],
+    [
+     2007,
+     -2.9,
+     -7.1
+    ],
+    [
+     2008,
+     -24.0,
+     -19.0
+    ],
+    [
+     2009,
+     16.6,
+     4.6
+    ],
+    [
+     2010,
+     37.6,
+     19.3
+    ],
+    [
+     2011,
+     19.2,
+     17.4
+    ],
+    [
+     2012,
+     31.3,
+     14.8
+    ],
+    [
+     2013,
+     46.5,
+     15.8
+    ],
+    [
+     2014,
+     20.7,
+     8.2
+    ],
+    [
+     2015,
+     -1.9,
+     10.7
+    ],
+    [
+     2016,
+     -3.0,
+     12.8
+    ],
+    [
+     2017,
+     -8.1,
+     8.8
+    ],
+    [
+     2018,
+     -8.2,
+     -4.3
+    ],
+    [
+     2019,
+     15.7,
+     3.7
+    ],
+    [
+     2020,
+     28.5,
+     26.4
+    ],
+    [
+     2021,
+     63.7,
+     -3.1
+    ],
+    [
+     2022,
+     14.1,
+     18.0
+    ],
+    [
+     2023,
+     29.7,
+     24.3
+    ],
+    [
+     2024,
+     44.1,
+     3.4
+    ],
+    [
+     2025,
+     -4.9,
+     14.2
+    ]
+   ]
+  },
+  "BDX": {
+   "nazwa": "Becton Dickinson",
+   "kup_po": "lut",
+   "sprzedaj_po": "sty",
+   "miesiecy": 11,
+   "lata": [
+    [
+     2006,
+     20.7,
+     14.2
+    ],
+    [
+     2007,
+     13.9,
+     -0.7
+    ],
+    [
+     2008,
+     -19.4,
+     -36.6
+    ],
+    [
+     2009,
+     22.7,
+     48.6
+    ],
+    [
+     2010,
+     7.4,
+     18.5
+    ],
+    [
+     2011,
+     -1.1,
+     0.7
+    ],
+    [
+     2012,
+     11.6,
+     11.7
+    ],
+    [
+     2013,
+     23.9,
+     19.9
+    ],
+    [
+     2014,
+     20.6,
+     9.2
+    ],
+    [
+     2015,
+     -0.4,
+     -6.1
+    ],
+    [
+     2016,
+     20.8,
+     20.1
+    ],
+    [
+     2017,
+     33.1,
+     21.5
+    ],
+    [
+     2018,
+     12.4,
+     1.3
+    ],
+    [
+     2019,
+     10.6,
+     17.6
+    ],
+    [
+     2020,
+     10.2,
+     27.2
+    ],
+    [
+     2021,
+     5.6,
+     19.9
+    ],
+    [
+     2022,
+     -4.5,
+     -5.4
+    ],
+    [
+     2023,
+     2.1,
+     23.7
+    ],
+    [
+     2024,
+     5.6,
+     20.0
+    ],
+    [
+     2025,
+     -8.9,
+     17.8
+    ]
+   ]
+  },
+  "MMM": {
+   "nazwa": "3M (opatrunki)",
+   "kup_po": "sty",
+   "sprzedaj_po": "lis",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     13.3,
+     11.6
+    ],
+    [
+     2007,
+     13.3,
+     4.8
+    ],
+    [
+     2008,
+     -14.6,
+     -33.4
+    ],
+    [
+     2009,
+     47.1,
+     35.1
+    ],
+    [
+     2010,
+     5.7,
+     11.9
+    ],
+    [
+     2011,
+     -6.6,
+     -1.5
+    ],
+    [
+     2012,
+     6.4,
+     9.9
+    ],
+    [
+     2013,
+     34.1,
+     22.7
+    ],
+    [
+     2014,
+     26.4,
+     17.9
+    ],
+    [
+     2015,
+     -2.2,
+     6.2
+    ],
+    [
+     2016,
+     15.4,
+     15.5
+    ],
+    [
+     2017,
+     40.6,
+     18.1
+    ],
+    [
+     2018,
+     -15.8,
+     -0.9
+    ],
+    [
+     2019,
+     -13.4,
+     18.1
+    ],
+    [
+     2020,
+     11.6,
+     14.2
+    ],
+    [
+     2021,
+     -1.3,
+     24.3
+    ],
+    [
+     2022,
+     -21.9,
+     -8.3
+    ],
+    [
+     2023,
+     -9.8,
+     13.5
+    ],
+    [
+     2024,
+     73.0,
+     26.0
+    ],
+    [
+     2025,
+     13.8,
+     14.5
+    ],
+    [
+     2026,
+     24.8,
+     6.7
+    ]
+   ]
+  },
+  "NEU.WA": {
+   "nazwa": "Neuca",
+   "kup_po": "gru",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 4,
+   "lata": [
+    [
+     2007,
+     31.4,
+     5.1
+    ],
+    [
+     2008,
+     -1.4,
+     -5.0
+    ],
+    [
+     2009,
+     32.8,
+     -2.4
+    ],
+    [
+     2010,
+     -3.5,
+     7.1
+    ],
+    [
+     2011,
+     -1.8,
+     9.0
+    ],
+    [
+     2012,
+     20.2,
+     11.9
+    ],
+    [
+     2013,
+     31.4,
+     12.6
+    ],
+    [
+     2014,
+     -13.0,
+     2.4
+    ],
+    [
+     2015,
+     11.0,
+     1.9
+    ],
+    [
+     2016,
+     5.8,
+     1.7
+    ],
+    [
+     2017,
+     -3.5,
+     7.0
+    ],
+    [
+     2018,
+     6.3,
+     -0.5
+    ],
+    [
+     2019,
+     12.0,
+     18.2
+    ],
+    [
+     2020,
+     31.6,
+     -9.2
+    ],
+    [
+     2021,
+     16.3,
+     12.0
+    ],
+    [
+     2022,
+     2.6,
+     -13.0
+    ],
+    [
+     2023,
+     13.8,
+     9.2
+    ],
+    [
+     2024,
+     2.2,
+     5.9
+    ],
+    [
+     2025,
+     -17.5,
+     -5.1
+    ],
+    [
+     2026,
+     -8.2,
+     5.7
+    ]
+   ]
+  },
+  "LMNR": {
+   "nazwa": "Limoneira (cytryny)",
+   "kup_po": "sty",
+   "sprzedaj_po": "cze",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2006,
+     -4.2,
+     0.7
+    ],
+    [
+     2007,
+     16.7,
+     5.5
+    ],
+    [
+     2008,
+     23.5,
+     -5.9
+    ],
+    [
+     2009,
+     -13.5,
+     12.4
+    ],
+    [
+     2010,
+     57.1,
+     -3.0
+    ],
+    [
+     2011,
+     -0.7,
+     3.5
+    ],
+    [
+     2012,
+     -10.7,
+     4.6
+    ],
+    [
+     2013,
+     -5.6,
+     8.2
+    ],
+    [
+     2014,
+     4.7,
+     10.9
+    ],
+    [
+     2015,
+     5.8,
+     4.2
+    ],
+    [
+     2016,
+     39.2,
+     9.3
+    ],
+    [
+     2017,
+     37.7,
+     7.3
+    ],
+    [
+     2018,
+     13.1,
+     -2.9
+    ],
+    [
+     2019,
+     -10.3,
+     9.6
+    ],
+    [
+     2020,
+     -26.2,
+     -3.2
+    ],
+    [
+     2021,
+     9.0,
+     16.4
+    ],
+    [
+     2022,
+     -5.8,
+     -15.5
+    ],
+    [
+     2023,
+     17.6,
+     9.9
+    ],
+    [
+     2024,
+     13.8,
+     13.4
+    ],
+    [
+     2025,
+     -32.7,
+     3.3
+    ],
+    [
+     2026,
+     -9.9,
+     8.5
+    ]
+   ]
+  },
+  "ALCO": {
+   "nazwa": "Alico (pomarańcze)",
+   "kup_po": "lut",
+   "sprzedaj_po": "mar",
+   "miesiecy": 1,
+   "lata": [
+    [
+     2006,
+     -0.2,
+     1.7
+    ],
+    [
+     2007,
+     19.7,
+     1.2
+    ],
+    [
+     2008,
+     6.8,
+     -0.9
+    ],
+    [
+     2009,
+     -8.7,
+     8.3
+    ],
+    [
+     2010,
+     -3.9,
+     6.1
+    ],
+    [
+     2011,
+     -0.2,
+     0.0
+    ],
+    [
+     2012,
+     -1.7,
+     3.2
+    ],
+    [
+     2013,
+     6.8,
+     3.8
+    ],
+    [
+     2014,
+     -1.6,
+     0.8
+    ],
+    [
+     2015,
+     11.0,
+     -1.6
+    ],
+    [
+     2016,
+     14.2,
+     6.7
+    ],
+    [
+     2017,
+     2.1,
+     0.1
+    ],
+    [
+     2018,
+     1.3,
+     -2.7
+    ],
+    [
+     2019,
+     -11.0,
+     1.8
+    ],
+    [
+     2020,
+     -5.6,
+     -12.5
+    ],
+    [
+     2021,
+     0.2,
+     4.5
+    ],
+    [
+     2022,
+     15.0,
+     3.8
+    ],
+    [
+     2023,
+     -6.9,
+     3.7
+    ],
+    [
+     2024,
+     4.6,
+     3.3
+    ],
+    [
+     2025,
+     0.6,
+     -5.6
+    ],
+    [
+     2026,
+     -1.2,
+     -4.9
+    ]
+   ]
+  },
+  "SENEA": {
+   "nazwa": "Seneca (warzywa w puszkach)",
+   "kup_po": "kwi",
+   "sprzedaj_po": "lut",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     27.3,
+     8.7
+    ],
+    [
+     2007,
+     -29.5,
+     -8.5
+    ],
+    [
+     2008,
+     6.3,
+     -45.5
+    ],
+    [
+     2009,
+     6.9,
+     28.7
+    ],
+    [
+     2010,
+     -15.4,
+     13.8
+    ],
+    [
+     2011,
+     -9.5,
+     2.1
+    ],
+    [
+     2012,
+     29.5,
+     10.3
+    ],
+    [
+     2013,
+     -8.2,
+     18.5
+    ],
+    [
+     2014,
+     -5.9,
+     13.6
+    ],
+    [
+     2015,
+     14.0,
+     -5.7
+    ],
+    [
+     2016,
+     13.8,
+     16.5
+    ],
+    [
+     2017,
+     -22.7,
+     15.8
+    ],
+    [
+     2018,
+     5.9,
+     6.9
+    ],
+    [
+     2019,
+     38.6,
+     2.2
+    ],
+    [
+     2020,
+     49.6,
+     32.6
+    ],
+    [
+     2021,
+     6.7,
+     5.7
+    ],
+    [
+     2022,
+     1.3,
+     -2.6
+    ],
+    [
+     2023,
+     5.2,
+     23.5
+    ],
+    [
+     2024,
+     38.1,
+     19.5
+    ],
+    [
+     2025,
+     53.1,
+     24.8
+    ]
+   ]
+  },
+  "BON.PA": {
+   "nazwa": "Bonduelle",
+   "kup_po": "maj",
+   "sprzedaj_po": "wrz",
+   "miesiecy": 4,
+   "lata": [
+    [
+     2006,
+     20.0,
+     5.7
+    ],
+    [
+     2007,
+     -3.3,
+     0.4
+    ],
+    [
+     2008,
+     -8.7,
+     -16.5
+    ],
+    [
+     2009,
+     38.2,
+     15.3
+    ],
+    [
+     2010,
+     -14.5,
+     5.4
+    ],
+    [
+     2011,
+     -7.0,
+     -15.3
+    ],
+    [
+     2012,
+     5.6,
+     10.7
+    ],
+    [
+     2013,
+     -1.0,
+     3.8
+    ],
+    [
+     2014,
+     -7.2,
+     3.2
+    ],
+    [
+     2015,
+     -1.8,
+     -8.3
+    ],
+    [
+     2016,
+     -1.6,
+     4.1
+    ],
+    [
+     2017,
+     22.0,
+     5.1
+    ],
+    [
+     2018,
+     0.1,
+     8.3
+    ],
+    [
+     2019,
+     -20.1,
+     8.8
+    ],
+    [
+     2020,
+     -14.8,
+     11.0
+    ],
+    [
+     2021,
+     3.5,
+     2.8
+    ],
+    [
+     2022,
+     -25.3,
+     -12.8
+    ],
+    [
+     2023,
+     -11.0,
+     3.0
+    ],
+    [
+     2024,
+     8.9,
+     9.5
+    ],
+    [
+     2025,
+     2.6,
+     13.7
+    ],
+    [
+     2026,
+     9.2,
+     1.3
+    ]
+   ]
+  },
+  "HAIN": {
+   "nazwa": "Hain Celestial",
+   "kup_po": "sie",
+   "sprzedaj_po": "mar",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     26.2,
+     10.2
+    ],
+    [
+     2007,
+     -0.4,
+     -9.2
+    ],
+    [
+     2008,
+     -45.9,
+     -36.9
+    ],
+    [
+     2009,
+     7.3,
+     15.8
+    ],
+    [
+     2010,
+     42.8,
+     27.8
+    ],
+    [
+     2011,
+     36.9,
+     17.1
+    ],
+    [
+     2012,
+     -12.5,
+     12.9
+    ],
+    [
+     2013,
+     10.5,
+     16.0
+    ],
+    [
+     2014,
+     28.7,
+     4.4
+    ],
+    [
+     2015,
+     -33.6,
+     5.7
+    ],
+    [
+     2016,
+     0.0,
+     10.1
+    ],
+    [
+     2017,
+     -21.2,
+     7.8
+    ],
+    [
+     2018,
+     -20.0,
+     -1.3
+    ],
+    [
+     2019,
+     34.7,
+     -10.5
+    ],
+    [
+     2020,
+     31.4,
+     14.8
+    ],
+    [
+     2021,
+     -9.1,
+     1.0
+    ],
+    [
+     2022,
+     -16.4,
+     4.9
+    ],
+    [
+     2023,
+     -26.7,
+     17.4
+    ],
+    [
+     2024,
+     -48.7,
+     0.2
+    ],
+    [
+     2025,
+     -61.6,
+     1.7
+    ]
+   ]
+  },
+  "CAG": {
+   "nazwa": "Conagra",
+   "kup_po": "lut",
+   "sprzedaj_po": "mar",
+   "miesiecy": 1,
+   "lata": [
+    [
+     2006,
+     0.8,
+     1.7
+    ],
+    [
+     2007,
+     -2.4,
+     1.2
+    ],
+    [
+     2008,
+     7.1,
+     -0.9
+    ],
+    [
+     2009,
+     10.5,
+     8.3
+    ],
+    [
+     2010,
+     1.3,
+     6.1
+    ],
+    [
+     2011,
+     1.3,
+     0.0
+    ],
+    [
+     2012,
+     -1.2,
+     3.2
+    ],
+    [
+     2013,
+     3.7,
+     3.8
+    ],
+    [
+     2014,
+     8.0,
+     0.8
+    ],
+    [
+     2015,
+     3.2,
+     -1.6
+    ],
+    [
+     2016,
+     4.8,
+     6.7
+    ],
+    [
+     2017,
+     -3.3,
+     0.1
+    ],
+    [
+     2018,
+     0.9,
+     -2.7
+    ],
+    [
+     2019,
+     17.3,
+     1.8
+    ],
+    [
+     2020,
+     8.6,
+     -12.5
+    ],
+    [
+     2021,
+     9.5,
+     4.5
+    ],
+    [
+     2022,
+     -5.2,
+     3.8
+    ],
+    [
+     2023,
+     1.9,
+     3.7
+    ],
+    [
+     2024,
+     4.3,
+     3.3
+    ],
+    [
+     2025,
+     3.2,
+     -5.6
+    ],
+    [
+     2026,
+     -19.3,
+     -4.9
+    ]
+   ]
+  },
+  "CPB": {
+   "nazwa": "Campbell's",
+   "kup_po": "wrz",
+   "sprzedaj_po": "mar",
+   "miesiecy": 6,
+   "lata": [
+    [
+     2006,
+     6.6,
+     7.3
+    ],
+    [
+     2007,
+     -8.2,
+     -12.6
+    ],
+    [
+     2008,
+     -28.9,
+     -30.4
+    ],
+    [
+     2009,
+     9.6,
+     11.9
+    ],
+    [
+     2010,
+     -7.0,
+     17.3
+    ],
+    [
+     2011,
+     5.2,
+     25.8
+    ],
+    [
+     2012,
+     31.9,
+     10.1
+    ],
+    [
+     2013,
+     10.6,
+     12.4
+    ],
+    [
+     2014,
+     9.2,
+     5.8
+    ],
+    [
+     2015,
+     25.9,
+     8.4
+    ],
+    [
+     2016,
+     4.7,
+     10.1
+    ],
+    [
+     2017,
+     -7.2,
+     5.7
+    ],
+    [
+     2018,
+     4.9,
+     -1.8
+    ],
+    [
+     2019,
+     -1.4,
+     -12.2
+    ],
+    [
+     2020,
+     4.2,
+     19.2
+    ],
+    [
+     2021,
+     7.1,
+     5.9
+    ],
+    [
+     2022,
+     16.9,
+     15.6
+    ],
+    [
+     2023,
+     8.8,
+     23.2
+    ],
+    [
+     2024,
+     -18.0,
+     -1.9
+    ],
+    [
+     2025,
+     -28.4,
+     -1.8
+    ]
+   ]
+  },
+  "SJM": {
+   "nazwa": "J.M. Smucker (dżemy)",
+   "kup_po": "wrz",
+   "sprzedaj_po": "mar",
+   "miesiecy": 6,
+   "lata": [
+    [
+     2006,
+     11.1,
+     7.3
+    ],
+    [
+     2007,
+     -5.3,
+     -12.6
+    ],
+    [
+     2008,
+     -26.2,
+     -30.4
+    ],
+    [
+     2009,
+     13.7,
+     11.9
+    ],
+    [
+     2010,
+     18.1,
+     17.3
+    ],
+    [
+     2011,
+     11.6,
+     25.8
+    ],
+    [
+     2012,
+     14.8,
+     10.1
+    ],
+    [
+     2013,
+     -7.5,
+     12.4
+    ],
+    [
+     2014,
+     16.9,
+     5.8
+    ],
+    [
+     2015,
+     13.7,
+     8.4
+    ],
+    [
+     2016,
+     -3.4,
+     10.1
+    ],
+    [
+     2017,
+     18.4,
+     5.7
+    ],
+    [
+     2018,
+     14.0,
+     -1.8
+    ],
+    [
+     2019,
+     1.3,
+     -12.2
+    ],
+    [
+     2020,
+     9.9,
+     19.2
+    ],
+    [
+     2021,
+     13.1,
+     5.9
+    ],
+    [
+     2022,
+     14.7,
+     15.6
+    ],
+    [
+     2023,
+     3.0,
+     23.2
+    ],
+    [
+     2024,
+     -1.4,
+     -1.9
+    ],
+    [
+     2025,
+     -10.5,
+     -1.8
+    ]
+   ]
+  }
+ },
+ "razem": {
+  "historia": {
+   "transakcji": 546,
+   "sredni_proc": 8.3,
+   "zyskownych_proc": 66
+  },
+  "sejf": {
+   "transakcji": 80,
+   "sredni_proc": 2.3,
+   "zyskownych_proc": 55
+  },
+  "spy_historia": {
+   "transakcji": 546,
+   "sredni_proc": 6.3,
+   "zyskownych_proc": 77
+  },
+  "spy_sejf": {
+   "transakcji": 80,
+   "sredni_proc": 6.6,
+   "zyskownych_proc": 71
+  }
+ },
+ "po_grupach": {
+  "ubrania i buty": {
+   "sejf": {
+    "transakcji": 25,
+    "sredni_proc": 2.6,
+    "zyskownych_proc": 56
+   },
+   "spy_sejf": {
+    "transakcji": 25,
+    "sredni_proc": 6.7,
+    "zyskownych_proc": 68
+   },
+   "historia": {
+    "transakcji": 159,
+    "sredni_proc": 9.3,
+    "zyskownych_proc": 65
+   }
+  },
+  "medycyna": {
+   "sejf": {
+    "transakcji": 35,
+    "sredni_proc": 6.1,
+    "zyskownych_proc": 57
+   },
+   "spy_sejf": {
+    "transakcji": 35,
+    "sredni_proc": 8.3,
+    "zyskownych_proc": 80
+   },
+   "historia": {
+    "transakcji": 243,
+    "sredni_proc": 10.0,
+    "zyskownych_proc": 70
+   }
+  },
+  "owoce i warzywa": {
+   "sejf": {
+    "transakcji": 20,
+    "sredni_proc": -4.7,
+    "zyskownych_proc": 50
+   },
+   "spy_sejf": {
+    "transakcji": 20,
+    "sredni_proc": 3.7,
+    "zyskownych_proc": 60
+   },
+   "historia": {
+    "transakcji": 144,
+    "sredni_proc": 4.1,
+    "zyskownych_proc": 60
+   }
+  }
+ },
+ "grupa": {
+  "LULU": "ubrania i buty",
+  "RL": "ubrania i buty",
+  "PVH": "ubrania i buty",
+  "TPR": "ubrania i buty",
+  "UAA": "ubrania i buty",
+  "VFC": "ubrania i buty",
+  "PUM.DE": "ubrania i buty",
+  "LEVI": "ubrania i buty",
+  "COLM": "ubrania i buty",
+  "BRBY.L": "ubrania i buty",
+  "ABF.L": "ubrania i buty",
+  "CT=F": "ubrania i buty",
+  "LLY": "medycyna",
+  "MRK": "medycyna",
+  "ABBV": "medycyna",
+  "NVO": "medycyna",
+  "AZN": "medycyna",
+  "NVS": "medycyna",
+  "ROG.SW": "medycyna",
+  "BMY": "medycyna",
+  "AMGN": "medycyna",
+  "GSK": "medycyna",
+  "SNY": "medycyna",
+  "MCK": "medycyna",
+  "BDX": "medycyna",
+  "MMM": "medycyna",
+  "NEU.WA": "medycyna",
+  "LMNR": "owoce i warzywa",
+  "ALCO": "owoce i warzywa",
+  "SENEA": "owoce i warzywa",
+  "BON.PA": "owoce i warzywa",
+  "GREEN.BR": "owoce i warzywa",
+  "HAIN": "owoce i warzywa",
+  "CAG": "owoce i warzywa",
+  "CPB": "owoce i warzywa",
+  "SJM": "owoce i warzywa"
+ }
+}
