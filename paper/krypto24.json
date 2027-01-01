@@ -1137,11 +1137,11 @@
      "kierunek": "short",
      "wejscie_czas": "03:15",
      "wyjscie_czas": "03:40",
-     "wejscie": 50715.21875,
-     "wyjscie": 50993.269531,
+     "wejscie": 50708.76171875,
+     "wyjscie": 50992.449219,
      "powod": "przeciecie",
-     "wynik_proc": -0.748,
-     "wynik_usd": -7.48
+     "wynik_proc": -0.759,
+     "wynik_usd": -7.59
     },
     {
      "moneta": "XRP",
@@ -1258,11 +1258,11 @@
      "kierunek": "kup",
      "wejscie_czas": "03:40",
      "wyjscie_czas": "06:35",
-     "wejscie": 50993.26953125,
+     "wejscie": 50992.44921875,
      "wyjscie": 51160.011719,
      "powod": "przeciecie",
-     "wynik_proc": 0.127,
-     "wynik_usd": 1.27
+     "wynik_proc": 0.129,
+     "wynik_usd": 1.29
     },
     {
      "moneta": "ADA",
@@ -1345,16 +1345,37 @@
      "moneta": "SOL",
      "kierunek": "short",
      "wejscie_czas": "06:55",
-     "wyjscie_czas": "10:50",
+     "wyjscie_czas": "10:45",
      "wejscie": 61.08000183105469,
-     "wyjscie": 60.75,
+     "wyjscie": 60.77,
      "powod": "przeciecie",
-     "wynik_proc": 0.34,
-     "wynik_usd": 3.4
+     "wynik_proc": 0.308,
+     "wynik_usd": 3.08
     }
    ],
-   "wynik_usd": -83.62,
+   "wynik_usd": -84.03,
    "otwarte": {}
+  },
+  "2027-01-01": {
+   "transakcje": [],
+   "wynik_usd": 0,
+   "otwarte": {
+    "BTC": {
+     "kierunek": "short",
+     "wejscie": 49166.08984375,
+     "czas": "00:45"
+    },
+    "ETH": {
+     "kierunek": "short",
+     "wejscie": 1595.199951171875,
+     "czas": "00:45"
+    },
+    "SOL": {
+     "kierunek": "short",
+     "wejscie": 59.790000915527344,
+     "czas": "00:45"
+    }
+   }
   }
  },
  "wyslane": [
@@ -1364,6 +1385,6 @@
   "2026-12-29",
   "2026-12-30"
  ],
- "razem_usd": -301.26,
+ "razem_usd": -301.67,
  "transakcji_razem": 120
 }
