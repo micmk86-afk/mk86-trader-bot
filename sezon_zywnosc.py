@@ -18,7 +18,15 @@ MIES = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", 
 
 
 def tabela():
-    return json.load(open(WYNIK))
+    """Food table merged with meat and animals (mieso/wynik.json) when present."""
+    t = json.load(open(WYNIK))
+    pm = os.path.join(HERE, "mieso", "wynik.json")
+    if os.path.exists(pm):
+        m = json.load(open(pm))
+        for k, v in m["tabela"].items():
+            if k not in t["tabela"]:
+                t["tabela"][k] = v; t["instrumenty"][k] = m["instrumenty"][k]
+    return t
 
 
 def najlepsze(tab, sym, k=3):
@@ -91,20 +99,34 @@ def kup_sprzedaj(miesiac):
     if not os.path.exists(p):
         return []
     j = json.load(open(p))
+    pm = os.path.join(HERE, "mieso", "wynik.json")
+    if os.path.exists(pm):
+        m = json.load(open(pm))
+        for k, o in m["okna"].items():
+            j["instrumenty"].setdefault(k, o)
     skr = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "sie": 8, "wrz": 9, "paź": 10, "lis": 11, "gru": 12}
     kup = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["kup_po"]] == (miesiac - 2) % 12 + 1]
     sprz = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["sprzedaj_po"]] == (miesiac - 2) % 12 + 1]
     r = j["razem"].get("sejf", {})
     return ["Reguła „kup po najgorszym miesiącu, sprzedaj po najlepszym”: teraz kupno – %s; sprzedaż – %s. "
             "W 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%%."
-            % (", ".join(kup) or "nic", ", ".join(sprz) or "nic", r.get("transakcji"), r.get("sredni_proc", 0), r.get("zyskownych_proc"))]
+            % (", ".join(kup) or "nic", ", ".join(sprz) or "nic", r.get("transakcji"), r.get("sredni_proc", 0), r.get("zyskownych_proc"))] + _mieso_linia()
+
+
+def _mieso_linia():
+    pm = os.path.join(HERE, "mieso", "wynik.json")
+    if not os.path.exists(pm):
+        return []
+    r = json.load(open(pm))["razem"]; a, b = r.get("sejf", {}), r.get("spy_sejf", {})
+    return ["Mięso i zwierzęta tą regułą w 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%% – S&P 500 w tych samych "
+            "miesiącach %+.1f%% (%s%%)." % (a.get("transakcji"), a.get("sredni_proc", 0), a.get("zyskownych_proc"), b.get("sredni_proc", 0), b.get("zyskownych_proc"))]
 
 
 def tekst(dzis=None, ceny_fn=cena):
     dzis = dzis or dt.date.today()
     tab = tabela()
     r, t = kalendarz(tab, dzis.month)
-    L = ["🌾 <b>Kalendarz żywności: %s</b> (średnio 2006–2023)" % MIES[dzis.month - 1],
+    L = ["🌾 <b>Kalendarz żywności i mięsa: %s</b> (średnio 2006–2023)" % MIES[dzis.month - 1],
          "Zwykle rośnie: " + ("; ".join(o for _, o in r) or "nic wyraźnego"),
          "Zwykle traci: " + ("; ".join(o for _, o in t) or "nic wyraźnego"),
          ] + kup_sprzedaj(dzis.month) + [
@@ -135,12 +157,13 @@ def main():
             ceny[s] = cena(s)
         except Exception as e:
             print("brak", s, type(e).__name__)
+    nowy_miesiac = stan["miesiac"] != "%04d-%02d" % (dzis.year, dzis.month)
     L = krok(stan, dzis, ceny, tabela())
     os.makedirs(os.path.dirname(PLIK), exist_ok=True)
     json.dump(stan, open(PLIK, "w"), ensure_ascii=False, indent=1)
-    if L:
-        import paper
-        paper.say_sygnal("🌾 <b>Żywność sezonowo (na niby)</b>\n" + "\n".join(L) + "\n\n" + tekst(dzis), html=True)
+    if stan["miesiac"] == "%04d-%02d" % (dzis.year, dzis.month) and (L or nowy_miesiac):
+        import paper   # monthly card on the 1st: calendar + rule + paper status, even without trades
+        paper.say_sygnal("🌾 <b>Żywność i mięso sezonowo (na niby)</b>\n" + ("\n".join(L) + "\n\n" if L else "") + tekst(dzis), html=True)
     print("\n".join(L) or "bez zmian")
 
 

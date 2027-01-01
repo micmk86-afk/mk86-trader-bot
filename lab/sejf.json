@@ -23,5 +23,10 @@
   "pomysl": "zywnosc: sezonowość miesięczna zbóż, mięsa i ETF-ów rolnych",
   "regula": "zywnosc/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "mieso: sezonowość mięsa i zwierząt",
+  "regula": "mieso/REGULA.md",
+  "data": "2027-01-01"
  }
 ]

@@ -979,5 +979,13 @@
   "wynik": "historia +2,7%/transakcję, 58% zyskownych; sejf 2024–2026: +0,2%, 45% (22 transakcje)",
   "plik": "zywnosc/WYNIKI.md#test4",
   "wniosek": "Kupowanie w miesiącach strat i sprzedaż w miesiącach zysku nie dała przewagi po kosztach."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Mięso i zwierzęta: sezonowość (11 instrumentów) + kup po najgorszym, sprzedaj po najlepszym miesiącu",
+  "prob": 132,
+  "wynik": "1/132 po Holmie (świnie w sierpniu, artefakt); test 4 sejf: +4.5%, 55% zyskownych vs S&P w tych oknach +9.2%",
+  "plik": "mieso/WYNIKI.md",
+  "wniosek": "Mięso sezonowo gorsze od zwykłego S&P 500 w tych samych miesiącach."
  }
 ]
