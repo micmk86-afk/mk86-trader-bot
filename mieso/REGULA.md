@@ -6,3 +6,6 @@ Cal-Maine CALM (jajka), BRF BRFS (kurczak, Brazylia). Historia 2006–2023, sejf
 Test 1: 8 × 12 = 96 par, Holm 5%. Test 2: 3 najlepsze vs 3 najgorsze miesiące w sejfie (50% = przypadek).
 Test 4: kupno na koniec najgorszego miesiąca, sprzedaż na koniec najbliższego najlepszego; koszt 0,6% za stronę;
 wynik rok po roku, osobno historia i sejf. Porównanie: zwrot S&P 500 (SPY) w tych samych oknach.
+
+Dopisek przed liczeniem (prośba „i zwierząt”): dochodzą mleko DC=F, pasza – śruta sojowa ZM=F, łosoś – Mowi MOWI.OL,
+leki dla zwierząt – Zoetis ZTS. Razem 12 instrumentów, test 1 = 144 pary (Holm 5%).
