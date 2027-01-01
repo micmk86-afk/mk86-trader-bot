@@ -2889,5 +2889,326 @@
    "st_bull_pct": 73,
    "mood": "neutralny"
   }
+ },
+ "2027-01-01": {
+  "AAPL": {
+   "symbol": "AAPL",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 18,
+   "news_score": 7,
+   "top_news": [
+    "How Much Risk is AI Market Concentration Posing?",
+    "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying",
+    "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down"
+   ],
+   "st_bull": 6,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 75,
+   "mood": "pozytywny"
+  },
+  "MSFT": {
+   "symbol": "MSFT",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 20,
+   "news_score": 6,
+   "top_news": [
+    "$6K/month teaching Microsoft Excel",
+    "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover\u2014The \u201cSafe\u201d Giant Might Crack First",
+    "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft"
+   ],
+   "st_bull": 11,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 92,
+   "mood": "pozytywny"
+  },
+  "NVDA": {
+   "symbol": "NVDA",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 19,
+   "news_score": 9,
+   "top_news": [
+    "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+    "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+    "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says"
+   ],
+   "st_bull": 7,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 58,
+   "mood": "pozytywny"
+  },
+  "AMZN": {
+   "symbol": "AMZN",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 19,
+   "news_score": 13,
+   "top_news": [
+    "1 Reason to Buy Amazon Stock for the New Year",
+    "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+    "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+   ],
+   "st_bull": 9,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 75,
+   "mood": "pozytywny"
+  },
+  "META": {
+   "symbol": "META",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 17,
+   "news_score": 9,
+   "top_news": [
+    "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks",
+    "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+    "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s"
+   ],
+   "st_bull": 5,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 71,
+   "mood": "pozytywny"
+  },
+  "GOOGL": {
+   "symbol": "GOOGL",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 19,
+   "news_score": 13,
+   "top_news": [
+    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+    "Gemini Predicts Where Solana Could Be by the End of January",
+    "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?"
+   ],
+   "st_bull": 6,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 86,
+   "mood": "pozytywny"
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 20,
+   "news_score": 5,
+   "top_news": [
+    "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+    "8 bold AI predictions for 2027",
+    "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?"
+   ],
+   "st_bull": 5,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 45,
+   "mood": "pozytywny"
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 15,
+   "news_score": 0,
+   "top_news": [
+    "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+    "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+    "AMD\u2019s 2027 Bull Case Starts at $466\u2014With Wall Street\u2019s Top Target Sitting Much Higher"
+   ],
+   "st_bull": 5,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 71,
+   "mood": "pozytywny"
+  },
+  "NFLX": {
+   "symbol": "NFLX",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 2,
+   "news_score": -1,
+   "top_news": [
+    "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+    "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have"
+   ],
+   "st_bull": 7,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 70,
+   "mood": "neutralny"
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 15,
+   "news_score": -1,
+   "top_news": [
+    "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
+    "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+    "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?"
+   ],
+   "st_bull": 8,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 73,
+   "mood": "neutralny"
+  },
+  "JPM": {
+   "symbol": "JPM",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 6,
+   "news_score": 3,
+   "top_news": [
+    "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+    "KKR Real Estate Finance Trust (KREF) Stock Fair Value Moves Lower As Analysts Turn Cautious",
+    "Truist Dividend: What $1 Million Pays Each Month"
+   ],
+   "st_bull": 6,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 55,
+   "mood": "pozytywny"
+  },
+  "XOM": {
+   "symbol": "XOM",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 5,
+   "news_score": 19,
+   "top_news": [
+    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+    "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+    "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon"
+   ],
+   "st_bull": 7,
+   "st_bear": 7,
+   "st_posts": 30,
+   "st_bull_pct": 50,
+   "mood": "pozytywny"
+  },
+  "COST": {
+   "symbol": "COST",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 4,
+   "news_score": 6,
+   "top_news": [
+    "Costco adds a new offer that's actually bad for members",
+    "The Worst Consumer Mood on Record Came With a 61% Year for Target",
+    "What Was the Best Bet of 2026? One Founder Says It Was Shorting Altcoins"
+   ],
+   "st_bull": 7,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 88,
+   "mood": "pozytywny"
+  },
+  "LLY": {
+   "symbol": "LLY",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 7,
+   "news_score": -12,
+   "top_news": [
+    "Zepbound offering $100 discounts on GLP-1s for patients paying out-of-pocket in first 3 months of 2027",
+    "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+    "Eli Lilly Dropped by 5% Over a Month: This Analyst Says 33% Gains Are Coming Despite Broader Patient and Payer Access"
+   ],
+   "st_bull": 10,
+   "st_bear": 0,
+   "st_posts": 30,
+   "st_bull_pct": 100,
+   "mood": "neutralny"
+  },
+  "UNH": {
+   "symbol": "UNH",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 5,
+   "news_score": 3,
+   "top_news": [
+    "Will UnitedHealth (UNH) Beat Estimates Again in Its Next Earnings Report?",
+    "UnitedHealth Group Incorporated (UNH) Is a Trending Stock: Facts to Know Before Betting on It",
+    "These 3 Health Insurance Giants Keep Raising Their Dividends and One Has Increased Its Payout by 56% Since 2021"
+   ],
+   "st_bull": 2,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 40,
+   "mood": "neutralny"
+  },
+  "BA": {
+   "symbol": "BA",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 4,
+   "news_score": -2,
+   "top_news": [
+    "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today",
+    "Boeing (BA) Declines More Than Market: Some Information for Investors",
+    "Why Are Investors Still Not Selling Archer Aviation Stock?"
+   ],
+   "st_bull": 2,
+   "st_bear": 3,
+   "st_posts": 30,
+   "st_bull_pct": 40,
+   "mood": "negatywny"
+  },
+  "DIS": {
+   "symbol": "DIS",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 3,
+   "news_score": 0,
+   "top_news": [
+    "Disney (DIS) Stock Could Trade Near Fair Value After News",
+    "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+    "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock"
+   ],
+   "st_bull": 8,
+   "st_bear": 1,
+   "st_posts": 30,
+   "st_bull_pct": 89,
+   "mood": "pozytywny"
+  },
+  "INTC": {
+   "symbol": "INTC",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 8,
+   "news_score": 2,
+   "top_news": [
+    "Taiwan Semiconductor\u2019s CEO Dismissed Rival Fabs With \u201cThere Are No Shortcuts\u201d\u2014Why I Can\u2019t Stop Buying",
+    "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+    "Intel\u2019s CEO Admitted Cutting-Edge Chips Are \u201cIncreasingly Expensive\u201d Which is Why I Can\u2019t Stop Buying ASML"
+   ],
+   "st_bull": 7,
+   "st_bear": 2,
+   "st_posts": 30,
+   "st_bull_pct": 78,
+   "mood": "pozytywny"
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 5,
+   "news_score": 12,
+   "top_news": [
+    "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+    "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy?",
+    "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What\u2019s the Catch?"
+   ],
+   "st_bull": 9,
+   "st_bear": 6,
+   "st_posts": 30,
+   "st_bull_pct": 60,
+   "mood": "pozytywny"
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "time": "2027-01-01 21:16 UTC",
+   "news_count": 10,
+   "news_score": 0,
+   "top_news": [
+    "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly",
+    "COIN Stock Is at the Center of a Bigger Crypto Market Story",
+    "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months"
+   ],
+   "st_bull": 5,
+   "st_bear": 5,
+   "st_posts": 30,
+   "st_bull_pct": 50,
+   "mood": "neutralny"
+  }
  }
 }
