@@ -1,6 +1,6 @@
 {
-"od": "2026-12-21",
-"pobrano": "2026-12-25",
+"od": "2026-12-28",
+"pobrano": "2027-01-01",
 "stawki": {
 "1COV.DE": {
 "dlugie": 0.0,
@@ -507,8 +507,8 @@
 "krotkie": -0.00143
 },
 "ALUMINIUM": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "ALV.DE": {
 "dlugie": -0.01929,
@@ -879,7 +879,7 @@
 "krotkie": -0.00089
 },
 "AU200.cash": {
-"dlugie": -0.025657,
+"dlugie": -0.025436,
 "krotkie": 0.0
 },
 "AUB.FR": {
@@ -887,24 +887,24 @@
 "krotkie": -0.00571
 },
 "AUDCAD": {
-"dlugie": -2.3e-05,
-"krotkie": -0.010924
+"dlugie": -0.000287,
+"krotkie": -0.010659
 },
 "AUDCHF": {
-"dlugie": 0.007614,
-"krotkie": -0.018614
+"dlugie": 0.007404,
+"krotkie": -0.018404
 },
 "AUDJPY": {
-"dlugie": 0.002681,
-"krotkie": -0.016458
+"dlugie": 0.00178,
+"krotkie": -0.015557
 },
 "AUDNZD": {
-"dlugie": -0.001693,
-"krotkie": -0.011991
+"dlugie": -0.000493,
+"krotkie": -0.01319
 },
 "AUDUSD": {
-"dlugie": -0.004125,
-"krotkie": -0.00688
+"dlugie": -0.004308,
+"krotkie": -0.006698
 },
 "AUTO.UK": {
 "dlugie": -0.02357,
@@ -1499,8 +1499,8 @@
 "krotkie": -0.00089
 },
 "BRAComp": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "BRBY.UK": {
 "dlugie": -0.02357,
@@ -1559,8 +1559,8 @@
 "krotkie": -0.00089
 },
 "BUND10Y": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "BURL.US": {
 "dlugie": -0.02411,
@@ -1639,16 +1639,16 @@
 "krotkie": -0.00089
 },
 "CADCHF": {
-"dlugie": 0.003531,
-"krotkie": -0.011801
+"dlugie": 0.003585,
+"krotkie": -0.011855
 },
 "CADJPY": {
-"dlugie": -0.001403,
-"krotkie": -0.009644
+"dlugie": -0.00204,
+"krotkie": -0.009007
 },
 "CADMXN": {
-"dlugie": -0.017403,
-"krotkie": 0.002187
+"dlugie": -0.016501,
+"krotkie": 0.001286
 },
 "CAF.ES": {
 "dlugie": -0.01929,
@@ -1723,8 +1723,8 @@
 "krotkie": -0.00089
 },
 "CATTLE": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "CB.US": {
 "dlugie": -0.02411,
@@ -1895,8 +1895,8 @@
 "krotkie": -0.00089
 },
 "CH50cash": {
-"dlugie": -0.02411,
-"krotkie": -0.000889
+"dlugie": -0.024082,
+"krotkie": -0.000917
 },
 "CHAINLINK": {
 "dlugie": -0.097222,
@@ -1911,24 +1911,24 @@
 "krotkie": -0.00506
 },
 "CHFHUF": {
-"dlugie": -0.030974,
-"krotkie": -0.000975
+"dlugie": -0.021717,
+"krotkie": -0.010229
 },
 "CHFJPY": {
-"dlugie": -0.009104,
-"krotkie": -0.002008
+"dlugie": -0.009796,
+"krotkie": -0.001317
 },
 "CHFNOK": {
-"dlugie": -0.017889,
-"krotkie": 0.006774
+"dlugie": -0.015791,
+"krotkie": 0.004677
 },
 "CHFPLN": {
-"dlugie": -0.017208,
-"krotkie": 0.00345
+"dlugie": -0.017126,
+"krotkie": 0.003367
 },
 "CHFSEK": {
-"dlugie": -0.012062,
-"krotkie": -0.00044
+"dlugie": -0.012158,
+"krotkie": -0.000343
 },
 "CHGG.US": {
 "dlugie": 0.0,
@@ -1943,8 +1943,8 @@
 "krotkie": -0.00089
 },
 "CHN.cash": {
-"dlugie": -0.024101,
-"krotkie": -0.000889
+"dlugie": -0.024055,
+"krotkie": -0.000918
 },
 "CHRD.US": {
 "dlugie": -0.02411,
@@ -2111,12 +2111,12 @@
 "krotkie": 0.0
 },
 "COCOA": {
-"dlugie": -0.035222,
-"krotkie": -0.012
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "COCOA.EU": {
-"dlugie": -0.034688,
-"krotkie": -0.012535
+"dlugie": -0.03468,
+"krotkie": -0.012542
 },
 "COF.US": {
 "dlugie": -0.02411,
@@ -2131,12 +2131,12 @@
 "krotkie": 0.0
 },
 "COFFEE": {
-"dlugie": -0.035222,
-"krotkie": -0.012
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "COFFEE.EU": {
-"dlugie": -0.035222,
-"krotkie": -0.012
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "COHR.US": {
 "dlugie": -0.02411,
@@ -2191,8 +2191,8 @@
 "krotkie": -0.0126
 },
 "COPPER": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "COPPER.24H7": {
 "dlugie": -0.069444,
@@ -2207,8 +2207,8 @@
 "krotkie": -0.00089
 },
 "CORN": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "CORT.US": {
 "dlugie": -0.02411,
@@ -2227,8 +2227,8 @@
 "krotkie": -0.00089
 },
 "COTTON": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "COUR.US": {
 "dlugie": -0.02411,
@@ -2527,8 +2527,8 @@
 "krotkie": -0.00089
 },
 "DE40": {
-"dlugie": -0.017897,
-"krotkie": -0.004325
+"dlugie": -0.018603,
+"krotkie": -0.003619
 },
 "DEA.US": {
 "dlugie": -0.02411,
@@ -3027,8 +3027,8 @@
 "krotkie": -0.00571
 },
 "EMISS": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "EMN.US": {
 "dlugie": -0.02411,
@@ -3235,8 +3235,8 @@
 "krotkie": -0.00089
 },
 "EU50": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "EUNK.DE": {
 "dlugie": -0.01929,
@@ -3251,80 +3251,80 @@
 "krotkie": 0.0
 },
 "EURAUD": {
-"dlugie": -0.011709,
-"krotkie": 0.000696
+"dlugie": -0.010793,
+"krotkie": -0.000219
 },
 "EURCAD": {
-"dlugie": -0.004885,
-"krotkie": -0.003388
+"dlugie": -0.004234,
+"krotkie": -0.004038
 },
 "EURCHF": {
-"dlugie": 0.002755,
-"krotkie": -0.011082
+"dlugie": 0.003459,
+"krotkie": -0.011786
 },
 "EURCNH": {
-"dlugie": -0.00599,
-"krotkie": -0.012056
+"dlugie": -0.005423,
+"krotkie": -0.012622
 },
 "EURCZK": {
-"dlugie": -0.011939,
-"krotkie": -0.003333
+"dlugie": -0.005923,
+"krotkie": -0.009347
 },
 "EURGBP": {
-"dlugie": -0.008274,
-"krotkie": 0.0
+"dlugie": -0.007561,
+"krotkie": -0.000712
 },
 "EURHUF": {
-"dlugie": -0.024039,
-"krotkie": -0.007892
+"dlugie": -0.014081,
+"krotkie": -0.017846
 },
 "EURJPY": {
-"dlugie": -0.00218,
-"krotkie": -0.008925
+"dlugie": -0.002166,
+"krotkie": -0.008938
 },
 "EURMXN": {
-"dlugie": -0.01818,
-"krotkie": 0.002907
+"dlugie": -0.016627,
+"krotkie": 0.001355
 },
 "EURN.BE": {
 "dlugie": -0.01929,
 "krotkie": -0.00571
 },
 "EURNOK": {
-"dlugie": -0.01096,
-"krotkie": -0.000147
+"dlugie": -0.008158,
+"krotkie": -0.002948
 },
 "EURNZD": {
-"dlugie": -0.006555,
-"krotkie": -0.004456
+"dlugie": -0.00444,
+"krotkie": -0.00657
 },
 "EURPLN": {
-"dlugie": -0.01028,
-"krotkie": -0.00347
+"dlugie": -0.009492,
+"krotkie": -0.004257
 },
 "EURRON": {
-"dlugie": -0.016514,
-"krotkie": 0.001241
+"dlugie": -0.015919,
+"krotkie": 0.000647
 },
 "EURSEK": {
-"dlugie": -0.005136,
-"krotkie": -0.007358
+"dlugie": -0.004527,
+"krotkie": -0.007965
 },
 "EURSGD": {
-"dlugie": -0.004049,
-"krotkie": -0.006961
+"dlugie": -0.003782,
+"krotkie": -0.007228
 },
 "EURTRY": {
-"dlugie": -0.175795,
-"krotkie": 0.005016
+"dlugie": -0.166751,
+"krotkie": -0.004017
 },
 "EURUSD": {
-"dlugie": -0.008989,
-"krotkie": 0.000658
+"dlugie": -0.008255,
+"krotkie": -7.5e-05
 },
 "EURZAR": {
-"dlugie": -0.019926,
-"krotkie": 0.006173
+"dlugie": -0.01879,
+"krotkie": 0.005038
 },
 "EVAE.FR": {
 "dlugie": -0.01929,
@@ -3731,8 +3731,8 @@
 "krotkie": -0.00571
 },
 "FRA40": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "FRE.DE": {
 "dlugie": -0.01929,
@@ -3855,8 +3855,8 @@
 "krotkie": -0.00571
 },
 "GASOLINE": {
-"dlugie": -0.043556,
-"krotkie": -0.020333
+"dlugie": -0.043528,
+"krotkie": -0.020361
 },
 "GAW.UK": {
 "dlugie": -0.02357,
@@ -3871,52 +3871,52 @@
 "krotkie": -0.00571
 },
 "GBPAUD": {
-"dlugie": -0.007541,
-"krotkie": -0.00341
+"dlugie": -0.007338,
+"krotkie": -0.003613
 },
 "GBPCAD": {
-"dlugie": -0.000719,
-"krotkie": -0.007493
+"dlugie": -0.000781,
+"krotkie": -0.007431
 },
 "GBPCHF": {
-"dlugie": 0.006918,
-"krotkie": -0.015185
+"dlugie": 0.006911,
+"krotkie": -0.015177
 },
 "GBPJPY": {
-"dlugie": 0.001985,
-"krotkie": -0.013029
+"dlugie": 0.001287,
+"krotkie": -0.01233
 },
 "GBPMXN": {
-"dlugie": -0.01401,
-"krotkie": -0.001201
+"dlugie": -0.013171,
+"krotkie": -0.00204
 },
 "GBPNOK": {
-"dlugie": -0.006793,
-"krotkie": -0.004253
+"dlugie": -0.004704,
+"krotkie": -0.006341
 },
 "GBPNZD": {
-"dlugie": -0.002389,
-"krotkie": -0.008561
+"dlugie": -0.000987,
+"krotkie": -0.009963
 },
 "GBPPLN": {
-"dlugie": -0.006113,
-"krotkie": -0.007575
+"dlugie": -0.006038,
+"krotkie": -0.00765
 },
 "GBPSEK": {
-"dlugie": -0.00097,
-"krotkie": -0.011462
+"dlugie": -0.001074,
+"krotkie": -0.011358
 },
 "GBPSGD": {
-"dlugie": 0.000116,
-"krotkie": -0.011065
+"dlugie": -0.000329,
+"krotkie": -0.01062
 },
 "GBPUSD": {
-"dlugie": -0.004822,
-"krotkie": -0.003449
+"dlugie": -0.004801,
+"krotkie": -0.003469
 },
 "GBPZAR": {
-"dlugie": -0.015756,
-"krotkie": 0.002065
+"dlugie": -0.015334,
+"krotkie": 0.001643
 },
 "GBT.FR": {
 "dlugie": -0.01929,
@@ -4127,8 +4127,8 @@
 "krotkie": -0.00089
 },
 "GOLD": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "GOLD.24H7": {
 "dlugie": -0.069444,
@@ -4407,8 +4407,8 @@
 "krotkie": -0.00089
 },
 "HK.cash": {
-"dlugie": -0.024072,
-"krotkie": -0.000888
+"dlugie": -0.024075,
+"krotkie": -0.000917
 },
 "HLAG.DE": {
 "dlugie": -0.01929,
@@ -5035,8 +5035,8 @@
 "krotkie": -0.00089
 },
 "ITA40": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "ITB.US": {
 "dlugie": -0.02411,
@@ -5231,8 +5231,8 @@
 "krotkie": -0.00089
 },
 "JP225": {
-"dlugie": -0.015911,
-"krotkie": -0.009089
+"dlugie": -0.016603,
+"krotkie": -0.008397
 },
 "JPM.US": {
 "dlugie": -0.02411,
@@ -5511,8 +5511,8 @@
 "krotkie": -0.00089
 },
 "LEANHOGS": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "LECO.US": {
 "dlugie": -0.02411,
@@ -5723,8 +5723,8 @@
 "krotkie": -6e-05
 },
 "LSGASOIL": {
-"dlugie": -0.043556,
-"krotkie": -0.020333
+"dlugie": -0.043528,
+"krotkie": -0.020361
 },
 "LSS.FR": {
 "dlugie": -0.01929,
@@ -6003,8 +6003,8 @@
 "krotkie": 0.0
 },
 "MEXComp": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "MF.FR": {
 "dlugie": -0.01929,
@@ -6367,16 +6367,16 @@
 "krotkie": 0.0
 },
 "NATGAS": {
-"dlugie": -0.043556,
-"krotkie": -0.020333
+"dlugie": -0.043528,
+"krotkie": -0.020361
 },
 "NATGAS.24H7": {
 "dlugie": -0.069444,
 "krotkie": -0.069444
 },
 "NATGAS.EU": {
-"dlugie": -0.038731,
-"krotkie": -0.025158
+"dlugie": -0.039436,
+"krotkie": -0.024453
 },
 "NBIS.US": {
 "dlugie": -0.02411,
@@ -6435,8 +6435,8 @@
 "krotkie": -0.027778
 },
 "NED25": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "NEE.US": {
 "dlugie": -0.02411,
@@ -6519,8 +6519,8 @@
 "krotkie": -0.00143
 },
 "NICKEL": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "NIO.US": {
 "dlugie": -0.02411,
@@ -6595,8 +6595,8 @@
 "krotkie": -0.00571
 },
 "NOKSEK": {
-"dlugie": -0.001117,
-"krotkie": -0.014144
+"dlugie": -0.003311,
+"krotkie": -0.011954
 },
 "NOS.PT": {
 "dlugie": -0.01929,
@@ -6767,24 +6767,24 @@
 "krotkie": -0.00089
 },
 "NZDCAD": {
-"dlugie": -0.005176,
-"krotkie": -0.005776
+"dlugie": -0.006642,
+"krotkie": -0.004312
 },
 "NZDCHF": {
-"dlugie": 0.002463,
-"krotkie": -0.013469
+"dlugie": 0.001052,
+"krotkie": -0.01206
 },
 "NZDJPY": {
-"dlugie": -0.002472,
-"krotkie": -0.011312
+"dlugie": -0.004574,
+"krotkie": -0.009213
 },
 "NZDSGD": {
-"dlugie": -0.004341,
-"krotkie": -0.009349
+"dlugie": -0.00619,
+"krotkie": -0.007502
 },
 "NZDUSD": {
-"dlugie": -0.009281,
-"krotkie": -0.001731
+"dlugie": -0.010664,
+"krotkie": -0.000349
 },
 "NZYMB.DK": {
 "dlugie": -0.01994,
@@ -6843,16 +6843,16 @@
 "krotkie": 0.0
 },
 "OIL": {
-"dlugie": -0.043556,
-"krotkie": -0.020333
+"dlugie": -0.043528,
+"krotkie": -0.020361
 },
 "OIL.24H7": {
 "dlugie": -0.069444,
 "krotkie": -0.069444
 },
 "OIL.WTI": {
-"dlugie": -0.043556,
-"krotkie": -0.020333
+"dlugie": -0.043528,
+"krotkie": -0.020361
 },
 "OKE.US": {
 "dlugie": -0.02411,
@@ -6931,8 +6931,8 @@
 "krotkie": -0.00089
 },
 "ORANGE": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "ORCL.US": {
 "dlugie": -0.02411,
@@ -7043,8 +7043,8 @@
 "krotkie": 0.0
 },
 "PALLADIUM": {
-"dlugie": -0.039389,
-"krotkie": -0.016167
+"dlugie": -0.039361,
+"krotkie": -0.016194
 },
 "PANW.US": {
 "dlugie": -0.02411,
@@ -7271,8 +7271,8 @@
 "krotkie": -0.00089
 },
 "PLATINUM": {
-"dlugie": -0.039389,
-"krotkie": -0.016167
+"dlugie": -0.039361,
+"krotkie": -0.016194
 },
 "PLD.US": {
 "dlugie": -0.02411,
@@ -8063,8 +8063,8 @@
 "krotkie": -0.00089
 },
 "SCHATZ2Y": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "SCHB.NO": {
 "dlugie": -0.02494,
@@ -8167,8 +8167,8 @@
 "krotkie": -0.00089
 },
 "SG20cash": {
-"dlugie": -0.024105,
-"krotkie": -0.000889
+"dlugie": -0.024078,
+"krotkie": -0.000917
 },
 "SGAS.DE": {
 "dlugie": -0.01929,
@@ -8279,8 +8279,8 @@
 "krotkie": -0.00089
 },
 "SILVER": {
-"dlugie": -0.039389,
-"krotkie": -0.016167
+"dlugie": -0.039361,
+"krotkie": -0.016194
 },
 "SILVER.24H7": {
 "dlugie": -0.069444,
@@ -8475,16 +8475,16 @@
 "krotkie": -0.00089
 },
 "SOYBEAN": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "SOYOIL": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "SPA35": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "SPCE.US": {
 "dlugie": 0.0,
@@ -8763,20 +8763,20 @@
 "krotkie": -6e-05
 },
 "SUGAR": {
-"dlugie": -0.035222,
-"krotkie": -0.012
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "SUGAR.EU": {
-"dlugie": -0.035222,
-"krotkie": -0.012
+"dlugie": -0.035194,
+"krotkie": -0.012028
 },
 "SUI": {
 "dlugie": -0.097222,
 "krotkie": -0.027778
 },
 "SUI20": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "SUSHI": {
 "dlugie": -0.097222,
@@ -9159,8 +9159,8 @@
 "krotkie": 0.0
 },
 "TNOTE": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "TOL.US": {
 "dlugie": -0.02411,
@@ -9463,8 +9463,8 @@
 "krotkie": -0.00089
 },
 "UK100": {
-"dlugie": -0.023576,
-"krotkie": -0.001424
+"dlugie": -0.023569,
+"krotkie": -0.001431
 },
 "UKW.UK": {
 "dlugie": -0.02357,
@@ -9571,19 +9571,19 @@
 "krotkie": -0.00571
 },
 "US100": {
-"dlugie": -0.022722,
+"dlugie": -0.022694,
 "krotkie": 0.0
 },
 "US2000": {
-"dlugie": -0.022722,
+"dlugie": -0.022694,
 "krotkie": 0.0
 },
 "US30": {
-"dlugie": -0.022722,
+"dlugie": -0.022694,
 "krotkie": 0.0
 },
 "US500": {
-"dlugie": -0.022722,
+"dlugie": -0.022694,
 "krotkie": 0.0
 },
 "USB.US": {
@@ -9591,84 +9591,84 @@
 "krotkie": -0.00089
 },
 "USDBRL": {
-"dlugie": -0.03878,
-"krotkie": 0.013792
+"dlugie": -0.03742,
+"krotkie": 0.012433
 },
 "USDCAD": {
-"dlugie": -6.1e-05,
-"krotkie": -0.008207
+"dlugie": -0.000144,
+"krotkie": -0.008125
 },
 "USDCHF": {
-"dlugie": 0.007576,
-"krotkie": -0.015899
+"dlugie": 0.007547,
+"krotkie": -0.015871
 },
 "USDCLP": {
-"dlugie": -0.013491,
-"krotkie": -0.010101
+"dlugie": -0.013769,
+"krotkie": -0.009824
 },
 "USDCNH": {
-"dlugie": -0.001166,
-"krotkie": -0.016873
+"dlugie": -0.001332,
+"krotkie": -0.016706
 },
 "USDCZK": {
-"dlugie": -0.007113,
-"krotkie": -0.008152
+"dlugie": -0.001832,
+"krotkie": -0.013432
 },
 "USDHUF": {
-"dlugie": -0.019209,
-"krotkie": -0.01271
+"dlugie": -0.009988,
+"krotkie": -0.021929
 },
 "USDIDX": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "USDILS": {
-"dlugie": -0.006172,
-"krotkie": -0.011678
+"dlugie": -0.006222,
+"krotkie": -0.011628
 },
 "USDINR": {
-"dlugie": -0.025661,
-"krotkie": 0.005068
+"dlugie": -0.019911,
+"krotkie": -0.00068
 },
 "USDJPY": {
-"dlugie": 0.002643,
-"krotkie": -0.013742
+"dlugie": 0.001924,
+"krotkie": -0.013024
 },
 "USDMXN": {
-"dlugie": -0.013352,
-"krotkie": -0.001915
+"dlugie": -0.012533,
+"krotkie": -0.002733
 },
 "USDNOK": {
-"dlugie": -0.006135,
-"krotkie": -0.004967
+"dlugie": -0.004067,
+"krotkie": -0.007035
 },
 "USDPLN": {
-"dlugie": -0.005455,
-"krotkie": -0.008289
+"dlugie": -0.005401,
+"krotkie": -0.008344
 },
 "USDRON": {
-"dlugie": -0.011687,
-"krotkie": -0.00358
+"dlugie": -0.011825,
+"krotkie": -0.003441
 },
 "USDSEK": {
-"dlugie": -0.000312,
-"krotkie": -0.012176
+"dlugie": -0.000437,
+"krotkie": -0.012051
 },
 "USDSGD": {
-"dlugie": 0.000774,
-"krotkie": -0.011779
+"dlugie": 0.000308,
+"krotkie": -0.011313
 },
 "USDTHB": {
-"dlugie": -0.010712,
-"krotkie": -0.005771
+"dlugie": -0.003689,
+"krotkie": -0.012791
 },
 "USDTRY": {
-"dlugie": -0.170914,
-"krotkie": 0.000194
+"dlugie": -0.162614,
+"krotkie": -0.008103
 },
 "USDZAR": {
-"dlugie": -0.015098,
-"krotkie": 0.001351
+"dlugie": -0.014696,
+"krotkie": 0.000949
 },
 "USNA.US": {
 "dlugie": -0.02411,
@@ -9815,8 +9815,8 @@
 "krotkie": -0.00571
 },
 "VIET30": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "VIG.CZ": {
 "dlugie": -0.02381,
@@ -9855,8 +9855,8 @@
 "krotkie": -0.00571
 },
 "VIX": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "VIXM.US": {
 "dlugie": 0.0,
@@ -9967,8 +9967,8 @@
 "krotkie": -0.00089
 },
 "VSTOXX": {
-"dlugie": -0.019286,
-"krotkie": -0.005714
+"dlugie": -0.019992,
+"krotkie": -0.005008
 },
 "VSTS.US": {
 "dlugie": -0.02411,
@@ -10047,8 +10047,8 @@
 "krotkie": -0.00089
 },
 "W20": {
-"dlugie": -0.022833,
-"krotkie": -0.002167
+"dlugie": -0.02275,
+"krotkie": -0.00225
 },
 "WAB.US": {
 "dlugie": -0.02411,
@@ -10143,8 +10143,8 @@
 "krotkie": -0.00089
 },
 "WHEAT": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "WHR.US": {
 "dlugie": -0.02411,
@@ -10423,8 +10423,8 @@
 "krotkie": 0.0
 },
 "ZARJPY": {
-"dlugie": 0.008155,
-"krotkie": -0.024654
+"dlugie": 0.007034,
+"krotkie": -0.023535
 },
 "ZBH.US": {
 "dlugie": -0.02411,
@@ -10459,8 +10459,8 @@
 "krotkie": -0.00089
 },
 "ZINC": {
-"dlugie": -0.024111,
-"krotkie": -0.000889
+"dlugie": -0.024083,
+"krotkie": -0.000917
 },
 "ZION.US": {
 "dlugie": -0.02411,
