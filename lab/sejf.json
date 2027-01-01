@@ -18,5 +18,10 @@
   "pomysl": "sygnaly_sec: lock-up, zakupy zarządu, scalenie akcji",
   "regula": "sygnaly_sec/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "zywnosc: sezonowość miesięczna zbóż, mięsa i ETF-ów rolnych",
+  "regula": "zywnosc/REGULA.md",
+  "data": "2027-01-01"
  }
 ]

@@ -963,5 +963,13 @@
   "wynik": "scalenie akcji przechodzi (−40 pkt, t=−3,09); lock-up brak efektu (t=1,08); zakupy zarządu nie przechodzą (t=2,15)",
   "plik": "sygnaly_sec/WYNIKI.md",
   "wniosek": "Scalenie akcji to czerwona flaga (dodane do /wiadomosci); sygnału kupna nie ma."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Sezonowość miesięczna: zboża, mięso, ETF-y rolne (15 instrumentów × 12 miesięcy)",
+  "prob": 180,
+  "wynik": "1 z 180 po Holmie (świnie w sierpniu, prawdopodobnie efekt zmiany kontraktu); w sejfie wzorzec trafia w 49%; strategia sezonowa gorsza w 4/4 ETF-ach",
+  "plik": "zywnosc/WYNIKI.md",
+  "wniosek": "Brak użytecznej sezonowości żywności po kosztach."
  }
 ]
