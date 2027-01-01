@@ -1,0 +1,44 @@
+{
+ "spolek": 726,
+ "T1_lockup": {
+  "spolek": 675,
+  "srednio_wobec_spy_proc": 2.14,
+  "t": 1.08,
+  "gorzej_od_spy_proc": 55
+ },
+ "T2_zakupy_zarzadu": {
+  "z_zdarzeniem": 177,
+  "bez": 337,
+  "srednio_z_proc": -30.1,
+  "srednio_bez_proc": -59.3,
+  "roznica_proc": 29.2,
+  "t": 2.15,
+  "gorzej_od_indeksu_z_proc": 72,
+  "gorzej_od_indeksu_bez_proc": 84
+ },
+ "T3_scalenie": {
+  "z_zdarzeniem": 37,
+  "bez": 477,
+  "srednio_z_proc": -86.8,
+  "srednio_bez_proc": -46.4,
+  "roznica_proc": -40.4,
+  "t": -3.09,
+  "gorzej_od_indeksu_z_proc": 92,
+  "gorzej_od_indeksu_bez_proc": 79
+ },
+ "T3b_going_concern_opis": {
+  "z_zdarzeniem": 145,
+  "bez": 354,
+  "srednio_z_proc": -66.6,
+  "srednio_bez_proc": -40.4,
+  "roznica_proc": -26.2,
+  "t": -1.6,
+  "gorzej_od_indeksu_z_proc": 89,
+  "gorzej_od_indeksu_bez_proc": 76
+ },
+ "przechodzi": {
+  "T1": false,
+  "T2": false,
+  "T3": true
+ }
+}

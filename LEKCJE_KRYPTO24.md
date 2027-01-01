@@ -36,3 +36,5 @@ na transakcję. Wyłączony na prośbę użytkownika. Informacja, nie porada inw
 - W bocie: /sprawdz pokazuje te ostrzeżenia; /kup (portfel na niby) przy ostrzeżeniu wymaga drugiego, świadomego kroku („/kup X kwota !”).
 - **R15 – Emisje i ostrzeżenia giełdy to czerwone flagi** (wiadomosci_debiuty/, test na 562 debiutach): spółka z nową emisją
   akcji albo ostrzeżeniem giełdy w ostatnim roku – omijam. Sprawdzam: /wiadomosci TICKER.
+- **R16 – Scalenie akcji (reverse split) = czerwona flaga** (sygnaly_sec/, t = −3,09): 92% takich debiutów przegrało potem z indeksem.
+  Koniec lock-upu i zakupy zarządu nie dały sygnału, na którym da się zarabiać.

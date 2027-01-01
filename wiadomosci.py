@@ -10,10 +10,11 @@ UA = {"User-Agent": "research-script contact@example.com"}      # generic, as el
 ROZWODNIENIE = {"S-1", "F-1", "S-3", "F-3", "424B3", "424B5", "424B7"}
 OPOZNIENIE = {"NT 10-K", "NT 10-Q", "NT 20-F"}
 OPIS = {"R": "nowe emisje akcji (rozwodnienie)", "O": "spóźnione raporty", "G": "ostrzeżenia giełdy (8-K 3.01)",
-        "U": "upadłość (8-K 1.03)"}
+        "U": "upadłość (8-K 1.03)", "S": "scalenia akcji (reverse split)"}
 # filled from wiadomosci_debiuty/WYNIKI.md: category -> one-line result of the test
 TESTOWANE = {
     "R": "W teście 562 debiutów spółki z nową emisją w 1. roku wypadały potem średnio o 28 pkt proc. gorzej od pozostałych (t = −2,98). Test dotyczył debiutów – w dużych, starych spółkach emisje bywają rutyną.",
+    "S": "W teście 514 debiutów spółki po scaleniu akcji w 1. roku wypadały potem średnio o 40 pkt proc. gorzej; 92% gorzej od indeksu (t = −3,09).",
     "G": "W teście spółki z ostrzeżeniem giełdy w 1. roku traciły potem średnio 96% wobec indeksu – o 49 pkt proc. gorzej (t = −3,63).",
 }
 SLOWA_ZLE = ("offering", "dilut", "reverse split", "reverse stock split", "delist", "nasdaq notice", "deficiency",
@@ -71,6 +72,25 @@ def zdarzenia(lista, od, do):
     return z
 
 
+def scalenia(events, od, do):
+    """Reverse-split dates from a Yahoo chart 'events' dict, between od and do."""
+    out = []
+    for s in ((events or {}).get("splits") or {}).values():
+        d = dt.datetime.fromtimestamp(s["date"], dt.timezone.utc).date()
+        if s["numerator"] < s["denominator"] and od <= d <= do:
+            out.append(d)
+    return out
+
+
+def scalenia_yahoo(ticker, od, do):
+    u = "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=2y&interval=1d&events=split" % urllib.parse.quote(ticker)
+    try:
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read())["chart"]["result"][0]
+    except Exception:
+        return []
+    return scalenia(r.get("events"), od, do)
+
+
 def naglowki(ticker, n=8):
     u = "https://query1.finance.yahoo.com/v1/finance/search?" + urllib.parse.urlencode({"q": ticker, "quotesCount": 0, "newsCount": n})
     try:
@@ -98,7 +118,8 @@ def analiza(ticker, dzis=None, z_naglowkami=True):
             L.append("Brak %s w SEC (to nie spółka z USA albo już nienotowana)." % t)
         else:
             z = zdarzenia(zgloszenia(c, dzis - dt.timedelta(days=365)), dzis - dt.timedelta(days=365), dzis)
-            for k in "RGOU":
+            z["S"] = scalenia_yahoo(t, dzis - dt.timedelta(days=365), dzis) if z_naglowkami else []
+            for k in "RGSOU":
                 if z[k]:
                     ost = max(z[k]).strftime("%d.%m.%Y")
                     if k in TESTOWANE:

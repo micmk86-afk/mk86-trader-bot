@@ -955,5 +955,13 @@
   "wynik": "częściowo: emisje (−28 pkt, t=−2,98) i ostrzeżenia giełdy (−49 pkt, t=−3,63) przewidują gorszy wynik; spóźnione raporty nie przeszły",
   "plik": "wiadomosci_debiuty/WYNIKI.md",
   "wniosek": "Zgłoszenia SEC pomagają unikać katastrof (ostrzeżenia w /wiadomosci), ale nie wskazują zysków."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Debiuty USA: koniec lock-upu, zakupy akcji przez zarząd (formularz 4), scalenie akcji w 1. roku",
+  "prob": 3,
+  "wynik": "scalenie akcji przechodzi (−40 pkt, t=−3,09); lock-up brak efektu (t=1,08); zakupy zarządu nie przechodzą (t=2,15)",
+  "plik": "sygnaly_sec/WYNIKI.md",
+  "wniosek": "Scalenie akcji to czerwona flaga (dodane do /wiadomosci); sygnału kupna nie ma."
  }
 ]

@@ -13,5 +13,10 @@
   "pomysl": "wiadomosci_debiuty: zdarzenia SEC w 1. roku a wynik później",
   "regula": "wiadomosci_debiuty/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "sygnaly_sec: lock-up, zakupy zarządu, scalenie akcji",
+  "regula": "sygnaly_sec/REGULA.md",
+  "data": "2027-01-01"
  }
 ]
