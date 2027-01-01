@@ -116,5 +116,7 @@ def karta(sym, pobierz=None):
            "Koszt: %s." % koszt]
     if len(c) < 252:
         lin.append("⚠️ Mniej niż rok notowań – mała historia, wszystkie liczby mało pewne.")
+    import ostrzezenia
+    lin += ostrzezenia.flagi(c, waluta)
     lin.append("<i>Opis ryzyka, nie rekomendacja. To nie jest porada inwestycyjna.</i>")
     return "\n".join(lin)

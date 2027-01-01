@@ -12,7 +12,9 @@ def tekst():
         "Każda niepotrzebna transakcja to pewna strata.",
         "4. <b>Wpłata dokupuje to, czego brakuje, bez sprzedawania.</b> Lepsze niż wyrównanie raz w roku (−3 480 zł) i przy progu 5 pkt (−1 982 zł).",
         "5. <b>Podatki.</b> IKE: brak 19% podatku od zysku przy wypłacie po 60. IKZE: zwrot 12–32% wpłaty od razu (jeśli rozliczasz się w Polsce).",
-        "6. <b>Mała dźwignia i stop przed wejściem.</b> Ryzyko na jedną transakcję CFD najwyżej 1% konta; seria 5–8 strat z rzędu jest normalna.", "",
+        "6. <b>Mała dźwignia i stop przed wejściem.</b> Ryzyko na jedną transakcję CFD najwyżej 1% konta; seria 5–8 strat z rzędu jest normalna.",
+        "7. <b>Omijanie debiutów i „gorących” spółek.</b> 726 debiutów w USA 2022–2026: na zysku 22%, typowo −76%, 39% straciło ponad 90%; "
+        "zwycięzcy roku w kolejnym roku gorsi od indeksu. /sprawdz TICKER pokaże takie ostrzeżenia.", "",
         "<b>Co tylko WYGLĄDAŁO na ochronę (w testach szkodziło):</b>",
         "• sprzedaż po −10% od szczytu: gorsza od trzymania w 92% ETF-ów (2013–2025, mediana −30%),",
         "• „zabranie zysku” po +20%: gorsze w 87% ETF-ów,",

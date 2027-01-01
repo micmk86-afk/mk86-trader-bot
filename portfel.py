@@ -41,10 +41,30 @@ def _zl(x):
     return ("%.2f" % x).replace(".", ",") + " zł"
 
 
-def kup(args, pobierz=cena, dzis=None):
+def historia(sym):
+    """Daily closes for the warnings (ostrzezenia.py); [] when unavailable."""
+    import ochrona
+    try:
+        r = ochrona.yahoo(sym, "2y", "1d")
+        return [x for x in r["indicators"]["quote"][0]["close"] if x], r["meta"].get("currency", "USD")
+    except Exception:
+        return [], "USD"
+
+
+def kup(args, pobierz=cena, dzis=None, hist=None):
     if len(args) < 2:
         return "Napisz np.: /kup NVDA 1000 (kwota w zł, pieniądze na niby)."
     sym = args[0].upper()
+    # 1.01.2027: warnings from the IPO studies; a flagged buy needs "!" at the end (deliberate second step)
+    if hist is None and pobierz is cena:
+        hist = historia
+    if hist and not (len(args) > 2 and args[2] == "!"):
+        import ostrzezenia
+        ceny, wal = hist(sym)
+        fl = ostrzezenia.flagi(ceny, wal)
+        if fl:
+            return ("🛑 <b>Zanim kupisz %s (na niby)</b>\n%s\n\nJeśli mimo to chcesz, napisz: /kup %s %s !"
+                    % (sym, "\n".join(fl), sym, args[1]))
     try:
         kwota = float(args[1].replace(",", "."))
     except ValueError:

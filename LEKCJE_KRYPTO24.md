@@ -27,3 +27,10 @@ na transakcję. Wyłączony na prośbę użytkownika. Informacja, nie porada inw
 - **R9 – Wynik z jednego instrumentu to nie przewaga** (dopisane po teście mniej_popularne, 1.01.2027): gdy ponad połowę
   zysku daje jedna moneta lub ETF, liczę wynik bez niej i oceniam strategię po tym.
 - **R10 – Pozycje trzymane przez noc na CFD:** doliczam finansowanie nocne albo wyraźnie piszę, że go nie ma.
+
+## Lekcje z debiutów giełdowych (debiuty/, debiuty5/, 1.01.2027) – wpięte w bota (ostrzezenia.py)
+- **R11 – Nie kupuję debiutów krócej niż rok na giełdzie.** 78% debiutów z USA 2022–2026 jest na stracie, typowo −76%.
+- **R12 – Słaby pierwszy miesiąc = omijam.** Jedyny sygnał, który przeszedł test (t = 3,57), działa jako ostrzeżenie, nie jako sygnał kupna.
+- **R13 – Nie gonię „gorących” zwycięzców** (ponad +200% w rok): w kolejnym roku średnio gorsi od indeksu, szczyty dziś 30–70% niżej.
+- **R14 – Spółki groszowe (< 5 USD) tylko jako ciekawostka** – to one najczęściej tracą 90–100%, a ich rzadkie hity są nie do przewidzenia.
+- W bocie: /sprawdz pokazuje te ostrzeżenia; /kup (portfel na niby) przy ostrzeżeniu wymaga drugiego, świadomego kroku („/kup X kwota !”).
