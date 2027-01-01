@@ -24,3 +24,6 @@ na transakcję. Wyłączony na prośbę użytkownika. Informacja, nie porada inw
   jest ujemna i wyraźnie (moc.werdykt = „brak”, wynik wyraźnie ujemny). Nie czekam do końca okresu próbnego.
 - **R7 – Porównanie z trzymaniem:** zysk liczy się tylko ponad to, co dałoby zwykłe trzymanie tego samego instrumentu.
 - **R8 – Prawdziwe pieniądze:** żadna strategia krótkoterminowa nie dostaje prawdziwych pieniędzy; plan IKE/IKZE jest zamrożony.
+- **R9 – Wynik z jednego instrumentu to nie przewaga** (dopisane po teście mniej_popularne, 1.01.2027): gdy ponad połowę
+  zysku daje jedna moneta lub ETF, liczę wynik bez niej i oceniam strategię po tym.
+- **R10 – Pozycje trzymane przez noc na CFD:** doliczam finansowanie nocne albo wyraźnie piszę, że go nie ma.

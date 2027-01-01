@@ -35,6 +35,9 @@ jobs:
           python3 tests/test_lab.py
           python3 tests/test_top_picks.py
           python3 tests/test_komendy.py
+          python3 tests/test_koszty_kontrola.py
+          python3 tests/test_moc_sejf.py
+          python3 tests/test_mniej_popularne.py
           python3 tests/test_prywatne.py
           pip install -q numpy pandas && python3 .claude/skills/ryzyko-konta-cfd/skrypty/testy.py
           python3 tests/test_bez_przyszlosci.py

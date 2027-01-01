@@ -923,5 +923,13 @@
   "wynik": "tylko QQQ 1 rok (zwykłe trzymanie); krótkie horyzonty i ochrona – nie",
   "plik": "horyzonty/WYNIKI.md",
   "wniosek": "Krótkie trzymanie przegrywa z kosztami prawie zawsze; spółki defensywne tylko łagodzą spadki."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Mniej popularne krypto (17) i niszowe ETF (20): trend, wybicie, odbicie; koszty 0,5%/0,7% na stronę; historia + sejf 2024–2026",
+  "prob": 6,
+  "wynik": "częściowo: krypto wybicie formalnie przechodzi, ale w sejfie gorzej niż trzymanie, wynik z jednej monety (ZEC); reszta nie",
+  "plik": "mniej_popularne/WYNIKI.md",
+  "wniosek": "Krótkie odbicia tracą na kosztach; trendowe wyniki na krypto to głównie kilka monet i brak kosztu finansowania – bez przewagi do użycia."
  }
 ]

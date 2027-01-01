@@ -1,0 +1,164 @@
+{
+ "krypto T": {
+  "historia": {
+   "n": 193,
+   "od": "2015-06-03",
+   "do": "2023-09-23",
+   "srednio_proc": 38.121,
+   "dryf_proc": 14.921,
+   "na_plus_proc": 29,
+   "t": 1.91,
+   "p": 0.027892035089811505,
+   "zl": 73573,
+   "werdykt": "nie da się rozstrzygnąć: przy 193 oknach wykryłbym dopiero 74.54% na okno; żeby potwierdzić obecne 38.12% na okno, potrzeba ok. 738 okien"
+  },
+  "teraz_sejf": {
+   "n": 113,
+   "od": "2024-02-12",
+   "do": "2026-12-27",
+   "srednio_proc": 5.841,
+   "dryf_proc": 29.018,
+   "na_plus_proc": 29,
+   "t": 0.88,
+   "p": 0.18818809375122336,
+   "zl": 6600,
+   "werdykt": "nie da się rozstrzygnąć: przy 113 oknach wykryłbym dopiero 24.69% na okno; żeby potwierdzić obecne 5.84% na okno, potrzeba ok. 2020 okien"
+  },
+  "przewaga": false
+ },
+ "krypto W": {
+  "historia": {
+   "n": 662,
+   "od": "2014-11-13",
+   "do": "2023-12-20",
+   "srednio_proc": 9.14,
+   "dryf_proc": 5.301,
+   "na_plus_proc": 38,
+   "t": 4.21,
+   "p": 1.2843415359311175e-05,
+   "zl": 60509,
+   "werdykt": "przewaga: t=4.21 > 2.9"
+  },
+  "teraz_sejf": {
+   "n": 358,
+   "od": "2024-01-03",
+   "do": "2026-12-30",
+   "srednio_proc": 4.368,
+   "dryf_proc": 6.815,
+   "na_plus_proc": 29,
+   "t": 1.49,
+   "p": 0.06828227574522405,
+   "zl": 15638,
+   "werdykt": "nie da się rozstrzygnąć: przy 358 oknach wykryłbym dopiero 10.97% na okno; żeby potwierdzić obecne 4.37% na okno, potrzeba ok. 2260 okien"
+  },
+  "przewaga": true
+ },
+ "krypto O": {
+  "historia": {
+   "n": 1000,
+   "od": "2020-02-08",
+   "do": "2023-12-31",
+   "srednio_proc": -0.679,
+   "dryf_proc": 0.984,
+   "na_plus_proc": 47,
+   "t": -2.04,
+   "p": 1.0,
+   "zl": -6785,
+   "werdykt": "brak przewagi: wynik wyraźnie ujemny (-0.68% na okno, t=-2.04)"
+  },
+  "teraz_sejf": {
+   "n": 719,
+   "od": "2024-01-01",
+   "do": "2026-12-30",
+   "srednio_proc": -0.567,
+   "dryf_proc": 2.039,
+   "na_plus_proc": 46,
+   "t": -1.64,
+   "p": 1.0,
+   "zl": -4074,
+   "werdykt": "nie da się rozstrzygnąć: przy 719 oknach wykryłbym dopiero 1.29% na okno"
+  },
+  "przewaga": false
+ },
+ "etf T": {
+  "historia": {
+   "n": 454,
+   "od": "2007-09-19",
+   "do": "2023-11-14",
+   "srednio_proc": 0.714,
+   "dryf_proc": 2.149,
+   "na_plus_proc": 28,
+   "t": 0.62,
+   "p": 0.26658628364115033,
+   "zl": 3244,
+   "werdykt": "nie da się rozstrzygnąć: przy 454 oknach wykryłbym dopiero 4.29% na okno; żeby potwierdzić obecne 0.71% na okno, potrzeba ok. 16353 okien"
+  },
+  "teraz_sejf": {
+   "n": 93,
+   "od": "2024-01-04",
+   "do": "2026-12-04",
+   "srednio_proc": 8.214,
+   "dryf_proc": 2.513,
+   "na_plus_proc": 37,
+   "t": 2.22,
+   "p": 0.013221235229766287,
+   "zl": 7639,
+   "werdykt": "nie da się rozstrzygnąć: przy 93 oknach wykryłbym dopiero 13.84% na okno; żeby potwierdzić obecne 8.21% na okno, potrzeba ok. 265 okien"
+  },
+  "przewaga": false
+ },
+ "etf W": {
+  "historia": {
+   "n": 1000,
+   "od": "2014-10-29",
+   "do": "2023-12-21",
+   "srednio_proc": -0.261,
+   "dryf_proc": 0.506,
+   "na_plus_proc": 32,
+   "t": -0.85,
+   "p": 1.0,
+   "zl": -2613,
+   "werdykt": "nie da się rozstrzygnąć: przy 1000 oknach wykryłbym dopiero 1.15% na okno"
+  },
+  "teraz_sejf": {
+   "n": 326,
+   "od": "2024-01-08",
+   "do": "2026-12-31",
+   "srednio_proc": -0.523,
+   "dryf_proc": 0.522,
+   "na_plus_proc": 32,
+   "t": -0.99,
+   "p": 1.0,
+   "zl": -1704,
+   "werdykt": "nie da się rozstrzygnąć: przy 326 oknach wykryłbym dopiero 1.98% na okno"
+  },
+  "przewaga": false
+ },
+ "etf O": {
+  "historia": {
+   "n": 1000,
+   "od": "2020-07-30",
+   "do": "2023-12-27",
+   "srednio_proc": -1.243,
+   "dryf_proc": 0.105,
+   "na_plus_proc": 36,
+   "t": -10.17,
+   "p": 1.0,
+   "zl": -12429,
+   "werdykt": "brak przewagi: wynik wyraźnie ujemny (-1.24% na okno, t=-10.17)"
+  },
+  "teraz_sejf": {
+   "n": 956,
+   "od": "2024-01-02",
+   "do": "2026-12-18",
+   "srednio_proc": -1.112,
+   "dryf_proc": 0.112,
+   "na_plus_proc": 35,
+   "t": -9.53,
+   "p": 1.0,
+   "zl": -10629,
+   "werdykt": "brak przewagi: wynik wyraźnie ujemny (-1.11% na okno, t=-9.53)"
+  },
+  "przewaga": false
+ }
+}
