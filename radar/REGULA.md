@@ -25,4 +25,4 @@ Odsetek instrumentów w trendzie wzrostowym (szerokość rynku), 5 najmocniejszy
 sygnałów w spółkach USA. To opis sytuacji, nie prognoza.
 
 Dopisek 1.01.2027 (pierwsze uruchomienie): lista liczy 106 pozycji, nie ok. 150 (pomyłka w opisie). Santander Polska (SPL.WA) bez danych
-w Yahoo – zastąpiony mBankiem (MBK.WA). Dla WIG20 i kakao Yahoo zwraca za krótki rok – pobierane są 2 lata.
+w Yahoo – zastąpiony mBankiem (MBK.WA). WIG20 i kakao nie mają w Yahoo danych dziennych – zamiast nich ETF na WIG20TR (ETFBW20TR.WA) i cukier (SB=F).

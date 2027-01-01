@@ -13,15 +13,15 @@ PLIK = os.path.join(HERE, "paper", "radar.json")
 KWOTA, MIN_HAMULEC = 1000.0, 100
 GRUPY = {
     "AI": "NVDA MSFT GOOGL META AMZN AVGO AMD TSM ASML ARM PLTR ORCL CRM SNOW SMCI MU ANET DELL CRWD NOW SMH SOXX BOTZ AIQ",
-    "indeksy": "^GSPC ^NDX ^DJI ^RUT ^GDAXI ^FTSE ^FCHI ^STOXX50E ^N225 ^HSI FXI WIG20.WA ^IBEX FTSEMIB.MI ^SSMI ^AXJO",
+    "indeksy": "^GSPC ^NDX ^DJI ^RUT ^GDAXI ^FTSE ^FCHI ^STOXX50E ^N225 ^HSI FXI ETFBW20TR.WA ^IBEX FTSEMIB.MI ^SSMI ^AXJO",
     "sektory i kraje": "XLK XLF XLE XLV XLY XLP XLI XLB XLU XLRE XLC EWZ INDA EWJ EWG EWU EPOL MCHI EWY EWT",
-    "surowce, waluty, krypto": "GC=F SI=F CL=F NG=F HG=F ZW=F ZC=F CC=F KC=F EURUSD=X USDPLN=X EURPLN=X GBPUSD=X USDJPY=X BTC-USD ETH-USD",
+    "surowce, waluty, krypto": "GC=F SI=F CL=F NG=F HG=F ZW=F ZC=F SB=F KC=F EURUSD=X USDPLN=X EURPLN=X GBPUSD=X USDJPY=X BTC-USD ETH-USD",
     "duże spółki": "AAPL TSLA BRK-B JPM V MA LLY UNH XOM WMT COST KO PG JNJ HD NFLX DIS BA CAT GE PKO.WA PKN.WA PZU.WA KGH.WA CDR.WA DNP.WA LPP.WA ALE.WA PEO.WA MBK.WA",
 }
 NAZWY = {"^GSPC": "US500", "^NDX": "US100", "^DJI": "US30", "^RUT": "US2000", "^GDAXI": "DE40", "^FTSE": "UK100", "^FCHI": "FRA40",
-         "^STOXX50E": "EU50", "^N225": "JP225", "^HSI": "HK50", "FXI": "CHN50 (FXI)", "WIG20.WA": "W20", "^IBEX": "SPA35", "FTSEMIB.MI": "ITA40",
+         "^STOXX50E": "EU50", "^N225": "JP225", "^HSI": "HK50", "FXI": "CHN50 (FXI)", "ETFBW20TR.WA": "W20 (ETF WIG20TR)", "^IBEX": "SPA35", "FTSEMIB.MI": "ITA40",
          "^SSMI": "SUI20", "^AXJO": "AUS200", "GC=F": "złoto", "SI=F": "srebro", "CL=F": "ropa", "NG=F": "gaz", "HG=F": "miedź",
-         "ZW=F": "pszenica", "ZC=F": "kukurydza", "CC=F": "kakao", "KC=F": "kawa", "BTC-USD": "bitcoin", "ETH-USD": "ether"}
+         "ZW=F": "pszenica", "ZC=F": "kukurydza", "SB=F": "cukier", "KC=F": "kawa", "BTC-USD": "bitcoin", "ETH-USD": "ether"}
 GRUPA = {s: g for g, v in GRUPY.items() for s in v.split()}
 
 
