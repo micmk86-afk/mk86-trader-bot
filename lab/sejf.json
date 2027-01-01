@@ -28,5 +28,10 @@
   "pomysl": "mieso: sezonowość mięsa i zwierząt",
   "regula": "mieso/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "sezon_grupy: 6 grup sezonowych okazji",
+  "regula": "sezon_grupy/REGULA.md",
+  "data": "2027-01-01"
  }
 ]

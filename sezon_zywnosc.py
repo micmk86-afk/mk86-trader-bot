@@ -99,11 +99,12 @@ def kup_sprzedaj(miesiac):
     if not os.path.exists(p):
         return []
     j = json.load(open(p))
-    pm = os.path.join(HERE, "mieso", "wynik.json")
-    if os.path.exists(pm):
-        m = json.load(open(pm))
-        for k, o in m["okna"].items():
-            j["instrumenty"].setdefault(k, o)
+    for folder in ("mieso", "sezon_grupy"):
+        pm = os.path.join(HERE, folder, "wynik.json")
+        if os.path.exists(pm):
+            for k, o in json.load(open(pm))["okna"].items():
+                if o.get("lata"):
+                    j["instrumenty"].setdefault(k, o)
     skr = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "sie": 8, "wrz": 9, "paź": 10, "lis": 11, "gru": 12}
     kup = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["kup_po"]] == (miesiac - 2) % 12 + 1]
     sprz = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["sprzedaj_po"]] == (miesiac - 2) % 12 + 1]
@@ -118,7 +119,13 @@ def _mieso_linia():
     if not os.path.exists(pm):
         return []
     r = json.load(open(pm))["razem"]; a, b = r.get("sejf", {}), r.get("spy_sejf", {})
-    return ["Mięso i zwierzęta tą regułą w 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%% – S&P 500 w tych samych "
+    pg = os.path.join(HERE, "sezon_grupy", "wynik.json")
+    ex = []
+    if os.path.exists(pg):
+        g = json.load(open(pg))["razem"]; c, d = g.get("sejf", {}), g.get("spy_sejf", {})
+        ex = ["Owoce, napoje, leki, apteka, żywność, ubrania tą regułą w 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%% – "
+              "S&P 500 w tych miesiącach %+.1f%%." % (c.get("transakcji"), c.get("sredni_proc", 0), c.get("zyskownych_proc"), d.get("sredni_proc", 0))]
+    return ex + ["Mięso i zwierzęta tą regułą w 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%% – S&P 500 w tych samych "
             "miesiącach %+.1f%% (%s%%)." % (a.get("transakcji"), a.get("sredni_proc", 0), a.get("zyskownych_proc"), b.get("sredni_proc", 0), b.get("zyskownych_proc"))]
 
 

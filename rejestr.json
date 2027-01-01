@@ -987,5 +987,13 @@
   "wynik": "1/132 po Holmie (świnie w sierpniu, artefakt); test 4 sejf: +4.5%, 55% zyskownych vs S&P w tych oknach +9.2%",
   "plik": "mieso/WYNIKI.md",
   "wniosek": "Mięso sezonowo gorsze od zwykłego S&P 500 w tych samych miesiącach."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Sezonowe okazje: owoce/warzywa, napoje, leki, pierwsza pomoc, żywność, ubrania/buty (33 instrumenty), kup po najgorszym, sprzedaj po najlepszym miesiącu",
+  "prob": 396,
+  "wynik": "0/396 po Holmie; sejf 2024–2026: 77 transakcji, −2,0%, 52% zyskownych vs S&P +6,1% w tych miesiącach; żadna grupa nie spełnia kryterium",
+  "plik": "sezon_grupy/WYNIKI.md",
+  "wniosek": "Sezonowe „kup w dołku, sprzedaj na górce” nie działa na nowych danych w żadnej z 6 grup."
  }
 ]

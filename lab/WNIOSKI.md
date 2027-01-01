@@ -38,3 +38,11 @@
 - Spread z wykresu dziennego (Corwin-Schultz) zawyża koszty płynnych rynków – nieprzydatny.
 ## Lista przydatnych (pomógł w historii i na żywo)
 Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.
+## Sezonowość i wiadomości, 1.01.2027 (zywnosc/, mieso/, sezon_grupy/, wiadomosci_debiuty/, sygnaly_sec/)
+- Żywność (15 instrumentów): 1/180 miesięcy istotne (świnie w sierpniu – efekt zmiany kontraktu); w 2024–2026 wzorzec trafia w 49%;
+  handel w 3 najlepszych miesiącach gorszy od trzymania w 4/4 ETF-ach; „kup po najgorszym, sprzedaj po najlepszym”: +0,2%, 45%.
+- Mięso i zwierzęta (11): reguła kup/sprzedaj w 2024–2026 +4,5%, 55% – S&P 500 w tych samych miesiącach +9,2%, 85%.
+- Owoce/warzywa, napoje, leki, pierwsza pomoc, żywność, ubrania/buty (33): 0/396 istotnych; 2024–2026 −2,0%, 52% vs S&P +6,1%.
+- Wiadomości SEC: emisje akcji (t −2,98), ostrzeżenia giełdy (t −3,63) i scalenia akcji (t −3,09) przewidują gorszy wynik debiutów –
+  ostrzeżenia w /wiadomosci i /sprawdz. Lock-up i zakupy zarządu – bez przewagi. Żaden sygnał nie wskazuje zysków.
+- W bocie na niby: sezon_zywnosc (co miesiąc, hamulec po 24 mies.), /sezon i karta 1. dnia miesiąca.
