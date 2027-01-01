@@ -1,0 +1,10 @@
+{
+ "start": "2027-01-01",
+ "ostatni_dzien": "2027-01-01",
+ "otwarte": {},
+ "czeka": {
+  "ZEC-USD": "kup"
+ },
+ "zamkniete": [],
+ "wylaczony": null
+}
