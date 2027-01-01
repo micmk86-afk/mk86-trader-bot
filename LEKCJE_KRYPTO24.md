@@ -34,3 +34,5 @@ na transakcję. Wyłączony na prośbę użytkownika. Informacja, nie porada inw
 - **R13 – Nie gonię „gorących” zwycięzców** (ponad +200% w rok): w kolejnym roku średnio gorsi od indeksu, szczyty dziś 30–70% niżej.
 - **R14 – Spółki groszowe (< 5 USD) tylko jako ciekawostka** – to one najczęściej tracą 90–100%, a ich rzadkie hity są nie do przewidzenia.
 - W bocie: /sprawdz pokazuje te ostrzeżenia; /kup (portfel na niby) przy ostrzeżeniu wymaga drugiego, świadomego kroku („/kup X kwota !”).
+- **R15 – Emisje i ostrzeżenia giełdy to czerwone flagi** (wiadomosci_debiuty/, test na 562 debiutach): spółka z nową emisją
+  akcji albo ostrzeżeniem giełdy w ostatnim roku – omijam. Sprawdzam: /wiadomosci TICKER.

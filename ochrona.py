@@ -118,5 +118,7 @@ def karta(sym, pobierz=None):
         lin.append("⚠️ Mniej niż rok notowań – mała historia, wszystkie liczby mało pewne.")
     import ostrzezenia
     lin += ostrzezenia.flagi(c, waluta)
+    if "." not in sym:
+        lin.append("📰 Emisje akcji, ostrzeżenia giełdy i nagłówki: /wiadomosci %s" % sym)
     lin.append("<i>Opis ryzyka, nie rekomendacja. To nie jest porada inwestycyjna.</i>")
     return "\n".join(lin)

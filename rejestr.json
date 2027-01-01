@@ -947,5 +947,13 @@
   "wynik": "nie – USA 22% na plus, mediana −76%, bez 1 spółki groszowej −164 tys. zł na 726 tys.; H1 nierozstrzygnięte (−15 pkt); H2 przechodzi tylko jako ostrzeżenie (obie grupy gorsze od indeksu)",
   "plik": "debiuty5/WYNIKI.md",
   "wniosek": "Debiuty średnio tracą; zwycięzcy niesieni tematem (AI, badanie leku) lub mikrospółki; słaby pierwszy miesiąc – omijać."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Zdarzenia SEC w 1. roku debiutu (emisje, spóźnione raporty, ostrzeżenia giełdy) a wynik później; 562 spółki",
+  "prob": 3,
+  "wynik": "częściowo: emisje (−28 pkt, t=−2,98) i ostrzeżenia giełdy (−49 pkt, t=−3,63) przewidują gorszy wynik; spóźnione raporty nie przeszły",
+  "plik": "wiadomosci_debiuty/WYNIKI.md",
+  "wniosek": "Zgłoszenia SEC pomagają unikać katastrof (ostrzeżenia w /wiadomosci), ale nie wskazują zysków."
  }
 ]

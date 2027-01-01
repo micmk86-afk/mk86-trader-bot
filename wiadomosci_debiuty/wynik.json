@@ -1,0 +1,265 @@
+{
+ "spolek_z_danymi_sec": 726,
+ "do_testu": 562,
+ "testy": {
+  "R": {
+   "z_zdarzeniem": 263,
+   "bez": 299,
+   "srednio_z_proc": -68.1,
+   "srednio_bez_proc": -39.6,
+   "roznica_proc": -28.5,
+   "t": -2.98,
+   "przechodzi": true
+  },
+  "O": {
+   "z_zdarzeniem": 156,
+   "bez": 406,
+   "srednio_z_proc": -68.6,
+   "srednio_bez_proc": -46.9,
+   "roznica_proc": -21.8,
+   "t": -2.01,
+   "przechodzi": false
+  },
+  "G": {
+   "z_zdarzeniem": 69,
+   "bez": 493,
+   "srednio_z_proc": -95.9,
+   "srednio_bez_proc": -46.9,
+   "roznica_proc": -49.0,
+   "t": -3.63,
+   "przechodzi": true
+  }
+ },
+ "opis": {
+  "przegrani (≤ −90%)": {
+   "spolek": 286,
+   "R": 94,
+   "O": 53,
+   "G": 34,
+   "U": 0,
+   "srednio_emisji": 9.2
+  },
+  "środek": {
+   "spolek": 280,
+   "R": 55,
+   "O": 20,
+   "G": 11,
+   "U": 0,
+   "srednio_emisji": 2.9
+  },
+  "zwycięzcy (> 0%)": {
+   "spolek": 160,
+   "R": 64,
+   "O": 11,
+   "G": 4,
+   "U": 0,
+   "srednio_emisji": 3.5
+  }
+ },
+ "przyklady": {
+  "zwyciezcy": [
+   {
+    "ticker": "RAJAF",
+    "nazwa": "Cordyceps Sunshine Biotech Holdings Co.,",
+    "branza": "Medicinal Chemicals & Botanical Products",
+    "wynik_proc": 22850.0,
+    "R": 0,
+    "O": 2,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "MGRT",
+    "nazwa": "Mega Fortune Co Ltd",
+    "branza": "Services-Computer Programming Services",
+    "wynik_proc": 4224.9,
+    "R": 0,
+    "O": 1,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "ENLT",
+    "nazwa": "Enlight Renewable Energy Ltd.",
+    "branza": "Electric Services",
+    "wynik_proc": 3765.3,
+    "R": 2,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "SNDK",
+    "nazwa": "Sandisk Corp",
+    "branza": "Computer Storage Devices",
+    "wynik_proc": 1761.6,
+    "R": 3,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "BLTE",
+    "nazwa": "BELITE BIO, INC",
+    "branza": "Pharmaceutical Preparations",
+    "wynik_proc": 1057.4,
+    "R": 12,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "BUUU",
+    "nazwa": "BUUU Group Ltd",
+    "branza": "Services-Amusement & Recreation Services",
+    "wynik_proc": 960.0,
+    "R": 0,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "ABVX",
+    "nazwa": "Abivax S.A.",
+    "branza": "Pharmaceutical Preparations",
+    "wynik_proc": 819.0,
+    "R": 6,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "CRDO",
+    "nazwa": "Credo Technology Group Holding Ltd",
+    "branza": "Semiconductors & Related Devices",
+    "wynik_proc": 652.6,
+    "R": 3,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "CEG",
+    "nazwa": "Constellation Energy Corp",
+    "branza": "Electric Services",
+    "wynik_proc": 561.9,
+    "R": 0,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "BTSG",
+    "nazwa": "BrightSpring Health Services, Inc.",
+    "branza": "Services-Home Health Care Services",
+    "wynik_proc": 508.6,
+    "R": 8,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   }
+  ],
+  "przegrani": [
+   {
+    "ticker": "JEM",
+    "nazwa": "707 Cayman Holdings Ltd.",
+    "branza": "Retail-Apparel & Accessory Stores",
+    "wynik_proc": -100.0,
+    "R": 3,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "KIDZ",
+    "nazwa": "Classover Holdings, Inc.",
+    "branza": "Services-Educational Services",
+    "wynik_proc": -100.0,
+    "R": 15,
+    "O": 2,
+    "G": 2,
+    "U": 0
+   },
+   {
+    "ticker": "FCHL",
+    "nazwa": "Fitness Champs Holdings Ltd",
+    "branza": "Services-Miscellaneous Amusement & Recre",
+    "wynik_proc": -100.0,
+    "R": 2,
+    "O": 1,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "RPGL",
+    "nazwa": "Republic Power Group Ltd",
+    "branza": "Services-Prepackaged Software",
+    "wynik_proc": -100.0,
+    "R": 4,
+    "O": 2,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "RUBI",
+    "nazwa": "Rubico Inc.",
+    "branza": "Water Transportation",
+    "wynik_proc": -100.0,
+    "R": 91,
+    "O": 0,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "ELPW",
+    "nazwa": "Elong Power Holding Ltd.",
+    "branza": "Miscellaneous Electrical Machinery, Equi",
+    "wynik_proc": -100.0,
+    "R": 15,
+    "O": 1,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "GCDTF",
+    "nazwa": "Green Circle Decarbonize Technology Ltd",
+    "branza": "Air-Cond & Warm Air Heatg Equip & Comm &",
+    "wynik_proc": -100.0,
+    "R": 4,
+    "O": 1,
+    "G": 0,
+    "U": 0
+   },
+   {
+    "ticker": "OBAI",
+    "nazwa": "TG-17, Inc.",
+    "branza": "Communications Services, NEC",
+    "wynik_proc": -100.0,
+    "R": 8,
+    "O": 0,
+    "G": 1,
+    "U": 0
+   },
+   {
+    "ticker": "AEON",
+    "nazwa": "AEON Biopharma, Inc.",
+    "branza": "Pharmaceutical Preparations",
+    "wynik_proc": -100.0,
+    "R": 14,
+    "O": 1,
+    "G": 6,
+    "U": 0
+   },
+   {
+    "ticker": "NIVF",
+    "nazwa": "NewGenIvf Group Ltd",
+    "branza": "Services-Misc Health & Allied Services, ",
+    "wynik_proc": -100.0,
+    "R": 18,
+    "O": 1,
+    "G": 0,
+    "U": 0
+   }
+  ]
+ }
+}
