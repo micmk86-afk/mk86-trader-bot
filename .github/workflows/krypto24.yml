@@ -2,9 +2,8 @@ name: krypto24
 
 # Paper crypto trader around the clock (krypto24/REGULA.md): every 5 minutes it re-reads today's 5-minute bars,
 # replays the rule and saves the paper trades; one Telegram summary of the previous day at 8:00 in Poland.
+# 1.01.2027: turned off at the user's request (it lost the most of all paper strategies); manual run only.
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

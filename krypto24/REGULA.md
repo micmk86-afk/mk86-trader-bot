@@ -13,3 +13,7 @@ Niezależnie od wyniku trader działa na papierze całą dobę (paper/krypto24.j
 **Dopisek (26.12.2026, po 1. dobie na żywo, przed wnioskami): sprawdzian na żywo.** Trader działa na papierze 90 dób (26.12.2026–25.03.2027).
 Co miesiąc (26. dnia) poranne podsumowanie dostaje stan pośredni; 26.03.2027 – werdykt na żywo: zaliczony, gdy średni wynik na transakcję po kosztach > 0,
 t-stat > 2 i obie połowy dób mają średnią > 0 (te same progi co w historii). Niezaliczony → trader zostaje wyłączony z podsumowań.
+
+**Dopisek (1.01.2027): wyłączony wcześniej, na prośbę użytkownika.** Po 7 dobach na żywo: 135 transakcji, −342 USD
+(1000 USD każda, po kosztach 0,1%/str.), średnio −0,25% na transakcję. Harmonogram zdjęty z workflow krypto24.yml;
+dane zostają w paper/krypto24.json. Werdykt 90-dniowy nie zostanie wydany. Lekcje: LEKCJE_KRYPTO24.md.
