@@ -35,3 +35,10 @@ Informacja, nie porada inwestycyjna.
 ## Wniosek
 Kalendarz sezonowy żywności wygląda przekonująco w tabeli, ale nie przeszedł sprawdzenia na nowych danych i nie daje zysku po kosztach.
 Żyto i mąka nie są notowane; mąka i chleb idą za pszenicą z opóźnieniem, żyto – za pszenicą i pogodą w Europie.
+
+## Test 4 – „kup po najgorszym miesiącu, sprzedaj po najlepszym” (dopisek przed liczeniem)
+| Okres | Transakcji | Średnio na transakcję | Zyskownych |
+|---|---|---|---|
+| Historia 2006–2023 (z niej wybrano miesiące – optymistycznie) | 132 | +2,7% | 58% |
+| **Sejf 2024–2026 (uczciwy sprawdzian)** | **22** | **+0,2%** | **45%** |
+Po kosztach (0,6% za stronę) na nowych danych prawie zero i mniej niż połowa transakcji na plusie. Pokazywane w /sezon jako informacja.

@@ -85,6 +85,21 @@ def kalendarz(tab, miesiac):
     return sorted(rosnie, reverse=True), sorted(traci)
 
 
+def kup_sprzedaj(miesiac):
+    """Lines from test 4 (buy after the worst month, sell after the best), for the current month."""
+    p = os.path.join(HERE, "zywnosc", "wynik4.json")
+    if not os.path.exists(p):
+        return []
+    j = json.load(open(p))
+    skr = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "sie": 8, "wrz": 9, "paź": 10, "lis": 11, "gru": 12}
+    kup = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["kup_po"]] == (miesiac - 2) % 12 + 1]
+    sprz = [o["nazwa"] for o in j["instrumenty"].values() if skr[o["sprzedaj_po"]] == (miesiac - 2) % 12 + 1]
+    r = j["razem"].get("sejf", {})
+    return ["Reguła „kup po najgorszym miesiącu, sprzedaj po najlepszym”: teraz kupno – %s; sprzedaż – %s. "
+            "W 2024–2026: %s transakcji, średnio %+.1f%%, zyskownych %s%%."
+            % (", ".join(kup) or "nic", ", ".join(sprz) or "nic", r.get("transakcji"), r.get("sredni_proc", 0), r.get("zyskownych_proc"))]
+
+
 def tekst(dzis=None, ceny_fn=cena):
     dzis = dzis or dt.date.today()
     tab = tabela()
@@ -92,6 +107,7 @@ def tekst(dzis=None, ceny_fn=cena):
     L = ["🌾 <b>Kalendarz żywności: %s</b> (średnio 2006–2023)" % MIES[dzis.month - 1],
          "Zwykle rośnie: " + ("; ".join(o for _, o in r) or "nic wyraźnego"),
          "Zwykle traci: " + ("; ".join(o for _, o in t) or "nic wyraźnego"),
+         ] + kup_sprzedaj(dzis.month) + [
          "⚠️ Test nie potwierdził tego wzorca: w 2024–2026 trafiał w 49% (rzut monetą), a handel sezonowy był gorszy od "
          "trzymania w 4 z 4 ETF-ów (zywnosc/WYNIKI.md). Dlatego tylko portfel na niby."]
     if os.path.exists(PLIK):

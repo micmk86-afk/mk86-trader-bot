@@ -1,0 +1,221 @@
+{
+ "instrumenty": {
+  "ZW=F": {
+   "nazwa": "pszenica",
+   "kup_po": "sie",
+   "sprzedaj_po": "gru",
+   "miesiecy": 4,
+   "historia": {
+    "transakcji": 8,
+    "sredni_proc": -2.9,
+    "zyskownych_proc": 38
+   },
+   "sejf": {
+    "transakcji": 1,
+    "sredni_proc": -3.3,
+    "zyskownych_proc": 0
+   }
+  },
+  "KE=F": {
+   "nazwa": "pszenica twarda",
+   "kup_po": "sie",
+   "sprzedaj_po": "lut",
+   "miesiecy": 6,
+   "historia": {
+    "transakcji": 3,
+    "sredni_proc": 9.1,
+    "zyskownych_proc": 33
+   }
+  },
+  "ZC=F": {
+   "nazwa": "kukurydza",
+   "kup_po": "lip",
+   "sprzedaj_po": "gru",
+   "miesiecy": 5,
+   "historia": {
+    "transakcji": 5,
+    "sredni_proc": -2.6,
+    "zyskownych_proc": 60
+   },
+   "sejf": {
+    "transakcji": 1,
+    "sredni_proc": 10.4,
+    "zyskownych_proc": 100
+   }
+  },
+  "ZS=F": {
+   "nazwa": "soja",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lut",
+   "miesiecy": 5,
+   "historia": {
+    "transakcji": 5,
+    "sredni_proc": 19.6,
+    "zyskownych_proc": 80
+   }
+  },
+  "ZR=F": {
+   "nazwa": "ryż",
+   "kup_po": "cze",
+   "sprzedaj_po": "lip",
+   "miesiecy": 1,
+   "historia": {
+    "transakcji": 13,
+    "sredni_proc": 1.4,
+    "zyskownych_proc": 62
+   },
+   "sejf": {
+    "transakcji": 2,
+    "sredni_proc": -1.8,
+    "zyskownych_proc": 50
+   }
+  },
+  "ZO=F": {
+   "nazwa": "owies",
+   "kup_po": "lip",
+   "sprzedaj_po": "cze",
+   "miesiecy": 11
+  },
+  "LE=F": {
+   "nazwa": "bydło (krowy)",
+   "kup_po": "maj",
+   "sprzedaj_po": "gru",
+   "miesiecy": 7
+  },
+  "GF=F": {
+   "nazwa": "młode bydło",
+   "kup_po": "sty",
+   "sprzedaj_po": "maj",
+   "miesiecy": 4,
+   "historia": {
+    "transakcji": 6,
+    "sredni_proc": 6.1,
+    "zyskownych_proc": 67
+   },
+   "sejf": {
+    "transakcji": 2,
+    "sredni_proc": 6.3,
+    "zyskownych_proc": 100
+   }
+  },
+  "HE=F": {
+   "nazwa": "świnie",
+   "kup_po": "sie",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 8,
+   "historia": {
+    "transakcji": 3,
+    "sredni_proc": 31.4,
+    "zyskownych_proc": 100
+   }
+  },
+  "TSN": {
+   "nazwa": "kurczak (Tyson, zastępczo)",
+   "kup_po": "wrz",
+   "sprzedaj_po": "gru",
+   "miesiecy": 3,
+   "historia": {
+    "transakcji": 18,
+    "sredni_proc": 2.8,
+    "zyskownych_proc": 67
+   },
+   "sejf": {
+    "transakcji": 3,
+    "sredni_proc": 10.1,
+    "zyskownych_proc": 67
+   }
+  },
+  "DBA": {
+   "nazwa": "ETF koszyk rolny",
+   "kup_po": "mar",
+   "sprzedaj_po": "gru",
+   "miesiecy": 9,
+   "historia": {
+    "transakcji": 17,
+    "sredni_proc": 0.0,
+    "zyskownych_proc": 41
+   },
+   "sejf": {
+    "transakcji": 3,
+    "sredni_proc": 0.5,
+    "zyskownych_proc": 33
+   }
+  },
+  "WEAT": {
+   "nazwa": "ETF pszenica",
+   "kup_po": "sie",
+   "sprzedaj_po": "paź",
+   "miesiecy": 2,
+   "historia": {
+    "transakcji": 12,
+    "sredni_proc": -0.5,
+    "zyskownych_proc": 50
+   },
+   "sejf": {
+    "transakcji": 3,
+    "sredni_proc": -7.0,
+    "zyskownych_proc": 33
+   }
+  },
+  "CORN": {
+   "nazwa": "ETF kukurydza",
+   "kup_po": "lis",
+   "sprzedaj_po": "paź",
+   "miesiecy": 11,
+   "historia": {
+    "transakcji": 14,
+    "sredni_proc": -1.6,
+    "zyskownych_proc": 29
+   },
+   "sejf": {
+    "transakcji": 2,
+    "sredni_proc": -3.1,
+    "zyskownych_proc": 0
+   }
+  },
+  "SOYB": {
+   "nazwa": "ETF soja",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lut",
+   "miesiecy": 5,
+   "historia": {
+    "transakcji": 12,
+    "sredni_proc": 3.4,
+    "zyskownych_proc": 67
+   },
+   "sejf": {
+    "transakcji": 2,
+    "sredni_proc": 1.0,
+    "zyskownych_proc": 50
+   }
+  },
+  "MOO": {
+   "nazwa": "ETF spółki rolne",
+   "kup_po": "wrz",
+   "sprzedaj_po": "gru",
+   "miesiecy": 3,
+   "historia": {
+    "transakcji": 16,
+    "sredni_proc": 3.3,
+    "zyskownych_proc": 81
+   },
+   "sejf": {
+    "transakcji": 3,
+    "sredni_proc": -5.7,
+    "zyskownych_proc": 33
+   }
+  }
+ },
+ "razem": {
+  "historia": {
+   "transakcji": 132,
+   "sredni_proc": 2.7,
+   "zyskownych_proc": 58
+  },
+  "sejf": {
+   "transakcji": 22,
+   "sredni_proc": 0.2,
+   "zyskownych_proc": 45
+  }
+ }
+}
