@@ -1003,5 +1003,13 @@
   "wynik": "0/400 po Holmie; sejf 2024–2026: 80 transakcji, +2,3%, 55% vs S&P +6,6% (71%) w tych miesiącach",
   "plik": "sezon_grupy2/WYNIKI.md",
   "wniosek": "Rozszerzenie potwierdza: sezonowe kup/sprzedaj gorsze od S&P 500."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Sezonowe okazje cz. 3: budowa i wykończenia, szkoła/podręczniki/plecaki, sklepy i technologia (Amazon, Apple, Samsung, Alibaba, Temu…), kwiaciarnie (29 instrumentów)",
+  "prob": 356,
+  "wynik": "1/356 po Holmie (Sherwin-Williams w listopadzie, 2/3 lat w sejfie lepiej od S&P); reguła kup/sprzedaj w sejfie −0,4%, 39% vs S&P +7,3%",
+  "plik": "sezon_grupy3/WYNIKI.md",
+  "wniosek": "Brak przydatnej reguły; listopad w Sherwin-Williams tylko do obserwacji."
  }
 ]

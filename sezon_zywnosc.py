@@ -100,7 +100,7 @@ def kup_sprzedaj(miesiac):
     if not os.path.exists(p):
         return []
     j = json.load(open(p))
-    for folder in ("mieso", "sezon_grupy", "sezon_grupy2"):
+    for folder in ("mieso", "sezon_grupy", "sezon_grupy2", "sezon_grupy3"):
         pm = os.path.join(HERE, folder, "wynik.json")
         if os.path.exists(pm):
             for k, o in json.load(open(pm))["okna"].items():

@@ -1,0 +1,5323 @@
+{
+ "instrumenty": {
+  "XHB": "ETF budownictwa domów",
+  "HD": "Home Depot",
+  "LOW": "Lowe's",
+  "SHW": "Sherwin-Williams (farby)",
+  "MAS": "Masco (armatura)",
+  "BLDR": "Builders FirstSource",
+  "KGF.L": "Kingfisher (Castorama)",
+  "SGO.PA": "Saint-Gobain",
+  "BDX.WA": "Budimex",
+  "MRB.WA": "Mirbud",
+  "LBR=F": "drewno",
+  "PSON.L": "Pearson (podręczniki)",
+  "WLY": "John Wiley",
+  "SCHL": "Scholastic",
+  "1910.HK": "Samsonite (plecaki)",
+  "ODP": "Office Depot",
+  "AMZN": "Amazon",
+  "ALE.WA": "Allegro",
+  "AAPL": "Apple",
+  "005930.KS": "Samsung",
+  "BABA": "Alibaba",
+  "PDD": "PDD (Temu)",
+  "JD": "JD.com",
+  "EBAY": "eBay",
+  "MELI": "MercadoLibre",
+  "WMT": "Walmart",
+  "COST": "Costco",
+  "TGT": "Target",
+  "BBY": "Best Buy",
+  "FLWS": "1-800-Flowers (kwiaty)",
+  "SMG": "Scotts Miracle-Gro",
+  "CENT": "Central Garden",
+  "TSCO": "Tractor Supply"
+ },
+ "testow": 356,
+ "istotne_po_holmie": [
+  {
+   "instrument": "Sherwin-Williams (farby)",
+   "miesiac": "lis",
+   "p": 0.00013,
+   "n": 18,
+   "sr_proc": 5.71,
+   "na_plusie_proc": 89,
+   "t": 5.2
+  }
+ ],
+ "tabela": {
+  "XHB": {
+   "1": {
+    "n": 17,
+    "sr_proc": 1.84,
+    "na_plusie_proc": 71,
+    "t": 0.86
+   },
+   "2": {
+    "n": 17,
+    "sr_proc": -0.69,
+    "na_plusie_proc": 53,
+    "t": -0.45
+   },
+   "3": {
+    "n": 17,
+    "sr_proc": 1.2,
+    "na_plusie_proc": 76,
+    "t": 0.48
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.88,
+    "na_plusie_proc": 67,
+    "t": 1.82
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.41,
+    "na_plusie_proc": 44,
+    "t": -0.85
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -2.2,
+    "na_plusie_proc": 44,
+    "t": -1.03
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.47,
+    "na_plusie_proc": 61,
+    "t": 1.16
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.74,
+    "na_plusie_proc": 56,
+    "t": 0.48
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.78,
+    "na_plusie_proc": 44,
+    "t": -1.06
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.06,
+    "na_plusie_proc": 56,
+    "t": -0.03
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.06,
+    "na_plusie_proc": 89,
+    "t": 1.73
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.35,
+    "na_plusie_proc": 78,
+    "t": 1.77
+   }
+  },
+  "HD": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.4,
+    "na_plusie_proc": 67,
+    "t": 0.96
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.65,
+    "na_plusie_proc": 50,
+    "t": -0.37
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.09,
+    "na_plusie_proc": 61,
+    "t": 1.19
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.69,
+    "na_plusie_proc": 89,
+    "t": 2.79
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.94,
+    "na_plusie_proc": 39,
+    "t": -0.71
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.46,
+    "na_plusie_proc": 61,
+    "t": -0.27
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.36,
+    "na_plusie_proc": 67,
+    "t": 2.16
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 2.49,
+    "na_plusie_proc": 50,
+    "t": 1.74
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.11,
+    "na_plusie_proc": 44,
+    "t": 0.07
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.14,
+    "na_plusie_proc": 56,
+    "t": 0.08
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.19,
+    "na_plusie_proc": 78,
+    "t": 3.11
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.55,
+    "na_plusie_proc": 61,
+    "t": 1.85
+   }
+  },
+  "LOW": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.12,
+    "na_plusie_proc": 50,
+    "t": 0.58
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.58,
+    "na_plusie_proc": 44,
+    "t": -0.31
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.49,
+    "na_plusie_proc": 50,
+    "t": 0.68
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.13,
+    "na_plusie_proc": 61,
+    "t": 1.64
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.72,
+    "na_plusie_proc": 39,
+    "t": -0.29
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.63,
+    "na_plusie_proc": 39,
+    "t": -0.94
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.87,
+    "na_plusie_proc": 67,
+    "t": 1.12
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 3.49,
+    "na_plusie_proc": 56,
+    "t": 1.81
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.1,
+    "na_plusie_proc": 44,
+    "t": -0.08
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.59,
+    "na_plusie_proc": 56,
+    "t": 0.3
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.95,
+    "na_plusie_proc": 72,
+    "t": 2.6
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 3.33,
+    "na_plusie_proc": 72,
+    "t": 2.55
+   }
+  },
+  "SHW": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.89,
+    "na_plusie_proc": 56,
+    "t": 0.4
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.37,
+    "na_plusie_proc": 39,
+    "t": -0.95
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.87,
+    "na_plusie_proc": 56,
+    "t": 1.39
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 5.59,
+    "na_plusie_proc": 78,
+    "t": 3.64
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.51,
+    "na_plusie_proc": 61,
+    "t": 1.25
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.39,
+    "na_plusie_proc": 44,
+    "t": -0.69
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.27,
+    "na_plusie_proc": 72,
+    "t": 3.0
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.56,
+    "na_plusie_proc": 61,
+    "t": 1.46
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.65,
+    "na_plusie_proc": 44,
+    "t": -0.44
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.91,
+    "na_plusie_proc": 50,
+    "t": 0.91
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 5.71,
+    "na_plusie_proc": 89,
+    "t": 5.2
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.24,
+    "na_plusie_proc": 72,
+    "t": 0.91
+   }
+  },
+  "MAS": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.28,
+    "na_plusie_proc": 50,
+    "t": 0.52
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -2.46,
+    "na_plusie_proc": 44,
+    "t": -0.9
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.78,
+    "na_plusie_proc": 67,
+    "t": 1.38
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.52,
+    "na_plusie_proc": 44,
+    "t": 1.15
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.67,
+    "na_plusie_proc": 61,
+    "t": 0.79
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -2.17,
+    "na_plusie_proc": 39,
+    "t": -0.91
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.76,
+    "na_plusie_proc": 67,
+    "t": 1.47
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.44,
+    "na_plusie_proc": 44,
+    "t": 0.22
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -3.1,
+    "na_plusie_proc": 39,
+    "t": -1.67
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -0.22,
+    "na_plusie_proc": 44,
+    "t": -0.06
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.72,
+    "na_plusie_proc": 83,
+    "t": 3.06
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.86,
+    "na_plusie_proc": 67,
+    "t": 1.72
+   }
+  },
+  "BLDR": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.6,
+    "na_plusie_proc": 50,
+    "t": 0.42
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 5.06,
+    "na_plusie_proc": 56,
+    "t": 1.3
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.66,
+    "na_plusie_proc": 67,
+    "t": 1.03
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 11.39,
+    "na_plusie_proc": 56,
+    "t": 1.7
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.19,
+    "na_plusie_proc": 56,
+    "t": 0.83
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -2.14,
+    "na_plusie_proc": 39,
+    "t": -0.64
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.97,
+    "na_plusie_proc": 56,
+    "t": 0.49
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 4.55,
+    "na_plusie_proc": 56,
+    "t": 1.24
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -5.19,
+    "na_plusie_proc": 50,
+    "t": -1.28
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -2.74,
+    "na_plusie_proc": 50,
+    "t": -0.67
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.6,
+    "na_plusie_proc": 61,
+    "t": 0.32
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 9.23,
+    "na_plusie_proc": 78,
+    "t": 2.67
+   }
+  },
+  "KGF.L": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.18,
+    "na_plusie_proc": 50,
+    "t": 0.13
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.42,
+    "na_plusie_proc": 61,
+    "t": 0.28
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 5.21,
+    "na_plusie_proc": 67,
+    "t": 1.34
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.75,
+    "na_plusie_proc": 56,
+    "t": -0.34
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -3.39,
+    "na_plusie_proc": 39,
+    "t": -2.0
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.38,
+    "na_plusie_proc": 67,
+    "t": 1.22
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -1.21,
+    "na_plusie_proc": 33,
+    "t": -0.72
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.57,
+    "na_plusie_proc": 56,
+    "t": 0.37
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.2,
+    "na_plusie_proc": 44,
+    "t": 0.14
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.19,
+    "na_plusie_proc": 50,
+    "t": 0.68
+   }
+  },
+  "SGO.PA": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.29,
+    "na_plusie_proc": 56,
+    "t": -0.13
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.18,
+    "na_plusie_proc": 56,
+    "t": -0.08
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 5.09,
+    "na_plusie_proc": 89,
+    "t": 2.9
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -1.12,
+    "na_plusie_proc": 44,
+    "t": -0.57
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.3,
+    "na_plusie_proc": 44,
+    "t": -0.57
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.52,
+    "na_plusie_proc": 61,
+    "t": 1.19
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -0.25,
+    "na_plusie_proc": 50,
+    "t": -0.14
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.03,
+    "na_plusie_proc": 44,
+    "t": -0.5
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.54,
+    "na_plusie_proc": 50,
+    "t": -0.29
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 3.71,
+    "na_plusie_proc": 72,
+    "t": 2.01
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.67,
+    "na_plusie_proc": 56,
+    "t": 1.03
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.33,
+    "na_plusie_proc": 50,
+    "t": 0.13
+   }
+  },
+  "BDX.WA": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.47,
+    "na_plusie_proc": 56,
+    "t": 1.03
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 5.05,
+    "na_plusie_proc": 61,
+    "t": 1.78
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.95,
+    "na_plusie_proc": 61,
+    "t": 1.88
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.49,
+    "na_plusie_proc": 50,
+    "t": 0.2
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.31,
+    "na_plusie_proc": 44,
+    "t": -0.51
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.49,
+    "na_plusie_proc": 67,
+    "t": 1.16
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -0.11,
+    "na_plusie_proc": 61,
+    "t": -0.05
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.56,
+    "na_plusie_proc": 61,
+    "t": 0.65
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.58,
+    "na_plusie_proc": 50,
+    "t": 0.64
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 3.47,
+    "na_plusie_proc": 56,
+    "t": 1.43
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.01,
+    "na_plusie_proc": 67,
+    "t": 1.44
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 4.49,
+    "na_plusie_proc": 61,
+    "t": 1.86
+   }
+  },
+  "MRB.WA": {
+   "1": {
+    "n": 13,
+    "sr_proc": 3.39,
+    "na_plusie_proc": 46,
+    "t": 0.95
+   },
+   "2": {
+    "n": 13,
+    "sr_proc": 2.97,
+    "na_plusie_proc": 46,
+    "t": 0.87
+   },
+   "3": {
+    "n": 14,
+    "sr_proc": -1.09,
+    "na_plusie_proc": 50,
+    "t": -0.25
+   },
+   "4": {
+    "n": 14,
+    "sr_proc": -0.85,
+    "na_plusie_proc": 43,
+    "t": -0.26
+   },
+   "5": {
+    "n": 14,
+    "sr_proc": -1.59,
+    "na_plusie_proc": 36,
+    "t": -0.71
+   },
+   "6": {
+    "n": 14,
+    "sr_proc": -0.84,
+    "na_plusie_proc": 57,
+    "t": -0.31
+   },
+   "7": {
+    "n": 14,
+    "sr_proc": 2.36,
+    "na_plusie_proc": 43,
+    "t": 0.57
+   },
+   "8": {
+    "n": 14,
+    "sr_proc": 0.13,
+    "na_plusie_proc": 36,
+    "t": 0.05
+   },
+   "9": {
+    "n": 14,
+    "sr_proc": 2.66,
+    "na_plusie_proc": 50,
+    "t": 0.66
+   },
+   "10": {
+    "n": 14,
+    "sr_proc": 4.37,
+    "na_plusie_proc": 57,
+    "t": 0.86
+   },
+   "11": {
+    "n": 14,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 57,
+    "t": 0.11
+   },
+   "12": {
+    "n": 14,
+    "sr_proc": 7.54,
+    "na_plusie_proc": 64,
+    "t": 2.13
+   }
+  },
+  "LBR=F": {},
+  "PSON.L": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.86,
+    "na_plusie_proc": 56,
+    "t": -0.36
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.19,
+    "na_plusie_proc": 44,
+    "t": 0.15
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.29,
+    "na_plusie_proc": 56,
+    "t": 1.43
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -0.23,
+    "na_plusie_proc": 44,
+    "t": -0.17
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.92,
+    "na_plusie_proc": 44,
+    "t": 0.45
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.82,
+    "na_plusie_proc": 50,
+    "t": 1.08
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -1.24,
+    "na_plusie_proc": 28,
+    "t": -0.83
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.23,
+    "na_plusie_proc": 56,
+    "t": -0.85
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.11,
+    "na_plusie_proc": 67,
+    "t": -0.05
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.11,
+    "na_plusie_proc": 61,
+    "t": 0.97
+   }
+  },
+  "WLY": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.87,
+    "na_plusie_proc": 33,
+    "t": -0.58
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.25,
+    "na_plusie_proc": 56,
+    "t": -0.16
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 0.78,
+    "na_plusie_proc": 61,
+    "t": 0.48
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.25,
+    "na_plusie_proc": 50,
+    "t": 0.89
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.46,
+    "na_plusie_proc": 61,
+    "t": 0.79
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.46,
+    "na_plusie_proc": 39,
+    "t": -0.31
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 0.41,
+    "na_plusie_proc": 44,
+    "t": 0.26
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -1.15,
+    "na_plusie_proc": 39,
+    "t": -0.97
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -2.16,
+    "na_plusie_proc": 39,
+    "t": -1.02
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.12,
+    "na_plusie_proc": 56,
+    "t": 0.06
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.05,
+    "na_plusie_proc": 67,
+    "t": 2.36
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.03,
+    "na_plusie_proc": 50,
+    "t": 0.73
+   }
+  },
+  "SCHL": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.41,
+    "na_plusie_proc": 50,
+    "t": -0.82
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 1.51,
+    "na_plusie_proc": 67,
+    "t": 1.62
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": -2.54,
+    "na_plusie_proc": 33,
+    "t": -0.75
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.73,
+    "na_plusie_proc": 44,
+    "t": 0.73
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.16,
+    "na_plusie_proc": 61,
+    "t": 1.16
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 50,
+    "t": 0.27
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.03,
+    "na_plusie_proc": 61,
+    "t": 0.74
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -0.01,
+    "na_plusie_proc": 50,
+    "t": -0.01
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.46,
+    "na_plusie_proc": 44,
+    "t": -0.56
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.19,
+    "na_plusie_proc": 61,
+    "t": 0.49
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.08,
+    "na_plusie_proc": 72,
+    "t": 0.91
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 2.33,
+    "na_plusie_proc": 61,
+    "t": 1.2
+   }
+  },
+  "1910.HK": {
+   "1": {
+    "n": 16,
+    "sr_proc": 2.81,
+    "na_plusie_proc": 50,
+    "t": 0.95
+   },
+   "2": {
+    "n": 16,
+    "sr_proc": -0.51,
+    "na_plusie_proc": 62,
+    "t": -0.1
+   },
+   "3": {
+    "n": 16,
+    "sr_proc": -3.74,
+    "na_plusie_proc": 31,
+    "t": -1.12
+   },
+   "4": {
+    "n": 16,
+    "sr_proc": -3.76,
+    "na_plusie_proc": 31,
+    "t": -1.35
+   },
+   "5": {
+    "n": 16,
+    "sr_proc": 9207.48,
+    "na_plusie_proc": 50,
+    "t": 1.0
+   },
+   "6": {
+    "n": 16,
+    "sr_proc": 0.53,
+    "na_plusie_proc": 50,
+    "t": 0.28
+   },
+   "7": {
+    "n": 16,
+    "sr_proc": 4.51,
+    "na_plusie_proc": 50,
+    "t": 1.75
+   },
+   "8": {
+    "n": 16,
+    "sr_proc": -0.71,
+    "na_plusie_proc": 50,
+    "t": -0.35
+   },
+   "9": {
+    "n": 16,
+    "sr_proc": -2.19,
+    "na_plusie_proc": 19,
+    "t": -1.02
+   },
+   "10": {
+    "n": 16,
+    "sr_proc": 4.09,
+    "na_plusie_proc": 50,
+    "t": 0.9
+   },
+   "11": {
+    "n": 17,
+    "sr_proc": 2.37,
+    "na_plusie_proc": 47,
+    "t": 1.05
+   },
+   "12": {
+    "n": 17,
+    "sr_proc": -6.03,
+    "na_plusie_proc": 41,
+    "t": -1.49
+   }
+  },
+  "AMZN": {
+   "1": {
+    "n": 18,
+    "sr_proc": 2.98,
+    "na_plusie_proc": 50,
+    "t": 1.01
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -2.34,
+    "na_plusie_proc": 44,
+    "t": -1.33
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.56,
+    "na_plusie_proc": 78,
+    "t": 3.04
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 7.93,
+    "na_plusie_proc": 78,
+    "t": 2.12
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 1.23,
+    "na_plusie_proc": 56,
+    "t": 0.74
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.1,
+    "na_plusie_proc": 67,
+    "t": 1.18
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 5.03,
+    "na_plusie_proc": 78,
+    "t": 1.75
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 2.38,
+    "na_plusie_proc": 61,
+    "t": 1.52
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.78,
+    "na_plusie_proc": 44,
+    "t": 0.74
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.95,
+    "na_plusie_proc": 50,
+    "t": 0.6
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.62,
+    "na_plusie_proc": 78,
+    "t": 1.2
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -0.8,
+    "na_plusie_proc": 44,
+    "t": -0.46
+   }
+  },
+  "ALE.WA": {},
+  "AAPL": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.77,
+    "na_plusie_proc": 56,
+    "t": -0.31
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 1.42,
+    "na_plusie_proc": 50,
+    "t": 0.74
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 5.0,
+    "na_plusie_proc": 72,
+    "t": 2.6
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 4.81,
+    "na_plusie_proc": 72,
+    "t": 2.18
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.88,
+    "na_plusie_proc": 61,
+    "t": 1.37
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.05,
+    "na_plusie_proc": 44,
+    "t": 0.03
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 7.72,
+    "na_plusie_proc": 89,
+    "t": 4.45
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 4.25,
+    "na_plusie_proc": 61,
+    "t": 2.25
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -1.08,
+    "na_plusie_proc": 39,
+    "t": -0.4
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 4.49,
+    "na_plusie_proc": 72,
+    "t": 2.39
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.8,
+    "na_plusie_proc": 56,
+    "t": 0.87
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -0.47,
+    "na_plusie_proc": 56,
+    "t": -0.25
+   }
+  },
+  "005930.KS": {
+   "1": {
+    "n": 18,
+    "sr_proc": -1.25,
+    "na_plusie_proc": 28,
+    "t": -1.16
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 3.2,
+    "na_plusie_proc": 56,
+    "t": 1.83
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.56,
+    "na_plusie_proc": 67,
+    "t": 2.17
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": -1.63,
+    "na_plusie_proc": 44,
+    "t": -1.18
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.43,
+    "na_plusie_proc": 50,
+    "t": -0.73
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 2.47,
+    "na_plusie_proc": 61,
+    "t": 1.38
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": -2.52,
+    "na_plusie_proc": 28,
+    "t": -1.78
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 2.82,
+    "na_plusie_proc": 61,
+    "t": 1.87
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.16,
+    "na_plusie_proc": 44,
+    "t": 0.57
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.83,
+    "na_plusie_proc": 67,
+    "t": 1.85
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.26,
+    "na_plusie_proc": 67,
+    "t": 1.99
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.18,
+    "na_plusie_proc": 56,
+    "t": 0.67
+   }
+  },
+  "BABA": {
+   "1": {
+    "n": 9,
+    "sr_proc": 6.94,
+    "na_plusie_proc": 67,
+    "t": 1.34
+   },
+   "2": {
+    "n": 9,
+    "sr_proc": -4.76,
+    "na_plusie_proc": 44,
+    "t": -1.53
+   },
+   "3": {
+    "n": 9,
+    "sr_proc": 2.71,
+    "na_plusie_proc": 44,
+    "t": 1.0
+   },
+   "4": {
+    "n": 9,
+    "sr_proc": -2.3,
+    "na_plusie_proc": 44,
+    "t": -0.91
+   },
+   "5": {
+    "n": 9,
+    "sr_proc": 0.18,
+    "na_plusie_proc": 56,
+    "t": 0.06
+   },
+   "6": {
+    "n": 9,
+    "sr_proc": 4.95,
+    "na_plusie_proc": 67,
+    "t": 1.57
+   },
+   "7": {
+    "n": 9,
+    "sr_proc": 1.73,
+    "na_plusie_proc": 67,
+    "t": 0.37
+   },
+   "8": {
+    "n": 9,
+    "sr_proc": 0.58,
+    "na_plusie_proc": 56,
+    "t": 0.14
+   },
+   "9": {
+    "n": 9,
+    "sr_proc": -4.83,
+    "na_plusie_proc": 33,
+    "t": -1.87
+   },
+   "10": {
+    "n": 9,
+    "sr_proc": 3.0,
+    "na_plusie_proc": 56,
+    "t": 0.5
+   },
+   "11": {
+    "n": 10,
+    "sr_proc": 2.02,
+    "na_plusie_proc": 50,
+    "t": 0.36
+   },
+   "12": {
+    "n": 10,
+    "sr_proc": -4.12,
+    "na_plusie_proc": 30,
+    "t": -1.95
+   }
+  },
+  "PDD": {
+   "1": {
+    "n": 5,
+    "sr_proc": 7.87,
+    "na_plusie_proc": 60,
+    "t": 1.06
+   },
+   "2": {
+    "n": 5,
+    "sr_proc": -3.28,
+    "na_plusie_proc": 60,
+    "t": -0.92
+   },
+   "3": {
+    "n": 5,
+    "sr_proc": -14.88,
+    "na_plusie_proc": 20,
+    "t": -3.52
+   },
+   "4": {
+    "n": 5,
+    "sr_proc": 3.71,
+    "na_plusie_proc": 60,
+    "t": 0.48
+   },
+   "5": {
+    "n": 5,
+    "sr_proc": 6.85,
+    "na_plusie_proc": 40,
+    "t": 0.69
+   },
+   "6": {
+    "n": 5,
+    "sr_proc": 12.98,
+    "na_plusie_proc": 100,
+    "t": 2.46
+   },
+   "7": {
+    "n": 5,
+    "sr_proc": -0.75,
+    "na_plusie_proc": 60,
+    "t": -0.07
+   },
+   "8": {
+    "n": 5,
+    "sr_proc": 21.78,
+    "na_plusie_proc": 80,
+    "t": 2.12
+   },
+   "9": {
+    "n": 6,
+    "sr_proc": -0.82,
+    "na_plusie_proc": 17,
+    "t": -0.11
+   },
+   "10": {
+    "n": 6,
+    "sr_proc": 0.74,
+    "na_plusie_proc": 50,
+    "t": 0.08
+   },
+   "11": {
+    "n": 6,
+    "sr_proc": 23.68,
+    "na_plusie_proc": 67,
+    "t": 1.7
+   },
+   "12": {
+    "n": 6,
+    "sr_proc": 2.87,
+    "na_plusie_proc": 33,
+    "t": 0.52
+   }
+  },
+  "JD": {
+   "1": {
+    "n": 9,
+    "sr_proc": 6.45,
+    "na_plusie_proc": 89,
+    "t": 1.71
+   },
+   "2": {
+    "n": 9,
+    "sr_proc": 0.38,
+    "na_plusie_proc": 56,
+    "t": 0.1
+   },
+   "3": {
+    "n": 9,
+    "sr_proc": -2.19,
+    "na_plusie_proc": 56,
+    "t": -0.66
+   },
+   "4": {
+    "n": 9,
+    "sr_proc": 0.14,
+    "na_plusie_proc": 56,
+    "t": 0.04
+   },
+   "5": {
+    "n": 9,
+    "sr_proc": -0.17,
+    "na_plusie_proc": 33,
+    "t": -0.04
+   },
+   "6": {
+    "n": 9,
+    "sr_proc": 5.74,
+    "na_plusie_proc": 78,
+    "t": 1.8
+   },
+   "7": {
+    "n": 10,
+    "sr_proc": 1.36,
+    "na_plusie_proc": 50,
+    "t": 0.42
+   },
+   "8": {
+    "n": 10,
+    "sr_proc": 1.07,
+    "na_plusie_proc": 60,
+    "t": 0.22
+   },
+   "9": {
+    "n": 10,
+    "sr_proc": -9.12,
+    "na_plusie_proc": 20,
+    "t": -3.52
+   },
+   "10": {
+    "n": 10,
+    "sr_proc": -2.84,
+    "na_plusie_proc": 40,
+    "t": -0.8
+   },
+   "11": {
+    "n": 10,
+    "sr_proc": 8.14,
+    "na_plusie_proc": 70,
+    "t": 1.52
+   },
+   "12": {
+    "n": 10,
+    "sr_proc": 0.51,
+    "na_plusie_proc": 50,
+    "t": 0.21
+   }
+  },
+  "EBAY": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.22,
+    "na_plusie_proc": 50,
+    "t": 0.45
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 1.84,
+    "na_plusie_proc": 56,
+    "t": 1.07
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.46,
+    "na_plusie_proc": 44,
+    "t": 0.76
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.64,
+    "na_plusie_proc": 56,
+    "t": 0.88
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.95,
+    "na_plusie_proc": 39,
+    "t": -0.59
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.23,
+    "na_plusie_proc": 39,
+    "t": -0.11
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.43,
+    "na_plusie_proc": 67,
+    "t": 1.61
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 2.51,
+    "na_plusie_proc": 61,
+    "t": 1.66
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.68,
+    "na_plusie_proc": 50,
+    "t": -0.36
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -2.14,
+    "na_plusie_proc": 33,
+    "t": -0.71
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 0.2,
+    "na_plusie_proc": 56,
+    "t": 0.11
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -0.01,
+    "na_plusie_proc": 44,
+    "t": -0.0
+   }
+  },
+  "MELI": {
+   "1": {
+    "n": 16,
+    "sr_proc": 0.85,
+    "na_plusie_proc": 56,
+    "t": 0.15
+   },
+   "2": {
+    "n": 16,
+    "sr_proc": 5.04,
+    "na_plusie_proc": 62,
+    "t": 2.0
+   },
+   "3": {
+    "n": 16,
+    "sr_proc": 3.92,
+    "na_plusie_proc": 69,
+    "t": 1.29
+   },
+   "4": {
+    "n": 16,
+    "sr_proc": 7.39,
+    "na_plusie_proc": 62,
+    "t": 1.94
+   },
+   "5": {
+    "n": 16,
+    "sr_proc": -0.37,
+    "na_plusie_proc": 44,
+    "t": -0.08
+   },
+   "6": {
+    "n": 16,
+    "sr_proc": 0.8,
+    "na_plusie_proc": 56,
+    "t": 0.24
+   },
+   "7": {
+    "n": 16,
+    "sr_proc": 6.24,
+    "na_plusie_proc": 81,
+    "t": 2.52
+   },
+   "8": {
+    "n": 16,
+    "sr_proc": 3.39,
+    "na_plusie_proc": 62,
+    "t": 1.07
+   },
+   "9": {
+    "n": 16,
+    "sr_proc": -3.48,
+    "na_plusie_proc": 38,
+    "t": -1.01
+   },
+   "10": {
+    "n": 17,
+    "sr_proc": 0.7,
+    "na_plusie_proc": 41,
+    "t": 0.2
+   },
+   "11": {
+    "n": 17,
+    "sr_proc": 7.09,
+    "na_plusie_proc": 59,
+    "t": 1.56
+   },
+   "12": {
+    "n": 17,
+    "sr_proc": 6.05,
+    "na_plusie_proc": 47,
+    "t": 1.18
+   }
+  },
+  "WMT": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.17,
+    "na_plusie_proc": 50,
+    "t": 0.13
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -1.78,
+    "na_plusie_proc": 39,
+    "t": -1.48
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 3.47,
+    "na_plusie_proc": 78,
+    "t": 4.38
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.53,
+    "na_plusie_proc": 61,
+    "t": 1.45
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -0.2,
+    "na_plusie_proc": 44,
+    "t": -0.14
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -0.29,
+    "na_plusie_proc": 33,
+    "t": -0.28
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 2.27,
+    "na_plusie_proc": 67,
+    "t": 2.22
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.56,
+    "na_plusie_proc": 61,
+    "t": 0.53
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.61,
+    "na_plusie_proc": 67,
+    "t": 0.7
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.92,
+    "na_plusie_proc": 61,
+    "t": 1.39
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 2.76,
+    "na_plusie_proc": 67,
+    "t": 1.86
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -0.64,
+    "na_plusie_proc": 50,
+    "t": -0.87
+   }
+  },
+  "COST": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.62,
+    "na_plusie_proc": 50,
+    "t": -0.4
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.36,
+    "na_plusie_proc": 50,
+    "t": 0.29
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.88,
+    "na_plusie_proc": 67,
+    "t": 2.41
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 1.88,
+    "na_plusie_proc": 67,
+    "t": 1.57
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 0.15,
+    "na_plusie_proc": 67,
+    "t": 0.17
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 1.25,
+    "na_plusie_proc": 56,
+    "t": 0.89
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 3.22,
+    "na_plusie_proc": 78,
+    "t": 2.32
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.02,
+    "na_plusie_proc": 56,
+    "t": 0.85
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.95,
+    "na_plusie_proc": 67,
+    "t": 1.5
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.77,
+    "na_plusie_proc": 61,
+    "t": 1.31
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.44,
+    "na_plusie_proc": 89,
+    "t": 3.52
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.13,
+    "na_plusie_proc": 56,
+    "t": 0.09
+   }
+  },
+  "TGT": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.43,
+    "na_plusie_proc": 44,
+    "t": 0.2
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.24,
+    "na_plusie_proc": 56,
+    "t": 0.15
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 1.45,
+    "na_plusie_proc": 50,
+    "t": 0.78
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.25,
+    "na_plusie_proc": 67,
+    "t": 2.0
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.52,
+    "na_plusie_proc": 50,
+    "t": -1.1
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.13,
+    "na_plusie_proc": 56,
+    "t": -0.8
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.23,
+    "na_plusie_proc": 78,
+    "t": 3.23
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 3.78,
+    "na_plusie_proc": 61,
+    "t": 1.62
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -0.51,
+    "na_plusie_proc": 44,
+    "t": -0.34
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.69,
+    "na_plusie_proc": 56,
+    "t": 0.41
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.03,
+    "na_plusie_proc": 44,
+    "t": 1.13
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -1.5,
+    "na_plusie_proc": 44,
+    "t": -0.99
+   }
+  },
+  "BBY": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.19,
+    "na_plusie_proc": 56,
+    "t": 0.33
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.69,
+    "na_plusie_proc": 44,
+    "t": 0.34
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.02,
+    "na_plusie_proc": 56,
+    "t": 1.19
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.83,
+    "na_plusie_proc": 61,
+    "t": 1.63
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.77,
+    "na_plusie_proc": 50,
+    "t": -0.91
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.1,
+    "na_plusie_proc": 39,
+    "t": 0.04
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.46,
+    "na_plusie_proc": 61,
+    "t": 0.63
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.65,
+    "na_plusie_proc": 50,
+    "t": 0.69
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 1.55,
+    "na_plusie_proc": 61,
+    "t": 0.63
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 0.7,
+    "na_plusie_proc": 67,
+    "t": 0.28
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 1.54,
+    "na_plusie_proc": 50,
+    "t": 0.53
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": -1.6,
+    "na_plusie_proc": 28,
+    "t": -0.52
+   }
+  },
+  "FLWS": {
+   "1": {
+    "n": 18,
+    "sr_proc": -0.49,
+    "na_plusie_proc": 50,
+    "t": -0.12
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 3.58,
+    "na_plusie_proc": 56,
+    "t": 0.78
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 7.09,
+    "na_plusie_proc": 78,
+    "t": 1.74
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 6.67,
+    "na_plusie_proc": 67,
+    "t": 1.64
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -4.1,
+    "na_plusie_proc": 28,
+    "t": -2.0
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -1.69,
+    "na_plusie_proc": 44,
+    "t": -0.64
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 4.24,
+    "na_plusie_proc": 56,
+    "t": 1.37
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": -5.82,
+    "na_plusie_proc": 44,
+    "t": -1.61
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 2.34,
+    "na_plusie_proc": 50,
+    "t": 0.69
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.44,
+    "na_plusie_proc": 61,
+    "t": 0.98
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -2.5,
+    "na_plusie_proc": 50,
+    "t": -0.6
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 4.98,
+    "na_plusie_proc": 67,
+    "t": 1.52
+   }
+  },
+  "SMG": {
+   "1": {
+    "n": 18,
+    "sr_proc": 5.77,
+    "na_plusie_proc": 72,
+    "t": 1.81
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": -0.85,
+    "na_plusie_proc": 39,
+    "t": -0.48
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.18,
+    "na_plusie_proc": 50,
+    "t": 0.86
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 0.02,
+    "na_plusie_proc": 39,
+    "t": 0.01
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -2.21,
+    "na_plusie_proc": 39,
+    "t": -1.2
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": -5.03,
+    "na_plusie_proc": 28,
+    "t": -2.09
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 3.93,
+    "na_plusie_proc": 61,
+    "t": 2.01
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 2.55,
+    "na_plusie_proc": 61,
+    "t": 0.79
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": -3.45,
+    "na_plusie_proc": 44,
+    "t": -1.43
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 2.32,
+    "na_plusie_proc": 67,
+    "t": 1.27
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 4.62,
+    "na_plusie_proc": 61,
+    "t": 1.6
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 1.96,
+    "na_plusie_proc": 72,
+    "t": 0.93
+   }
+  },
+  "CENT": {
+   "1": {
+    "n": 18,
+    "sr_proc": 0.4,
+    "na_plusie_proc": 44,
+    "t": 0.23
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 0.63,
+    "na_plusie_proc": 56,
+    "t": 0.24
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 2.95,
+    "na_plusie_proc": 61,
+    "t": 1.22
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 3.35,
+    "na_plusie_proc": 56,
+    "t": 1.33
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": 2.06,
+    "na_plusie_proc": 56,
+    "t": 0.52
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.2,
+    "na_plusie_proc": 56,
+    "t": 0.06
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 1.24,
+    "na_plusie_proc": 72,
+    "t": 0.68
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 1.67,
+    "na_plusie_proc": 50,
+    "t": 0.56
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.79,
+    "na_plusie_proc": 56,
+    "t": 0.27
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": -1.44,
+    "na_plusie_proc": 44,
+    "t": -0.44
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": -2.1,
+    "na_plusie_proc": 44,
+    "t": -0.69
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 5.81,
+    "na_plusie_proc": 56,
+    "t": 1.7
+   }
+  },
+  "TSCO": {
+   "1": {
+    "n": 18,
+    "sr_proc": 1.66,
+    "na_plusie_proc": 61,
+    "t": 0.87
+   },
+   "2": {
+    "n": 18,
+    "sr_proc": 2.3,
+    "na_plusie_proc": 61,
+    "t": 1.09
+   },
+   "3": {
+    "n": 18,
+    "sr_proc": 4.26,
+    "na_plusie_proc": 78,
+    "t": 2.79
+   },
+   "4": {
+    "n": 18,
+    "sr_proc": 2.75,
+    "na_plusie_proc": 72,
+    "t": 1.32
+   },
+   "5": {
+    "n": 18,
+    "sr_proc": -1.27,
+    "na_plusie_proc": 44,
+    "t": -0.66
+   },
+   "6": {
+    "n": 18,
+    "sr_proc": 0.06,
+    "na_plusie_proc": 56,
+    "t": 0.04
+   },
+   "7": {
+    "n": 18,
+    "sr_proc": 3.53,
+    "na_plusie_proc": 72,
+    "t": 1.47
+   },
+   "8": {
+    "n": 18,
+    "sr_proc": 0.9,
+    "na_plusie_proc": 50,
+    "t": 0.55
+   },
+   "9": {
+    "n": 18,
+    "sr_proc": 0.3,
+    "na_plusie_proc": 56,
+    "t": 0.15
+   },
+   "10": {
+    "n": 18,
+    "sr_proc": 1.91,
+    "na_plusie_proc": 50,
+    "t": 0.91
+   },
+   "11": {
+    "n": 18,
+    "sr_proc": 3.28,
+    "na_plusie_proc": 67,
+    "t": 2.09
+   },
+   "12": {
+    "n": 18,
+    "sr_proc": 0.63,
+    "na_plusie_proc": 44,
+    "t": 0.35
+   }
+  }
+ },
+ "sejf_powtarzalnosc": {
+  "XHB": 56,
+  "HD": 30,
+  "LOW": 63,
+  "SHW": 59,
+  "MAS": 41,
+  "BLDR": 30,
+  "SGO.PA": 74,
+  "BDX.WA": 63,
+  "MRB.WA": 59,
+  "WLY": 30,
+  "SCHL": 48,
+  "1910.HK": 59,
+  "AMZN": 44,
+  "AAPL": 52,
+  "005930.KS": 41,
+  "BABA": 26,
+  "PDD": 30,
+  "JD": 33,
+  "EBAY": 44,
+  "MELI": 52,
+  "WMT": 56,
+  "COST": 48,
+  "TGT": 56,
+  "BBY": 48,
+  "FLWS": 48,
+  "SMG": 41,
+  "CENT": 44,
+  "TSCO": 56
+ },
+ "sejf_razem_dobry_lepszy_proc": 47,
+ "okna": {
+  "XHB": {
+   "nazwa": "ETF budownictwa domów",
+   "kup_po": "cze",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     -0.0,
+     18.1
+    ],
+    [
+     2007,
+     -27.0,
+     -6.7
+    ],
+    [
+     2008,
+     -17.1,
+     -30.2
+    ],
+    [
+     2009,
+     61.5,
+     31.1
+    ],
+    [
+     2010,
+     33.9,
+     34.2
+    ],
+    [
+     2011,
+     18.6,
+     7.7
+    ],
+    [
+     2012,
+     40.9,
+     19.3
+    ],
+    [
+     2013,
+     4.4,
+     19.1
+    ],
+    [
+     2014,
+     4.8,
+     8.1
+    ],
+    [
+     2015,
+     -8.8,
+     1.9
+    ],
+    [
+     2016,
+     12.0,
+     15.4
+    ],
+    [
+     2017,
+     0.5,
+     10.9
+    ],
+    [
+     2018,
+     2.5,
+     10.0
+    ],
+    [
+     2019,
+     -13.8,
+     0.7
+    ],
+    [
+     2020,
+     70.5,
+     36.9
+    ],
+    [
+     2021,
+     -16.9,
+     -2.8
+    ],
+    [
+     2022,
+     29.2,
+     11.6
+    ],
+    [
+     2023,
+     27.0,
+     14.5
+    ],
+    [
+     2024,
+     -6.9,
+     2.9
+    ],
+    [
+     2025,
+     6.8,
+     17.3
+    ]
+   ]
+  },
+  "HD": {
+   "nazwa": "Home Depot",
+   "kup_po": "maj",
+   "sprzedaj_po": "lis",
+   "miesiecy": 6,
+   "lata": [
+    [
+     2006,
+     -0.2,
+     11.2
+    ],
+    [
+     2007,
+     -25.9,
+     -2.2
+    ],
+    [
+     2008,
+     -15.1,
+     -35.1
+    ],
+    [
+     2009,
+     18.8,
+     20.1
+    ],
+    [
+     2010,
+     -9.8,
+     9.4
+    ],
+    [
+     2011,
+     9.3,
+     -6.4
+    ],
+    [
+     2012,
+     31.6,
+     9.3
+    ],
+    [
+     2013,
+     2.4,
+     11.9
+    ],
+    [
+     2014,
+     23.7,
+     8.6
+    ],
+    [
+     2015,
+     20.0,
+     -0.2
+    ],
+    [
+     2016,
+     -2.2,
+     6.1
+    ],
+    [
+     2017,
+     17.0,
+     10.8
+    ],
+    [
+     2018,
+     -3.4,
+     2.7
+    ],
+    [
+     2019,
+     16.3,
+     15.3
+    ],
+    [
+     2020,
+     11.6,
+     20.0
+    ],
+    [
+     2021,
+     25.4,
+     9.2
+    ],
+    [
+     2022,
+     7.7,
+     -0.4
+    ],
+    [
+     2023,
+     10.7,
+     10.0
+    ],
+    [
+     2024,
+     28.1,
+     15.0
+    ],
+    [
+     2025,
+     -3.1,
+     16.6
+    ],
+    [
+     2026,
+     12.3,
+     -2.6
+    ]
+   ]
+  },
+  "LOW": {
+   "nazwa": "Lowe's",
+   "kup_po": "cze",
+   "sprzedaj_po": "lis",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2006,
+     -1.4,
+     10.9
+    ],
+    [
+     2007,
+     -21.0,
+     -0.7
+    ],
+    [
+     2008,
+     -0.7,
+     -29.2
+    ],
+    [
+     2009,
+     12.0,
+     20.1
+    ],
+    [
+     2010,
+     11.0,
+     15.4
+    ],
+    [
+     2011,
+     3.1,
+     -4.8
+    ],
+    [
+     2012,
+     26.8,
+     5.0
+    ],
+    [
+     2013,
+     15.6,
+     13.4
+    ],
+    [
+     2014,
+     32.6,
+     6.4
+    ],
+    [
+     2015,
+     13.9,
+     1.9
+    ],
+    [
+     2016,
+     -11.1,
+     5.7
+    ],
+    [
+     2017,
+     7.4,
+     10.1
+    ],
+    [
+     2018,
+     -1.5,
+     2.1
+    ],
+    [
+     2019,
+     16.1,
+     7.8
+    ],
+    [
+     2020,
+     14.8,
+     17.9
+    ],
+    [
+     2021,
+     25.6,
+     6.8
+    ],
+    [
+     2022,
+     21.6,
+     8.5
+    ],
+    [
+     2023,
+     -12.0,
+     3.3
+    ],
+    [
+     2024,
+     23.2,
+     11.1
+    ],
+    [
+     2025,
+     9.1,
+     10.9
+    ],
+    [
+     2026,
+     7.4,
+     -1.6
+    ]
+   ]
+  },
+  "SHW": {
+   "nazwa": "Sherwin-Williams (farby)",
+   "kup_po": "cze",
+   "sprzedaj_po": "lis",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2006,
+     31.3,
+     10.9
+    ],
+    [
+     2007,
+     -5.7,
+     -0.7
+    ],
+    [
+     2008,
+     28.4,
+     -29.2
+    ],
+    [
+     2009,
+     13.2,
+     20.1
+    ],
+    [
+     2010,
+     7.0,
+     15.4
+    ],
+    [
+     2011,
+     3.2,
+     -4.8
+    ],
+    [
+     2012,
+     14.5,
+     5.0
+    ],
+    [
+     2013,
+     3.0,
+     13.4
+    ],
+    [
+     2014,
+     17.5,
+     6.4
+    ],
+    [
+     2015,
+     -0.3,
+     1.9
+    ],
+    [
+     2016,
+     -9.1,
+     5.7
+    ],
+    [
+     2017,
+     13.0,
+     10.1
+    ],
+    [
+     2018,
+     3.2,
+     2.1
+    ],
+    [
+     2019,
+     26.2,
+     7.8
+    ],
+    [
+     2020,
+     28.3,
+     17.9
+    ],
+    [
+     2021,
+     20.5,
+     6.8
+    ],
+    [
+     2022,
+     10.5,
+     8.5
+    ],
+    [
+     2023,
+     4.2,
+     3.3
+    ],
+    [
+     2024,
+     32.1,
+     11.1
+    ],
+    [
+     2025,
+     -0.7,
+     10.9
+    ],
+    [
+     2026,
+     3.7,
+     -1.6
+    ]
+   ]
+  },
+  "MAS": {
+   "nazwa": "Masco (armatura)",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lip",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     1.2,
+     10.6
+    ],
+    [
+     2007,
+     -26.3,
+     -15.6
+    ],
+    [
+     2008,
+     -19.1,
+     -13.0
+    ],
+    [
+     2009,
+     -19.6,
+     5.9
+    ],
+    [
+     2010,
+     -3.0,
+     15.0
+    ],
+    [
+     2011,
+     71.7,
+     23.7
+    ],
+    [
+     2012,
+     37.0,
+     19.2
+    ],
+    [
+     2013,
+     -2.0,
+     16.6
+    ],
+    [
+     2014,
+     25.9,
+     8.4
+    ],
+    [
+     2015,
+     45.0,
+     15.2
+    ],
+    [
+     2016,
+     11.1,
+     15.8
+    ],
+    [
+     2017,
+     3.2,
+     13.5
+    ],
+    [
+     2018,
+     11.5,
+     3.9
+    ],
+    [
+     2019,
+     37.2,
+     11.7
+    ],
+    [
+     2020,
+     8.0,
+     32.4
+    ],
+    [
+     2021,
+     -0.1,
+     -2.9
+    ],
+    [
+     2022,
+     30.6,
+     29.7
+    ],
+    [
+     2023,
+     45.8,
+     30.2
+    ],
+    [
+     2024,
+     -18.8,
+     11.2
+    ],
+    [
+     2025,
+     1.8,
+     13.1
+    ]
+   ]
+  },
+  "BLDR": {
+   "nazwa": "Builders FirstSource",
+   "kup_po": "wrz",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     4.6,
+     12.1
+    ],
+    [
+     2007,
+     -39.6,
+     -8.5
+    ],
+    [
+     2008,
+     -45.4,
+     -23.5
+    ],
+    [
+     2009,
+     3.5,
+     13.6
+    ],
+    [
+     2010,
+     14.8,
+     20.7
+    ],
+    [
+     2011,
+     224.4,
+     24.9
+    ],
+    [
+     2012,
+     17.8,
+     12.2
+    ],
+    [
+     2013,
+     31.9,
+     13.2
+    ],
+    [
+     2014,
+     131.3,
+     6.9
+    ],
+    [
+     2015,
+     -13.6,
+     8.9
+    ],
+    [
+     2016,
+     37.4,
+     11.2
+    ],
+    [
+     2017,
+     0.1,
+     6.2
+    ],
+    [
+     2018,
+     -7.3,
+     2.2
+    ],
+    [
+     2019,
+     -11.9,
+     -1.1
+    ],
+    [
+     2020,
+     47.4,
+     25.5
+    ],
+    [
+     2021,
+     17.6,
+     -3.4
+    ],
+    [
+     2022,
+     58.9,
+     17.4
+    ],
+    [
+     2023,
+     45.1,
+     18.3
+    ],
+    [
+     2024,
+     -39.0,
+     -2.7
+    ],
+    [
+     2025,
+     -35.6,
+     8.5
+    ]
+   ]
+  },
+  "SGO.PA": {
+   "nazwa": "Saint-Gobain",
+   "kup_po": "maj",
+   "sprzedaj_po": "mar",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     39.4,
+     13.4
+    ],
+    [
+     2007,
+     -38.7,
+     -12.3
+    ],
+    [
+     2008,
+     -31.8,
+     -41.9
+    ],
+    [
+     2009,
+     55.2,
+     29.0
+    ],
+    [
+     2010,
+     49.1,
+     23.6
+    ],
+    [
+     2011,
+     -30.0,
+     6.6
+    ],
+    [
+     2012,
+     3.4,
+     21.8
+    ],
+    [
+     2013,
+     39.8,
+     16.7
+    ],
+    [
+     2014,
+     -2.4,
+     9.2
+    ],
+    [
+     2015,
+     -1.9,
+     -0.6
+    ],
+    [
+     2016,
+     42.5,
+     14.7
+    ],
+    [
+     2017,
+     -8.1,
+     11.1
+    ],
+    [
+     2018,
+     -5.9,
+     6.3
+    ],
+    [
+     2019,
+     -30.2,
+     -4.5
+    ],
+    [
+     2020,
+     61.8,
+     32.3
+    ],
+    [
+     2021,
+     0.2,
+     8.9
+    ],
+    [
+     2022,
+     26.5,
+     0.8
+    ],
+    [
+     2023,
+     32.4,
+     27.0
+    ],
+    [
+     2024,
+     29.9,
+     7.4
+    ],
+    [
+     2025,
+     -23.0,
+     11.6
+    ]
+   ]
+  },
+  "BDX.WA": {
+   "nazwa": "Budimex",
+   "kup_po": "maj",
+   "sprzedaj_po": "lut",
+   "miesiecy": 9,
+   "lata": [
+    [
+     2006,
+     80.0,
+     12.1
+    ],
+    [
+     2007,
+     -33.8,
+     -11.5
+    ],
+    [
+     2008,
+     -9.6,
+     -46.3
+    ],
+    [
+     2009,
+     36.1,
+     21.6
+    ],
+    [
+     2010,
+     15.7,
+     23.6
+    ],
+    [
+     2011,
+     -7.4,
+     3.3
+    ],
+    [
+     2012,
+     36.7,
+     17.4
+    ],
+    [
+     2013,
+     44.5,
+     15.8
+    ],
+    [
+     2014,
+     34.1,
+     11.0
+    ],
+    [
+     2015,
+     17.6,
+     -6.9
+    ],
+    [
+     2016,
+     40.8,
+     14.5
+    ],
+    [
+     2017,
+     -16.6,
+     14.2
+    ],
+    [
+     2018,
+     18.5,
+     4.4
+    ],
+    [
+     2019,
+     14.6,
+     9.2
+    ],
+    [
+     2020,
+     41.3,
+     26.6
+    ],
+    [
+     2021,
+     -17.0,
+     5.0
+    ],
+    [
+     2022,
+     35.5,
+     -2.8
+    ],
+    [
+     2023,
+     92.7,
+     23.0
+    ],
+    [
+     2024,
+     -19.8,
+     13.8
+    ],
+    [
+     2025,
+     17.2,
+     17.4
+    ]
+   ]
+  },
+  "MRB.WA": {
+   "nazwa": "Mirbud",
+   "kup_po": "maj",
+   "sprzedaj_po": "gru",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2010,
+     49.9,
+     16.8
+    ],
+    [
+     2011,
+     -39.4,
+     -5.4
+    ],
+    [
+     2012,
+     8.2,
+     10.2
+    ],
+    [
+     2013,
+     27.2,
+     14.8
+    ],
+    [
+     2014,
+     -11.8,
+     8.3
+    ],
+    [
+     2015,
+     -39.1,
+     -1.9
+    ],
+    [
+     2016,
+     32.2,
+     8.3
+    ],
+    [
+     2017,
+     -7.4,
+     12.2
+    ],
+    [
+     2018,
+     -10.6,
+     -6.4
+    ],
+    [
+     2019,
+     -2.1,
+     18.6
+    ],
+    [
+     2020,
+     177.8,
+     24.4
+    ],
+    [
+     2021,
+     -16.6,
+     14.2
+    ],
+    [
+     2022,
+     87.3,
+     -6.2
+    ],
+    [
+     2023,
+     14.0,
+     15.0
+    ],
+    [
+     2024,
+     -19.0,
+     12.2
+    ],
+    [
+     2025,
+     -5.0,
+     16.7
+    ],
+    [
+     2026,
+     43.2,
+     -3.6
+    ]
+   ]
+  },
+  "WLY": {
+   "nazwa": "John Wiley",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lis",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     9.1,
+     5.2
+    ],
+    [
+     2007,
+     -7.3,
+     -2.6
+    ],
+    [
+     2008,
+     -12.2,
+     -22.3
+    ],
+    [
+     2009,
+     6.4,
+     4.1
+    ],
+    [
+     2010,
+     0.4,
+     3.8
+    ],
+    [
+     2011,
+     7.0,
+     10.5
+    ],
+    [
+     2012,
+     -8.2,
+     -1.3
+    ],
+    [
+     2013,
+     5.6,
+     7.7
+    ],
+    [
+     2014,
+     5.2,
+     5.2
+    ],
+    [
+     2015,
+     2.5,
+     8.9
+    ],
+    [
+     2016,
+     5.0,
+     1.9
+    ],
+    [
+     2017,
+     9.9,
+     5.5
+    ],
+    [
+     2018,
+     -9.4,
+     -5.2
+    ],
+    [
+     2019,
+     7.1,
+     5.9
+    ],
+    [
+     2020,
+     8.8,
+     8.1
+    ],
+    [
+     2021,
+     -1.0,
+     6.2
+    ],
+    [
+     2022,
+     25.9,
+     14.1
+    ],
+    [
+     2023,
+     -18.9,
+     6.8
+    ],
+    [
+     2024,
+     7.6,
+     5.0
+    ],
+    [
+     2025,
+     -10.4,
+     2.6
+    ],
+    [
+     2026,
+     -2.7,
+     -3.9
+    ]
+   ]
+  },
+  "SCHL": {
+   "nazwa": "Scholastic",
+   "kup_po": "mar",
+   "sprzedaj_po": "gru",
+   "miesiecy": 9,
+   "lata": [
+    [
+     2006,
+     32.3,
+     10.7
+    ],
+    [
+     2007,
+     10.8,
+     4.5
+    ],
+    [
+     2008,
+     -55.3,
+     -30.3
+    ],
+    [
+     2009,
+     97.5,
+     42.4
+    ],
+    [
+     2010,
+     5.1,
+     9.1
+    ],
+    [
+     2011,
+     10.7,
+     -3.8
+    ],
+    [
+     2012,
+     -16.2,
+     2.9
+    ],
+    [
+     2013,
+     27.9,
+     19.7
+    ],
+    [
+     2014,
+     5.8,
+     11.6
+    ],
+    [
+     2015,
+     -5.9,
+     0.3
+    ],
+    [
+     2016,
+     27.0,
+     10.5
+    ],
+    [
+     2017,
+     -5.9,
+     14.9
+    ],
+    [
+     2018,
+     3.5,
+     -3.6
+    ],
+    [
+     2019,
+     -3.3,
+     15.6
+    ],
+    [
+     2020,
+     -1.2,
+     46.9
+    ],
+    [
+     2021,
+     32.9,
+     21.0
+    ],
+    [
+     2022,
+     -1.9,
+     -14.2
+    ],
+    [
+     2023,
+     10.5,
+     17.4
+    ],
+    [
+     2024,
+     -43.0,
+     13.1
+    ],
+    [
+     2025,
+     59.1,
+     23.0
+    ],
+    [
+     2026,
+     -16.1,
+     12.2
+    ]
+   ]
+  },
+  "1910.HK": {
+   "nazwa": "Samsonite (plecaki)",
+   "kup_po": "gru",
+   "sprzedaj_po": "maj",
+   "miesiecy": 5,
+   "lata": [
+    [
+     2008,
+     -80.2,
+     -3.5
+    ],
+    [
+     2009,
+     -1.2,
+     3.3
+    ],
+    [
+     2010,
+     -1.2,
+     -1.5
+    ],
+    [
+     2011,
+     145536.5,
+     7.7
+    ],
+    [
+     2012,
+     4.4,
+     5.2
+    ],
+    [
+     2013,
+     9.4,
+     15.3
+    ],
+    [
+     2014,
+     19.8,
+     4.8
+    ],
+    [
+     2015,
+     14.5,
+     3.2
+    ],
+    [
+     2016,
+     6.0,
+     3.5
+    ],
+    [
+     2017,
+     33.7,
+     8.5
+    ],
+    [
+     2018,
+     -17.5,
+     1.9
+    ],
+    [
+     2019,
+     -19.8,
+     10.6
+    ],
+    [
+     2020,
+     -48.1,
+     -4.9
+    ],
+    [
+     2021,
+     40.1,
+     12.7
+    ],
+    [
+     2022,
+     -5.1,
+     -12.8
+    ],
+    [
+     2023,
+     -6.1,
+     9.7
+    ],
+    [
+     2024,
+     9.2,
+     11.3
+    ],
+    [
+     2025,
+     -31.7,
+     0.9
+    ],
+    [
+     2026,
+     -27.9,
+     11.2
+    ]
+   ]
+  },
+  "AMZN": {
+   "nazwa": "Amazon",
+   "kup_po": "lut",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     -7.1,
+     2.9
+    ],
+    [
+     2007,
+     54.8,
+     5.6
+    ],
+    [
+     2008,
+     20.5,
+     3.8
+    ],
+    [
+     2009,
+     22.8,
+     19.1
+    ],
+    [
+     2010,
+     14.4,
+     7.7
+    ],
+    [
+     2011,
+     11.6,
+     2.9
+    ],
+    [
+     2012,
+     27.5,
+     2.5
+    ],
+    [
+     2013,
+     -5.1,
+     5.8
+    ],
+    [
+     2014,
+     -17.0,
+     1.5
+    ],
+    [
+     2015,
+     9.6,
+     -0.6
+    ],
+    [
+     2016,
+     18.0,
+     7.1
+    ],
+    [
+     2017,
+     8.2,
+     1.1
+    ],
+    [
+     2018,
+     2.3,
+     -2.2
+    ],
+    [
+     2019,
+     16.1,
+     6.0
+    ],
+    [
+     2020,
+     29.8,
+     -1.4
+    ],
+    [
+     2021,
+     10.8,
+     10.1
+    ],
+    [
+     2022,
+     -20.0,
+     -5.3
+    ],
+    [
+     2023,
+     10.6,
+     5.4
+    ],
+    [
+     2024,
+     -2.2,
+     -0.9
+    ],
+    [
+     2025,
+     -14.2,
+     -6.4
+    ],
+    [
+     2026,
+     24.7,
+     5.0
+    ]
+   ]
+  },
+  "AAPL": {
+   "nazwa": "Apple",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lip",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     69.1,
+     10.6
+    ],
+    [
+     2007,
+     2.3,
+     -15.6
+    ],
+    [
+     2008,
+     42.0,
+     -13.0
+    ],
+    [
+     2009,
+     37.1,
+     5.9
+    ],
+    [
+     2010,
+     36.0,
+     15.0
+    ],
+    [
+     2011,
+     58.3,
+     23.7
+    ],
+    [
+     2012,
+     -31.8,
+     19.2
+    ],
+    [
+     2013,
+     41.1,
+     16.6
+    ],
+    [
+     2014,
+     20.4,
+     8.4
+    ],
+    [
+     2015,
+     -5.2,
+     15.2
+    ],
+    [
+     2016,
+     31.8,
+     15.8
+    ],
+    [
+     2017,
+     23.4,
+     13.5
+    ],
+    [
+     2018,
+     -5.7,
+     3.9
+    ],
+    [
+     2019,
+     89.0,
+     11.7
+    ],
+    [
+     2020,
+     25.1,
+     32.4
+    ],
+    [
+     2021,
+     14.0,
+     -2.9
+    ],
+    [
+     2022,
+     41.1,
+     29.7
+    ],
+    [
+     2023,
+     28.7,
+     30.2
+    ],
+    [
+     2024,
+     -11.7,
+     11.2
+    ],
+    [
+     2025,
+     20.2,
+     13.1
+    ]
+   ]
+  },
+  "005930.KS": {
+   "nazwa": "Samsung",
+   "kup_po": "lip",
+   "sprzedaj_po": "lis",
+   "miesiecy": 4,
+   "lata": [
+    [
+     2006,
+     -6.0,
+     10.4
+    ],
+    [
+     2007,
+     -2.4,
+     2.5
+    ],
+    [
+     2008,
+     -12.7,
+     -28.6
+    ],
+    [
+     2009,
+     3.4,
+     11.8
+    ],
+    [
+     2010,
+     24.7,
+     8.0
+    ],
+    [
+     2011,
+     41.2,
+     -2.9
+    ],
+    [
+     2012,
+     22.6,
+     3.8
+    ],
+    [
+     2013,
+     0.1,
+     7.8
+    ],
+    [
+     2014,
+     7.8,
+     7.8
+    ],
+    [
+     2015,
+     16.2,
+     -0.3
+    ],
+    [
+     2016,
+     11.6,
+     2.0
+    ],
+    [
+     2017,
+     10.0,
+     7.9
+    ],
+    [
+     2018,
+     -19.7,
+     -1.6
+    ],
+    [
+     2019,
+     27.0,
+     6.2
+    ],
+    [
+     2020,
+     52.9,
+     11.3
+    ],
+    [
+     2021,
+     1.8,
+     4.2
+    ],
+    [
+     2022,
+     -7.3,
+     -0.6
+    ],
+    [
+     2023,
+     17.1,
+     0.0
+    ],
+    [
+     2024,
+     -28.4,
+     9.7
+    ],
+    [
+     2025,
+     71.6,
+     8.4
+    ],
+    [
+     2026,
+     -31.9,
+     -1.6
+    ]
+   ]
+  },
+  "BABA": {
+   "nazwa": "Alibaba",
+   "kup_po": "wrz",
+   "sprzedaj_po": "sty",
+   "miesiecy": 4,
+   "lata": [
+    [
+     2015,
+     12.3,
+     1.7
+    ],
+    [
+     2016,
+     -5.4,
+     5.8
+    ],
+    [
+     2017,
+     16.9,
+     12.8
+    ],
+    [
+     2018,
+     1.0,
+     -6.6
+    ],
+    [
+     2019,
+     22.1,
+     8.9
+    ],
+    [
+     2020,
+     -14.7,
+     11.0
+    ],
+    [
+     2021,
+     -16.1,
+     5.2
+    ],
+    [
+     2022,
+     36.1,
+     14.3
+    ],
+    [
+     2023,
+     -16.7,
+     13.4
+    ],
+    [
+     2024,
+     -8.0,
+     5.2
+    ],
+    [
+     2025,
+     -6.3,
+     4.2
+    ]
+   ]
+  },
+  "PDD": {
+   "nazwa": "PDD (Temu)",
+   "kup_po": "mar",
+   "sprzedaj_po": "lis",
+   "miesiecy": 8,
+   "lata": [
+    [
+     2019,
+     43.2,
+     12.3
+    ],
+    [
+     2020,
+     280.7,
+     41.7
+    ],
+    [
+     2021,
+     -50.9,
+     15.7
+    ],
+    [
+     2022,
+     102.1,
+     -9.0
+    ],
+    [
+     2023,
+     91.9,
+     12.3
+    ],
+    [
+     2024,
+     -17.9,
+     15.9
+    ],
+    [
+     2025,
+     -3.1,
+     22.9
+    ],
+    [
+     2026,
+     -14.8,
+     13.3
+    ]
+   ]
+  },
+  "JD": {
+   "nazwa": "JD.com",
+   "kup_po": "wrz",
+   "sprzedaj_po": "lis",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2014,
+     -10.0,
+     5.2
+    ],
+    [
+     2015,
+     16.3,
+     8.9
+    ],
+    [
+     2016,
+     1.8,
+     1.9
+    ],
+    [
+     2017,
+     -3.1,
+     5.5
+    ],
+    [
+     2018,
+     -19.6,
+     -5.2
+    ],
+    [
+     2019,
+     14.4,
+     5.9
+    ],
+    [
+     2020,
+     8.7,
+     8.1
+    ],
+    [
+     2021,
+     15.0,
+     6.2
+    ],
+    [
+     2022,
+     12.3,
+     14.1
+    ],
+    [
+     2023,
+     -7.0,
+     6.8
+    ],
+    [
+     2024,
+     -7.7,
+     5.0
+    ],
+    [
+     2025,
+     -15.7,
+     2.6
+    ],
+    [
+     2026,
+     -1.2,
+     -3.9
+    ]
+   ]
+  },
+  "EBAY": {
+   "nazwa": "eBay",
+   "kup_po": "paź",
+   "sprzedaj_po": "lip",
+   "miesiecy": 9,
+   "lata": [
+    [
+     2006,
+     -0.4,
+     7.2
+    ],
+    [
+     2007,
+     -31.1,
+     -16.7
+    ],
+    [
+     2008,
+     37.5,
+     4.2
+    ],
+    [
+     2009,
+     -7.2,
+     8.0
+    ],
+    [
+     2010,
+     8.4,
+     10.7
+    ],
+    [
+     2011,
+     37.5,
+     11.5
+    ],
+    [
+     2012,
+     5.8,
+     21.4
+    ],
+    [
+     2013,
+     -1.0,
+     11.5
+    ],
+    [
+     2014,
+     25.7,
+     5.9
+    ],
+    [
+     2015,
+     10.3,
+     6.1
+    ],
+    [
+     2016,
+     23.8,
+     17.9
+    ],
+    [
+     2017,
+     -12.2,
+     10.9
+    ],
+    [
+     2018,
+     41.3,
+     11.6
+    ],
+    [
+     2019,
+     56.8,
+     9.3
+    ],
+    [
+     2020,
+     42.8,
+     35.7
+    ],
+    [
+     2021,
+     -36.7,
+     -9.3
+    ],
+    [
+     2022,
+     12.2,
+     20.0
+    ],
+    [
+     2023,
+     42.4,
+     33.1
+    ],
+    [
+     2024,
+     59.6,
+     12.2
+    ],
+    [
+     2025,
+     39.9,
+     10.4
+    ]
+   ]
+  },
+  "MELI": {
+   "nazwa": "MercadoLibre",
+   "kup_po": "wrz",
+   "sprzedaj_po": "kwi",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2007,
+     37.8,
+     -8.5
+    ],
+    [
+     2008,
+     32.7,
+     -23.5
+    ],
+    [
+     2009,
+     29.5,
+     13.6
+    ],
+    [
+     2010,
+     25.2,
+     20.7
+    ],
+    [
+     2011,
+     78.2,
+     24.9
+    ],
+    [
+     2012,
+     20.7,
+     12.2
+    ],
+    [
+     2013,
+     -31.5,
+     13.2
+    ],
+    [
+     2014,
+     29.7,
+     6.9
+    ],
+    [
+     2015,
+     35.8,
+     8.9
+    ],
+    [
+     2016,
+     22.5,
+     11.2
+    ],
+    [
+     2017,
+     29.7,
+     6.2
+    ],
+    [
+     2018,
+     40.5,
+     2.2
+    ],
+    [
+     2019,
+     4.6,
+     -1.1
+    ],
+    [
+     2020,
+     43.4,
+     25.5
+    ],
+    [
+     2021,
+     -42.7,
+     -3.4
+    ],
+    [
+     2022,
+     52.5,
+     17.4
+    ],
+    [
+     2023,
+     13.7,
+     18.3
+    ],
+    [
+     2024,
+     12.2,
+     -2.7
+    ],
+    [
+     2025,
+     -24.2,
+     8.5
+    ]
+   ]
+  },
+  "WMT": {
+   "nazwa": "Walmart",
+   "kup_po": "lut",
+   "sprzedaj_po": "mar",
+   "miesiecy": 1,
+   "lata": [
+    [
+     2006,
+     3.3,
+     1.7
+    ],
+    [
+     2007,
+     -3.5,
+     1.2
+    ],
+    [
+     2008,
+     5.5,
+     -0.9
+    ],
+    [
+     2009,
+     5.1,
+     8.3
+    ],
+    [
+     2010,
+     2.2,
+     6.1
+    ],
+    [
+     2011,
+     -0.4,
+     0.0
+    ],
+    [
+     2012,
+     3.0,
+     3.2
+    ],
+    [
+     2013,
+     5.1,
+     3.8
+    ],
+    [
+     2014,
+     1.7,
+     0.8
+    ],
+    [
+     2015,
+     -2.6,
+     -1.6
+    ],
+    [
+     2016,
+     2.8,
+     6.7
+    ],
+    [
+     2017,
+     1.1,
+     0.1
+    ],
+    [
+     2018,
+     -1.8,
+     -2.7
+    ],
+    [
+     2019,
+     -2.1,
+     1.8
+    ],
+    [
+     2020,
+     4.7,
+     -12.5
+    ],
+    [
+     2021,
+     3.7,
+     4.5
+    ],
+    [
+     2022,
+     9.3,
+     3.8
+    ],
+    [
+     2023,
+     2.9,
+     3.7
+    ],
+    [
+     2024,
+     1.8,
+     3.3
+    ],
+    [
+     2025,
+     -11.8,
+     -5.6
+    ],
+    [
+     2026,
+     -3.8,
+     -4.9
+    ]
+   ]
+  },
+  "COST": {
+   "nazwa": "Costco",
+   "kup_po": "sty",
+   "sprzedaj_po": "lis",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     4.6,
+     11.6
+    ],
+    [
+     2007,
+     19.7,
+     4.8
+    ],
+    [
+     2008,
+     -24.4,
+     -33.4
+    ],
+    [
+     2009,
+     33.3,
+     35.1
+    ],
+    [
+     2010,
+     17.9,
+     11.9
+    ],
+    [
+     2011,
+     18.7,
+     -1.5
+    ],
+    [
+     2012,
+     26.3,
+     9.9
+    ],
+    [
+     2013,
+     22.4,
+     22.7
+    ],
+    [
+     2014,
+     26.4,
+     17.9
+    ],
+    [
+     2015,
+     16.4,
+     6.2
+    ],
+    [
+     2016,
+     -0.7,
+     15.5
+    ],
+    [
+     2017,
+     17.0,
+     18.1
+    ],
+    [
+     2018,
+     18.5,
+     -0.9
+    ],
+    [
+     2019,
+     39.4,
+     18.1
+    ],
+    [
+     2020,
+     27.8,
+     14.2
+    ],
+    [
+     2021,
+     52.4,
+     24.3
+    ],
+    [
+     2022,
+     6.2,
+     -8.3
+    ],
+    [
+     2023,
+     15.4,
+     13.5
+    ],
+    [
+     2024,
+     39.0,
+     26.0
+    ],
+    [
+     2025,
+     -7.4,
+     14.5
+    ],
+    [
+     2026,
+     17.2,
+     6.7
+    ]
+   ]
+  },
+  "TGT": {
+   "nazwa": "Target",
+   "kup_po": "maj",
+   "sprzedaj_po": "lip",
+   "miesiecy": 2,
+   "lata": [
+    [
+     2006,
+     -7.3,
+     0.7
+    ],
+    [
+     2007,
+     -4.1,
+     -4.5
+    ],
+    [
+     2008,
+     -16.3,
+     -9.2
+    ],
+    [
+     2009,
+     9.7,
+     7.4
+    ],
+    [
+     2010,
+     -7.0,
+     1.3
+    ],
+    [
+     2011,
+     2.7,
+     -3.7
+    ],
+    [
+     2012,
+     3.5,
+     5.3
+    ],
+    [
+     2013,
+     1.3,
+     3.8
+    ],
+    [
+     2014,
+     3.7,
+     0.7
+    ],
+    [
+     2015,
+     2.0,
+     0.2
+    ],
+    [
+     2016,
+     8.2,
+     4.0
+    ],
+    [
+     2017,
+     1.5,
+     2.7
+    ],
+    [
+     2018,
+     9.4,
+     4.3
+    ],
+    [
+     2019,
+     6.1,
+     8.6
+    ],
+    [
+     2020,
+     1.7,
+     7.8
+    ],
+    [
+     2021,
+     13.7,
+     4.7
+    ],
+    [
+     2022,
+     -0.3,
+     0.2
+    ],
+    [
+     2023,
+     3.0,
+     10.0
+    ],
+    [
+     2024,
+     -4.8,
+     4.8
+    ],
+    [
+     2025,
+     5.6,
+     7.6
+    ],
+    [
+     2026,
+     12.3,
+     -1.0
+    ]
+   ]
+  },
+  "BBY": {
+   "nazwa": "Best Buy",
+   "kup_po": "maj",
+   "sprzedaj_po": "mar",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     -8.7,
+     13.4
+    ],
+    [
+     2007,
+     -14.5,
+     -12.3
+    ],
+    [
+     2008,
+     -18.7,
+     -41.9
+    ],
+    [
+     2009,
+     21.1,
+     29.0
+    ],
+    [
+     2010,
+     -32.0,
+     23.6
+    ],
+    [
+     2011,
+     -25.0,
+     6.6
+    ],
+    [
+     2012,
+     21.6,
+     21.8
+    ],
+    [
+     2013,
+     -3.2,
+     16.7
+    ],
+    [
+     2014,
+     39.8,
+     9.2
+    ],
+    [
+     2015,
+     -3.6,
+     -0.6
+    ],
+    [
+     2016,
+     55.6,
+     14.7
+    ],
+    [
+     2017,
+     19.2,
+     11.1
+    ],
+    [
+     2018,
+     5.6,
+     6.3
+    ],
+    [
+     2019,
+     -7.4,
+     -4.5
+    ],
+    [
+     2020,
+     48.7,
+     32.3
+    ],
+    [
+     2021,
+     -20.5,
+     8.9
+    ],
+    [
+     2022,
+     -1.2,
+     0.8
+    ],
+    [
+     2023,
+     17.2,
+     27.0
+    ],
+    [
+     2024,
+     -10.5,
+     7.4
+    ],
+    [
+     2025,
+     1.1,
+     11.6
+    ]
+   ]
+  },
+  "FLWS": {
+   "nazwa": "1-800-Flowers (kwiaty)",
+   "kup_po": "sie",
+   "sprzedaj_po": "mar",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     66.7,
+     10.2
+    ],
+    [
+     2007,
+     -20.9,
+     -9.2
+    ],
+    [
+     2008,
+     -66.7,
+     -36.9
+    ],
+    [
+     2009,
+     -19.7,
+     15.8
+    ],
+    [
+     2010,
+     106.4,
+     27.8
+    ],
+    [
+     2011,
+     20.2,
+     17.1
+    ],
+    [
+     2012,
+     36.4,
+     12.9
+    ],
+    [
+     2013,
+     2.3,
+     16.0
+    ],
+    [
+     2014,
+     127.0,
+     4.4
+    ],
+    [
+     2015,
+     -7.2,
+     5.7
+    ],
+    [
+     2016,
+     9.1,
+     10.1
+    ],
+    [
+     2017,
+     29.5,
+     7.8
+    ],
+    [
+     2018,
+     49.5,
+     -1.3
+    ],
+    [
+     2019,
+     -11.2,
+     -10.5
+    ],
+    [
+     2020,
+     -8.9,
+     14.8
+    ],
+    [
+     2021,
+     -60.3,
+     1.0
+    ],
+    [
+     2022,
+     30.9,
+     4.9
+    ],
+    [
+     2023,
+     42.1,
+     17.4
+    ],
+    [
+     2024,
+     -27.4,
+     0.2
+    ],
+    [
+     2025,
+     -46.4,
+     1.7
+    ]
+   ]
+  },
+  "SMG": {
+   "nazwa": "Scotts Miracle-Gro",
+   "kup_po": "cze",
+   "sprzedaj_po": "sty",
+   "miesiecy": 7,
+   "lata": [
+    [
+     2006,
+     25.8,
+     14.1
+    ],
+    [
+     2007,
+     -9.6,
+     -7.8
+    ],
+    [
+     2008,
+     82.9,
+     -34.4
+    ],
+    [
+     2009,
+     12.6,
+     18.0
+    ],
+    [
+     2010,
+     16.1,
+     26.0
+    ],
+    [
+     2011,
+     -7.6,
+     0.7
+    ],
+    [
+     2012,
+     6.7,
+     11.4
+    ],
+    [
+     2013,
+     23.4,
+     12.2
+    ],
+    [
+     2014,
+     15.7,
+     2.9
+    ],
+    [
+     2015,
+     16.3,
+     -4.8
+    ],
+    [
+     2016,
+     31.5,
+     9.8
+    ],
+    [
+     2017,
+     0.8,
+     17.8
+    ],
+    [
+     2018,
+     -10.3,
+     0.5
+    ],
+    [
+     2019,
+     24.5,
+     10.9
+    ],
+    [
+     2020,
+     68.7,
+     21.0
+    ],
+    [
+     2021,
+     -21.5,
+     5.8
+    ],
+    [
+     2022,
+     -7.8,
+     8.7
+    ],
+    [
+     2023,
+     -9.1,
+     9.8
+    ],
+    [
+     2024,
+     9.7,
+     11.3
+    ],
+    [
+     2025,
+     -1.5,
+     12.6
+    ]
+   ]
+  },
+  "CENT": {
+   "nazwa": "Central Garden",
+   "kup_po": "lis",
+   "sprzedaj_po": "gru",
+   "miesiecy": 1,
+   "lata": [
+    [
+     2006,
+     -8.4,
+     1.3
+    ],
+    [
+     2007,
+     6.0,
+     -1.1
+    ],
+    [
+     2008,
+     37.5,
+     1.0
+    ],
+    [
+     2009,
+     21.2,
+     1.9
+    ],
+    [
+     2010,
+     5.0,
+     6.7
+    ],
+    [
+     2011,
+     -6.8,
+     1.0
+    ],
+    [
+     2012,
+     -11.6,
+     0.9
+    ],
+    [
+     2013,
+     -12.6,
+     2.6
+    ],
+    [
+     2014,
+     18.5,
+     -0.3
+    ],
+    [
+     2015,
+     -9.6,
+     -1.7
+    ],
+    [
+     2016,
+     13.2,
+     2.0
+    ],
+    [
+     2017,
+     -3.0,
+     1.2
+    ],
+    [
+     2018,
+     0.6,
+     -8.8
+    ],
+    [
+     2019,
+     16.4,
+     2.9
+    ],
+    [
+     2020,
+     -4.7,
+     3.7
+    ],
+    [
+     2021,
+     7.9,
+     4.6
+    ],
+    [
+     2022,
+     -9.9,
+     -5.8
+    ],
+    [
+     2023,
+     22.0,
+     4.6
+    ],
+    [
+     2024,
+     -3.6,
+     -2.4
+    ],
+    [
+     2025,
+     -7.0,
+     0.1
+    ],
+    [
+     2026,
+     -7.4,
+     -1.0
+    ]
+   ]
+  },
+  "TSCO": {
+   "nazwa": "Tractor Supply",
+   "kup_po": "maj",
+   "sprzedaj_po": "mar",
+   "miesiecy": 10,
+   "lata": [
+    [
+     2006,
+     -8.5,
+     13.4
+    ],
+    [
+     2007,
+     -26.6,
+     -12.3
+    ],
+    [
+     2008,
+     4.3,
+     -41.9
+    ],
+    [
+     2009,
+     49.8,
+     29.0
+    ],
+    [
+     2010,
+     75.5,
+     23.6
+    ],
+    [
+     2011,
+     42.4,
+     6.6
+    ],
+    [
+     2012,
+     13.4,
+     21.8
+    ],
+    [
+     2013,
+     25.4,
+     16.7
+    ],
+    [
+     2014,
+     30.1,
+     9.2
+    ],
+    [
+     2015,
+     3.3,
+     -0.6
+    ],
+    [
+     2016,
+     -28.4,
+     14.7
+    ],
+    [
+     2017,
+     14.4,
+     11.1
+    ],
+    [
+     2018,
+     31.3,
+     6.3
+    ],
+    [
+     2019,
+     -16.2,
+     -4.5
+    ],
+    [
+     2020,
+     44.6,
+     32.3
+    ],
+    [
+     2021,
+     28.1,
+     8.9
+    ],
+    [
+     2022,
+     25.6,
+     0.8
+    ],
+    [
+     2023,
+     25.2,
+     27.0
+    ],
+    [
+     2024,
+     -3.4,
+     7.4
+    ],
+    [
+     2025,
+     -6.4,
+     11.6
+    ]
+   ]
+  }
+ },
+ "razem": {
+  "historia": {
+   "transakcji": 467,
+   "sredni_proc": 324.9,
+   "zyskownych_proc": 68
+  },
+  "sejf": {
+   "transakcji": 71,
+   "sredni_proc": -0.4,
+   "zyskownych_proc": 39
+  },
+  "spy_historia": {
+   "transakcji": 467,
+   "sredni_proc": 7.1,
+   "zyskownych_proc": 79
+  },
+  "spy_sejf": {
+   "transakcji": 71,
+   "sredni_proc": 7.3,
+   "zyskownych_proc": 77
+  }
+ },
+ "po_grupach": {
+  "budowa i wykończenia": {
+   "sejf": {
+    "transakcji": 22,
+    "sredni_proc": 2.0,
+    "zyskownych_proc": 55
+   },
+   "spy_sejf": {
+    "transakcji": 22,
+    "sredni_proc": 8.9,
+    "zyskownych_proc": 77
+   },
+   "historia": {
+    "transakcji": 158,
+    "sredni_proc": 15.1,
+    "zyskownych_proc": 67
+   }
+  },
+  "szkoła, podręczniki, plecaki": {
+   "sejf": {
+    "transakcji": 9,
+    "sredni_proc": -6.2,
+    "zyskownych_proc": 33
+   },
+   "spy_sejf": {
+    "transakcji": 9,
+    "sredni_proc": 8.4,
+    "zyskownych_proc": 89
+   },
+   "historia": {
+    "transakcji": 52,
+    "sredni_proc": 2801.8,
+    "zyskownych_proc": 60
+   }
+  },
+  "sklepy i technologia": {
+   "sejf": {
+    "transakcji": 31,
+    "sredni_proc": 2.6,
+    "zyskownych_proc": 39
+   },
+   "spy_sejf": {
+    "transakcji": 31,
+    "sredni_proc": 6.5,
+    "zyskownych_proc": 74
+   },
+   "historia": {
+    "transakcji": 185,
+    "sredni_proc": 14.2,
+    "zyskownych_proc": 72
+   }
+  },
+  "kwiaciarnie i ogród": {
+   "sejf": {
+    "transakcji": 9,
+    "sredni_proc": -10.4,
+    "zyskownych_proc": 11
+   },
+   "spy_sejf": {
+    "transakcji": 9,
+    "sredni_proc": 4.6,
+    "zyskownych_proc": 78
+   },
+   "historia": {
+    "transakcji": 72,
+    "sredni_proc": 13.9,
+    "zyskownych_proc": 65
+   }
+  }
+ },
+ "grupa": {
+  "XHB": "budowa i wykończenia",
+  "HD": "budowa i wykończenia",
+  "LOW": "budowa i wykończenia",
+  "SHW": "budowa i wykończenia",
+  "MAS": "budowa i wykończenia",
+  "BLDR": "budowa i wykończenia",
+  "KGF.L": "budowa i wykończenia",
+  "SGO.PA": "budowa i wykończenia",
+  "BDX.WA": "budowa i wykończenia",
+  "MRB.WA": "budowa i wykończenia",
+  "LBR=F": "budowa i wykończenia",
+  "PSON.L": "szkoła, podręczniki, plecaki",
+  "WLY": "szkoła, podręczniki, plecaki",
+  "SCHL": "szkoła, podręczniki, plecaki",
+  "1910.HK": "szkoła, podręczniki, plecaki",
+  "ODP": "szkoła, podręczniki, plecaki",
+  "AMZN": "sklepy i technologia",
+  "ALE.WA": "sklepy i technologia",
+  "AAPL": "sklepy i technologia",
+  "005930.KS": "sklepy i technologia",
+  "BABA": "sklepy i technologia",
+  "PDD": "sklepy i technologia",
+  "JD": "sklepy i technologia",
+  "EBAY": "sklepy i technologia",
+  "MELI": "sklepy i technologia",
+  "WMT": "sklepy i technologia",
+  "COST": "sklepy i technologia",
+  "TGT": "sklepy i technologia",
+  "BBY": "sklepy i technologia",
+  "FLWS": "kwiaciarnie i ogród",
+  "SMG": "kwiaciarnie i ogród",
+  "CENT": "kwiaciarnie i ogród",
+  "TSCO": "kwiaciarnie i ogród"
+ }
+}

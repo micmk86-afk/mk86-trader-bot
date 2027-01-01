@@ -13,7 +13,7 @@ SKR = {"sty": 1, "lut": 2, "mar": 3, "kwi": 4, "maj": 5, "cze": 6, "lip": 7, "si
 def plan():
     """{symbol: (name, Z, D)} frozen from the studies."""
     out = {}
-    for f in ("zywnosc/wynik4.json", "mieso/wynik.json", "sezon_grupy/wynik.json", "sezon_grupy2/wynik.json"):
+    for f in ("zywnosc/wynik4.json", "mieso/wynik.json", "sezon_grupy/wynik.json", "sezon_grupy2/wynik.json", "sezon_grupy3/wynik.json"):
         p = os.path.join(HERE, f)
         if not os.path.exists(p):
             continue
@@ -22,6 +22,23 @@ def plan():
         for s, o in okna.items():
             if isinstance(o, dict) and "kup_po" in o and s not in out:
                 out[s] = (o["nazwa"], SKR[o["kup_po"]], SKR[o["sprzedaj_po"]])
+    out["SHW#lis"] = ("Sherwin-Williams – tylko listopad (jedyny istotny miesiąc)", 10, 11)
+    return out
+
+
+def klasy():
+    """'dobry' / 'zły' / 'średni' per symbol from the 2024–2026 check (the user's request: watch good and bad in 2027)."""
+    out = {"SHW#lis": "dobry"}
+    for f in ("zywnosc/wynik4.json", "mieso/wynik.json", "sezon_grupy/wynik.json", "sezon_grupy2/wynik.json", "sezon_grupy3/wynik.json"):
+        p = os.path.join(HERE, f)
+        if not os.path.exists(p):
+            continue
+        j = json.load(open(p)); okna = j.get("okna") or {}
+        for s, o in okna.items():
+            v = [(r, q) for y, r, q in o.get("lata", []) if y >= 2024]
+            if len(v) >= 2:
+                sr, spy = st.fmean(r for r, _ in v), st.fmean(q for _, q in v)
+                out.setdefault(s, "dobry" if sr > spy and sum(r > 0 for r, _ in v) >= 2 else "zły" if sr < 0 else "średni")
     return out
 
 
@@ -45,18 +62,18 @@ def krok(stan, dzis, ceny, pl):
         s, kier = k.split("|")
         nm, Z, D = pl.get(s, (s, 0, 0))
         koniec = (kier == "kup" and poprz == D) or (kier == "sprzedaj" and poprz == Z) or dzis.year == 2028
-        if koniec and s in ceny and "SPY" in ceny:
-            n = _netto(kier, p["cena"], ceny[s]); spy = KWOTA * (ceny["SPY"] / p["spy"] - 1)
+        if koniec and s.split("#")[0] in ceny and "SPY" in ceny:
+            n = _netto(kier, p["cena"], ceny[s.split("#")[0]]); spy = KWOTA * (ceny["SPY"] / p["spy"] - 1)
             stan["zamkniete"].append({"symbol": s, "nazwa": nm, "kierunek": kier, "od": p["od"], "do": str(dzis), "netto": round(n, 2), "spy": round(spy, 2)})
             del stan["otwarte"][k]
             L.append("%s %s: %+.0f zł (S&P %+.0f zł)" % ("Sprzedaż" if kier == "kup" else "Odkupienie", nm, n, spy))
     if dzis.year == 2027 and "SPY" in ceny:
         for s, (nm, Z, D) in pl.items():
-            if s not in ceny:
+            if s.split("#")[0] not in ceny:
                 continue
             for kier, start in (("kup", Z), ("sprzedaj", D)):
                 if poprz == start and "%s|%s" % (s, kier) not in stan["otwarte"]:
-                    stan["otwarte"]["%s|%s" % (s, kier)] = {"cena": ceny[s], "spy": ceny["SPY"], "od": str(dzis)}
+                    stan["otwarte"]["%s|%s" % (s, kier)] = {"cena": ceny[s.split("#")[0]], "spy": ceny["SPY"], "od": str(dzis)}
                     L.append("%s %s" % ("Kupno" if kier == "kup" else "Sprzedaż na krótko", nm))
     stan["miesiac"] = klucz
     return L
@@ -82,6 +99,16 @@ def tekst(stan):
                      % (nm, q["n"], q["srednio"], q["na_plusie"], q["suma"], q["spy"], " – za mało danych" if q["n"] < 30 else ""))
         else:
             L.append("%s: jeszcze nic zamkniętego." % nm)
+    kl = klasy()
+    for k, opis in (("dobry", "Dobre w 2024–2026"), ("zły", "Złe w 2024–2026")):
+        x = [t for t in stan["zamkniete"] if t["kierunek"] == "kup" and kl.get(t["symbol"]) == k]
+        ile = sum(1 for v in kl.values() if v == k)
+        if x:
+            L.append("%s (%d instr.) w 2027, KUP: %d zamkniętych, średnio %+.0f zł, na plusie %.0f%% – %s" % (
+                opis, ile, len(x), st.fmean(t["netto"] for t in x), 100 * sum(t["netto"] > 0 for t in x) / len(x),
+                "nadal dobre" if st.fmean(t["netto"] for t in x) > st.fmean(t["spy"] for t in x) else "już nie lepsze od S&P"))
+        else:
+            L.append("%s (%d instr.): w 2027 jeszcze nic zamkniętego." % (opis, ile))
     L.append("Otwarte: %d (kup %d, na spadek %d)." % (len(stan["otwarte"]), sum(k.endswith("|kup") for k in stan["otwarte"]),
                                                      sum(k.endswith("|sprzedaj") for k in stan["otwarte"])))
     L.append("<i>Gra na spadek bez kosztu pożyczki – w praktyce droższa. Pełny wynik 1.01.2028.</i>")
@@ -102,7 +129,7 @@ def main(dzis=None):
     dzis = dzis or dt.datetime.now(dt.timezone.utc).date()
     pl = plan(); stan = wczytaj()
     ceny = {}
-    for s in list(pl) + ["SPY"]:
+    for s in {x.split("#")[0] for x in pl} | {"SPY"}:
         try:
             ceny[s] = sezon_zywnosc.cena(s)
         except Exception as e:

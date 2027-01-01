@@ -48,3 +48,5 @@ Na razie pusta: trend SMA20/50 na wzrost czeka na wynik na żywo.
 - W bocie na niby: sezon_zywnosc (co miesiąc, hamulec po 24 mies.), /sezon i karta 1. dnia miesiąca.
 - Rozszerzenie (ubrania i buty, medycyna, owoce i warzywa, 31 instrumentów): 0/400 istotnych; 2024–2026 +2,3%, 55% vs S&P +6,6%, 71%.
 - Rok 2027 na żywo (rok2027/): KUP vs SPRZEDAJ na wszystkich instrumentach sezonowych, wynik 1.01.2028.
+- Cz. 3 (budowa, szkoła, sklepy i technologia, kwiaciarnie, 29 instrumentów): reguła kup/sprzedaj 2024–2026 −0,4%, 39% vs S&P +7,3%.
+  Jedyny istotny miesiąc z całej serii: Sherwin-Williams w listopadzie (t 5,2; w sejfie 2 z 3 lat lepiej od S&P) – tylko obserwacja.
