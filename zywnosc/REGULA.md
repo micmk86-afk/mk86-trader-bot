@@ -23,3 +23,9 @@ odsetek przypadków, w których „dobry” miesiąc był lepszy niż „zły”
 ## Test 3 – prosta strategia (opis)
 ETF-y DBA, WEAT, CORN, SOYB: trzymać tylko w 3 najlepszych miesiącach z historii, w pozostałych gotówka;
 koszt 0,6% za stronę (ETF zagraniczny w XTB). Porównanie z trzymaniem cały czas, osobno historia i sejf.
+
+## Dopisek przed liczeniem (1.01.2027, prośba „kupić kiedy strata i sprzedać kiedy zysk”)
+Test 4: dla każdego z 15 instrumentów z historii 2006–2023: miesiąc najgorszy (Z) i najlepszy (D). Kupno na koniec Z,
+sprzedaż na koniec najbliższego po nim D; koszt 0,6% za stronę. Raz w roku. Wynik: średni zysk jednej transakcji i odsetek
+zyskownych – osobno historia (ta sama, z której wybrano miesiące, więc optymistyczna) i sejf 2024–2026 (uczciwy sprawdzian).
+Bez progu istotności (za mało lat w sejfie) – tylko opis, nie reguła do handlu.
