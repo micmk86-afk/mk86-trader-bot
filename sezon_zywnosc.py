@@ -36,8 +36,9 @@ def najlepsze(tab, sym, k=3):
 
 def cena(sym):
     import ochrona
-    r = ochrona.yahoo(sym, "5d", "1d")
-    return [c for c in r["indicators"]["quote"][0]["close"] if c][-1]
+    r = ochrona.yahoo(sym, "1mo", "1d")
+    c = [x for x in (r["indicators"]["quote"][0].get("close") or []) if x]
+    return c[-1] if c else float(r["meta"]["regularMarketPrice"])
 
 
 def nowy_stan(dzis):
@@ -151,6 +152,11 @@ def tekst(dzis=None, ceny_fn=cena):
         L.append("Na niby od %s: sezonowo %+.0f zł (%d zamkniętych), trzymanie wszystkiego %+.0f zł. Teraz: %s"
                  % (stan["start"], sez, len(stan["zamkniete"]), trz, ", ".join(stan["otwarte"]) or "gotówka")
                  + (" – wyłączony %s" % stan["wylaczony"] if stan["wylaczony"] else ""))
+    try:
+        import rok2027
+        L.append(rok2027.tekst(rok2027.wczytaj()))
+    except Exception:
+        pass
     L.append("<i>Informacja, nie porada inwestycyjna.</i>")
     return "\n".join(L)
 
@@ -166,6 +172,13 @@ def main():
             print("brak", s, type(e).__name__)
     nowy_miesiac = stan["miesiac"] != "%04d-%02d" % (dzis.year, dzis.month)
     L = krok(stan, dzis, ceny, tabela())
+    try:
+        import rok2027
+        L2 = rok2027.main(dzis)
+    except Exception as e:
+        L2 = []; print("rok2027:", type(e).__name__, e)
+    if L2:
+        L = L + ["", "📅 Rok 2027 (kupować czy sprzedawać):"] + L2[:25] + (["… i %d więcej" % (len(L2) - 25)] if len(L2) > 25 else [])
     os.makedirs(os.path.dirname(PLIK), exist_ok=True)
     json.dump(stan, open(PLIK, "w"), ensure_ascii=False, indent=1)
     if stan["miesiac"] == "%04d-%02d" % (dzis.year, dzis.month) and (L or nowy_miesiac):

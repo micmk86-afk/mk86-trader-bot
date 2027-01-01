@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "sezon-zywnosc"
           git config user.email "sezon-zywnosc@users.noreply.github.com"
-          for f in paper/sezon_zywnosc.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in paper/sezon_zywnosc.json paper/rok2027.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -qm "sezon-zywnosc: paper step"
           for i in 1 2 3; do
