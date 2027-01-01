@@ -3,5 +3,10 @@
   "pomysl": "mniej_popularne: 3 reguły dzienne na krypto spoza top 10 i niszowych ETF",
   "regula": "mniej_popularne/REGULA.md",
   "data": "2027-01-01"
+ },
+ {
+  "pomysl": "debiuty5: H1 zwycięzcy roku, H2 pierwszy miesiąc (debiuty 2022-2026)",
+  "regula": "debiuty5/REGULA.md",
+  "data": "2027-01-01"
  }
 ]

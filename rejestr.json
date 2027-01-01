@@ -939,5 +939,13 @@
   "wynik": "nie – USA: 24% na plus, mediana −48%, koszyk −17% (−59,8 tys. zł na 352 tys.); GPW za mało spółek",
   "plik": "debiuty/WYNIKI.md",
   "wniosek": "Kupowanie debiutów średnio przegrywa z rynkiem; wynik zależy od kilku nieprzewidywalnych hitów."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Debiuty 2022–2026: 726 USA (bez SPAC), 9 GPW; przetrwanie; H1 zwycięzcy roku, H2 pierwszy miesiąc; zwycięzcy i wiadomości",
+  "prob": 2,
+  "wynik": "nie – USA 22% na plus, mediana −76%, bez 1 spółki groszowej −164 tys. zł na 726 tys.; H1 nierozstrzygnięte (−15 pkt); H2 przechodzi tylko jako ostrzeżenie (obie grupy gorsze od indeksu)",
+  "plik": "debiuty5/WYNIKI.md",
+  "wniosek": "Debiuty średnio tracą; zwycięzcy niesieni tematem (AI, badanie leku) lub mikrospółki; słaby pierwszy miesiąc – omijać."
  }
 ]

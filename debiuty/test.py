@@ -63,7 +63,11 @@ def wykres(sym):
     if not ser:
         return None
     pierwszy = dt.datetime.fromtimestamp(ft, dt.timezone.utc).date() if ft else ser[0][0]
-    return {"pierwszy": max(pierwszy, ser[0][0]), "ser": ser, "waluta": r["meta"].get("currency")}
+    # 1.01.2027 fix: an old company without firstTradeDate got the start of the 5-year window as its "debut";
+    # without firstTradeDate, a series starting in the first 3 weeks of the window is treated as old.
+    if not ft and (ser[-1][0] - ser[0][0]).days > 5 * 365 - 21:
+        return None
+    return {"pierwszy": pierwszy, "ser": ser, "waluta": r["meta"].get("currency")}
 
 
 def cena_w(ser, d):

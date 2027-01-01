@@ -1,0 +1,736 @@
+rynek,ticker,nazwa,branza,debiut,sesji,waluta,cena_1_dnia,cena_teraz,wynik_proc,max_spadek_proc,indeks_proc,A_zl,B_zl
+USA,RAJAF,"Cordyceps Sunshine Biotech Holdings Co., Ltd.",Medicinal Chemicals & Botanical Products,2024-07-19,616,USD,0.04,9.18,22850.0,18.7,35.7,225754,225754
+USA,MGRT,Mega Fortune Co Ltd,Services-Computer Programming Services,2025-07-16,369,USD,3.81,164.78,4224.9,63.1,17.8,41732,52910
+USA,ENLT,Enlight Renewable Energy Ltd.,Electric Services,2023-01-03,1003,USD,1.96,75.76,3765.3,44.7,99.8,37191,27790
+USA,SNDK,Sandisk Corp,Computer Storage Devices,2025-02-13,473,USD,4.5,83.77,1761.6,74.8,21.4,17393,10898
+USA,BLTE,"BELITE BIO, INC",Pharmaceutical Preparations,2022-04-29,1173,USD,10.59,122.57,1057.4,74.6,87.1,10436,7009
+USA,BUUU,BUUU Group Ltd,Services-Amusement & Recreation Services,2025-08-14,348,USD,0.4,4.24,960.0,64.9,14.1,9473,4739
+USA,ABVX,Abivax S.A.,Pharmaceutical Preparations,2023-10-20,802,USD,8.3,76.28,819.0,67.5,78.7,8080,5839
+USA,CRDO,Credo Technology Group Holding Ltd,Semiconductors & Related Devices,2022-01-27,1237,USD,11.65,87.68,652.6,72.3,79.3,6436,4126
+GPW,SCW.WA,Scanway S.A.,,2023-10-11,804,PLN,44.5,315.0,607.9,47.6,145.1,6065,7521
+USA,CEG,Constellation Energy Corp,Electric Services,2022-01-19,1243,USD,40.3684,267.2,561.9,50.7,71.2,5540,5065
+USA,BTSG,"BrightSpring Health Services, Inc.",Services-Home Health Care Services,2024-01-26,736,USD,11.0,66.95,508.6,35.6,53.8,5014,5785
+USA,SN,"SharkNinja, Inc.",Household Appliances,2023-07-31,860,USD,41.3277,239.71,480.0,42.6,65.0,4731,5904
+USA,NVCT,"Nuvectis Pharma, Inc.",Pharmaceutical Preparations,2022-02-04,1231,USD,3.25,17.65,443.1,77.9,72.3,4366,1166
+USA,AHR,"American Healthcare REIT, Inc.",Real Estate Investment Trusts,2024-02-07,728,USD,11.9815,63.63,431.1,14.1,50.5,4247,4023
+USA,PHOE,Phoenix Asia Holdings Ltd,Construction - Special Trade Contractors,2025-04-25,424,USD,3.65,18.81,415.3,92.5,34.0,4092,3827
+USA,JLHL,Julong Holding Ltd,Services-Engineering Services,2025-06-26,382,USD,4.23,19.79,367.8,93.2,20.2,3623,3151
+USA,RBRK,"Rubrik, Inc.",Services-Prepackaged Software,2024-04-25,674,USD,37.0,167.97,354.0,56.1,48.4,3485,3945
+USA,GCT,GigaCloud Technology Inc,Retail-Catalog & Mail-Order Houses,2022-08-18,1097,USD,15.69,64.68,312.2,91.1,79.4,3073,3816
+USA,IDXG,"INTERPACE BIOSCIENCES, INC.",Surgical & Medical Instruments & Apparatus,2024-07-09,624,USD,1.11,4.5,305.4,81.1,34.0,3006,2176
+USA,HSHP,Himalaya Shipping Ltd.,Deep Sea Foreign Transportation of  Freight,2023-03-31,942,USD,4.6151,17.68,283.1,51.5,85.2,2785,2934
+USA,MANE,"Veradermics, Inc",Pharmaceutical Preparations,2026-02-04,229,USD,37.75,142.96,278.7,24.8,6.6,2742,1909
+USA,LB,LandBridge Co LLC,Oil Royalty Traders,2024-06-28,630,USD,22.8253,81.93,258.9,48.2,36.9,2546,1633
+USA,VIK,Viking Holdings Ltd,Water Transportation,2024-05-01,670,USD,26.1,92.56,254.6,35.4,49.3,2504,1912
+USA,HNGE,"Hinge Health, Inc.",Services-Computer Processing & Data Preparation,2025-05-22,405,USD,37.56,130.89,248.5,48.5,26.5,2443,1756
+USA,KGS,"Kodiak Gas Services, Inc.",Natural Gas Transmission,2023-06-29,881,USD,13.3209,46.24,247.1,48.6,72.4,2430,1879
+USA,SKWD,"Skyward Specialty Insurance Group, Inc.","Fire, Marine & Casualty Insurance",2023-01-13,995,USD,19.1,63.665,233.3,36.5,90.9,2293,2046
+USA,MRX,Marex Group plc,"Security & Commodity Brokers, Dealers, Exchanges & Services",2024-04-25,674,USD,18.2785,60.84,232.9,41.1,48.4,2289,2046
+USA,GRDN,"Guardian Pharmacy Services, Inc.",Retail-Drug Stores and Proprietary Stores,2024-09-26,568,USD,16.0,50.26,214.1,27.2,29.7,2104,1890
+USA,ALAB,"Astera Labs, Inc.",Semiconductors & Related Devices,2024-03-20,699,USD,62.03,193.04,211.2,63.7,43.6,2075,1958
+USA,ATAT,Atour Lifestyle Holdings Ltd,Hotels & Motels,2022-11-11,1037,USD,11.8699,36.62,208.5,46.9,91.8,2048,1256
+USA,NVA,Nova Minerals Ltd,Gold and Silver Ores,2024-07-24,613,USD,0.96,2.96,208.3,86.1,37.6,2046,1478
+USA,EFTY,"ETOILES CAPITAL GROUP CO., LTD",Services-Management Consulting Services,2025-08-08,352,USD,4.88,15.02,207.8,26.2,15.5,2041,1047
+USA,GUER,"Guerrilla RF, Inc.",Semiconductors & Related Devices,2024-08-15,597,USD,3.25,8.81,171.1,77.3,34.7,1678,1703
+USA,ARM,ARM HOLDINGS PLC /UK,Semiconductors & Related Devices,2023-09-14,828,USD,63.59,171.56,169.8,65.4,67.7,1666,2338
+USA,LIFE,Ethos Technologies Inc.,"Insurance Agents, Brokers & Service",2026-01-29,233,USD,16.85,45.31,168.9,50.1,5.4,1657,2556
+USA,MBX,"MBX Biosciences, Inc.",Pharmaceutical Preparations,2024-09-13,577,USD,23.65,63.385,168.0,77.7,32.5,1648,1659
+USA,HG,"Hamilton Insurance Group, Ltd.","Fire, Marine & Casualty Insurance",2023-11-10,787,USD,14.0177,35.82,155.5,21.1,70.8,1525,1477
+USA,IMC,IMC Rare Earths Ltd,Metal Mining,2026-07-29,109,USD,5.13,12.99,153.2,45.9,-0.3,1502,186
+USA,MSGE,Madison Square Garden Entertainment Corp.,Services-Miscellaneous Amusement & Recreation,2023-04-17,932,USD,32.0,79.27,147.7,33.9,83.1,1448,1552
+USA,NXT,Nextracker Inc.,Semiconductors & Related Devices,2023-02-09,977,USD,30.46,75.36,147.4,58.0,86.9,1444,1364
+USA,SEPN,"Septerna, Inc.",Pharmaceutical Preparations,2024-10-25,547,USD,21.4,52.81,146.8,81.5,28.2,1438,1244
+USA,TJGC,CTRL GROUP Ltd,Services-Advertising Agencies,2025-01-22,489,USD,12.99,31.89,145.5,98.5,22.0,1426,1041
+USA,ATMU,Atmus Filtration Technologies Inc.,Motor Vehicle Parts & Accessories,2023-05-26,903,USD,21.3861,50.32,135.3,34.8,80.5,1325,1305
+USA,ULS,UL Solutions Inc.,Services-Testing Laboratories,2024-04-12,683,USD,34.1581,79.57,132.9,38.7,46.3,1302,1197
+USA,LGCY,Legacy Education Inc.,Services-Educational Services,2024-09-26,568,USD,4.02,9.3,131.3,45.2,29.7,1286,747
+USA,LBRX,LB PHARMACEUTICALS INC,Pharmaceutical Preparations,2025-09-11,329,USD,17.3,39.98,131.1,31.3,11.9,1283,1558
+USA,AS,"Amer Sports, Inc.",Apparel & Other Finishd Prods of  Fabrics & Similar Matl,2024-02-01,732,USD,13.4,30.33,126.3,40.7,53.2,1236,728
+GPW,NCL.WA,NOCTILUCA SPÓLKA AKCYJNA,,2022-04-12,1180,PLN,38.49,86.8,125.5,55.3,142.8,1251,833
+USA,PLGO,Fidelis Insurance Holdings Ltd,"Fire, Marine & Casualty Insurance",2023-06-29,881,USD,12.1011,27.11,124.0,29.9,72.4,1213,1057
+USA,CBNA,CHAIN BRIDGE BANCORP INC,National Commercial Banks,2024-10-04,562,USD,21.2,46.98,121.6,21.8,29.6,1190,1013
+USA,APLD,"Applied Blockchain, Inc.",Services-Computer Processing & Data Preparation,2022-04-13,1184,USD,4.85,10.71,120.8,81.9,73.9,1182,4879
+USA,PACS,"PACS Group, Inc.",Services-Skilled Nursing Care Facilities,2024-04-11,684,USD,23.0,49.51,115.3,82.0,44.2,1127,967
+USA,EGG,ENIGMATIG LTD,Services-Management Consulting Services,2025-06-18,387,USD,6.53,13.74,110.4,81.1,23.5,1079,1251
+USA,RDDT,"Reddit, Inc.",Services-Computer Processing & Data Preparation,2024-03-21,698,USD,50.44,104.87,107.9,68.5,43.1,1054,1465
+USA,CON,"Concentra Group Holdings Parent, Inc.","Services-Specialty Outpatient Facilities, NEC",2024-07-25,612,USD,21.9634,45.4,106.7,22.6,38.3,1042,962
+USA,CRBG,"Corebridge Financial, Inc.",Life Insurance,2022-09-16,1077,USD,15.8351,31.88,101.3,36.3,98.3,989,970
+USA,ANDG,Andersen Group Inc.,"Services-Business Services, NEC",2025-12-17,261,USD,23.5,47.18,100.8,30.9,9.3,984,1104
+USA,CGON,"CG Oncology, Inc.","Biological Products, (No Diagnostic Substances)",2024-01-25,737,USD,37.17,72.58,95.3,67.5,53.6,929,559
+USA,MAZE,"Maze Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2025-01-31,482,USD,15.95,31.07,94.8,56.8,23.0,925,1593
+USA,NTSK,Netskope Inc,Services-Prepackaged Software,2025-09-18,324,USD,22.49,43.72,94.4,70.0,11.1,921,942
+USA,AII,"American Integrity Insurance Group, Inc.","Fire, Marine & Casualty Insurance",2025-05-08,415,USD,16.0082,28.92,80.7,34.1,30.6,785,774
+USA,AMLX,"Amylyx Pharmaceuticals, Inc.",Pharmaceutical Preparations,2022-01-07,1250,USD,18.07,31.38,73.7,96.0,65.9,716,581
+USA,CV,"CapsoVision, Inc",Electromedical & Electrotherapeutic Apparatus,2025-07-02,378,USD,3.5,6.08,73.7,67.8,18.6,716,536
+USA,CARL,"CARLSMED, INC.",Surgical & Medical Instruments & Apparatus,2025-07-23,364,USD,14.5,24.96,72.1,48.0,16.0,701,915
+GPW,S2B.WA,Syn2bio S.A.,,2026-04-16,180,PLN,35.7,60.1,68.3,40.9,20.4,680,861
+USA,BHVN,Biohaven Ltd.,Pharmaceutical Preparations,2022-09-23,1072,USD,7.1359,11.89,66.6,87.0,107.7,646,-193
+USA,MAGH,Magnitude International Ltd,Electrical Work,2025-08-12,350,USD,4.06,6.76,66.5,74.9,14.5,645,4506
+USA,ATGL,Alpha Technology Group Ltd,Services-Computer Programming Services,2023-10-31,795,USD,4.4,7.3,65.9,95.9,80.0,639,-545
+USA,CART,Maplebear Inc.,"Services-Business Services, NEC",2023-09-19,825,USD,33.7,55.795,65.6,38.0,70.0,636,1170
+USA,BMNR,"BITMINE IMMERSION TECHNOLOGIES, INC.",Finance Services,2025-06-05,396,USD,7.7412,12.71,64.2,92.1,24.4,622,-887
+USA,TPG,TPG Inc.,Investment Advice,2022-01-13,1246,USD,27.8834,45.71,63.9,44.8,66.5,620,835
+USA,EE,"Excelerate Energy, Inc.",Natural Gas Distribution,2022-04-13,1184,USD,25.9787,42.45,63.4,54.6,73.9,614,807
+USA,NAVN,"Navan, Inc.",Services-Prepackaged Software,2025-10-30,294,USD,20.0,32.23,61.1,58.0,7.9,592,1039
+USA,ADUR,ADURO CLEAN TECHNOLOGIES INC.,Chemicals & Allied Products,2024-08-15,597,USD,4.4625,7.18,60.9,59.7,34.7,590,589
+USA,TEM,"Tempus AI, Inc.","Services-Computer Programming, Data Processing, Etc.",2024-06-14,639,USD,40.25,64.15,59.4,59.8,37.7,575,591
+USA,PHXE-P,"Phoenix Energy One, LLC",Crude Petroleum & Natural Gas,2025-09-30,316,USD,17.035,26.735,56.9,11.1,10.1,551,446
+USA,PS,PERSHING SQUARE INC.,Investment Advice,2026-04-29,171,USD,24.0701,37.72,56.7,48.8,2.5,548,-54
+USA,LOAR,Loar Holdings Inc.,"Aircraft Parts & Auxiliary Equipment, NEC",2024-04-25,674,USD,48.8,75.8,55.3,46.0,48.4,535,357
+USA,ANRO,"Alto Neuroscience, Inc.",Pharmaceutical Preparations,2024-02-02,731,USD,20.7,31.91,54.2,91.7,51.6,523,971
+USA,JAN,"Janus Living, Inc.",Real Estate Investment Trusts,2026-03-20,198,USD,23.2377,35.69,53.6,13.5,12.5,517,449
+USA,MOBI,"Mobia Medical, Inc.",Surgical & Medical Instruments & Apparatus,2026-05-08,164,USD,11.75,18.05,53.6,44.7,-1.1,518,402
+USA,PARK,"Park Dental Partners, Inc.","Services-Misc Health & Allied Services, NEC",2025-12-03,271,USD,10.25,15.65,52.7,32.9,7.3,509,14
+USA,AGCC,Agencia Comercial Spirits Ltd.,"Wholesale-Beer, Wine & Distilled Alcoholic Beverages",2025-10-22,300,USD,6.05,9.23,52.6,68.4,9.9,507,530
+GPW,MUR.WA,Murapol S.A.,,2023-12-21,754,PLN,25.1403,38.15,51.7,24.3,106.6,514,473
+USA,ALMR,"Alamar Biosciences, Inc.",Laboratory Analytical Instruments,2026-04-17,179,USD,22.0,33.35,51.6,38.3,2.7,498,580
+USA,SI,"SHOULDER INNOVATIONS, INC.",Surgical & Medical Instruments & Apparatus,2025-07-31,358,USD,15.05,22.62,50.3,31.3,16.4,485,508
+USA,NNE,Nano Nuclear Energy Inc.,Electric Services,2024-05-08,665,USD,5.19,7.74,49.1,88.6,44.5,473,133
+USA,ANT,"Anthropic, PBC",Services-Prepackaged Software,2026-11-19,29,USD,97.17,144.7,48.9,15.7,1.4,471,-37
+USA,ESAB,ESAB Corp,"General Industrial Machinery & Equipment, NEC",2022-03-29,1195,USD,49.0695,72.6,48.0,52.0,67.0,462,493
+GPW,ZAB.WA,Zabka Group S.A.,,2024-10-17,548,PLN,21.4185,31.5,47.1,19.8,101.7,468,706
+USA,AMRO,Amaero Inc.,Miscellaneous Primary Metal Products,2026-10-15,54,USD,4.41,6.41,45.4,22.1,-6.0,436,152
+USA,NHP,"Healthcare Trust, Inc.",Real Estate Investment Trusts,2026-04-22,176,USD,11.8835,17.19,44.7,14.6,2.6,429,176
+USA,CBC,"Central Bancompany, Inc.",State Commercial Banks,2025-11-21,278,USD,23.1838,33.47,44.4,14.8,11.3,426,385
+USA,HTFL,"Heartflow, Inc.",Surgical & Medical Instruments & Apparatus,2025-08-11,351,USD,29.99,43.15,43.9,48.7,15.7,422,273
+USA,WBI,WaterBridge Infrastructure LLC,"Oil & Gas Field Services, NEC",2025-09-17,325,USD,22.6645,32.47,43.3,33.8,11.6,415,319
+USA,ACOG,Alpha Cognition Inc.,"Biological Products, (No Diagnostic Substances)",2024-11-12,535,USD,5.7,8.06,41.4,60.0,24.4,397,387
+USA,ARXS,"Arxis, Inc.","Aircraft Parts & Auxiliary Equipment, NEC",2026-04-16,180,USD,38.75,53.88,39.0,22.0,4.0,374,539
+USA,LYCA,"Lycia Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-10-23,48,USD,30.0,41.32,37.7,16.5,-4.5,361,250
+USA,LIS,LIS Technologies Inc,Industrial Inorganic Chemicals,2026-12-16,11,USD,7.03,9.66,37.4,43.8,4.3,358,
+USA,KNF,Knife River Corp,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),2023-06-06,897,USD,36.89,50.5,36.9,55.3,77.1,353,162
+USA,SLDE,"Slide Insurance Holdings, Inc.","Fire, Marine & Casualty Insurance",2025-06-18,387,USD,18.9753,25.92,36.6,45.3,23.5,350,485
+USA,AGLT,Churchill Capital Corp XI,"General Industrial Machinery & Equipment, NEC",2026-02-09,226,USD,10.26,13.97,36.2,71.8,5.4,345,360
+USA,COAG,"Hemab Therapeutics Holdings, Inc.","Biological Products, (No Diagnostic Substances)",2026-05-01,169,USD,34.0,45.81,34.7,48.4,1.2,331,648
+USA,SAIL,"SailPoint, Inc.",Services-Prepackaged Software,2025-02-13,473,USD,22.0,29.45,33.9,59.2,21.4,323,468
+USA,GEHC,GE HealthCare Technologies Inc.,X-Ray Apparatus & Tubes & Related Irradiation Apparatus,2022-12-15,1014,USD,59.6112,79.07,32.6,37.4,96.2,311,267
+USA,WAY,Waystar Holding Corp.,Services-Computer Integrated Systems Design,2024-06-07,644,USD,20.7,27.3,31.9,61.8,39.9,303,292
+USA,MICC,Magnum Ice Cream Co N.V.,Ice Cream & Frozen Desserts,2025-12-08,268,USD,14.92,19.64,31.6,34.3,7.3,301,277
+USA,PTRN,Pattern Group Inc.,Retail-Catalog & Mail-Order Houses,2025-09-19,323,USD,15.63,20.27,29.7,47.9,10.5,281,464
+USA,TP,Ticketplus Ltd.,Services-Miscellaneous Amusement & Recreation,2026-08-07,102,USD,7.0,9.03,29.0,26.7,-5.9,275,-9
+USA,CRWV,"CoreWeave, Inc.",Services-Prepackaged Software,2025-03-28,443,USD,40.0,51.57,28.9,78.5,32.8,274,190
+USA,FG,"F&G Annuities & Life, Inc.",Life Insurance,2022-11-22,1030,USD,14.8214,18.92,27.7,59.7,91.1,261,61
+USA,TRXB,"TRex Bio, Inc.","Biological Products, (No Diagnostic Substances)",2026-10-09,58,USD,14.0,17.62,25.9,39.4,-6.8,244,281
+USA,SMA,"SmartStop Self Storage REIT, Inc.",Real Estate Investment Trusts,2025-04-02,440,USD,30.152,37.94,25.8,21.8,30.7,243,133
+USA,VOGX,"Vogenx, Inc.",Pharmaceutical Preparations,2026-08-12,99,USD,13.0,16.36,25.8,67.5,-5.8,243,-506
+USA,ALMU,"Aeluma, Inc.",Semiconductors & Related Devices,2023-02-28,965,USD,3.5,4.4,25.7,86.1,92.0,242,208
+USA,ELMT,Elmet Group Co.,Miscellaneous Fabricated Metal Products,2026-04-23,175,USD,17.91,22.48,25.5,42.3,3.0,240,511
+USA,TONT,Graf Global Corp.,Services-Amusement & Recreation Services,2024-08-16,596,USD,9.99,12.5,25.1,4.6,34.4,236,236
+USA,MIAX,"MIAMI INTERNATIONAL HOLDINGS, INC.","Security Brokers, Dealers & Flotation Companies",2025-08-14,348,USD,30.74,38.19,24.2,48.0,14.1,227,13
+USA,CBLL,"Ceribell, Inc.",Electromedical & Electrotherapeutic Apparatus,2024-10-11,557,USD,25.0,30.82,23.3,63.9,28.1,218,54
+USA,ZBIO,"Zenas BioPharma, Inc.",Pharmaceutical Preparations,2024-09-13,577,USD,18.15,22.24,22.5,75.0,32.5,211,171
+USA,CBK,"Commercial Bancgroup, Inc.",State Commercial Banks,2025-10-02,314,USD,23.6451,28.79,21.8,18.1,9.6,203,181
+USA,CAVA,"CAVA GROUP, INC.",Retail-Eating  Places,2023-06-15,890,USD,43.78,53.02,21.1,71.1,71.3,197,27
+USA,LGN,Legence Corp.,Construction - Special Trade Contractors,2025-09-12,328,USD,30.5,36.82,20.7,75.2,11.9,193,136
+USA,COSO,"CoastalSouth Bancshares, Inc.",State Commercial Banks,2025-05-08,415,USD,20.7355,25.01,20.6,13.2,30.6,192,186
+USA,OAKH,Research Alliance Corp III,Pharmaceutical Preparations,2026-05-20,156,USD,10.3,12.29,19.3,69.8,-1.6,179,169
+USA,AVLN,Avalyn Pharma Inc.,Pharmaceutical Preparations,2026-04-30,170,USD,29.49,35.06,18.9,40.6,1.5,175,299
+USA,MB,MASTERBEEF GROUP,Retail-Eating  Places,2025-04-10,434,USD,4.1,4.85,18.3,82.2,40.6,169,278
+USA,LCLN,"Lincoln International, Inc.",Investment Advice,2026-05-20,156,USD,22.4019,26.45,18.1,17.8,-1.6,167,100
+USA,LFTO,"Liftoff Mobile, Inc.",Services-Computer Processing & Data Preparation,2026-06-04,146,USD,28.45,33.48,17.7,50.7,-3.7,163,479
+GPW,DIA.WA,Diagnostyka S.A. (dopisana ręcznie),,2025-02-11,473,PLN,124.6382,146.0,17.1,34.2,82.2,169,186
+USA,ELOX,"Eloxx Pharmaceuticals, Inc.","Biological Products, (No Diagnostic Substances)",2026-06-09,143,USD,11.01,12.86,16.8,50.4,-1.0,154,76
+USA,KRMN,Karman Holdings Inc.,"Aircraft Parts & Auxiliary Equipment, NEC",2025-02-13,473,USD,30.05,35.05,16.6,74.8,21.4,152,18
+USA,PBLS,"Parabilis Medicines, Inc.",Pharmaceutical Preparations,2026-06-10,142,USD,31.6,36.65,16.0,45.5,0.6,146,222
+USA,NP,Neptune Insurance Holdings Inc.,"Insurance Agents, Brokers & Service",2025-10-01,315,USD,24.8,28.42,14.6,43.8,9.7,132,60
+USA,AMBQ,"Ambiq Micro, Inc.",Semiconductors & Related Devices,2025-07-30,359,USD,38.53,43.57,13.1,61.1,15.9,117,101
+USA,LSE,"Leishen Energy Holding Co., Ltd.",Oil & Gas Field Machinery & Equipment,2024-12-19,509,USD,4.35,4.88,12.2,74.4,26.7,108,-566
+USA,JCAP,"Jefferson Capital, Inc. / DE",Short-Term Business Credit Institutions,2025-06-26,382,USD,17.2406,19.23,11.5,31.8,20.2,102,208
+USA,ARDT,"Ardent Health Partners, Inc.","Services-General Medical & Surgical Hospitals, NEC",2024-07-18,617,USD,16.06,17.8,10.8,61.2,34.8,95,38
+USA,INGM,Ingram Micro Holding Corp,Wholesale-Computers & Peripheral Equipment & Software,2024-10-24,548,USD,23.9042,26.37,10.3,40.5,28.2,90,219
+USA,YSWY,"Yesway, Inc.",Retail-Grocery Stores,2026-04-22,176,USD,21.23,23.39,10.2,32.7,2.6,89,-8
+USA,BBNX,"Beta Bionics, Inc.",Surgical & Medical Instruments & Apparatus,2025-01-30,483,USD,23.63,25.54,8.1,72.3,22.3,68,203
+USA,LYNX,Lyntris Inc.,"Search, Detection, Navigation, Guidance, Aeronautical Sys",2026-08-19,94,USD,15.01,16.23,8.1,40.2,-5.4,68,171
+USA,FVR,"FrontView REIT, Inc.",Real Estate Investment Trusts,2024-10-02,564,USD,16.504,17.73,7.4,42.0,30.5,61,65
+GPW,CRQ.WA,Creotech Quantum S.A. (dopisana ręcznie),,2026-04-17,179,PLN,220.0,235.8,7.2,70.2,19.0,70,-51
+USA,KSPI,Joint Stock Co Kaspi.kz,"Services-Business Services, NEC",2024-01-19,741,USD,82.3085,88.04,7.0,48.9,55.4,57,11
+USA,MMED,"MiniMed Group, Inc.",Surgical & Medical Instruments & Apparatus,2026-03-06,208,USD,18.49,19.64,6.2,41.6,8.8,49,470
+USA,VVVV,vVARDIS Holding AG,Surgical & Medical Instruments & Apparatus,2026-11-13,33,USD,16.5,17.49,6.0,16.1,-3.8,47,54
+USA,FRNM,Perceptive Capital Solutions Corp,Services-Medical Laboratories,2024-06-12,641,USD,10.05,10.64,5.9,50.6,38.0,46,42
+USA,BSP,Bending Spoons S.p.A.,"Services-Computer Programming, Data Processing, Etc.",2026-07-01,128,USD,40.5,42.75,5.6,40.1,-2.4,43,200
+USA,SFD,SMITHFIELD FOODS INC,Meat Packing Plants,2025-01-28,485,USD,17.8894,18.77,4.9,36.8,22.4,37,-26
+USA,BMHL,Bluemount Holdings Ltd,Finance Services,2025-07-11,372,USD,4.0,4.18,4.5,50.2,18.0,32,31
+USA,EROK,"EagleRock Land, LLC",Oil Royalty Traders,2026-05-14,160,USD,21.84,22.8,4.4,34.4,-2.5,31,111
+USA,ASIC,Ategrity Specialty Insurance Co Holdings,"Fire, Marine & Casualty Insurance",2025-06-11,392,USD,24.68,25.52,3.4,33.6,22.7,22,234
+USA,BOBS,"Bob's Discount Furniture, Inc.",Retail-Furniture Stores,2026-02-05,228,USD,17.02,17.59,3.3,56.3,7.9,21,-42
+USA,BGIN,BGIN BLOCKCHAIN Ltd,Finance Services,2025-10-21,301,USD,4.96,5.09,2.6,68.8,9.3,14,602
+USA,APC,ARKO Petroleum Corp.,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2026-02-12,223,USD,16.2747,16.69,2.6,36.1,7.4,13,-47
+USA,RAPP,"Rapport Therapeutics, Inc.",Pharmaceutical Preparations,2024-06-07,644,USD,20.8,21.31,2.5,75.5,39.9,12,-117
+USA,APUR,Aperture AC,Finance Services,2026-05-21,155,USD,10.0,10.18,1.8,2.1,-1.8,6,16
+USA,WHK,WhiteHawk Income Corp,Crude Petroleum & Natural Gas,2026-06-09,143,USD,25.3519,25.79,1.7,16.8,-1.0,5,8
+USA,CTRI,"Centuri Holdings, Inc.",Natural Gas Transmisison & Distribution,2024-04-19,678,USD,23.95,24.29,1.4,55.4,50.9,2,-119
+USA,ODTX,"Odyssey Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-05-08,164,USD,16.42,16.59,1.0,42.5,-1.1,-2,-41
+USA,AVR,Anteris Technologies Global Corp.,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",2024-12-13,513,USD,5.6,5.65,0.9,71.5,22.9,-3,-70
+USA,SPTX,"Seaport Therapeutics, Inc.",Pharmaceutical Preparations,2026-05-01,169,USD,19.84,19.94,0.5,42.2,1.2,-7,145
+USA,ALH,Alliance Laundry Holdings Inc.,Refrigeration & Service Industry Machinery,2025-10-09,309,USD,24.82,24.9,0.3,29.2,9.3,-9,-68
+USA,KMTS,"KESTRA MEDICAL TECHNOLOGIES, LTD.",Surgical & Medical Instruments & Apparatus,2025-03-06,459,USD,21.84,21.89,0.2,43.7,29.2,-10,-71
+USA,HNVR,"Hanover Bancorp, Inc. /NY",State Commercial Banks,2022-05-11,1165,USD,19.2122,19.24,0.1,34.0,96.3,-11,-2
+USA,BRVE,"Braveheart Bio, Inc.",Pharmaceutical Preparations,2026-08-06,103,USD,29.8,29.84,0.1,41.9,-5.3,-11,103
+USA,ELOG,Eastern International Ltd.,Arrangement of  Transportation of  Freight & Cargo,2025-08-28,338,USD,2.96,2.96,0.0,83.8,13.4,-12,288
+USA,LUD,Luda Technology Group Ltd,Steel Pipe & Tubes,2025-02-27,464,USD,4.0,3.99,-0.2,83.8,26.5,-14,-164
+USA,FRBT,"Forbright, Inc.",State Commercial Banks,2026-06-11,141,USD,18.1,17.94,-0.9,17.4,-1.1,-21,-118
+USA,TBN,Tamboran Resources Corp,Crude Petroleum & Natural Gas,2024-06-27,631,USD,21.75,21.35,-1.8,60.4,36.3,-30,-114
+USA,TWFG,"TWFG, Inc.","Insurance Agents, Brokers & Service",2024-07-18,617,USD,22.01,21.49,-2.4,52.7,34.8,-35,-135
+USA,PPHC,"Public Policy Holding Company, Inc.",Services-Management Consulting Services,2026-01-28,234,USD,10.9775,10.62,-3.3,49.9,5.2,-44,-67
+GPW,ROB.WA,Robyg S.A.,,2026-07-06,125,PLN,33.7,32.5,-3.6,23.7,16.4,-38,-2
+USA,BLCO,Bausch & Lomb Corp,Ophthalmic Goods,2022-05-06,1168,USD,20.0,19.17,-4.1,48.1,87.4,-53,210
+USA,MDLN,Medline Inc.,Surgical & Medical Instruments & Apparatus,2025-12-17,261,USD,41.0,39.29,-4.2,36.7,9.3,-53,-121
+USA,QNT,Quantinuum Inc.,Services-Computer Integrated Systems Design,2026-06-04,146,USD,60.38,57.79,-4.3,66.6,-3.7,-54,-264
+USA,CTY,"CITY THERAPEUTICS, INC.",Pharmaceutical Preparations,2026-10-16,53,USD,22.4,21.28,-5.0,31.0,-4.9,-61,238
+USA,FCBM,"First Carolina Financial Services, Inc.",State Commercial Banks,2026-06-18,136,USD,12.6,11.95,-5.2,11.5,-2.6,-63,-78
+USA,IAM,"Iambic Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-10-15,54,USD,18.91,17.93,-5.2,57.3,-6.0,-63,352
+USA,SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,"Services-Computer Programming, Data Processing, Etc.",2026-06-12,140,USD,160.95,152.34,-5.3,48.8,-1.7,-65,113
+USA,REF,Reformation Inc.,"Women's, Misses':  and Juniors Outerwear",2026-07-30,108,USD,15.08,14.17,-6.0,32.5,-1.9,-72,-67
+USA,NPB,NORTHPOINTE BANCSHARES INC,State Commercial Banks,2025-02-18,471,USD,14.4289,13.54,-6.2,31.4,21.0,-73,-50
+USA,MWH,"SOLV Energy, Inc.",Heavy Construction Other Than Bldg Const - Contractors,2026-02-12,223,USD,29.8326,27.94,-6.3,54.3,7.4,-75,-19
+USA,SGP,"SpyGlass Pharma, Inc.",Surgical & Medical Instruments & Apparatus,2026-02-06,227,USD,26.4,24.65,-6.6,40.8,5.9,-77,-92
+USA,BBTX,"Bambusa Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-10-30,43,USD,14.99,13.88,-7.4,29.5,-4.0,-85,-149
+USA,WWB,WINDWARD BIO GROUP AG,"Biological Products, (No Diagnostic Substances)",2026-11-13,33,USD,28.5,26.29,-7.8,24.9,-3.8,-89,58
+USA,SUPX,Junee Ltd,Services-Management Consulting Services,2024-04-17,680,USD,4.06,3.73,-8.1,96.7,49.3,-92,-143
+USA,IOND,Ionic Digital Inc.,Finance Services,2026-07-28,110,USD,62.9,57.7,-8.3,40.3,-1.8,-94,-193
+USA,GBC,GEORGIA BANKING CO INC,State Commercial Banks,2026-10-29,44,USD,38.28,34.91,-8.8,13.8,-5.7,-99,2
+USA,FOIL,Londian Wason New Energy Tech Inc.,Miscellaneous Primary Metal Products,2026-08-12,99,USD,24.5,22.29,-9.0,49.8,-5.8,-101,64
+USA,AAPG,ASCENTAGE PHARMA GROUP INTERNATIONAL,Pharmaceutical Preparations,2025-01-24,487,USD,17.38,15.72,-9.6,75.0,21.7,-106,-230
+USA,PSUS,"Pershing Square USA, Ltd.",,2026-04-29,171,USD,40.9,36.94,-9.7,21.4,2.5,-108,-91
+USA,GENB,"Generate Biomedicines, Inc.",Pharmaceutical Preparations,2026-02-27,213,USD,12.65,11.27,-10.9,53.2,6.6,-120,-33
+USA,CHYM,"Chime Financial, Inc.",Finance Services,2025-06-12,391,USD,37.11,32.75,-11.7,55.7,22.2,-128,63
+USA,SIND,Sinda Ltd.,Gold and Silver Ores,2026-06-26,131,USD,12.0,10.58,-11.8,57.7,-0.2,-129,-171
+USA,RTSN,"Retension Pharmaceuticals, Inc.",Pharmaceutical Preparations,2026-10-09,58,USD,10.53,9.22,-12.4,43.5,-6.8,-135,-265
+USA,MTEK,Maris Tech Ltd.,"Communications Equipment, NEC",2022-02-02,1233,USD,3.15,2.725,-13.5,98.1,69.1,-145,642
+USA,VIA,"Via Transportation, Inc.",Services-Prepackaged Software,2025-09-12,328,USD,49.51,42.57,-14.0,75.3,11.9,-150,-109
+USA,GMRS,GMR Solutions Inc.,Transportation Services,2026-05-13,161,USD,13.98,11.91,-14.8,40.2,-1.7,-158,-47
+USA,NNNN,Anbio Biotechnology,In Vitro & In Vivo Diagnostic Substances,2025-02-19,470,USD,5.77,4.91,-14.9,94.5,20.7,-159,-352
+USA,SHAZ,SharonAI Holdings Inc.,Services-Computer Processing & Data Preparation,2026-02-18,220,USD,31.7,26.82,-15.4,82.0,6.6,-164,36
+USA,SARO,"StandardAero, Inc.",Aircraft Engines & Engine Parts,2024-10-02,564,USD,32.75,27.68,-15.5,40.3,30.5,-165,-52
+USA,JMKE,Jersey Mike's Subs Inc.,Retail-Eating  Places,2026-07-30,108,USD,21.2697,17.96,-15.6,34.2,-1.9,-166,-197
+USA,NIQ,NIQ Global Intelligence plc,"Services-Computer Programming, Data Processing, Etc.",2025-07-23,364,USD,19.01,15.97,-16.0,59.6,16.0,-170,-106
+USA,OIG,Orion180 Insurance Group Inc.,"Insurance Agents, Brokers & Service",2026-09-18,73,USD,11.66,9.64,-17.3,30.4,-4.7,-183,-32
+USA,TXO,"MorningStar Partners, L.P.",Crude Petroleum & Natural Gas,2023-01-27,986,USD,14.2449,11.75,-17.5,46.4,87.6,-185,-256
+USA,ASPI,ASP Isotopes Inc.,Miscellaneous Chemical Products,2022-11-10,1038,USD,2.67,2.2,-17.6,92.2,93.7,-186,342
+USA,AMTM,"Amentum Holdings, Inc.","Services-Business Services, NEC",2024-09-24,570,USD,29.51,23.95,-18.8,51.7,30.0,-198,-180
+USA,BLLN,"BillionToOne, Inc.",Services-Medical Laboratories,2025-11-06,289,USD,108.94,88.325,-18.9,50.8,9.4,-199,-166
+USA,HSAI,Hesai Group,"General Industrial Machinery & Equipment, NEC",2023-02-09,977,USD,21.05,17.06,-19.0,84.2,86.9,-199,-76
+USA,YB,Yuanbao Inc.,"Insurance Agents, Brokers & Service",2025-04-30,421,USD,14.7323,11.83,-19.7,64.1,33.0,-207,-161
+USA,MAIR,Madison Air Solutions Corp,Industrial & Commercial Fans & Blowers & Air Purifing Equip,2026-04-16,180,USD,31.75,25.42,-19.9,51.2,4.0,-209,-387
+USA,ETS,Elite Express Holding Inc.,Trucking & Courier Services (No Air),2025-08-21,343,USD,3.5,2.8,-20.0,87.9,15.7,-210,1988
+USA,NCEW,New Century Logistics (BVI) Ltd,Arrangement of  Transportation of  Freight & Cargo,2024-12-18,510,USD,20.32,16.2,-20.3,85.5,26.6,-212,170
+USA,LMRI,"Lumexa Imaging Holdings, Inc.",Services-Medical Laboratories,2025-12-11,265,USD,18.52,14.75,-20.4,63.5,6.4,-213,-90
+USA,CSQR,"Csquare, Inc.","Services-Computer Programming, Data Processing, Etc.",2026-07-16,118,USD,20.67,16.39,-20.7,42.4,-3.1,-217,-287
+USA,HCHL,Happy City Holdings Ltd,Retail-Eating  Places,2025-06-24,384,USD,5.0,3.96,-20.8,82.1,21.2,-217,-131
+USA,BLSM,"BlossomHill Therapeutics, Inc.",Pharmaceutical Preparations,2026-08-07,102,USD,16.0,12.65,-20.9,62.8,-5.9,-219,-455
+USA,ACCV,Accelevation Holdings Corp.,Electrical Industrial Apparatus,2026-10-06,61,USD,16.4,12.93,-21.2,43.1,-6.8,-221,92
+USA,FIGR,"Figure Technology Solutions, Inc.",Loan Brokers,2025-09-11,329,USD,31.11,24.45,-21.4,71.7,11.9,-223,-428
+USA,PAYP,PayPay Corp,"Services-Business Services, NEC",2026-03-12,204,USD,18.16,14.21,-21.8,52.5,9.8,-227,-315
+USA,NRXS,"Neuraxis, INC",Electromedical & Electrotherapeutic Apparatus,2023-08-09,853,USD,6.0,4.62,-23.0,74.0,69.4,-239,113
+USA,ASPE,"Aspen Neuroscience, Inc.",Pharmaceutical Preparations,2026-10-30,43,USD,14.89,11.45,-23.1,29.6,-4.0,-240,-164
+USA,FLOC,Flowco Holdings Inc.,Oil & Gas Field Machinery & Equipment,2025-01-16,492,USD,28.6687,21.82,-23.9,52.5,25.1,-248,-186
+USA,ARX,Accelerant Holdings,"Insurance Agents, Brokers & Service",2025-07-24,363,USD,26.5,20.1,-24.2,68.9,16.0,-251,-339
+USA,MH,"McGraw Hill, Inc.",Miscellaneous Publishing,2025-07-24,363,USD,17.0,12.89,-24.2,49.4,16.0,-251,-128
+USA,BXDC,Blackstone Digital Infrastructure Trust Inc.,Real Estate,2026-05-14,160,USD,19.81,15.02,-24.2,34.0,-2.5,-251,-306
+USA,FPS,"Forgent Power Solutions, Inc.",Electrical Industrial Apparatus,2026-02-05,228,USD,29.0,21.47,-26.0,72.1,7.9,-269,-385
+USA,ATTO,"Attovia Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-08-05,104,USD,21.9,16.19,-26.1,46.3,-5.5,-270,-339
+USA,DPC,DPC Holdings Ltd,Nonferrous Foundries (Castings),2026-06-25,132,USD,46.88,34.27,-26.9,55.1,-0.9,-278,-304
+USA,HLP,Hongli Group Inc.,"General Industrial Machinery & Equipment, NEC",2023-03-29,944,USD,3.5,2.55,-27.1,91.9,88.9,-280,-400
+USA,ANL,Adlai Nortye Ltd.,Pharmaceutical Preparations,2023-09-29,817,USD,15.0,10.89,-27.4,94.1,76.0,-283,263
+USA,GPCR,Structure Therapeutics Inc.,Pharmaceutical Preparations,2023-02-03,981,USD,26.0,18.76,-27.8,82.8,84.5,-287,-285
+USA,OMSE,OMS Energy Technologies Inc.,Oil & Gas Field Machinery & Equipment,2025-05-13,412,USD,7.51,5.36,-28.6,63.9,25.7,-295,-250
+USA,AKTS,"Aktis Oncology, Inc.",Pharmaceutical Preparations,2026-01-09,246,USD,22.4,15.92,-28.9,54.7,5.4,-298,-116
+USA,WLTH,WEALTHFRONT CORP,Finance Services,2025-12-15,263,USD,13.95,9.87,-29.2,48.4,7.8,-301,-39
+USA,COYA,"Coya Therapeutics, Inc.",Pharmaceutical Preparations,2022-12-29,1005,USD,4.57,3.22,-29.5,72.4,98.4,-304,-252
+USA,GLIBA,"GCI Liberty, Inc.",Cable & Other Pay Television Services,2025-07-11,372,USD,32.0584,22.38,-30.2,51.3,18.0,-310,-354
+USA,SSMR,Sunshine Silver Mining & Refining Co,Gold and Silver Ores,2026-06-04,146,USD,17.15,11.93,-30.4,48.6,-3.7,-313,-142
+USA,RYOJ,"rYojbaba Co., Ltd.",Services-Management Consulting Services,2025-08-14,348,USD,2.9,1.99,-31.4,79.8,14.1,-322,3
+USA,SKHY,SK hynix Inc.,Semiconductors & Related Devices,2026-07-10,122,USD,168.01,115.24,-31.4,47.9,-3.6,-322,-158
+USA,AVEX,AEVEX Corp.,Aircraft,2026-04-17,179,USD,26.93,18.46,-31.5,77.1,2.7,-323,-362
+USA,APMD,"Apnimed, Inc.",Pharmaceutical Preparations,2026-07-31,107,USD,25.0,17.05,-31.8,56.5,-2.6,-326,-358
+USA,BLIV,BeLive Holdings,Services-Computer Integrated Systems Design,2025-04-04,438,USD,3.54,2.4,-32.2,68.4,46.0,-330,-438
+USA,MLYS,"Mineralys Therapeutics, Inc.",Pharmaceutical Preparations,2023-02-10,976,USD,18.44,12.485,-32.3,73.6,86.5,-331,-271
+USA,HMH,HMH Holding Inc,Oil & Gas Field Machinery & Equipment,2026-04-01,190,USD,19.28,13.04,-32.4,56.4,11.3,-332,-394
+USA,TTAN,"ServiceTitan, Inc.",Services-Prepackaged Software,2024-12-12,514,USD,101.0,67.98,-32.7,58.1,22.9,-335,-321
+USA,CIGL,Concorde International Group Ltd.,"Services-Detective, Guard & Armored Car Services",2026-08-04,105,USD,9.45,6.35,-32.8,73.0,-5.7,-336,20
+USA,TTRX,Turn Therapeutics Inc.,Pharmaceutical Preparations,2025-10-08,310,USD,7.0,4.66,-33.4,70.5,9.0,-342,83
+USA,ROC,Rank One Computing Corp,Services-Prepackaged Software,2026-02-23,217,USD,5.3,3.5,-34.0,56.2,7.2,-348,-493
+USA,BUDA,"BUDA JUICE, INC.",Beverages,2026-01-08,247,USD,8.11,5.25,-35.3,53.6,6.1,-360,-397
+USA,ADRX,"ADARx Pharmaceuticals, Inc.",Pharmaceutical Preparations,2026-09-25,68,USD,19.35,12.44,-35.7,39.7,-5.9,-365,-310
+USA,BIRK,Birkenstock Holding plc,"Footwear, (No Rubber)",2023-10-11,809,USD,40.2,25.58,-36.4,62.5,72.5,-371,-367
+USA,HAWK,"HawkEye 360, Inc.",Services-Computer Processing & Data Preparation,2026-05-07,165,USD,34.0,21.37,-37.1,66.3,-0.3,-379,-197
+USA,XZO,"Exzeo Group, Inc.",Services-Prepackaged Software,2025-11-05,290,USD,21.01,13.2,-37.2,48.2,8.3,-379,-285
+USA,PXED,"Phoenix Education Partners, Inc.",Services-Educational Services,2025-10-09,309,USD,32.4696,20.35,-37.3,48.8,9.3,-381,-268
+USA,OFRM,"Once Upon a Farm, PBC",Food and Kindred Products,2026-02-06,227,USD,21.05,13.01,-38.2,64.7,5.9,-389,-397
+USA,PFAI,Pinnacle Food Group Ltd,Agricultural Services,2025-04-21,428,USD,4.0,2.46,-38.5,65.0,43.6,-392,-227
+USA,MNR,MACH NATURAL RESOURCES LP,Crude Petroleum & Natural Gas,2023-10-25,799,USD,11.7534,7.21,-38.7,52.6,80.2,-394,-390
+USA,CABR,"Caring Brands, Inc.","Perfumes, Cosmetics & Other Toilet Preparations",2025-11-17,282,USD,0.833,0.51,-38.8,72.4,10.2,-395,-370
+USA,ETRA,"Electra Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-09-18,73,USD,13.25,8.11,-38.8,47.5,-4.7,-395,-69
+USA,LTGO,"Latigo Biotherapeutics, Inc.",Pharmaceutical Preparations,2026-08-07,102,USD,18.25,11.15,-38.9,58.0,-5.9,-396,-536
+USA,LIME,"Neutron Holdings, Inc.",Services-Prepackaged Software,2026-07-01,128,USD,26.0,15.8,-39.2,65.2,-2.4,-400,-472
+USA,CTNM,"Contineum Therapeutics, Inc.",Pharmaceutical Preparations,2024-04-05,688,USD,15.4,9.3,-39.6,84.4,44.1,-403,-380
+USA,BKV,BKV Corp,Crude Petroleum & Natural Gas,2024-09-26,568,USD,18.0,10.85,-39.7,70.5,29.7,-404,-406
+USA,OPTH,Optimi Health Corp.,Pharmaceutical Preparations,2026-05-20,156,USD,6.08,3.63,-40.3,75.2,-1.6,-410,-154
+USA,SCTX,"Scribe Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-07-27,111,USD,18.97,11.23,-40.8,70.0,-1.6,-415,-644
+USA,KVYO,"Klaviyo, Inc.",Services-Prepackaged Software,2023-09-20,824,USD,32.76,19.31,-41.1,73.9,71.6,-418,-364
+USA,CAI,"Caris Life Sciences, Inc.",Services-Medical Laboratories,2025-06-18,387,USD,28.0,16.48,-41.1,63.0,23.5,-418,-424
+USA,SBC,"Pono Capital Two, Inc.",Services-Offices & Clinics of  Doctors of  Medicine,2022-09-26,1071,USD,9.96,5.86,-41.2,82.1,109.8,-419,-426
+USA,MGLD,"Marygold Companies, Inc.",Finance Services,2022-03-14,1206,USD,3.39,1.99,-41.3,79.9,85.4,-420,199
+GPW,ARL.WA,Arlen S.A.,,2025-06-25,381,PLN,36.857,21.55,-41.5,57.5,64.8,-416,-408
+USA,STDN,"Standard Nuclear, Inc.",Industrial Inorganic Chemicals,2026-07-16,118,USD,12.3,7.18,-41.6,60.7,-3.1,-423,-467
+USA,IE,Ivanhoe Electric Inc.,Metal Mining,2022-06-28,1133,USD,10.8,6.16,-43.0,74.0,101.6,-436,-286
+USA,SGMT,Sagimet Biosciences Inc.,Pharmaceutical Preparations,2023-07-14,871,USD,15.95,8.95,-43.9,89.7,68.1,-446,-451
+USA,SPAI,Safe Pro Group Inc.,Services-Prepackaged Software,2024-08-28,588,USD,4.27,2.39,-44.0,75.8,33.4,-447,-174
+USA,IBTA,"Ibotta, Inc.",Services-Advertising,2024-04-19,678,USD,98.0,54.56,-44.3,82.5,50.9,-450,-493
+USA,SBMT,SILVER BOW MINING CORP.,Gold and Silver Ores,2026-04-30,170,USD,10.75,5.97,-44.5,57.7,1.5,-451,-355
+USA,INFQ,Churchill Capital Corp X/Cayman,Services-Computer Processing & Data Preparation,2026-02-17,221,USD,15.59,8.62,-44.7,68.2,7.1,-454,-131
+USA,CHA,Chagee Holdings Ltd.,Retail-Eating & Drinking Places,2025-04-17,429,USD,25.8792,13.95,-46.1,72.6,40.2,-467,-422
+USA,VUECF,Verdera Energy Corp.,Miscellaneous Metal Ores,2026-08-24,91,USD,0.315,0.1699,-46.1,67.8,-4.7,-467,-378
+USA,TCGLF,TechCreate Group Ltd.,Services-Computer Processing & Data Preparation,2026-06-24,133,USD,65.0,35.0,-46.2,64.1,-0.8,-468,-138
+USA,CRCL,"Circle Internet Group, Inc.",Finance Services,2025-06-05,396,USD,83.23,43.89,-47.3,84.5,24.4,-479,-788
+USA,EQPT,EquipmentShare.com Inc,"Services-Equipment Rental & Leasing, NEC",2026-01-23,237,USD,32.56,17.16,-47.3,61.0,6.1,-479,-433
+USA,INR,"INFINITY NATURAL RESOURCES, INC.",Crude Petroleum & Natural Gas,2025-01-31,482,USD,21.07,11.08,-47.4,53.8,23.0,-480,-364
+USA,KARD,"Kardigan, Inc.",Pharmaceutical Preparations,2026-06-18,136,USD,22.0,11.19,-49.1,56.8,-2.6,-497,-517
+USA,AVBP,"ArriVent Biopharma, Inc.",Pharmaceutical Preparations,2024-01-26,736,USD,20.0,10.03,-49.9,71.8,53.8,-504,-493
+USA,OKYO,OKYO Pharma Ltd,"Biological Products, (No Diagnostic Substances)",2022-05-17,1161,USD,3.62,1.78,-50.8,74.9,88.8,-514,-204
+USA,KLRA,"Kailera Therapeutics, Inc.",Pharmaceutical Preparations,2026-04-17,179,USD,26.0,12.73,-51.0,61.5,2.7,-516,-357
+USA,VG,"Venture Global, Inc.",Natural Gas Distribution,2025-01-24,487,USD,23.6166,11.54,-51.1,75.2,21.7,-517,-179
+USA,SORA,Top Win International Ltd,"Wholesale-Jewelry, Watches, Precious Stones & Metals",2025-04-02,440,USD,3.83,1.865,-51.3,87.3,30.7,-519,-260
+USA,CTW,CTW Cayman,Services-Computer Processing & Data Preparation,2025-08-06,354,USD,4.44,2.14,-51.8,81.1,16.3,-524,79
+USA,OMDA,"Omada Health, Inc.",Services-Health Services,2025-06-06,395,USD,23.0,10.78,-53.1,60.6,23.1,-537,-368
+USA,ZJYL,Jin Medical International Ltd.,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",2023-03-28,945,USD,7.95,3.6,-54.7,99.3,91.6,-553,-503
+USA,RITR,Reitar Logtech Holdings Ltd,Real Estate Operators (No Developers) & Lessors,2026-12-08,17,USD,6.42,2.88,-55.1,55.1,0.2,-557,
+USA,FRVO,Fervo Energy Co,Electric Services,2026-05-13,161,USD,36.54,16.39,-55.1,81.7,-1.7,-557,-540
+USA,SHIM,Shimmick Corp,Heavy Construction Other Than Bldg Const - Contractors,2023-11-14,785,USD,6.4,2.87,-55.2,82.2,67.7,-557,-537
+USA,NPT,Texxon Holding Ltd,Wholesale-Chemicals & Allied Products,2025-10-22,300,USD,4.91,2.16,-56.0,94.1,9.9,-565,-343
+USA,EROC,"ERock, Inc.",Electrical Industrial Apparatus,2026-06-10,142,USD,18.75,8.18,-56.4,71.4,0.6,-569,-333
+USA,SUJA,"SUJA LIFE, INC.",Beverages,2026-05-07,165,USD,17.85,7.78,-56.4,73.8,-0.3,-569,-475
+USA,INIO,INNIO N.V.,Motors & Generators,2026-06-08,144,USD,33.72,14.65,-56.6,70.8,-1.3,-571,-571
+USA,ITG,"ITG, Inc./DE/","Water, Sewer, Pipeline, Comm & Power Line Construction",2026-07-01,128,USD,17.71,7.62,-57.0,76.1,-2.4,-575,-418
+USA,PUSA,Aureus Greenway Holdings Inc,Services-Membership Sports & Recreation Clubs,2025-02-12,474,USD,3.88,1.655,-57.3,89.9,22.7,-579,1676
+USA,HDL,SUPER HI INTERNATIONAL HOLDING LTD.,Retail-Eating  Places,2024-05-17,658,USD,22.29,9.475,-57.5,68.7,41.1,-580,-458
+USA,AADX,"Applied Aerospace & Defense, Inc.","Aircraft Parts & Auxiliary Equipment, NEC",2026-06-03,147,USD,19.01,8.01,-57.9,73.1,-3.3,-584,-657
+USA,ACCL,Acco Group Holdings Ltd,Services-Management Consulting Services,2025-10-17,303,USD,4.05,1.67,-58.8,71.2,10.4,-593,-603
+USA,BETA,"BETA Technologies, Inc.",Aircraft,2025-11-04,291,USD,36.0,14.82,-58.8,63.1,8.6,-593,-509
+USA,LINE,"Lineage, Inc.",Real Estate Investment Trusts,2024-07-25,612,USD,71.2719,29.29,-58.9,62.6,38.3,-594,-618
+USA,SVV,"Savers Value Village, Inc.",Retail-Miscellaneous Retail,2023-06-29,881,USD,22.91,9.34,-59.2,74.7,72.4,-597,-618
+USA,FATN,Fatpipe Inc/UT,Services-Prepackaged Software,2025-04-08,436,USD,13.0,5.31,-59.2,88.8,48.6,-596,-273
+USA,BOF,BranchOut Food Inc.,Food and Kindred Products,2023-06-16,889,USD,4.43,1.8,-59.4,86.4,71.9,-599,-411
+USA,GLXY,Galaxy Digital Inc.,"Security Brokers, Dealers & Flotation Companies",2025-05-16,409,USD,22.8,9.2,-59.6,79.5,24.2,-601,-508
+USA,FAC,Cartesian Growth Corp III,"Miscellaneous Electrical Machinery, Equipment & Supplies",2025-06-24,384,USD,10.01,3.94,-60.6,84.4,21.2,-611,-612
+USA,AGMB,Agomab Therapeutics NV,"Biological Products, (No Diagnostic Substances)",2026-02-06,227,USD,14.65,5.73,-60.9,71.8,5.9,-614,-588
+USA,WYFI,"WhiteFiber, Inc.",Finance Services,2025-08-07,353,USD,16.22,6.28,-61.3,86.0,16.4,-617,-612
+USA,DFDV,Janover Inc.,Finance Services,2023-07-25,864,USD,4.3657,1.67,-61.7,96.1,65.8,-622,137
+USA,BTOC,Armlogi Holding Corp.,Public Warehousing & Storage,2024-05-14,661,USD,4.62,1.76,-61.9,94.2,42.8,-624,-630
+USA,EVMN,"Evommune, Inc.",Pharmaceutical Preparations,2025-11-06,289,USD,20.23,7.64,-62.2,83.8,9.4,-627,-591
+USA,VOYG,"Voyager Technologies, Inc./DE",Guided Missiles & Space Vehicles & Parts,2025-06-11,392,USD,56.48,21.29,-62.3,68.3,22.7,-628,-475
+USA,WBTN,WEBTOON Entertainment Inc.,Miscellaneous Publishing,2024-06-27,631,USD,23.0,8.6,-62.6,70.6,36.3,-631,-600
+USA,USGO,U.S. GoldMining Inc.,Gold and Silver Ores,2023-04-20,929,USD,9.04,3.37,-62.7,81.6,84.0,-632,-792
+USA,ARTV,"Artiva Biotherapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2024-07-19,616,USD,12.0,4.48,-62.7,90.7,35.7,-631,-575
+USA,COPR,Idaho Copper Corp,Metal Mining,2026-07-02,127,USD,4.15,1.55,-62.7,85.3,-2.3,-631,-325
+USA,BCAX,Bicara Therapeutics Inc.,Pharmaceutical Preparations,2024-09-13,577,USD,23.41,8.65,-63.0,73.9,32.5,-635,-572
+USA,CAMP,Camp4 Therapeutics Corp,Pharmaceutical Preparations,2024-10-11,557,USD,10.72,3.85,-64.1,88.5,28.1,-645,-638
+USA,MGIH,Millennium Group International Holdings Ltd,Commercial Printing,2023-04-04,940,USD,3.21,1.15,-64.2,70.4,85.5,-646,-382
+USA,RECT,Rectitude Holdings Ltd.,"Cutlery, Handtools & General Hardware",2024-06-21,635,USD,3.6132,1.29,-64.3,85.4,36.8,-647,-589
+USA,CBRS,Cerebras Systems Inc.,Semiconductors & Related Devices,2026-05-14,160,USD,311.07,111.16,-64.3,73.7,-2.5,-647,-496
+USA,XE,"X-Energy, Inc.",Fabricated Plate Work (Boiler Shops),2026-04-24,174,USD,29.2,10.34,-64.6,79.4,2.2,-650,-656
+USA,BLSH,Bullish,Finance Services,2025-08-13,349,USD,68.0,23.86,-64.9,76.7,14.1,-653,-545
+USA,BRIA,BrilliA Inc,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,2024-11-27,524,USD,4.0,1.4,-65.0,74.1,24.0,-654,-675
+USA,GRAN,Grande Group Ltd/HK,Finance Services,2025-07-01,379,USD,4.6,1.6,-65.2,86.2,19.1,-656,-654
+USA,CTM,"Castellum, Inc.",Services-Management Consulting Services,2022-10-13,1058,USD,1.2,0.417,-65.3,92.3,108.9,-657,-505
+USA,SVCO,"Silvaco Group, Inc.",Services-Prepackaged Software,2024-05-09,664,USD,19.8,6.78,-65.8,83.8,43.6,-662,-619
+USA,PEPG,PepGen Inc.,Pharmaceutical Preparations,2022-05-06,1168,USD,12.89,4.38,-66.0,94.6,87.4,-664,-588
+USA,TRON,"SRM Entertainment, Inc.",Finance Services,2023-08-15,849,USD,4.98,1.695,-66.0,94.3,70.5,-664,3
+USA,ETOR,eToro Group Ltd.,"Security Brokers, Dealers & Flotation Companies",2025-05-13,412,USD,52.0,17.67,-66.0,77.8,25.7,-664,-728
+USA,JL,J-Long Group Ltd,Retail-Apparel & Accessory Stores,2024-01-24,738,USD,6.7945,2.3,-66.1,98.6,54.4,-666,-874
+USA,OSTX,OS Therapies Inc,Pharmaceutical Preparations,2024-08-01,607,USD,2.51,0.846,-66.3,86.8,37.2,-667,-798
+USA,KLAR,Klarna Group plc,Finance Services,2025-09-11,329,USD,42.74,14.4,-66.3,73.6,11.9,-667,-633
+USA,YIBO,Planet Image International Ltd,"Computer Peripheral Equipment, NEC",2024-01-25,737,USD,2.79,0.935,-66.5,85.6,53.6,-669,-645
+USA,EIKN,"Eikon Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2026-02-05,228,USD,15.0,4.92,-67.2,73.4,7.9,-676,-674
+USA,ANPA,Rich Sparkle Holdings Ltd,Services-Miscellaneous Business Services,2025-07-08,375,USD,3.52,1.15,-67.3,99.5,18.6,-677,-960
+USA,MAMO,Massimo Group,Miscellaneous Transportation Equipment,2024-04-02,691,USD,3.01,0.98,-67.4,86.0,44.0,-678,-773
+USA,BRCB,"Black Rock Coffee Bar, Inc.",Retail-Eating & Drinking Places,2025-09-12,328,USD,27.53,8.94,-67.5,77.8,11.9,-679,-625
+USA,LFS,"LEIFRAS Co., Ltd.",Services-Educational Services,2025-10-09,309,USD,3.11,1.0,-67.8,91.2,9.3,-682,-435
+USA,BHM,"Bluerock Homes Trust, Inc.",Real Estate Investment Trusts,2022-09-28,1069,USD,18.2593,5.71,-68.7,74.5,106.3,-691,-744
+USA,ANTX,"AN2 Therapeutics, Inc.",Pharmaceutical Preparations,2022-03-25,1197,USD,15.4,4.79,-68.9,95.6,70.3,-693,-684
+USA,ELRY,Columbus Circle Capital Corp II,Aircraft,2026-02-27,213,USD,9.81,3.0,-69.4,75.0,6.6,-698,-698
+USA,FLY,Firefly Aerospace Inc.,Guided Missiles & Space Vehicles & Parts,2025-08-07,353,USD,60.35,18.28,-69.7,74.9,16.4,-701,-578
+USA,ZYBT,Zhengye Biotechnology Holding Ltd,Pharmaceutical Preparations,2025-01-07,498,USD,4.86,1.44,-70.4,95.4,25.7,-707,-662
+USA,LXEO,"Lexeo Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2023-11-03,792,USD,10.05,2.9,-71.1,90.5,73.1,-715,-820
+USA,SDHC,Smith Douglas Homes Corp.,Operative Builders,2024-01-11,746,USD,24.0,6.84,-71.5,83.8,57.3,-718,-754
+USA,WAMFF,Alaska Silver Corp.,Gold and Silver Ores,2022-01-14,1245,USD,0.9145,0.2577,-71.8,95.6,66.4,-722,-680
+USA,GNLX,GENELUX CORP,Pharmaceutical Preparations,2023-01-26,987,USD,6.15,1.72,-72.0,96.0,88.0,-724,-864
+USA,STAK,STAK Inc.,Oil & Gas Field Machinery & Equipment,2025-02-26,465,USD,3.73,1.04,-72.1,93.0,24.5,-725,-689
+USA,ONEG,OneConstruction Group Ltd,General Bldg Contractors - Residential Bldgs,2024-12-31,502,USD,3.0,0.83,-72.3,94.7,26.3,-727,-640
+USA,GMTL,Guardian Metal Resources PLC,Metal Mining,2026-03-20,198,USD,13.5,3.72,-72.4,84.7,12.5,-728,-807
+USA,NSRX,Nasus Pharma Ltd,Pharmaceutical Preparations,2025-08-13,349,USD,8.25,2.265,-72.5,79.5,14.1,-729,-723
+USA,PLUT,Plutus Financial Group Ltd,"Security & Commodity Brokers, Dealers, Exchanges & Services",2025-02-05,479,USD,4.0,1.095,-72.6,86.5,22.5,-730,-730
+USA,MWYN,"Marwynn Holdings, Inc.","Wholesale-Groceries, General Line",2025-03-13,454,USD,4.3,1.16,-73.0,95.2,34.2,-733,-743
+USA,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",Pharmaceutical Preparations,2025-03-26,445,USD,12.11,3.27,-73.0,88.4,29.8,-733,-453
+USA,EXOZ,Invizyne Technologies Inc,"Biological Products, (No Diagnostic Substances)",2024-11-13,534,USD,8.65,2.3,-73.4,89.0,24.3,-737,-850
+USA,PRME,"Prime Medicine, Inc.","Biological Products, (No Diagnostic Substances)",2022-10-20,1053,USD,15.37,4.06,-73.6,94.6,109.2,-739,-793
+USA,HTLM,HomesToLife Ltd,Retail-Furniture Stores,2024-10-01,565,USD,3.8893,1.022,-73.7,93.2,30.6,-740,-749
+USA,WETH,Wetouch Technology Inc.,"Computer Peripheral Equipment, NEC",2024-02-21,719,USD,2.9532,0.769,-74.0,86.1,50.7,-743,-830
+USA,KMRK,K-TECH SOLUTIONS CO LTD,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)",2025-07-16,369,USD,4.95,1.28,-74.1,82.4,17.8,-745,-116
+USA,BIOA,"BioAge Labs, Inc.",Pharmaceutical Preparations,2024-09-26,568,USD,18.31,4.685,-74.4,88.2,29.7,-747,-808
+USA,ROLR,"High Roller Technologies, Inc.",Services-Amusement & Recreation Services,2024-10-23,549,USD,7.79,1.98,-74.6,92.4,28.5,-749,-660
+USA,SYRA,Syra Health Corp,Services-Employment Agencies,2023-09-29,817,USD,3.0,0.75,-75.0,98.9,76.0,-753,-447
+USA,SAGT,SAGTEC GLOBAL Ltd,Services-Prepackaged Software,2025-03-07,458,USD,3.6,0.882,-75.5,92.8,28.5,-758,-638
+USA,CDNL,Cardinal Infrastructure Group Inc.,Heavy Construction Other Than Bldg Const - Contractors,2025-12-10,266,USD,23.5,5.7,-75.7,95.0,6.7,-760,-775
+USA,ALMS,ALUMIS INC.,Pharmaceutical Preparations,2024-06-28,630,USD,13.3,3.19,-76.0,89.5,36.9,-763,-736
+USA,PONY,Pony AI Inc.,Services-Computer Integrated Systems Design,2024-11-27,524,USD,12.0,2.84,-76.3,88.9,24.0,-766,-816
+USA,FGI,FGI Industries Ltd.,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",2022-01-25,1239,USD,19.5,4.6,-76.4,90.1,78.0,-767,-705
+USA,FBDT,"First Breach, Inc.","Ordnance & Accessories, (No Vehicles/Guided Missiles)",2026-08-20,93,USD,4.15,0.97,-76.6,84.6,-4.6,-769,77
+USA,ODD,Oddity Tech Ltd,"Perfumes, Cosmetics & Other Toilet Preparations",2023-07-19,868,USD,47.53,11.055,-76.7,87.3,65.9,-770,-759
+USA,PMA,Ming Shing Group Holdings Ltd,Construction - Special Trade Contractors,2024-11-22,527,USD,5.59,1.3,-76.7,91.4,24.7,-770,-776
+USA,DLXY,Delixy Holdings Ltd,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2025-07-09,374,USD,4.95,1.13,-77.2,91.0,17.9,-774,-764
+USA,REA,"Rare Earths Americas, Inc.",Metal Mining,2026-05-05,167,USD,19.0,4.25,-77.6,88.9,0.8,-779,-796
+USA,MNTN,"MNTN, Inc.",Services-Advertising,2025-05-22,405,USD,26.36,5.87,-77.7,85.9,26.5,-780,-714
+USA,SWMR,"Swarmer, Inc",Services-Prepackaged Software,2026-03-17,201,USD,31.0,6.85,-77.9,92.8,9.0,-782,-831
+USA,MOB,Mobilicom Ltd,Aircraft,2022-08-25,1092,USD,5.47,1.2,-78.1,89.8,83.0,-783,-307
+USA,MAIA,"MAIA Biotechnology, Inc.",Pharmaceutical Preparations,2022-07-28,1112,USD,4.46,0.97,-78.3,89.4,89.0,-785,-748
+USA,GLOO,"Gloo Holdings, Inc.",Services-Computer Processing & Data Preparation,2025-11-18,281,USD,8.0,1.725,-78.4,81.8,11.1,-787,-732
+USA,ACDC,ProFrac Holding Corp.,"Oil & Gas Field Services, NEC",2022-05-13,1163,USD,18.11,3.79,-79.1,89.5,91.9,-793,-833
+USA,TGHLF,GrowHub Ltd,Services-Computer Processing & Data Preparation,2026-12-10,15,USD,0.29,0.06,-79.3,79.3,3.2,-796,
+USA,MWC,"Micware Co., Ltd.",Services-Computer Programming Services,2026-05-14,160,USD,8.2,1.7,-79.3,87.2,-2.5,-795,-603
+USA,DSC,DSC Holdings Ltd.,"Services-Computer Programming, Data Processing, Etc.",2026-06-25,132,USD,9.06,1.86,-79.5,84.5,-0.9,-797,-679
+USA,AATD,"Boundless Bio, Inc.",Pharmaceutical Preparations,2024-03-28,693,USD,65.8929,13.46,-79.6,92.9,42.8,-798,-749
+USA,CITR,CitroTech Inc.,Chemicals & Allied Products,2025-12-04,270,USD,7.849,1.6,-79.6,84.3,7.2,-799,-788
+USA,NXB,OFF THE HOOK YS INC.,Ship & Boat Building & Repairing,2025-11-13,284,USD,3.8,0.768,-79.8,87.1,9.2,-800,-767
+USA,BMR,Beamr Imaging Ltd.,Services-Prepackaged Software,2023-02-28,965,USD,3.65,0.727,-80.1,95.7,92.0,-803,-618
+USA,PAL,"Proficient Auto Logistics, Inc",Transportation Services,2024-05-09,664,USD,14.75,2.87,-80.5,88.2,43.6,-808,-814
+USA,TRSG,Tungray Technologies Inc,"Construction, Mining & Materials Handling Machinery & Equip",2024-04-19,678,USD,5.95,1.15,-80.7,86.3,50.9,-809,-794
+USA,ATCX,ATLAS CRITICAL MINERALS Corp,Gold and Silver Ores,2026-01-09,246,USD,8.8,1.7,-80.7,91.6,5.4,-809,-760
+USA,YDDL,One & one Green Technologies. INC,Wholesale-Misc Durable Goods,2025-10-09,309,USD,5.42,1.04,-80.8,95.3,9.3,-810,-751
+USA,TMDE,TMD Energy Ltd,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2025-04-21,428,USD,3.63,0.686,-81.1,92.9,43.6,-813,-173
+USA,STUB,"StubHub Holdings, Inc.",Services-Miscellaneous Amusement & Recreation,2025-09-17,325,USD,22.0,4.15,-81.1,81.1,11.6,-814,-770
+USA,AHMA,AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C,Services-Amusement & Recreation Services,2025-10-21,301,USD,4.65,0.88,-81.1,98.4,9.3,-813,-837
+USA,PTHS,Chromocell Therapeutics Corp,"Biological Products, (No Diagnostic Substances)",2024-02-16,721,USD,48.0,8.95,-81.4,88.7,50.1,-816,-709
+USA,SYNX,Silynxcom Ltd.,Household Audio & Video Equipment,2024-01-12,745,USD,3.61,0.666,-81.6,86.7,57.2,-818,-817
+USA,WRD,WeRide Inc.,Services-Computer Integrated Systems Design,2024-10-25,547,USD,16.55,2.98,-82.0,93.3,28.2,-822,-839
+USA,GLND,Greenland Energy Co,Drilling Oil & Gas Wells,2026-03-23,197,USD,7.95,1.43,-82.0,91.4,11.3,-822,-776
+USA,FISN,"DEEP FISSION, INC.",Electric Services,2026-06-18,136,USD,14.56,2.6,-82.1,89.7,-2.6,-824,-766
+USA,BTGO,"BITGO HOLDINGS, INC.",Finance Services,2026-01-21,239,USD,18.0,3.1,-82.8,83.2,6.7,-830,-709
+USA,KYTX,"Kyverna Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2024-02-09,726,USD,30.1,5.14,-82.9,93.9,49.5,-831,-825
+USA,HOUR,"Hour Loop, Inc",Retail-Catalog & Mail-Order Houses,2022-01-07,1250,USD,7.99,1.35,-83.1,89.5,65.9,-833,-477
+USA,TMCR,Metals Royalty Co Inc.,Gold and Silver Ores,2026-04-08,186,USD,14.0,2.37,-83.1,91.8,7.9,-833,-844
+USA,SNAL,"Snail, Inc.",Services-Prepackaged Software,2022-11-10,1038,USD,11.25,1.88,-83.3,90.2,93.7,-835,-822
+USA,ATHR,"Aether Holdings, Inc.",Services-Prepackaged Software,2025-04-10,434,USD,5.75,0.959,-83.3,95.1,40.6,-835,-910
+USA,VIDA,VIDA Global Inc.,Services-Prepackaged Software,2026-05-15,159,USD,2.52,0.42,-83.3,92.7,-1.3,-835,-905
+USA,ZJK,"ZJK Industrial Co., Ltd.","Bolts, Nuts, Screws, Rivets & Washers",2024-09-30,566,USD,5.0,0.8,-84.0,95.4,29.4,-842,-843
+USA,MBLY,Mobileye Global Inc.,Services-Prepackaged Software,2022-10-26,1049,USD,28.97,4.59,-84.2,91.0,100.1,-843,-846
+USA,BANL,CBL International Ltd,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2023-03-23,948,USD,57.0312,9.0,-84.2,98.9,92.8,-844,-965
+USA,WTF,Waton Financial Ltd,"Security & Commodity Brokers, Dealers, Exchanges & Services",2025-04-01,441,USD,19.85,3.1,-84.4,98.0,31.5,-846,-524
+USA,ZKH,ZKH Group Ltd,"Retail-Building Materials, Hardware, Garden Supply",2023-12-15,763,USD,15.5,2.4,-84.5,94.1,59.7,-847,-858
+USA,MENS,Jyong Biotech Ltd.,Pharmaceutical Preparations,2025-06-17,388,USD,10.11,1.51,-85.1,98.3,23.5,-852,-859
+USA,ICG,Intchains Group Ltd,Semiconductors & Related Devices,2023-03-16,953,USD,8.0,1.185,-85.2,95.4,92.1,-854,-866
+USA,LGPS,LOGPROSTYLE INC.,Operative Builders,2025-03-25,446,USD,3.3935,0.5,-85.3,91.8,28.2,-854,-865
+USA,WYHG,Wing Yip Food Holdings Group Ltd,Sausages & Other Prepared Meat Products,2024-11-26,525,USD,16.96,2.48,-85.4,96.2,23.6,-856,-893
+USA,EXYN,"Exyn Technologies, Inc.",Services-Prepackaged Software,2026-05-15,159,USD,5.2,0.76,-85.4,89.8,-1.3,-856,-883
+USA,TLIH,Ten-League International Holdings Ltd,"Wholesale-Machinery, Equipment & Supplies",2025-07-08,375,USD,37.3,5.35,-85.7,96.5,18.6,-858,-233
+USA,AUST,Austin Gold Corp.,Gold and Silver Ores,2022-05-04,1170,USD,4.37,0.618,-85.9,90.4,79.7,-860,-641
+USA,GITS,"Hanryu Holdings, Inc.","Services-Computer Programming, Data Processing, Etc.",2023-08-01,859,USD,7.8,1.1,-85.9,98.8,65.4,-861,-698
+USA,ISPR,Ispire Technology Inc.,Cigarettes,2023-04-04,940,USD,7.55,1.04,-86.2,93.6,85.5,-864,-883
+USA,MF,U-BX Technology Ltd.,"Services-Computer Programming, Data Processing, Etc.",2024-03-28,693,USD,102.5,14.1,-86.2,99.7,42.8,-864,-879
+USA,DGNX,Diginex Ltd,Services-Computer Processing & Data Preparation,2025-01-22,489,USD,56.9,7.85,-86.2,99.8,22.0,-864,-984
+USA,JAGU,Jaguar Uranium Corp.,Metal Mining,2026-02-09,226,USD,4.0,0.55,-86.2,89.8,5.4,-864,-693
+USA,EPSM,Epsium Enterprise Ltd,"Wholesale-Beer, Wine & Distilled Alcoholic Beverages",2025-03-26,445,USD,4.82,0.651,-86.5,99.6,29.8,-867,-915
+USA,AIRO,"AIRO Group Holdings, Inc.",Aircraft,2025-06-13,390,USD,24.0,3.19,-86.7,90.3,23.6,-869,-879
+USA,DKI,DarkIris Inc.,Services-Prepackaged Software,2025-08-08,352,USD,5.48,0.728,-86.7,99.8,15.5,-869,-861
+USA,GDTC,CytoMed Therapeutics Ltd,Pharmaceutical Preparations,2023-04-14,933,USD,4.0,0.52,-87.0,91.8,83.8,-872,-833
+USA,RR,RICHTECH ROBOTICS INC.,"General Industrial Machinery & Equipment, NEC",2023-11-17,782,USD,5.25,0.679,-87.1,96.7,66.9,-872,-868
+USA,EDHL,Everbright Digital Holding Ltd.,Services-Advertising,2025-04-17,429,USD,67.2,8.68,-87.1,97.8,40.2,-872,-869
+USA,LASE,Laser Photonics Corp,"Miscellaneous Electrical Machinery, Equipment & Supplies",2022-09-30,1067,USD,2.58,0.327,-87.3,98.3,114.0,-875,-885
+USA,MCRP,Micropolis Holding Co,Motor Vehicle Parts & Accessories,2025-03-07,458,USD,3.55,0.448,-87.4,93.9,28.5,-875,-822
+USA,SEV,Aptera Motors Corp,Motor Vehicles & Passenger Car Bodies,2025-10-16,304,USD,8.0,1.01,-87.4,90.7,11.0,-875,-849
+USA,YSXT,"YSX Tech Co., Ltd","Services-Automotive Repair, Services & Parking",2024-12-18,510,USD,4.31,0.538,-87.5,93.3,26.6,-877,-900
+USA,HOVR,"Pono Capital Three, Inc.",Aircraft,2023-04-03,941,USD,10.21,1.25,-87.8,97.6,84.5,-879,-880
+USA,FLX,BingEx Ltd,Trucking & Courier Services (No Air),2024-10-04,562,USD,18.01,2.2,-87.8,95.6,29.6,-879,-848
+USA,FIG,"Figma, Inc.",Services-Prepackaged Software,2025-07-31,358,USD,115.5,13.69,-88.1,88.8,16.4,-883,-808
+USA,VNTG,Vantage Corp (Singapore),Arrangement of  Transportation of  Freight & Cargo,2025-06-11,392,USD,4.0,0.47,-88.3,94.4,22.7,-884,-901
+USA,AIB,"BlockchAIn Digital Infrastructure, Inc.",Commodity Contracts Brokers & Dealers,2026-03-17,201,USD,2.9,0.34,-88.3,91.7,9.0,-884,-796
+USA,SION,"Sionna Therapeutics, Inc.",Pharmaceutical Preparations,2025-02-07,477,USD,25.0,2.83,-88.7,94.5,23.2,-888,-828
+USA,YSS,"Yellowstone Midco Holdings II, LLC",Guided Missiles & Space Vehicles & Parts,2026-01-29,233,USD,33.61,3.78,-88.8,93.2,5.4,-889,-856
+USA,TURB,"Turbo Energy, S.A.","Miscellaneous Electrical Machinery, Equipment & Supplies",2023-09-22,822,USD,5.01,0.555,-88.9,95.5,74.8,-891,-659
+USA,LHAI,Linkhome Holdings Inc.,Real Estate Agents & Managers (For Others),2025-07-24,363,USD,5.63,0.607,-89.2,96.2,16.0,-893,-906
+USA,SMJF,SMJ International Holdings Inc.,Wholesale-Lumber & Other Construction Materials,2025-12-04,270,USD,4.51,0.451,-90.0,97.5,7.2,-901,-914
+USA,HIT,"Health In Tech, Inc.","Insurance Agents, Brokers & Service",2024-12-23,507,USD,5.1,0.498,-90.2,97.1,24.4,-904,-909
+USA,VENU,Venu Holding Corp,Services-Amusement & Recreation Services,2024-11-27,524,USD,10.12,0.97,-90.4,95.7,24.0,-905,-897
+USA,APUS,"Apimeds Pharmaceuticals US, Inc.",Pharmaceutical Preparations,2025-05-09,414,USD,22.0,2.12,-90.4,96.1,30.7,-905,-886
+USA,ANTA,Antalpha Platform Holding Co,Commodity Contracts Brokers & Dealers,2025-05-13,412,USD,12.8,1.21,-90.5,93.2,25.7,-907,-904
+USA,CNXU,Conexeu Sciences Inc.,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",2026-05-21,155,USD,13.07,1.21,-90.7,93.1,-1.8,-909,-887
+USA,NOMA,Nomadar Corp.,Services-Amusement & Recreation Services,2025-11-03,292,USD,11.5,1.06,-90.8,93.0,7.4,-909,-857
+USA,INEO,SAG Holdings Ltd,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,2024-10-23,549,USD,31.8,2.89,-90.9,93.3,28.5,-910,-788
+USA,PMEC,Primech Holdings Ltd,Services-To Dwellings & Other Buildings,2023-10-09,811,USD,4.0,0.358,-91.0,93.5,74.1,-912,-875
+USA,GRO,Brazil Potash Corp.,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),2024-11-27,524,USD,13.51,1.21,-91.0,91.3,24.0,-912,-842
+USA,QMLS,"QumulusAI, Inc.",Services-Computer Processing & Data Preparation,2026-07-16,118,USD,21.43,1.92,-91.0,92.1,-3.1,-911,-741
+USA,LRE,"LEAD REAL ESTATE CO., LTD",Operative Builders,2023-09-27,819,USD,6.2,0.545,-91.2,94.0,76.6,-913,-899
+USA,MMA,ALTA GLOBAL GROUP LTD,Services-Miscellaneous Business Services,2024-03-28,693,USD,4.18,0.369,-91.2,95.7,42.8,-913,-885
+USA,SERV,Serve Robotics Inc. /DE/,"General Industrial Machinery & Equipment, NEC",2024-03-08,707,USD,23.8,2.1,-91.2,92.6,46.5,-913,-568
+USA,DTCX,THUMZUP MEDIA Corp,Services-Computer Processing & Data Preparation,2022-03-21,1201,USD,10.0,0.877,-91.2,94.9,73.5,-913,-906
+USA,SFWL,SHENGFENG DEVELOPMENT Ltd,Trucking & Courier Services (No Air),2023-03-31,942,USD,60.3,5.24,-91.3,98.6,85.2,-914,-916
+USA,TOP,Zhong Yang Financial Group Ltd,"Security & Commodity Brokers, Dealers, Exchanges & Services",2022-06-01,1151,USD,84.95,7.26,-91.5,99.4,88.2,-916,-952
+USA,MDBH,"MDB Capital Holdings, LLC",Finance Services,2023-09-21,823,USD,12.5,1.06,-91.5,92.0,74.4,-916,-909
+USA,CRMN,Skyline Builders Group Holding Ltd,Construction - Special Trade Contractors,2025-02-20,469,USD,8.59,0.71,-91.7,96.8,21.2,-918,-937
+USA,IZM,ICZOOM Group Inc.,"Retail-Radio, Tv & Consumer Electronics Stores",2023-03-15,954,USD,33.1,2.72,-91.8,99.8,95.5,-919,-881
+USA,HERE,QuantaSing Group Ltd,"Retail-Hobby, Toy & Game Shops",2023-01-25,988,USD,11.771,0.97,-91.8,94.6,90.1,-919,-917
+USA,MFI,mF International Ltd,Services-Computer Programming Services,2024-04-22,677,USD,98.32,7.99,-91.9,95.8,49.5,-920,-229
+USA,ZTG,Zenta Group Co Ltd,Services-Management Consulting Services,2025-09-09,331,USD,44.28,3.3,-92.5,97.6,13.1,-926,-931
+USA,BRAI,Braiin Ltd,Services-Computer Processing & Data Preparation,2026-02-12,223,USD,14.8433,1.08,-92.7,93.0,7.4,-928,-845
+USA,SNSC,SunScout Holding Ltd,Semiconductors & Related Devices,2026-08-12,99,USD,3.07,0.22,-92.8,93.8,-5.8,-929,-809
+USA,UPB,"Upstream Bio, Inc.",Pharmaceutical Preparations,2024-10-11,557,USD,22.0,1.57,-92.9,95.2,28.1,-929,-942
+USA,FMST,Foremost Lithium Resource & Technology Ltd.,Miscellaneous Metal Ores,2023-07-05,878,USD,4.085,0.285,-93.0,96.3,70.4,-931,-960
+USA,SPHL,SPRINGVIEW HOLDINGS LTD,General Bldg Contractors - Residential Bldgs,2024-10-18,552,USD,33.28,2.3,-93.1,96.3,27.0,-932,-935
+USA,CAST,"FreeCast, Inc.",Services-Computer Processing & Data Preparation,2026-03-10,206,USD,9.13,0.62,-93.2,93.7,8.0,-933,-844
+USA,PCLA,PicoCELA Inc.,Electric Lighting & Wiring Equipment,2025-01-16,492,USD,85.2,5.71,-93.3,99.5,25.1,-934,-976
+USA,SPPL,SIMPPLE LTD.,Services-Facilities Support Management Services,2023-09-13,829,USD,39.2,2.59,-93.4,97.7,69.1,-935,-935
+USA,SFHG,SAMFINE CREATION HOLDINGS GROUP Ltd,Commercial Printing,2024-10-15,555,USD,26.5,1.73,-93.5,98.6,28.1,-935,-974
+USA,PLYX,"Polaryx Therapeutics, Inc.",Pharmaceutical Preparations,2026-02-02,231,USD,35.0,2.24,-93.6,96.7,5.2,-937,-207
+USA,AARD,"Aardvark Therapeutics, Inc.",Pharmaceutical Preparations,2025-02-13,473,USD,14.31,0.887,-93.8,95.3,21.4,-939,-905
+USA,BXBL,FG Merger II Corp.,General Bldg Contractors - Residential Bldgs,2025-02-11,475,USD,9.65,0.6,-93.8,97.2,22.3,-939,-938
+USA,GELS,Gelteq Ltd,Pharmaceutical Preparations,2024-10-29,545,USD,2.94,0.17,-94.2,96.5,27.6,-943,-910
+USA,CUPR,Cuprina Holdings (Cayman) LTD,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",2025-04-10,434,USD,33.2,1.88,-94.3,98.2,40.6,-944,-953
+USA,KLC,"KinderCare Learning Companies, Inc.",Services-Child Day Care Services,2024-10-09,559,USD,26.13,1.41,-94.6,96.5,28.7,-947,-951
+USA,MGX,"Metagenomi, Inc.","Biological Products, (No Diagnostic Substances)",2024-02-09,726,USD,10.31,0.55,-94.7,96.4,49.5,-947,-952
+USA,ATTT,Raytech Holding Ltd,Household Appliances,2024-05-15,660,USD,67.68,3.5,-94.8,97.7,41.0,-949,-939
+USA,GEMI,"Gemini Space Station, Inc.",Finance Services,2025-09-12,328,USD,32.0,1.63,-94.9,96.9,11.9,-950,-931
+USA,FRMI,Fermi LLC,Real Estate Investment Trusts,2025-10-01,315,USD,32.53,1.595,-95.1,95.3,9.7,-952,-942
+USA,STFS,Star Fashion Culture Holdings Ltd,Services-Advertising,2024-10-11,557,USD,130.4,6.08,-95.3,99.5,28.1,-954,-960
+USA,CRE,Cre8 Enterprise Ltd,Commercial Printing,2025-07-23,364,USD,52.8,2.43,-95.4,97.6,16.0,-955,-747
+USA,DETX,"LIBERTY DEFENSE HOLDINGS, LTD.","Search, Detection, Navigation, Guidance, Aeronautical Sys",2026-04-21,177,USD,5.71,0.26,-95.4,95.4,3.6,-955,-936
+USA,SMXT,"SolarMax Technology, Inc.",Construction - Special Trade Contractors,2024-02-27,715,USD,96.0,4.165,-95.7,99.0,47.9,-957,-957
+USA,ENGS,Energys Group Ltd,Electrical Work,2025-04-01,441,USD,4.95,0.21,-95.8,98.5,31.5,-958,-977
+USA,FMND,Ruanyun Edai Technology Inc.,Services-Prepackaged Software,2025-04-08,436,USD,135.3,5.75,-95.8,99.1,48.6,-958,-976
+USA,SKYX,SQL Technologies Corp.,Electric Lighting & Wiring Equipment,2022-02-10,1227,USD,11.85,0.489,-95.9,97.0,72.1,-959,-961
+USA,CVKD,"Cadrenal Therapeutics, Inc.",Pharmaceutical Preparations,2023-01-20,991,USD,61.8,2.56,-95.9,98.6,92.2,-959,-925
+USA,CJMB,CALLAN JMB INC.,"Services-Business Services, NEC",2025-02-05,479,USD,4.1,0.17,-95.9,97.3,22.5,-959,-961
+USA,INTJ,Intelligent Group Ltd,Services-Management Consulting Services,2024-03-20,699,USD,66.0,2.64,-96.0,97.1,43.6,-960,-917
+USA,JCSE,JE Cleantech Holdings Ltd,Miscellaneous Manufacturing Industries,2022-04-22,1178,USD,34.8552,1.371,-96.1,98.9,80.9,-961,-952
+USA,TELO,"Telomir Pharmaceuticals, Inc.",Pharmaceutical Preparations,2024-02-09,726,USD,5.0,0.194,-96.1,98.4,49.5,-962,-971
+USA,GLE,Global Engine Group Holding Ltd,Services-Computer Processing & Data Preparation,2024-09-20,572,USD,41.8,1.643,-96.1,96.9,30.7,-961,-964
+USA,CURX,Curanex Pharmaceuticals Inc,Pharmaceutical Preparations,2025-08-26,340,USD,80.4,3.101,-96.1,98.3,14.0,-962,-774
+USA,ARBB,ARB IOT Group Ltd,Services-Computer Integrated Systems Design,2023-04-05,939,USD,57.75,2.22,-96.2,96.8,86.0,-962,-962
+USA,ORKT,ORANGEKLOUD TECHNOLOGY INC.,Services-Prepackaged Software,2024-07-25,612,USD,22.8,0.86,-96.2,97.9,38.3,-963,-957
+USA,GENK,"GEN Restaurant Group, Inc.",Retail-Eating  Places,2023-06-28,882,USD,15.2315,0.553,-96.4,97.6,73.1,-964,-971
+USA,HUHU,HUHUTECH International Group Inc.,Nonferrous Foundries (Castings),2024-10-22,550,USD,4.11,0.148,-96.4,98.9,27.3,-964,-963
+USA,PRZO,ParaZero Technologies Ltd.,"Aircraft Parts & Auxiliary Equipment, NEC",2023-07-27,862,USD,72.0,2.55,-96.5,97.3,66.9,-965,-889
+USA,FBGL,FBS Global Ltd,General Bldg Contractors - Residential Bldgs,2025-02-06,478,USD,34.5,1.22,-96.5,96.5,22.1,-965,-849
+USA,ASST,Asset Entities Inc.,Finance Services,2023-02-03,981,USD,355.0,11.98,-96.6,98.0,84.5,-967,-935
+USA,MWG,Multi Ways Holdings Ltd,Miscellaneous Manufacturing Industries,2023-04-03,941,USD,88.7,2.98,-96.6,99.2,84.5,-967,-761
+USA,XCH,XCHG Ltd,"Miscellaneous Electrical Machinery, Equipment & Supplies",2024-09-10,580,USD,147.2,4.95,-96.6,99.7,35.7,-967,-980
+USA,HXHX,Haoxin Holdings Ltd,Trucking & Courier Services (No Air),2025-04-15,431,USD,55.98,1.85,-96.7,97.4,37.2,-967,-928
+USA,RYDE,Ryde Group Ltd,"Services-Business Services, NEC",2024-03-06,709,USD,600.0,19.0,-96.8,99.4,47.0,-969,-958
+USA,ILAG,Intelligent Living Application Group Inc.,"Partitions, Shelvg, Lockers, & of fice & Store Fixtures",2022-07-13,1123,USD,61.2,1.925,-96.9,98.2,102.6,-969,-943
+USA,ONEN,Hennessy Capital Investment Corp. VII,Electric Services,2025-02-06,478,USD,9.82,0.303,-96.9,97.3,22.1,-970,-970
+USA,ZENA,"ZenaTech, Inc.",Services-Prepackaged Software,2024-10-01,565,USD,8.8,0.26,-97.0,97.5,30.6,-971,-879
+USA,CGTL,Creative Global Technology Holdings Ltd,Wholesale-Computers & Peripheral Equipment & Software,2024-11-26,525,USD,58.65,1.77,-97.0,99.0,23.6,-970,-985
+USA,GLXG,Galaxy Payroll Group Ltd,"Services-Engineering, Accounting, Research, Management",2024-09-12,578,USD,44.5,1.24,-97.2,99.6,33.2,-972,-988
+USA,IOTR,iOThree Ltd,"Communications Services, NEC",2025-04-10,434,USD,35.5,1.0,-97.2,97.6,40.6,-972,-790
+USA,SLGB,Smart Logistics Global Ltd,Arrangement of  Transportation of  Freight & Cargo,2025-10-15,305,USD,5.28,0.148,-97.2,97.4,10.3,-972,-927
+USA,AIAI,AIAI Holdings Corp,Services-Computer Processing & Data Preparation,2026-05-14,160,USD,15.09,0.42,-97.2,98.2,-2.5,-972,-972
+USA,PN,Skycorp Solar Group Ltd,Wholesale-Computers & Peripheral Equipment & Software,2025-03-04,461,USD,80.6,2.2,-97.3,97.6,28.3,-973,-969
+USA,BFRG,"BullFrog AI Holdings, Inc.",Pharmaceutical Preparations,2023-02-13,975,USD,65.0,1.7,-97.4,98.1,84.3,-974,-942
+USA,HKPD,Hong Kong Pharma Digital Technology Holdings Ltd,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",2025-01-15,493,USD,56.4,1.4,-97.5,97.8,24.8,-975,-964
+USA,ADVB,Advanced Biomed Inc.,Services-Medical Laboratories,2025-03-06,459,USD,73.0,1.749,-97.6,98.3,29.2,-976,-974
+USA,AXNX,Mint Inc Ltd,"Services-Business Services, NEC",2025-01-10,496,USD,41.1,1.0,-97.6,99.3,27.5,-976,-982
+USA,XHLD,"TEN Holdings, Inc.","Services-Business Services, NEC",2025-02-13,473,USD,102.0,2.4,-97.6,99.6,21.4,-977,-681
+USA,TOPP,Toppoint Holdings Inc.,Trucking & Courier Services (No Air),2025-01-22,489,USD,18.8,0.458,-97.6,98.4,22.0,-976,-960
+USA,POAS,Phaos Technology (Cayman) Holdings Ltd,"Industrial Instruments For Measurement, Display, and Control",2025-11-13,284,USD,57.75,1.38,-97.6,99.3,9.2,-976,-975
+USA,LOBO,LOBO EV TECHNOLOGIES LTD,"Motorcycles, Bicycles & Parts",2024-03-21,698,USD,34.7,0.78,-97.8,98.4,43.1,-978,-974
+USA,ITOC,Pheton Holdings Ltd,Electromedical & Electrotherapeutic Apparatus,2024-09-05,583,USD,60.48,1.33,-97.8,99.7,35.5,-978,-986
+USA,HDRN,GigCapital7 Corp.,Electric Services,2024-09-11,579,USD,9.91,0.209,-97.9,98.5,34.3,-979,-979
+USA,UFG,Uni-Fuels Holdings Ltd,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2025-01-14,494,USD,40.0,0.83,-97.9,99.1,27.1,-979,-981
+USA,POM,POMDOCTOR Ltd,Retail-Miscellaneous Retail,2025-10-08,310,USD,72.54,1.558,-97.9,99.5,9.0,-979,-986
+USA,ACRV,"Acrivon Therapeutics, Inc.",Pharmaceutical Preparations,2022-11-15,1035,USD,16.64,0.334,-98.0,98.6,91.8,-980,-971
+USA,PDC,"Earlyworks Co., Ltd.",Services-Computer Programming Services,2023-07-25,864,USD,18.0,0.356,-98.0,98.0,65.8,-980,-955
+USA,MTWO,"M2i Global, Inc.",Wholesale-Metals & Minerals (No Petroleum),2022-02-17,1222,USD,1.1,0.022,-98.0,99.6,76.9,-980,-980
+USA,NAKA,"Kindly MD, Inc.",Finance Services,2024-05-31,649,USD,120.8,2.4,-98.0,99.8,41.7,-980,-973
+USA,ACTU,"ACTUATE THERAPEUTICS, INC.",Pharmaceutical Preparations,2024-08-13,599,USD,8.61,0.176,-98.0,98.5,37.4,-980,-978
+USA,HTCR,"HeartCore Enterprises, Inc.",Services-Computer Processing & Data Preparation,2022-02-10,1227,USD,80.127,1.525,-98.1,98.7,72.1,-981,-958
+USA,PMI,"Picard Medical, Inc.",Surgical & Medical Instruments & Apparatus,2025-08-29,337,USD,229.5,4.275,-98.1,99.5,14.0,-982,-990
+USA,ZDAI,Primega Group Holdings Ltd,General Bldg Contractors - Nonresidential Bldgs,2024-07-23,614,USD,67.52,1.19,-98.2,99.9,34.5,-983,-988
+USA,WSHP,WeShop Holdings Ltd,Retail-Miscellaneous Retail,2025-11-14,283,USD,30.21,0.537,-98.2,99.8,9.2,-982,-996
+USA,RZAI,ROZE AI INC.,Services-Computer Integrated Systems Design,2026-09-30,65,USD,21.88,0.38,-98.3,98.6,-4.8,-983,-957
+USA,YXT,YXT.COM GROUP HOLDING Ltd,Services-Prepackaged Software,2024-08-16,596,USD,100.2,1.64,-98.4,99.3,34.4,-984,-963
+USA,REBN,"Reborn Coffee, Inc.",Retail-Eating  Places,2022-08-12,1101,USD,38.4,0.617,-98.4,98.4,79.7,-984,-968
+USA,GFLT,"GenFlat Holdings, Inc.",Services-Management Consulting Services,2024-05-20,657,USD,225.0,3.5875,-98.4,99.7,41.0,-984,-114
+USA,INTS,"INTENSITY THERAPEUTICS, INC.","Biological Products, (No Diagnostic Substances)",2023-06-30,880,USD,149.0,2.3,-98.5,99.1,70.4,-985,-985
+USA,SRFM,SURF AIR MOBILITY INC.,"Air Transportation, Nonscheduled",2023-07-27,862,USD,22.05,0.33,-98.5,98.8,66.9,-985,-965
+USA,CHOW,ChowChow Cloud International Holdings Ltd,Services-Prepackaged Software,2025-09-16,326,USD,126.1,1.9,-98.5,98.5,11.5,-985,-975
+USA,NMRA,"Neumora Therapeutics, Inc.","Biological Products, (No Diagnostic Substances)",2023-09-14,828,USD,17.0,0.24,-98.6,99.0,67.7,-986,-976
+USA,ZONE,"CleanCore Solutions, Inc.","Specialty Cleaning, Polishing and Sanitation Preparations",2024-04-26,673,USD,210.0,2.87,-98.6,99.5,47.0,-986,-985
+USA,HKD,AMTD Digital Inc.,Finance Services,2022-07-15,1121,USD,16.21,0.207,-98.7,100.0,99.3,-987,-999
+USA,GYGY,Game Your Game Inc.,Services-Prepackaged Software,2026-07-30,108,USD,15.98,0.2,-98.7,98.7,-1.9,-988,-833
+USA,CETY,"Clean Energy Technologies, Inc.",Natural Gas Distribution,2023-01-19,992,USD,77.25,0.963,-98.8,99.4,95.8,-988,-988
+USA,FDVS,CCH Holdings Ltd,Retail-Eating  Places,2025-10-03,313,USD,133.2,1.66,-98.8,99.7,9.6,-988,-988
+USA,PMNT,Perfect Moment Ltd.,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,2024-02-08,727,USD,5.2,0.055,-98.9,99.2,50.4,-990,-987
+USA,QNME,Lakeside Holding Ltd,Arrangement of  Transportation of  Freight & Cargo,2024-06-28,630,USD,200.5,2.25,-98.9,98.9,36.9,-989,-981
+USA,IBG,Innovation Beverage Group Ltd,Beverages,2024-09-26,568,USD,73.0,0.8,-98.9,99.1,29.7,-989,-956
+USA,LIMN,"Liminatus Pharma, Inc.","Biological Products, (No Diagnostic Substances)",2025-05-02,419,USD,402.0,4.34,-98.9,99.8,30.2,-989,-984
+USA,VTIX,Virtuix Holdings Inc.,"Computer Peripheral Equipment, NEC",2026-01-27,235,USD,24.39,0.257,-98.9,98.9,5.2,-990,-963
+USA,HSCS,"Heart Test Laboratories, Inc.",Finance Services,2022-06-16,1140,USD,242.0,2.47,-99.0,99.7,110.2,-990,-980
+USA,CDTG,CDT Environmental Technology Investment Holdings Ltd,Sanitary Services,2024-04-19,678,USD,93.75,0.93,-99.0,99.4,50.9,-990,-990
+USA,KAPA,"Kairos Pharma, LTD.",Pharmaceutical Preparations,2024-09-16,576,USD,182.0,1.82,-99.0,99.1,32.3,-990,-983
+USA,NXL,"Nexalin Technology, Inc.",Electromedical & Electrotherapeutic Apparatus,2022-09-16,1077,USD,67.5,0.59,-99.1,99.6,98.3,-991,-985
+USA,EHGO,EShallGo Inc.,"Services-Equipment Rental & Leasing, NEC",2024-07-02,628,USD,260.8,2.25,-99.1,99.7,35.7,-991,-983
+USA,JUNS,"JUPITER NEUROSCIENCES, INC.",Pharmaceutical Preparations,2024-12-03,521,USD,411.75,3.87,-99.1,100.0,23.0,-991,-994
+USA,LZMH,LZ Technology Holdings Ltd,Services-Computer Programming Services,2025-02-27,464,USD,100.0,0.863,-99.1,99.9,26.5,-991,-995
+USA,FOFO,"Hang Feng Technology Innovation Co., Ltd.",Services-Management Consulting Services,2025-09-12,328,USD,12.35,0.11,-99.1,99.8,11.9,-991,-993
+USA,THH,TryHard Holdings Ltd,Services-Miscellaneous Amusement & Recreation,2025-08-27,339,USD,241.9,2.27,-99.1,99.8,13.8,-991,-969
+USA,ADBT,"Advasa Holdings, Inc.",Services-Prepackaged Software,2026-08-25,90,USD,626.0,5.72,-99.1,99.1,-5.0,-991,-529
+USA,LCFY,Locafy Ltd,"Services-Computer Programming, Data Processing, Etc.",2022-03-25,1197,USD,66.8,0.509,-99.2,99.2,70.3,-992,-979
+USA,MDCX,Medicus Pharma Ltd.,Pharmaceutical Preparations,2024-11-14,533,USD,132.5,1.07,-99.2,99.7,25.1,-992,-993
+USA,PASW,Majestic Ideal Holdings Ltd,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,2025-07-18,367,USD,132.0,1.02,-99.2,99.5,17.2,-992,-986
+USA,OWLS,OBOOK HOLDINGS INC.,Services-Prepackaged Software,2025-10-16,304,USD,55.55,0.44,-99.2,99.3,11.0,-992,-946
+USA,MODD,"Modular Medical, Inc.",Surgical & Medical Instruments & Apparatus,2022-02-10,1227,USD,111.3,0.741,-99.3,99.5,72.1,-993,-994
+USA,NA,Nano Labs Ltd,Semiconductors & Related Devices,2022-07-12,1124,USD,120.5,0.8,-99.3,99.3,101.5,-993,-988
+USA,GXAI,NFT Gaming Co Inc.,Services-Prepackaged Software,2023-02-15,973,USD,48.6,0.355,-99.3,99.4,83.8,-993,-979
+USA,CCTG,CCSC Technology International Holdings Ltd,Electric Lighting & Wiring Equipment,2024-01-18,742,USD,1540.0,10.85,-99.3,99.9,57.3,-993,-985
+USA,GAUZ,Gauzy Ltd.,"Miscellaneous Electrical Machinery, Equipment & Supplies",2024-06-06,645,USD,329.0,2.14,-99.3,99.4,39.8,-994,-990
+USA,NAMI,Jinxin Technology Holding Co,Services-Educational Services,2024-12-06,518,USD,111.0,0.797,-99.3,99.7,22.2,-993,-992
+USA,BMGL,Basel Medical Group Ltd,Services-Offices & Clinics of  Doctors of  Medicine,2025-02-25,466,USD,532.8,3.88,-99.3,99.6,24.5,-993,-992
+USA,FFTT,Masonglory Ltd,Construction - Special Trade Contractors,2025-07-08,375,USD,34.16,0.25,-99.3,99.8,18.6,-993,-997
+USA,AMSS,AMASS BRANDS,Beverages,2026-05-20,156,USD,11.35,0.08,-99.3,99.3,-1.6,-993,-958
+USA,STI,Nubia Brand International Corp.,"Miscellaneous Electrical Machinery, Equipment & Supplies",2022-05-02,1172,USD,499.0,2.76,-99.4,99.6,86.0,-995,-995
+USA,TKLF,"Yoshitsu Co., Ltd","Retail-Retail Stores, NEC",2022-01-18,1244,USD,320.0,1.86,-99.4,99.6,69.4,-994,-939
+USA,SLMT,Brera Holdings PLC,Finance Services,2023-01-27,986,USD,482.0,2.75,-99.4,99.5,87.6,-994,-991
+USA,AURE,Prestige Wealth Inc.,Finance Services,2023-07-07,876,USD,190.9,1.05,-99.4,99.8,72.2,-995,-991
+USA,GSIW,Garden Stage Ltd,"Security & Commodity Brokers, Dealers, Exchanges & Services",2023-12-01,773,USD,2040.0,11.97,-99.4,99.7,63.9,-994,-994
+USA,PTIV,Pineapple Financial Inc.,Finance Services,2023-11-01,794,USD,45.0,0.254,-99.4,99.7,78.1,-994,-994
+USA,ZYN,PTL Ltd,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),2024-10-16,553,USD,325.6,1.89,-99.4,100.0,27.5,-994,-992
+USA,WXM,WF International Ltd.,Construction - Special Trade Contractors,2025-04-01,441,USD,42.9,0.27,-99.4,99.4,31.5,-994,-985
+USA,MGRX,"MANGOCEUTICALS, INC.","Services-Misc Health & Allied Services, NEC",2023-03-21,950,USD,60.0,0.295,-99.5,99.8,90.0,-995,-979
+USA,MIRA,"MIRA PHARMACEUTICALS, INC.",Pharmaceutical Preparations,2023-08-03,857,USD,445.2,2.35,-99.5,99.5,68.3,-995,-994
+USA,GUTS,"Fractyl Health, Inc.",Surgical & Medical Instruments & Apparatus,2024-02-02,731,USD,154.2,0.823,-99.5,99.6,51.6,-995,-993
+USA,CLIK,Click Holdings Ltd.,Services-Employment Agencies,2024-10-09,559,USD,79.2,0.409,-99.5,99.6,28.7,-995,-993
+USA,FMFC,Kandal M Venture Ltd,Leather & Leather Products,2025-06-25,383,USD,176.0,0.95,-99.5,99.9,21.2,-995,-997
+USA,YMAT,"J-Star Holding Co., Ltd.","Sporting & Athletic Goods, NEC",2025-07-30,359,USD,204.0,1.1,-99.5,99.6,15.9,-995,-987
+USA,FEAM,"5E Advanced Materials, Inc.",Mining & Quarrying of  Nonmetallic Minerals (No Fuels),2022-03-15,1205,USD,759.23,3.98,-99.5,99.9,81.4,-995,-993
+USA,LUCY,Innovative Eyewear Inc,Ophthalmic Goods,2022-08-15,1100,USD,117.8,0.439,-99.6,99.6,79.0,-996,-990
+USA,LICN,Lichen China Ltd,Services-Management Consulting Services,2023-02-06,980,USD,350.0,1.25,-99.6,99.9,85.7,-996,-994
+USA,TPET,Trio Petroleum Corp.,Crude Petroleum & Natural Gas,2023-04-18,931,USD,408.6,1.68,-99.6,99.7,83.0,-996,-995
+USA,GMM,Global Mofy Metaverse Ltd,"Services-Computer Programming, Data Processing, Etc.",2023-10-09,811,USD,250.0,1.03,-99.6,99.9,74.1,-996,-998
+USA,FLYE,"Fly-E Group, Inc.",Motor Vehicles & Passenger Car Bodies,2024-06-06,645,USD,478.0,1.805,-99.6,99.8,39.8,-996,-997
+USA,PLRZ,Polyrizon Ltd.,Surgical & Medical Instruments & Apparatus,2024-10-29,545,USD,2325.0,8.61,-99.6,99.9,27.6,-996,-994
+USA,MASK,3 E Network Technology Group Ltd,Services-Computer Programming Services,2025-01-08,497,USD,325.0,1.21,-99.6,99.7,25.5,-996,-995
+USA,DXST,Decent Holding Inc.,Sanitary Services,2025-01-22,489,USD,101.5,0.4,-99.6,99.6,22.0,-996,-989
+USA,MHUAF,"Meihua International Medical Technologies Co., Ltd.",Surgical & Medical Instruments & Apparatus,2022-02-16,1223,USD,1292.0,4.35,-99.7,99.9,73.1,-997,-994
+USA,ONFO,"Onfolio Holdings, Inc",Services-Computer Processing & Data Preparation,2022-08-26,1091,USD,120.0,0.338,-99.7,99.7,89.4,-997,-994
+USA,NWGL,Nature Wood Group Ltd,Lumber & Wood Products (No Furniture),2023-09-12,830,USD,768.0,2.45,-99.7,99.9,69.3,-997,-997
+USA,CBDW,1606 CORP.,Services-Prepackaged Software,2023-01-17,994,USD,0.03,0.0001,-99.7,100.0,91.3,-997,-1000
+USA,NIPG,NIP Group Inc.,Services-Miscellaneous Amusement & Recreation,2024-07-26,611,USD,270.6,0.895,-99.7,99.8,36.8,-997,-996
+USA,ARAI,Arrive AI Inc.,Services-To Dwellings & Other Buildings,2025-05-15,410,USD,636.0,2.09,-99.7,99.8,25.0,-997,-994
+USA,TDIC,Dreamland Ltd,Services-Management Services,2025-07-23,364,USD,547.5,1.54,-99.7,99.9,16.0,-997,-997
+USA,MSS,Maison Solutions Inc.,Retail-Grocery Stores,2023-10-05,813,USD,448.0,0.791,-99.8,99.9,77.3,-998,-998
+USA,CSAI,"CLOUDASTRUCTURE, INC.","Services-Computer Programming, Data Processing, Etc.",2025-01-30,483,USD,1012.5,1.94,-99.8,100.0,22.3,-998,-990
+USA,NCT,Intercont (Cayman) Ltd,Deep Sea Foreign Transportation of  Freight,2025-03-28,442,USD,4281.25,8.22,-99.8,100.0,32.8,-998,-997
+USA,RCT,RedCloud Holdings plc,"Retail-Retail Stores, NEC",2025-03-21,448,USD,450.0,1.0,-99.8,99.8,30.8,-998,-995
+USA,WETO,Webus International Ltd.,Local & Suburban Transit & Interurban Hwy Passenger Trans,2025-02-27,464,USD,360.0,0.666,-99.8,100.0,26.5,-998,-998
+USA,FTRKF,Fast Track Group,Services-Amusement & Recreation Services,2025-05-23,404,USD,65.6,0.155,-99.8,99.9,27.4,-998,-995
+USA,LHSW,Lianhe Sowell International Group Ltd,Services-Prepackaged Software,2025-04-03,439,USD,549.12,1.36,-99.8,99.8,37.5,-998,-997
+USA,OFAL,OFA Group,Services-Engineering Services,2025-05-21,406,USD,468.0,0.958,-99.8,99.8,26.6,-998,-994
+USA,YMT,Yimutian Inc.,Services-Computer Processing & Data Preparation,2025-08-19,345,USD,672.0,1.02,-99.8,100.0,15.0,-999,-998
+USA,LABT,Lakewood-Amedex Biotherapeutics Inc.,Pharmaceutical Preparations,2026-04-23,175,USD,1517.5438,2.9,-99.8,99.8,3.0,-998,-977
+USA,CISO,CERBERUS CYBER SENTINEL CORP,Services-Management Consulting Services,2022-01-14,1245,USD,81.3,0.118,-99.9,99.9,66.4,-999,-998
+USA,CNTN,Hillstream BioPharma Inc.,Finance Services,2022-01-12,1247,USD,1305.0,1.29,-99.9,99.9,64.2,-999,-999
+USA,GNS,Genius Group Ltd,Services-Prepackaged Software,2022-04-12,1184,USD,305.0,0.374,-99.9,100.0,75.9,-999,-994
+USA,GSUN,Golden Sun Education Group Ltd,Services-Educational Services,2022-06-22,1137,USD,163.0,0.114,-99.9,100.0,105.0,-999,-1000
+USA,WLDS,Wearable Devices Ltd.,Computer Communications Equipment,2022-09-13,1080,USD,2052.0,1.07,-99.9,100.0,95.3,-999,-999
+USA,AIXI,Xiao-I Corp,Services-Prepackaged Software,2023-03-09,958,USD,1045.8,1.42,-99.9,99.9,94.3,-999,-999
+USA,CWD,CaliberCos Inc.,Real Estate,2023-05-18,909,USD,154.0,0.22,-99.9,99.9,80.8,-999,-995
+USA,JYD,Jayud Global Logistics Ltd,Arrangement of  Transportation of  Freight & Cargo,2023-04-21,928,USD,252.0,0.182,-99.9,100.0,83.9,-999,-999
+USA,DTCKF,DAVIS COMMODITIES Ltd,Wholesale-Farm Product Raw Materials,2023-09-19,825,USD,101.0,0.07,-99.9,99.9,70.0,-999,-999
+USA,FCDH,VS MEDIA Holdings Ltd,Services-Advertising Agencies,2023-09-27,819,USD,3500.0,2.258,-99.9,99.9,76.6,-999,-996
+USA,DDC,DDC Enterprise Ltd,Food and Kindred Products,2023-11-17,782,USD,1242.0,0.813,-99.9,99.9,66.9,-999,-999
+USA,GVH,Globavend Holdings Ltd,Arrangement of  Transportation of  Freight & Cargo,2023-11-08,789,USD,516.0,0.556,-99.9,99.9,72.1,-999,-998
+USA,UZX,Linkage Global Inc,Retail-Catalog & Mail-Order Houses,2023-12-19,761,USD,717.6,1.03,-99.9,99.9,57.8,-999,-997
+USA,WBUY,WEBUY GLOBAL LTD,Retail-Miscellaneous Retail,2023-10-19,803,USD,640.8,0.425,-99.9,99.9,76.5,-999,-999
+USA,SUGP,SU Group Holdings Ltd,"Services-Detective, Guard & Armored Car Services",2024-01-24,738,USD,1200.0,0.854,-99.9,99.9,54.4,-999,-999
+USA,NCI,Neo-Concept International Group Holdings Ltd,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,2024-04-23,676,USD,3040.0,2.13,-99.9,99.9,47.8,-999,-993
+USA,ICON,Icon Energy Corp,Deep Sea Foreign Transportation of  Freight,2024-07-12,621,USD,663.3522,0.78,-99.9,99.9,33.0,-999,-998
+USA,IPST,"Heritage Distilling Holding Company, Inc.",Beverages,2024-11-22,527,USD,1360.0,0.8,-99.9,99.9,24.7,-999,-999
+USA,NTCL,NetClass Technology Inc,Services-Prepackaged Software,2024-12-13,513,USD,2500.0,1.97,-99.9,100.0,22.9,-999,-999
+USA,BYAH,"Park Ha Biological Technology Co., Ltd.","Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",2024-12-27,504,USD,1628.0,1.12,-99.9,100.0,24.4,-999,-1000
+USA,BIYA,Baiya International Group Inc.,Services-Employment Agencies,2025-03-21,448,USD,1045.0,1.27,-99.9,99.9,30.8,-999,-999
+USA,MEDS,"Wellgistics Health, Inc.","Wholesale-Drugs, Proprietaries & Druggists' Sundries",2025-02-21,468,USD,190.5,0.278,-99.9,99.9,23.4,-999,-999
+USA,KNRXF,KNOREX LTD.,"Services-Computer Programming, Data Processing, Etc.",2025-09-29,317,USD,3.2,0.003,-99.9,100.0,10.5,-999,-999
+USA,MGN,Megan Holdings Ltd.,Agricultural Prod-Livestock & Animal Specialties,2025-09-26,318,USD,5820.0,5.23,-99.9,100.0,10.8,-999,-998
+USA,MEHA,Functional Brands Inc.,Medicinal Chemicals & Botanical Products,2025-11-05,290,USD,2.75,0.0023,-99.9,99.9,8.3,-999,-994
+USA,AKAN,AKANDA CORP.,"Communications Services, NEC",2022-03-15,1205,USD,591216.1875,0.75,-100.0,100.0,81.4,-1000,-1000
+USA,AREB,AMERICAN REBEL HOLDINGS INC,Miscellaneous Fabricated Metal Products,2022-02-07,1230,USD,497249984.0,0.005,-100.0,100.0,72.9,-1000,-1000
+USA,ONCO,Blue Water Vaccines Inc.,Pharmaceutical Preparations,2022-02-18,1221,USD,97580000.0,0.911,-100.0,100.0,78.1,-1000,-1000
+USA,DRCT,"Direct Digital Holdings, Inc.",Services-Advertising,2022-02-11,1226,USD,660.0,0.044,-100.0,100.0,75.6,-1000,-1000
+USA,SBFM,"Sunshine Biopharma, Inc",Pharmaceutical Preparations,2022-02-15,1224,USD,956000.0,2.33,-100.0,100.0,73.3,-1000,-1000
+USA,ASNS,ACTELIS NETWORKS INC,"Communications Equipment, NEC",2022-05-13,1163,USD,240.0,0.024,-100.0,100.0,91.9,-1000,-1000
+USA,ACON,"Aclarion, Inc.",Services-Medical Laboratories,2022-04-22,1178,USD,393638.4062,1.29,-100.0,100.0,80.9,-1000,-1000
+USA,EDBL,Edible Garden AG Inc,Agricultural Production-Crops,2022-05-05,1169,USD,97537504.0,1.08,-100.0,100.0,86.3,-1000,-1000
+USA,ENGY,Expion360 Inc.,"Miscellaneous Electrical Machinery, Equipment & Supplies",2022-04-01,1192,USD,9516.0,1.08,-100.0,100.0,70.2,-1000,-1000
+USA,OST,"Ostin Technology Group Co., Ltd.","Electronic Components, NEC",2022-04-27,1175,USD,9915.0,1.695,-100.0,100.0,84.7,-1000,-997
+USA,RVSN,Rail Vision Ltd.,Railroad Equipment,2022-03-31,1193,USD,22248.0,0.95,-100.0,100.0,70.7,-1000,-1000
+USA,SVRE,SaverOne 2014 Ltd.,Services-Computer Programming Services,2022-06-03,1149,USD,22118.4004,0.81,-100.0,100.0,87.8,-1000,-1000
+USA,SKYA,Sharps Technology Inc.,Finance Services,2022-04-14,1183,USD,13926.0,0.877,-100.0,100.0,76.1,-1000,-1000
+USA,TNON,"Tenon Medical, Inc.",Surgical & Medical Instruments & Apparatus,2022-04-27,1175,USD,63000.0,1.03,-100.0,100.0,84.7,-1000,-1000
+USA,NEXR,Jeffs' Brands Ltd,Retail-Miscellaneous Retail,2022-08-26,1091,USD,245568.4062,0.398,-100.0,100.0,89.4,-1000,-1000
+USA,JZ,Jianzhi Education Technology Group Co Ltd,Services-Educational Services,2022-08-26,1088,USD,16875.0,1.03,-100.0,100.0,89.4,-1000,-1000
+USA,MEGL,Magic Empire Global Ltd,Finance Services,2022-08-05,1106,USD,38412.0,13.39,-100.0,100.0,85.6,-1000,-994
+USA,SHPH,"Shuttle Pharmaceuticals Holdings, Inc.",Pharmaceutical Preparations,2022-08-31,1088,USD,76960.0,4.0,-100.0,100.0,94.2,-1000,-1000
+USA,TSGB,TREASURE GLOBAL INC,"Services-Business Services, NEC",2022-08-11,1102,USD,29937600.0,4.41,-100.0,100.0,82.8,-1000,-1000
+USA,VRAX,Virax Biolabs Group Ltd,In Vitro & In Vivo Diagnostic Substances,2022-07-21,1117,USD,18200.0,2.29,-100.0,100.0,92.5,-1000,-1000
+USA,NXTT,WeTrade Group Inc.,Services-Computer Processing & Data Preparation,2022-07-19,1119,USD,74555000.0,6.28,-100.0,100.0,95.7,-1000,-1000
+USA,BIAF,"bioAffinity Technologies, Inc.",Services-Commercial Physical & Biological Research,2022-09-01,1087,USD,3735.0,1.71,-100.0,100.0,93.6,-1000,-999
+USA,CMND,Clearmind Medicine Inc.,Pharmaceutical Preparations,2022-11-15,1035,USD,566400.0,2.785,-100.0,100.0,91.8,-1000,-1000
+USA,RAYA,Erayak Power Solution Group Inc.,Motors & Generators,2022-12-14,1015,USD,7414.0,0.87,-100.0,100.0,91.4,-1000,-1000
+USA,CHSN,Chanson International Holding,Food and Kindred Products,2023-03-30,943,USD,1960000.0,3.24,-100.0,100.0,87.8,-1000,-1000
+USA,FOXO,FOXO TECHNOLOGIES INC.,Services-Commercial Physical & Biological Research,2022-09-19,1076,USD,1492537.375,0.05,-100.0,100.0,96.7,-1000,-1000
+USA,OMSW,Ohmyhome Ltd,Real Estate Agents & Managers (For Others),2023-03-22,949,USD,8280.0,1.87,-100.0,100.0,93.3,-1000,-1000
+USA,AZTR,Azitra Inc,Pharmaceutical Preparations,2023-06-16,889,USD,9880.0,0.582,-100.0,100.0,71.9,-1000,-1000
+USA,GDHG,GOLDEN HEAVEN GROUP HOLDINGS LTD.,Services-Miscellaneous Amusement & Recreation,2023-04-12,935,USD,6015000.0,1.02,-100.0,100.0,85.8,-1000,-1000
+USA,BDAI,HiTek Global Inc.,Services-Prepackaged Software,2023-03-31,942,USD,20850.0,1.94,-100.0,100.0,85.2,-1000,-1000
+USA,TRNR,"Interactive Strength, Inc.",Electronic & Other Electrical Equipment (No Computer Equip),2023-04-28,923,USD,407176000.0,1.06,-100.0,100.0,82.2,-1000,-1000
+USA,DPU,Top KingWin Ltd,"Services-Business Services, NEC",2023-04-18,931,USD,131250.0,21.1,-100.0,100.0,83.0,-1000,-1000
+USA,UCAR,U Power Ltd,"Miscellaneous Electrical Machinery, Equipment & Supplies",2023-04-20,929,USD,863600.0,6.56,-100.0,100.0,84.0,-1000,-1000
+USA,VCIG,VCI Global Ltd,Services-Facilities Support Management Services,2023-04-13,934,USD,2020607360.0,1.63,-100.0,100.0,83.3,-1000,-1000
+USA,SXTP,"60 DEGREES PHARMACEUTICALS, INC.",Pharmaceutical Preparations,2023-07-12,873,USD,7862.3999,0.563,-100.0,100.0,69.3,-1000,-1000
+USA,ASTI,"Ascent Solar Technologies, Inc.",Semiconductors & Related Devices,2022-08-24,1093,USD,181900.0,0.585,-100.0,100.0,85.5,-1000,-1000
+USA,CISS,C3is Inc.,Deep Sea Foreign Transportation of  Freight,2023-06-14,891,USD,420000000.0,1.3,-100.0,100.0,73.4,-1000,-1000
+USA,CTNT,CHEETAH NET SUPPLY CHAIN SERVICE INC.,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,2023-08-01,859,USD,3312000.0,1.48,-100.0,100.0,65.4,-1000,-1000
+USA,GMEX,Fitell Corp,"Sporting & Athletic Goods, NEC",2023-08-08,854,USD,6093208.5,0.33,-100.0,100.0,68.3,-1000,-1000
+USA,YHC,LQR House Inc.,Beverages,2023-08-10,852,USD,546000.0,1.13,-100.0,100.0,69.4,-1000,-1000
+USA,NWTG,"Sacks Parente Golf, Inc.","Sporting & Athletic Goods, NEC",2023-08-15,849,USD,8691.0,0.659,-100.0,100.0,70.5,-1000,-998
+USA,AXG,"Solowin Holdings, Ltd.","Security Brokers, Dealers & Flotation Companies",2023-09-07,833,USD,1216.0,0.061,-100.0,100.0,69.8,-1000,-1000
+USA,ATPC,Agape ATP Corp,Services-Health Services,2023-09-11,831,USD,9000.0,1.24,-100.0,100.0,68.4,-1000,-1000
+USA,ELAB,Elevai Labs Inc.,Pharmaceutical Preparations,2023-11-21,780,USD,4008421.0,0.82,-100.0,100.0,66.0,-1000,-1000
+USA,INHD,INNO HOLDINGS INC.,"Retail-Retail Stores, NEC",2023-12-14,764,USD,66576.0,1.79,-100.0,100.0,59.4,-1000,-1000
+USA,AIRE,reAlpha Tech Corp.,Real Estate,2023-10-23,801,USD,10166.75,0.18,-100.0,100.0,79.0,-1000,-998
+USA,FMTOF,BYND CANNASOFT ENTERPRISES INC.,Services-Prepackaged Software,2022-05-31,1152,USD,8753300.0,0.372,-100.0,100.0,86.7,-1000,-1000
+USA,BRNX,Brenmiller Energy Ltd.,"Heating Equipment, Except Electric & Warm Air Furnaces",2022-05-25,1155,USD,184800.0,0.591,-100.0,100.0,94.0,-1000,-1000
+USA,FBLG,FibroBiologics Inc.,Pharmaceutical Preparations,2024-01-31,733,USD,582.0,0.019,-100.0,100.0,55.2,-1000,-1000
+USA,HAO,Haoxi Health Technology Ltd,Services-Advertising Agencies,2024-01-26,736,USD,337920.0,1.67,-100.0,100.0,53.8,-1000,-1000
+USA,LGCL,Lucas GC Ltd,"Services-Computer Programming, Data Processing, Etc.",2024-03-05,710,USD,18050.0,0.881,-100.0,100.0,47.8,-1000,-1000
+USA,JDZG,JIADE Ltd,Services-Educational Services,2024-05-15,660,USD,162800.0,1.18,-100.0,100.0,41.0,-1000,-1000
+USA,MTEN,Mingteng International Corp Inc.,"Metal Doors, Sash, Frames, Moldings & Trim",2024-04-19,678,USD,3700.0,0.935,-100.0,100.0,50.9,-1000,-1000
+USA,MNDR,Mobile-health Network Solutions,Services-Prepackaged Software,2024-04-10,685,USD,1608.0,0.669,-100.0,100.0,45.3,-1000,-999
+USA,TWG,Top Wealth Group Holding Ltd,Miscellaneous Food Preparations & Kindred Products,2024-04-17,680,USD,15570.0,1.49,-100.0,100.0,49.3,-1000,-1000
+USA,ZBAO,Zhibao Technology Inc.,"Insurance Agents, Brokers & Service",2024-04-02,691,USD,5550.0,2.49,-100.0,100.0,44.0,-1000,-1000
+USA,AZI,Autozi Internet Technology (Global) Ltd.,"Services-Automotive Repair, Services & Parking",2024-08-28,588,USD,65500.0,2.62,-100.0,100.0,33.4,-1000,-1000
+USA,PMAX,Powell Max Ltd,Services-Miscellaneous Business Services,2024-09-05,583,USD,1280.0,0.479,-100.0,100.0,35.5,-1000,-1000
+USA,TDTH,Trident Digital Tech Holdings Ltd,"Services-Business Services, NEC",2024-09-10,580,USD,11490.0,5.5,-100.0,100.0,35.7,-1000,-999
+USA,WOK,WORK Medical Technology Group LTD,Surgical & Medical Instruments & Apparatus,2024-08-23,591,USD,3600000.0,1.08,-100.0,100.0,32.5,-1000,-1000
+USA,AMIX,"Autonomix Medical, Inc.",Surgical & Medical Instruments & Apparatus,2024-01-29,735,USD,2129.3999,0.62,-100.0,100.0,52.6,-1000,-1000
+USA,FGL,Founder Group Ltd,Construction - Special Trade Contractors,2024-10-23,549,USD,31600.0,0.631,-100.0,100.0,28.5,-1000,-1000
+USA,LBGJ,Li Bang International Corp Inc.,Refrigeration & Service Industry Machinery,2024-10-23,549,USD,82000.0,6.22,-100.0,100.0,28.5,-1000,-1000
+USA,LNKS,Linkers Industries Ltd,Electronic Components & Accessories,2024-12-05,519,USD,1082.5,0.494,-100.0,100.0,22.4,-1000,-999
+USA,ORISF,ORIENTAL RISE HOLDINGS Ltd,Agricultural Production-Crops,2024-10-17,553,USD,480.0,0.0589,-100.0,100.0,27.5,-1000,-1000
+USA,WCT,Wellchange Holdings Co Ltd,Services-Prepackaged Software,2024-10-02,564,USD,10275.0,4.03,-100.0,100.0,30.5,-1000,-1000
+USA,YAAS,Youxin Technology Ltd,Services-Prepackaged Software,2024-12-20,508,USD,9480.0,4.51,-100.0,100.0,25.2,-1000,-1000
+USA,ZSPC,"zSpace, Inc.",Services-Prepackaged Software,2024-12-05,519,USD,550.0,0.03,-100.0,100.0,22.4,-1000,-1000
+USA,HODO,"Brag House Holdings, Inc.",Finance Services,2025-03-06,459,USD,34.4,0.002,-100.0,100.0,29.2,-1000,-1000
+USA,HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd",Miscellaneous Manufacturing Industries,2025-02-05,479,USD,2304.0,0.008,-100.0,100.0,22.5,-1000,-1000
+USA,INLF,INLIF Ltd,"General Industrial Machinery & Equipment, NEC",2025-01-02,501,USD,227840.0,1.31,-100.0,100.0,26.6,-1000,-1000
+USA,MKDW,MKDWELL Tech Inc.,Electronic & Other Electrical Equipment (No Computer Equip),2023-03-28,945,USD,6060.0,0.847,-100.0,100.0,91.6,-1000,-1000
+USA,WFF,WF Holding Ltd,Miscellaneous Manufacturing Industries,2025-03-27,444,USD,4687.5,0.6,-100.0,100.0,30.1,-1000,-1000
+USA,JEM,707 Cayman Holdings Ltd.,Retail-Apparel & Accessory Stores,2025-06-09,394,USD,18480.0,5.83,-100.0,100.0,23.0,-1000,-1000
+USA,KIDZ,"Classover Holdings, Inc.",Services-Educational Services,2025-04-07,437,USD,29400.0,0.351,-100.0,100.0,46.3,-1000,-1000
+USA,FCHL,Fitness Champs Holdings Ltd,Services-Miscellaneous Amusement & Recreation,2025-09-04,334,USD,382500.0,0.861,-100.0,100.0,13.3,-1000,-1000
+USA,RPGL,Republic Power Group Ltd,Services-Prepackaged Software,2025-10-14,306,USD,63744.0,25.47,-100.0,100.0,10.8,-1000,-999
+USA,RUBI,Rubico Inc.,Water Transportation,2025-08-04,355,USD,3320312.5,0.901,-100.0,100.0,16.6,-1000,-1000
+USA,ELPW,Elong Power Holding Ltd.,"Miscellaneous Electrical Machinery, Equipment & Supplies",2023-05-01,922,USD,584640.0,0.531,-100.0,100.0,82.4,-1000,-1000
+USA,GCDTF,Green Circle Decarbonize Technology Ltd,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,2026-01-13,217,USD,25.26,0.0086,-100.0,100.0,5.4,-1000,-1000
+USA,OBAI,"TG-17, Inc.","Communications Services, NEC",2026-02-04,229,USD,660.0,0.13,-100.0,100.0,6.6,-1000,-996
+USA,AEON,"AEON Biopharma, Inc.",Pharmaceutical Preparations,2023-01-03,1003,USD,724.32,0.192,-100.0,100.0,99.8,-1000,-1000
+USA,NIVF,NewGenIvf Group Ltd,"Services-Misc Health & Allied Services, NEC",2022-03-18,1202,USD,3397248090112.0,1.01,-100.0,100.0,73.4,-1000,-1000

@@ -1,0 +1,295 @@
+{
+ "podsumowanie": {
+  "zgloszen_424B4": 1920,
+  "bez_tickera_dzis_bez_spac": 262,
+  "spac_pominiete": 351,
+  "USA": {
+   "spolek": 726,
+   "na_plus": 160,
+   "lepiej_od_indeksu": 117,
+   "minus_90_i_wiecej": 286,
+   "razem_zl": 61259,
+   "wlozone_zl": 726000,
+   "mediana_proc": -75.6,
+   "wg_roku": {
+    "2022": {
+     "n": 94,
+     "na_plus": 16,
+     "razem_zl": -30886,
+     "mediana_proc": -98.2
+    },
+    "2023": {
+     "n": 115,
+     "na_plus": 17,
+     "razem_zl": -15626,
+     "mediana_proc": -93.4
+    },
+    "2024": {
+     "n": 167,
+     "na_plus": 41,
+     "razem_zl": 167561,
+     "mediana_proc": -82.9
+    },
+    "2025": {
+     "n": 208,
+     "na_plus": 48,
+     "razem_zl": -21519,
+     "mediana_proc": -72.3
+    },
+    "2026": {
+     "n": 142,
+     "na_plus": 38,
+     "razem_zl": -38271,
+     "mediana_proc": -27.9
+    }
+   }
+  },
+  "GPW": {
+   "spolek": 9,
+   "na_plus": 7,
+   "lepiej_od_indeksu": 2,
+   "minus_90_i_wiecej": 0,
+   "razem_zl": 8763,
+   "wlozone_zl": 9000,
+   "mediana_proc": 47.1,
+   "wg_roku": {
+    "2022": {
+     "n": 1,
+     "na_plus": 1,
+     "razem_zl": 1251,
+     "mediana_proc": 125.5
+    },
+    "2023": {
+     "n": 2,
+     "na_plus": 2,
+     "razem_zl": 6579,
+     "mediana_proc": 329.8
+    },
+    "2024": {
+     "n": 1,
+     "na_plus": 1,
+     "razem_zl": 468,
+     "mediana_proc": 47.1
+    },
+    "2025": {
+     "n": 2,
+     "na_plus": 1,
+     "razem_zl": -247,
+     "mediana_proc": -12.2
+    },
+    "2026": {
+     "n": 3,
+     "na_plus": 2,
+     "razem_zl": 712,
+     "mediana_proc": 7.2
+    }
+   }
+  }
+ },
+ "H1": {
+  "n": 75,
+  "srednio_proc": -15.1,
+  "mediana_proc": -25.7,
+  "t": -1.22,
+  "werdykt": "nie da się rozstrzygnąć: przy 75 oknach wykryłbym dopiero 46.47% na okno",
+  "wszyscy": {
+   "n": 378,
+   "srednio_proc": -21.1,
+   "mediana_proc": -56.6,
+   "t": -2.64,
+   "werdykt": "brak przewagi: wynik wyraźnie ujemny (-21.06% na okno, t=-2.64)"
+  }
+ },
+ "H2": {
+  "n": 729,
+  "gora_minus_dol_proc": 86.1,
+  "t_welch": 3.57,
+  "gora": {
+   "n": 145,
+   "srednio_proc": -33.9,
+   "mediana_proc": -107.3,
+   "t": -1.48,
+   "werdykt": "nie da się rozstrzygnąć: przy 145 oknach wykryłbym dopiero 86.00% na okno"
+  },
+  "dol": {
+   "n": 145,
+   "srednio_proc": -120.0,
+   "mediana_proc": -129.9,
+   "t": -16.3,
+   "werdykt": "brak przewagi: wynik wyraźnie ujemny (-120.01% na okno, t=-16.30)"
+  }
+ },
+ "zwyciezcy": [
+  {
+   "ticker": "RAJAF",
+   "nazwa": "Cordyceps Sunshine Biotech Holdings Co., Ltd.",
+   "branza": "Medicinal Chemicals & Botanical Products",
+   "debiut": "2024-07-19",
+   "wynik_proc": 22850.0,
+   "dni_do_szczytu": 238,
+   "szczyt_x": 230.5,
+   "od_szczytu_proc": -0.4,
+   "najwiekszy_ruch_5d": "2024-10-14",
+   "ruch_5d_proc": 1200,
+   "zapytanie": "\"Cordyceps Sunshine Biotech\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "MGRT",
+   "nazwa": "Mega Fortune Co Ltd",
+   "branza": "Services-Computer Programming Services",
+   "debiut": "2025-07-16",
+   "wynik_proc": 4224.9,
+   "dni_do_szczytu": 524,
+   "szczyt_x": 45.4,
+   "od_szczytu_proc": -4.8,
+   "najwiekszy_ruch_5d": "2026-04-08",
+   "ruch_5d_proc": 577,
+   "zapytanie": "\"Mega Fortune\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "ENLT",
+   "nazwa": "Enlight Renewable Energy Ltd.",
+   "branza": "Electric Services",
+   "debiut": "2023-01-03",
+   "wynik_proc": 3765.3,
+   "dni_do_szczytu": 1242,
+   "szczyt_x": 54.8,
+   "od_szczytu_proc": -29.5,
+   "najwiekszy_ruch_5d": "2023-02-15",
+   "ruch_5d_proc": 607,
+   "zapytanie": "\"Enlight Renewable Energy\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "SNDK",
+   "nazwa": "Sandisk Corp",
+   "branza": "Computer Storage Devices",
+   "debiut": "2025-02-13",
+   "wynik_proc": 1761.6,
+   "dni_do_szczytu": 497,
+   "szczyt_x": 64.9,
+   "od_szczytu_proc": -71.3,
+   "najwiekszy_ruch_5d": "2026-01-07",
+   "ruch_5d_proc": 47,
+   "zapytanie": "\"Sandisk\"",
+   "wiadomosci": [
+    [
+     "20260114",
+     "As SanDisk Eyes Doubling Memory Prices , Should You Buy Red - Hot SNDK Stock ? ",
+     "finance.yahoo.com"
+    ],
+    [
+     "20260113",
+     "Up 948 %, Should You Buy Sandisk Right Now ? ",
+     "fool.com"
+    ],
+    [
+     "20260114",
+     "Up 948 %, Should You Buy Sandisk Right Now ? ",
+     "fool.com"
+    ],
+    [
+     "20251224",
+     "What the Best - Performing S & P 500 Stock in 2025 ? ",
+     "fool.com"
+    ],
+    [
+     "20260120",
+     "If Youd Invested $100 in Sandisk 11 Months Ago , Here How Much Youd Have Today",
+     "finance.yahoo.com"
+    ],
+    [
+     "20251224",
+     "SANDISK microSD Card for ROG Xbox Ally ( X ) – A Tiny Home For Your Biggest Games",
+     "gamerant.com"
+    ]
+   ]
+  },
+  {
+   "ticker": "BLTE",
+   "nazwa": "BELITE BIO, INC",
+   "branza": "Pharmaceutical Preparations",
+   "debiut": "2022-04-29",
+   "wynik_proc": 1057.4,
+   "dni_do_szczytu": 1589,
+   "szczyt_x": 18.3,
+   "od_szczytu_proc": -36.7,
+   "najwiekszy_ruch_5d": "2022-06-14",
+   "ruch_5d_proc": 84,
+   "zapytanie": "\"BELITE BIO\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "BUUU",
+   "nazwa": "BUUU Group Ltd",
+   "branza": "Services-Amusement & Recreation Services",
+   "debiut": "2025-08-14",
+   "wynik_proc": 960.0,
+   "dni_do_szczytu": 446,
+   "szczyt_x": 18.5,
+   "od_szczytu_proc": -42.5,
+   "najwiekszy_ruch_5d": "2025-08-26",
+   "ruch_5d_proc": 77,
+   "zapytanie": "\"BUUU\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "ABVX",
+   "nazwa": "Abivax S.A.",
+   "branza": "Pharmaceutical Preparations",
+   "debiut": "2023-10-20",
+   "wynik_proc": 819.0,
+   "dni_do_szczytu": 796,
+   "szczyt_x": 17.5,
+   "od_szczytu_proc": -47.5,
+   "najwiekszy_ruch_5d": "2025-07-29",
+   "ruch_5d_proc": 598,
+   "zapytanie": "\"Abivax\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "CRDO",
+   "nazwa": "Credo Technology Group Holding Ltd",
+   "branza": "Semiconductors & Related Devices",
+   "debiut": "2022-01-27",
+   "wynik_proc": 652.6,
+   "dni_do_szczytu": 1607,
+   "szczyt_x": 26.0,
+   "od_szczytu_proc": -71.0,
+   "najwiekszy_ruch_5d": "2024-12-05",
+   "ruch_5d_proc": 54,
+   "zapytanie": "\"Credo Technology\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "SCW.WA",
+   "nazwa": "Scanway S.A.",
+   "branza": "",
+   "debiut": "2023-10-11",
+   "wynik_proc": 607.9,
+   "dni_do_szczytu": 922,
+   "szczyt_x": 10.4,
+   "od_szczytu_proc": -31.8,
+   "najwiekszy_ruch_5d": "2025-07-07",
+   "ruch_5d_proc": 38,
+   "zapytanie": "\"Scanway\"",
+   "wiadomosci": []
+  },
+  {
+   "ticker": "CEG",
+   "nazwa": "Constellation Energy Corp",
+   "branza": "Electric Services",
+   "debiut": "2022-01-19",
+   "wynik_proc": 561.9,
+   "dni_do_szczytu": 1365,
+   "szczyt_x": 9.9,
+   "od_szczytu_proc": -33.4,
+   "najwiekszy_ruch_5d": "2024-03-04",
+   "ruch_5d_proc": 32,
+   "zapytanie": "\"Constellation Energy\"",
+   "wiadomosci": []
+  }
+ ]
+}
