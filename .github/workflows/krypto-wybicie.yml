@@ -1,0 +1,45 @@
+name: krypto-wybicie
+
+# Paper daily crypto breakout (krypto_wybicie.py, rule W from mniej_popularne/REGULA.md), started 1.01.2027.
+# Once a day after the UTC day closes; a Telegram message only when a coin is bought or sold.
+on:
+  schedule:
+    - cron: "23 0 * * *"
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: krypto-wybicie
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Paper step
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 krypto_wybicie.py
+      - name: Save
+        run: |
+          git config user.name "krypto-wybicie"
+          git config user.email "krypto-wybicie@users.noreply.github.com"
+          for f in paper/krypto_wybicie.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "krypto-wybicie: paper step"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1
