@@ -41,6 +41,7 @@ jobs:
           python3 tests/test_krypto_wybicie.py
           python3 tests/test_ostrzezenia.py
           python3 tests/test_wiadomosci_sec.py
+          python3 tests/test_sezon_zywnosc.py
           python3 tests/test_prywatne.py
           pip install -q numpy pandas && python3 .claude/skills/ryzyko-konta-cfd/skrypty/testy.py
           python3 tests/test_bez_przyszlosci.py

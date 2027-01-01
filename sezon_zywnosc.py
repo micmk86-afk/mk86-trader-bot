@@ -1,0 +1,132 @@
+"""Paper food-seasonality trader, monthly (zywnosc/, started 1.01.2027 at the user's request). Information, not advice.
+
+The test did NOT confirm the pattern (zywnosc/WYNIKI.md: 49% in the vault, worse than holding in 4/4 ETFs), so this
+runs only on paper, as a live check. Rule frozen from history 2006–2023: each food ETF is held (1000 zł) only in its
+3 historically best months; cost 0.6% a side (foreign ETF at XTB). Benchmark: 1000 zł in each ETF held all the time.
+Brake: after 24 months, if the seasonal book is behind holding, it turns itself off and says so.
+    python3 sezon_zywnosc.py     one monthly step (idempotent per month)      /sezon in the bot: calendar + status
+"""
+import datetime as dt, json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+PLIK = os.path.join(HERE, "paper", "sezon_zywnosc.json")
+WYNIK = os.path.join(HERE, "zywnosc", "wynik.json")
+ETF = ["DBA", "WEAT", "CORN", "SOYB", "MOO"]
+KOSZT, NA_ETF, HAMULEC_MIES = 0.006, 1000.0, 24
+MIES = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień", "październik", "listopad", "grudzień"]
+
+
+def tabela():
+    return json.load(open(WYNIK))
+
+
+def najlepsze(tab, sym, k=3):
+    t = tab["tabela"][sym]
+    return sorted((int(m) for m in t), key=lambda m: -t[str(m)]["sr_proc"])[:k]
+
+
+def cena(sym):
+    import ochrona
+    r = ochrona.yahoo(sym, "5d", "1d")
+    return [c for c in r["indicators"]["quote"][0]["close"] if c][-1]
+
+
+def nowy_stan(dzis):
+    return {"start": str(dzis), "miesiac": None, "otwarte": {}, "zamkniete": [], "trzymanie": {}, "wylaczony": None}
+
+
+def krok(stan, dzis, ceny, tab):
+    """Close last month's positions, open this month's. Returns message lines."""
+    klucz = "%04d-%02d" % (dzis.year, dzis.month)
+    if stan["wylaczony"] or stan["miesiac"] == klucz:
+        return []
+    L = []
+    for s, p in list(stan["otwarte"].items()):
+        if s in ceny:
+            netto = NA_ETF * (1 - KOSZT) ** 2 * ceny[s] / p["cena"] - NA_ETF
+            stan["zamkniete"].append({"etf": s, "od": p["od"], "do": str(dzis), "netto": round(netto, 2)})
+            del stan["otwarte"][s]
+            L.append("Sprzedaż %s: %+.0f zł" % (s, netto))
+    for s in ETF:
+        if s in ceny and s not in stan["trzymanie"]:
+            stan["trzymanie"][s] = {"cena": ceny[s], "od": str(dzis)}
+        if s in ceny and dzis.month in najlepsze(tab, s):
+            stan["otwarte"][s] = {"cena": ceny[s], "od": str(dzis)}
+            L.append("Kupno %s na %s (historycznie jeden z 3 najlepszych miesięcy)" % (s, MIES[dzis.month - 1]))
+    stan["miesiac"] = klucz
+    s0 = dt.date.fromisoformat(stan["start"])
+    if (dzis.year - s0.year) * 12 + dzis.month - s0.month >= HAMULEC_MIES:
+        sez, trz = wyniki(stan, ceny)
+        if sez < trz:
+            stan["wylaczony"] = str(dzis)
+            L.append("⛔ Hamulec: po %d miesiącach sezonowo %+.0f zł, trzymanie %+.0f zł – wyłączam." % (HAMULEC_MIES, sez, trz))
+    return L
+
+
+def wyniki(stan, ceny):
+    sez = sum(t["netto"] for t in stan["zamkniete"])
+    sez += sum(NA_ETF * (1 - KOSZT) ** 2 * ceny[s] / p["cena"] - NA_ETF for s, p in stan["otwarte"].items() if s in ceny)
+    trz = sum(NA_ETF * (1 - KOSZT) ** 2 * ceny[s] / p["cena"] - NA_ETF for s, p in stan["trzymanie"].items() if s in ceny)
+    return sez, trz
+
+
+def kalendarz(tab, miesiac):
+    rosnie, traci = [], []
+    for s, t in tab["tabela"].items():
+        x = t.get(str(miesiac))
+        if not x:
+            continue
+        opis = "%s %+.1f%% (%d%% lat na plusie)" % (tab["instrumenty"][s], x["sr_proc"], x["na_plusie_proc"])
+        if x["sr_proc"] >= 2:
+            rosnie.append((x["sr_proc"], opis))
+        elif x["sr_proc"] <= -2:
+            traci.append((x["sr_proc"], opis))
+    return sorted(rosnie, reverse=True), sorted(traci)
+
+
+def tekst(dzis=None, ceny_fn=cena):
+    dzis = dzis or dt.date.today()
+    tab = tabela()
+    r, t = kalendarz(tab, dzis.month)
+    L = ["🌾 <b>Kalendarz żywności: %s</b> (średnio 2006–2023)" % MIES[dzis.month - 1],
+         "Zwykle rośnie: " + ("; ".join(o for _, o in r) or "nic wyraźnego"),
+         "Zwykle traci: " + ("; ".join(o for _, o in t) or "nic wyraźnego"),
+         "⚠️ Test nie potwierdził tego wzorca: w 2024–2026 trafiał w 49% (rzut monetą), a handel sezonowy był gorszy od "
+         "trzymania w 4 z 4 ETF-ów (zywnosc/WYNIKI.md). Dlatego tylko portfel na niby."]
+    if os.path.exists(PLIK):
+        stan = json.load(open(PLIK))
+        ceny = {}
+        for s in set(stan["otwarte"]) | set(stan["trzymanie"]):
+            try:
+                ceny[s] = ceny_fn(s)
+            except Exception:
+                pass
+        sez, trz = wyniki(stan, ceny)
+        L.append("Na niby od %s: sezonowo %+.0f zł (%d zamkniętych), trzymanie wszystkiego %+.0f zł. Teraz: %s"
+                 % (stan["start"], sez, len(stan["zamkniete"]), trz, ", ".join(stan["otwarte"]) or "gotówka")
+                 + (" – wyłączony %s" % stan["wylaczony"] if stan["wylaczony"] else ""))
+    L.append("<i>Informacja, nie porada inwestycyjna.</i>")
+    return "\n".join(L)
+
+
+def main():
+    dzis = dt.datetime.now(dt.timezone.utc).date()
+    stan = json.load(open(PLIK)) if os.path.exists(PLIK) else nowy_stan(dzis)
+    ceny = {}
+    for s in ETF:
+        try:
+            ceny[s] = cena(s)
+        except Exception as e:
+            print("brak", s, type(e).__name__)
+    L = krok(stan, dzis, ceny, tabela())
+    os.makedirs(os.path.dirname(PLIK), exist_ok=True)
+    json.dump(stan, open(PLIK, "w"), ensure_ascii=False, indent=1)
+    if L:
+        import paper
+        paper.say_sygnal("🌾 <b>Żywność sezonowo (na niby)</b>\n" + "\n".join(L) + "\n\n" + tekst(dzis), html=True)
+    print("\n".join(L) or "bez zmian")
+
+
+if __name__ == "__main__":
+    main()

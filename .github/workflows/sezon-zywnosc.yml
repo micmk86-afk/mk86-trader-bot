@@ -1,0 +1,45 @@
+name: sezon-zywnosc
+
+# Paper monthly food seasonality (sezon_zywnosc.py, zywnosc/REGULA.md), started 1.01.2027.
+# On the 1st and 2nd of each month after the US close (idempotent per month); Telegram only on buys or sells.
+on:
+  schedule:
+    - cron: "41 21 1 * *"
+    - cron: "41 21 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sezon-zywnosc
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Paper step
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 sezon_zywnosc.py
+      - name: Save
+        run: |
+          git config user.name "sezon-zywnosc"
+          git config user.email "sezon-zywnosc@users.noreply.github.com"
+          for f in paper/sezon_zywnosc.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "sezon-zywnosc: paper step"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main; then git push -q origin HEAD:main && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          echo "push failed" >&2; exit 1
