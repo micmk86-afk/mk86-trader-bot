@@ -1,0 +1,63 @@
+{
+ "dzien": "2027-01-01",
+ "otwarte": {
+  "^STOXX50E": {
+   "cena": 6300.81005859375,
+   "koszt": 0.00865,
+   "od": "2027-01-01",
+   "spy": 7265.60986328125
+  }
+ },
+ "zamkniete": [],
+ "wylaczony": null,
+ "przeglad": {
+  "dzien": "2027-01-01",
+  "instrumentow": 103,
+  "w_trendzie_proc": 27,
+  "ai_w_trendzie_proc": 25,
+  "najmocniejsze": [
+   [
+    "LPP",
+    17.1
+   ],
+   [
+    "ANET",
+    14.7
+   ],
+   [
+    "PLTR",
+    14.5
+   ],
+   [
+    "AVGO",
+    13.7
+   ],
+   [
+    "CRWD",
+    12.7
+   ]
+  ],
+  "najslabsze": [
+   [
+    "gaz",
+    -24.3
+   ],
+   [
+    "CRM",
+    -20.7
+   ],
+   [
+    "EWT",
+    -17.5
+   ],
+   [
+    "EWY",
+    -16.8
+   ],
+   [
+    "NVDA",
+    -11.1
+   ]
+  ]
+ }
+}
