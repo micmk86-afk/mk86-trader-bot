@@ -931,5 +931,13 @@
   "wynik": "częściowo: krypto wybicie formalnie przechodzi, ale w sejfie gorzej niż trzymanie, wynik z jednej monety (ZEC); reszta nie",
   "plik": "mniej_popularne/WYNIKI.md",
   "wniosek": "Krótkie odbicia tracą na kosztach; trendowe wyniki na krypto to głównie kilka monet i brak kosztu finansowania – bez przewagi do użycia."
+ },
+ {
+  "data": "2027-01-01",
+  "co": "Debiuty 2025–2026: 352 w USA (bez SPAC), 5 na GPW; kupno po 1. dniu i po 21 sesjach, wobec indeksu",
+  "prob": 4,
+  "wynik": "nie – USA: 24% na plus, mediana −48%, koszyk −17% (−59,8 tys. zł na 352 tys.); GPW za mało spółek",
+  "plik": "debiuty/WYNIKI.md",
+  "wniosek": "Kupowanie debiutów średnio przegrywa z rynkiem; wynik zależy od kilku nieprzewidywalnych hitów."
  }
 ]
