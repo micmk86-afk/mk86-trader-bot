@@ -6,6 +6,31 @@ import obserwacje
 PLIK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "prognozy.json")
 
 
+# Point 4 (31.12.2026): a steady stream of live forecasts, so the accuracy check gets data every month, not once a year.
+# Probability = share of months on the plus in history (Yahoo monthly, adjusted, to 11.2026). No model, no guessing:
+# if the forecasts come out worse calibrated than these plain base rates, anything smarter would have to beat them.
+MIESIECZNE = {"SPY": (0.65, "239 mies. od 2007"), "QQQ": (0.63, "239 mies. od 2007"),
+              "VWCE.DE": (0.62, "88 mies. od 2019"), "ETFBTBSP.WA": (0.69, "58 mies. od 2022")}
+
+
+def dodaj_miesieczne(dzis, plik=None):
+    """Adds this month's four base-rate forecasts once (dzis: date). Returns how many were added."""
+    import calendar
+    plik = plik or PLIK
+    P = json.load(open(plik)) if os.path.exists(plik) else []
+    mies = dzis.strftime("%Y-%m")
+    if any(p.get("miesiac") == mies for p in P):
+        return 0
+    od = dzis.replace(day=1)
+    do = dzis.replace(day=calendar.monthrange(dzis.year, dzis.month)[1])
+    for sym, (szansa, skad) in MIESIECZNE.items():
+        P.append({"zapisano": str(dzis), "miesiac": mies, "co": "%s wyżej na koniec %s niż na początku" % (sym, mies),
+                  "typ": "wzrost", "sym": [sym], "od": str(od), "do": str(do), "szansa": szansa,
+                  "skad": "historia: miesiąc na plusie w %d%% (%s)" % (round(100 * szansa), skad)})
+    json.dump(P, open(plik, "w"), ensure_ascii=False, indent=1)
+    return len(MIESIECZNE)
+
+
 def wczytaj():
     return json.load(open(PLIK))
 

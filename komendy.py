@@ -500,6 +500,12 @@ def wieczor(teraz=None, pobierz=None):
         extra.append(p5_miesiac(teraz.date(), pobierz))
     except Exception:
         pass
+    try:
+        import prognozy
+        if prognozy.dodaj_miesieczne(teraz.date()):
+            extra.append("🔮 Zapisane 4 prognozy na ten miesiąc (z samej historii); rozliczenie po końcu miesiąca w /wyniki.")
+    except Exception:
+        pass
     karty = [x for x in karty if x["data"] != dzis] + [{"data": dzis, "decyzja": "CZEKAJ", "spy": spy}]
     _zapisz(KARTY, karty[-400:])
     notify.send("\n".join(x for x in [
@@ -524,6 +530,12 @@ def wyniki_tekst():
          "<b>Co przeszło (choć częściowo):</b>"]
     L += ["• %s – %s" % (x["co"][:70], str(x["wynik"])[:90]) for x in tak[-8:]]
     L += ["", "<b>Najnowsze:</b>"] + ["• %s %s – %s" % (x["data"][5:], x["co"][:60], str(x["wynik"])[:60]) for x in r[-3:]]
+    try:
+        import prognozy
+        L += ["", prognozy.tekst()]
+    except Exception:
+        pass
+    L += ["", "<i>Uwaga: testy na spółkach, które przetrwały do dziś, zawyżają wyniki – danych o bankrutach prawie nie ma.</i>"]
     L += ["", "<i>Wniosek z całości: krótki handel przegrywa z kosztami; działa tanie, szerokie i długie trzymanie (plan IKE).</i>"]
     return "\n".join(L)
 

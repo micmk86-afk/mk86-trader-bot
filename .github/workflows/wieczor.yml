@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "wieczor"
           git config user.email "wieczor@users.noreply.github.com"
-          for f in status/wieczor.txt status/czuwanie.txt status/karty.json status/p5_niby.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done; true
+          for f in status/wieczor.txt status/czuwanie.txt status/karty.json status/p5_niby.json prognozy.json status/wyslane-*.txt; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet && exit 0
           git commit -qm "wieczor: karta dnia"
           for i in 1 2 3; do

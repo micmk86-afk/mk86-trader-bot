@@ -4,6 +4,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 os.environ["TELEGRAM_CHAT_ID"] = "-100123"; os.environ["TELEGRAM_BOT_TOKEN"] = "1:x"
 import komendy
+import prognozy; prognozy.PLIK = os.path.join(tempfile.mkdtemp(), "p.json")   # wieczor() adds monthly forecasts
 
 done = []
 komendy.odpowiedz = lambda c, a=(): done.append(c) or c in ("stan", "ike", "pomoc")

@@ -1,7 +1,7 @@
 """Holding-horizon test (H1) and defensive stocks on AI selloff days (H2). Rules: REGULA.md. Not investment advice."""
 import datetime as dt, json, math, os, statistics as st, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-import ochrona, koszty
+import ochrona, koszty, moc
 
 KOSZT = koszty.RUNDA_CFD_USD   # 1.73%, the same as when the test was run
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,7 +18,8 @@ def staty(wyn):
         return None
     m = st.fmean(wyn); s = st.stdev(wyn)
     return {"n": len(wyn), "srednio_proc": round(100 * m, 2), "na_plus_proc": round(100 * sum(w > 0 for w in wyn) / len(wyn)),
-            "t": round(m / (s / math.sqrt(len(wyn))), 2) if s else 0.0, "dziala": bool(m > 0 and s and m / (s / math.sqrt(len(wyn))) > 2.9)}
+            "t": round(m / (s / math.sqrt(len(wyn))), 2) if s else 0.0, "dziala": bool(m > 0 and s and m / (s / math.sqrt(len(wyn))) > 2.9),
+            "werdykt": moc.werdykt(len(wyn), m, s)[1]}
 
 
 def kroki(ser, k):
