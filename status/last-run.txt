@@ -1,2 +1,2 @@
-2027-01-01 22:23 UTC  job=summary
-wyslane: Telegram, Telegram, Telegram, Telegram, Telegram, Telegram, Telegram, Telegram
+2027-01-02 02:11 UTC  job=rotation
+wyslane: Telegram
