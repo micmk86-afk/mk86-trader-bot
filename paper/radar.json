@@ -1,5 +1,5 @@
 {
- "dzien": "2027-01-01",
+ "dzien": "2027-01-02",
  "otwarte": {
   "^STOXX50E": {
    "cena": 6300.81005859375,
@@ -11,9 +11,9 @@
  "zamkniete": [],
  "wylaczony": null,
  "przeglad": {
-  "dzien": "2027-01-01",
-  "instrumentow": 103,
-  "w_trendzie_proc": 27,
+  "dzien": "2027-01-02",
+  "instrumentow": 106,
+  "w_trendzie_proc": 26,
   "ai_w_trendzie_proc": 25,
   "najmocniejsze": [
    [
